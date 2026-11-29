@@ -1,0 +1,1293 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 87.05,
+ "lines": [
+  {
+   "id": "01-stylo",
+   "who": "narrateur",
+   "text": "Un maire a refusé de marier deux hommes. Son excuse ? Son stylo ne marchait plus. Le même stylo a signé trois autres mariages… dans l'après-midi. Aujourd'hui, c'est lui qu'on juge.",
+   "start": 0.25,
+   "dur": 8.96,
+   "words": [
+    {
+     "w": "Un",
+     "t": 0.25
+    },
+    {
+     "w": "maire",
+     "t": 0.39
+    },
+    {
+     "w": "a",
+     "t": 0.73
+    },
+    {
+     "w": "refusé",
+     "t": 0.89
+    },
+    {
+     "w": "de",
+     "t": 1.29
+    },
+    {
+     "w": "marier",
+     "t": 1.37
+    },
+    {
+     "w": "deux",
+     "t": 1.67
+    },
+    {
+     "w": "hommes.",
+     "t": 1.87
+    },
+    {
+     "w": "Son",
+     "t": 2.41
+    },
+    {
+     "w": "excuse ?",
+     "t": 2.49
+    },
+    {
+     "w": "Son",
+     "t": 3.21
+    },
+    {
+     "w": "stylo",
+     "t": 3.33
+    },
+    {
+     "w": "ne",
+     "t": 3.65
+    },
+    {
+     "w": "marchait",
+     "t": 3.75
+    },
+    {
+     "w": "plus.",
+     "t": 4.03
+    },
+    {
+     "w": "Le",
+     "t": 4.43
+    },
+    {
+     "w": "même",
+     "t": 4.51
+    },
+    {
+     "w": "stylo",
+     "t": 4.67
+    },
+    {
+     "w": "a",
+     "t": 5.09
+    },
+    {
+     "w": "signé",
+     "t": 5.25
+    },
+    {
+     "w": "trois",
+     "t": 5.55
+    },
+    {
+     "w": "autres",
+     "t": 5.77
+    },
+    {
+     "w": "mariages…",
+     "t": 5.99
+    },
+    {
+     "w": "dans",
+     "t": 6.67
+    },
+    {
+     "w": "l'après-midi.",
+     "t": 7.11
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 7.55
+    },
+    {
+     "w": "c'est",
+     "t": 7.99
+    },
+    {
+     "w": "lui",
+     "t": 8.43
+    },
+    {
+     "w": "qu'on",
+     "t": 8.59
+    },
+    {
+     "w": "juge.",
+     "t": 8.75
+    }
+   ]
+  },
+  {
+   "id": "02-echarpe",
+   "who": "narrateur",
+   "text": "Sur la vidéo d'un invité, la salle applaudit. Le maire voit les deux mariés… retire son écharpe… et quitte la salle par la petite porte.",
+   "start": 9.46,
+   "dur": 6.467,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 9.46
+    },
+    {
+     "w": "la",
+     "t": 9.62
+    },
+    {
+     "w": "vidéo",
+     "t": 9.72
+    },
+    {
+     "w": "d'un",
+     "t": 9.93
+    },
+    {
+     "w": "invité,",
+     "t": 10.14
+    },
+    {
+     "w": "la",
+     "t": 10.78
+    },
+    {
+     "w": "salle",
+     "t": 10.94
+    },
+    {
+     "w": "applaudit.",
+     "t": 11.18
+    },
+    {
+     "w": "Le",
+     "t": 11.76
+    },
+    {
+     "w": "maire",
+     "t": 11.86
+    },
+    {
+     "w": "voit",
+     "t": 12.12
+    },
+    {
+     "w": "les",
+     "t": 12.28
+    },
+    {
+     "w": "deux",
+     "t": 12.42
+    },
+    {
+     "w": "mariés…",
+     "t": 12.54
+    },
+    {
+     "w": "retire",
+     "t": 13.16
+    },
+    {
+     "w": "son",
+     "t": 13.48
+    },
+    {
+     "w": "écharpe…",
+     "t": 13.68
+    },
+    {
+     "w": "et",
+     "t": 14.18
+    },
+    {
+     "w": "quitte",
+     "t": 14.44
+    },
+    {
+     "w": "la",
+     "t": 14.62
+    },
+    {
+     "w": "salle",
+     "t": 14.74
+    },
+    {
+     "w": "par",
+     "t": 15.0
+    },
+    {
+     "w": "la",
+     "t": 15.12
+    },
+    {
+     "w": "petite",
+     "t": 15.22
+    },
+    {
+     "w": "porte.",
+     "t": 15.42
+    }
+   ]
+  },
+  {
+   "id": "03-gerald",
+   "who": "narrateur",
+   "text": "Il s'appelle Gérald. Soixante-sept ans. Maire du village depuis vingt-deux ans. Aujourd'hui, il est jugé pour discrimination.",
+   "start": 16.177,
+   "dur": 5.86,
+   "words": [
+    {
+     "w": "Il",
+     "t": 16.177
+    },
+    {
+     "w": "s'appelle",
+     "t": 16.407
+    },
+    {
+     "w": "Gérald.",
+     "t": 16.637
+    },
+    {
+     "w": "Soixante-sept",
+     "t": 17.187
+    },
+    {
+     "w": "ans.",
+     "t": 17.737
+    },
+    {
+     "w": "Maire",
+     "t": 18.217
+    },
+    {
+     "w": "du",
+     "t": 18.417
+    },
+    {
+     "w": "village",
+     "t": 18.497
+    },
+    {
+     "w": "depuis",
+     "t": 18.757
+    },
+    {
+     "w": "vingt-deux",
+     "t": 19.127
+    },
+    {
+     "w": "ans.",
+     "t": 19.497
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 20.007
+    },
+    {
+     "w": "il",
+     "t": 20.517
+    },
+    {
+     "w": "est",
+     "t": 20.617
+    },
+    {
+     "w": "jugé",
+     "t": 20.717
+    },
+    {
+     "w": "pour",
+     "t": 20.997
+    },
+    {
+     "w": "discrimination.",
+     "t": 21.157
+    }
+   ]
+  },
+  {
+   "id": "04-invites",
+   "who": "procureur",
+   "text": "Mathis et Antoine. Neuf ans ensemble. Cent vingt invités. Des mois de préparation. Et un maire qui s'enfuit par la petite porte.",
+   "start": 22.287,
+   "dur": 6.76,
+   "words": [
+    {
+     "w": "Mathis",
+     "t": 22.287
+    },
+    {
+     "w": "et",
+     "t": 22.767
+    },
+    {
+     "w": "Antoine.",
+     "t": 22.927
+    },
+    {
+     "w": "Neuf",
+     "t": 23.377
+    },
+    {
+     "w": "ans",
+     "t": 23.827
+    },
+    {
+     "w": "ensemble.",
+     "t": 23.947
+    },
+    {
+     "w": "Cent",
+     "t": 24.274
+    },
+    {
+     "w": "vingt",
+     "t": 24.6
+    },
+    {
+     "w": "invités.",
+     "t": 24.927
+    },
+    {
+     "w": "Des",
+     "t": 25.667
+    },
+    {
+     "w": "mois",
+     "t": 25.807
+    },
+    {
+     "w": "de",
+     "t": 26.087
+    },
+    {
+     "w": "préparation.",
+     "t": 26.267
+    },
+    {
+     "w": "Et",
+     "t": 26.867
+    },
+    {
+     "w": "un",
+     "t": 27.107
+    },
+    {
+     "w": "maire",
+     "t": 27.247
+    },
+    {
+     "w": "qui",
+     "t": 27.487
+    },
+    {
+     "w": "s'enfuit",
+     "t": 27.737
+    },
+    {
+     "w": "par",
+     "t": 27.987
+    },
+    {
+     "w": "la",
+     "t": 28.147
+    },
+    {
+     "w": "petite",
+     "t": 28.247
+    },
+    {
+     "w": "porte.",
+     "t": 28.467
+    }
+   ]
+  },
+  {
+   "id": "05-dentiste",
+   "who": "avocate",
+   "text": "Mon client ne s'est pas enfui. Il avait un rendez-vous urgent. Chez le dentiste.",
+   "start": 29.297,
+   "dur": 3.42,
+   "words": [
+    {
+     "w": "Mon",
+     "t": 29.297
+    },
+    {
+     "w": "client",
+     "t": 29.437
+    },
+    {
+     "w": "ne",
+     "t": 29.677
+    },
+    {
+     "w": "s'est",
+     "t": 29.837
+    },
+    {
+     "w": "pas",
+     "t": 29.997
+    },
+    {
+     "w": "enfui.",
+     "t": 30.097
+    },
+    {
+     "w": "Il",
+     "t": 30.657
+    },
+    {
+     "w": "avait",
+     "t": 30.737
+    },
+    {
+     "w": "un",
+     "t": 30.877
+    },
+    {
+     "w": "rendez-vous",
+     "t": 31.107
+    },
+    {
+     "w": "urgent.",
+     "t": 31.337
+    },
+    {
+     "w": "Chez",
+     "t": 31.617
+    },
+    {
+     "w": "le",
+     "t": 31.997
+    },
+    {
+     "w": "dentiste.",
+     "t": 32.097
+    }
+   ]
+  },
+  {
+   "id": "06-samedi",
+   "who": "procureur",
+   "text": "Un samedi à quinze heures ? Il a pourtant marié un autre couple à quinze heures trente. Avec le même stylo.",
+   "start": 32.967,
+   "dur": 4.62,
+   "words": [
+    {
+     "w": "Un",
+     "t": 32.967
+    },
+    {
+     "w": "samedi",
+     "t": 33.107
+    },
+    {
+     "w": "à",
+     "t": 33.447
+    },
+    {
+     "w": "quinze",
+     "t": 33.687
+    },
+    {
+     "w": "heures ?",
+     "t": 33.927
+    },
+    {
+     "w": "Il",
+     "t": 34.167
+    },
+    {
+     "w": "a",
+     "t": 34.247
+    },
+    {
+     "w": "pourtant",
+     "t": 34.347
+    },
+    {
+     "w": "marié",
+     "t": 34.507
+    },
+    {
+     "w": "un",
+     "t": 34.867
+    },
+    {
+     "w": "autre",
+     "t": 34.927
+    },
+    {
+     "w": "couple",
+     "t": 35.147
+    },
+    {
+     "w": "à",
+     "t": 35.427
+    },
+    {
+     "w": "quinze",
+     "t": 35.612
+    },
+    {
+     "w": "heures",
+     "t": 35.797
+    },
+    {
+     "w": "trente.",
+     "t": 35.982
+    },
+    {
+     "w": "Avec",
+     "t": 36.167
+    },
+    {
+     "w": "le",
+     "t": 36.587
+    },
+    {
+     "w": "même",
+     "t": 36.787
+    },
+    {
+     "w": "stylo.",
+     "t": 36.987
+    }
+   ]
+  },
+  {
+   "id": "07-formulaire",
+   "who": "avocate",
+   "text": "Le formulaire n'était pas prévu pour ça. Il y avait une case « époux »… et une case « épouse ».",
+   "start": 37.837,
+   "dur": 4.33,
+   "words": [
+    {
+     "w": "Le",
+     "t": 37.837
+    },
+    {
+     "w": "formulaire",
+     "t": 37.977
+    },
+    {
+     "w": "n'était",
+     "t": 38.267
+    },
+    {
+     "w": "pas",
+     "t": 38.557
+    },
+    {
+     "w": "prévu",
+     "t": 38.717
+    },
+    {
+     "w": "pour",
+     "t": 38.997
+    },
+    {
+     "w": "ça.",
+     "t": 39.137
+    },
+    {
+     "w": "Il",
+     "t": 39.517
+    },
+    {
+     "w": "y",
+     "t": 39.617
+    },
+    {
+     "w": "avait",
+     "t": 39.697
+    },
+    {
+     "w": "une",
+     "t": 39.777
+    },
+    {
+     "w": "case «",
+     "t": 39.897
+    },
+    {
+     "w": "époux »…",
+     "t": 40.117
+    },
+    {
+     "w": "et",
+     "t": 40.697
+    },
+    {
+     "w": "une",
+     "t": 40.977
+    },
+    {
+     "w": "case «",
+     "t": 41.137
+    },
+    {
+     "w": "épouse ».",
+     "t": 41.457
+    }
+   ]
+  },
+  {
+   "id": "08-depuis",
+   "who": "procureur",
+   "text": "Le mariage pour tous existe depuis 2013. Treize ans. Même les formulaires se sont adaptés.",
+   "start": 42.417,
+   "dur": 4.91,
+   "words": [
+    {
+     "w": "Le",
+     "t": 42.417
+    },
+    {
+     "w": "mariage",
+     "t": 42.537
+    },
+    {
+     "w": "pour",
+     "t": 42.897
+    },
+    {
+     "w": "tous",
+     "t": 43.057
+    },
+    {
+     "w": "existe",
+     "t": 43.257
+    },
+    {
+     "w": "depuis",
+     "t": 43.717
+    },
+    {
+     "w": "2013.",
+     "t": 44.097
+    },
+    {
+     "w": "Treize",
+     "t": 44.564
+    },
+    {
+     "w": "ans.",
+     "t": 45.03
+    },
+    {
+     "w": "Même",
+     "t": 45.497
+    },
+    {
+     "w": "les",
+     "t": 45.777
+    },
+    {
+     "w": "formulaires",
+     "t": 46.127
+    },
+    {
+     "w": "se",
+     "t": 46.477
+    },
+    {
+     "w": "sont",
+     "t": 46.617
+    },
+    {
+     "w": "adaptés.",
+     "t": 46.777
+    }
+   ]
+  },
+  {
+   "id": "09-tradition",
+   "who": "avocate",
+   "text": "Mon client voulait protéger la tradition. Sa mairie a trois cents ans.",
+   "start": 47.577,
+   "dur": 3.04,
+   "words": [
+    {
+     "w": "Mon",
+     "t": 47.577
+    },
+    {
+     "w": "client",
+     "t": 47.697
+    },
+    {
+     "w": "voulait",
+     "t": 47.937
+    },
+    {
+     "w": "protéger",
+     "t": 48.217
+    },
+    {
+     "w": "la",
+     "t": 48.617
+    },
+    {
+     "w": "tradition.",
+     "t": 48.737
+    },
+    {
+     "w": "Sa",
+     "t": 49.084
+    },
+    {
+     "w": "mairie",
+     "t": 49.43
+    },
+    {
+     "w": "a",
+     "t": 49.777
+    },
+    {
+     "w": "trois",
+     "t": 49.904
+    },
+    {
+     "w": "cents",
+     "t": 50.03
+    },
+    {
+     "w": "ans.",
+     "t": 50.157
+    }
+   ]
+  },
+  {
+   "id": "10-loi",
+   "who": "procureur",
+   "text": "La mairie a trois cents ans. La loi, elle, est la même pour tout le monde. Il risque cinq ans de prison et soixante-quinze mille euros d'amende.",
+   "start": 50.867,
+   "dur": 6.87,
+   "words": [
+    {
+     "w": "La",
+     "t": 50.867
+    },
+    {
+     "w": "mairie",
+     "t": 51.007
+    },
+    {
+     "w": "a",
+     "t": 51.307
+    },
+    {
+     "w": "trois",
+     "t": 51.46
+    },
+    {
+     "w": "cents",
+     "t": 51.614
+    },
+    {
+     "w": "ans.",
+     "t": 51.767
+    },
+    {
+     "w": "La",
+     "t": 52.327
+    },
+    {
+     "w": "loi,",
+     "t": 52.427
+    },
+    {
+     "w": "elle,",
+     "t": 52.747
+    },
+    {
+     "w": "est",
+     "t": 53.247
+    },
+    {
+     "w": "la",
+     "t": 53.347
+    },
+    {
+     "w": "même",
+     "t": 53.447
+    },
+    {
+     "w": "pour",
+     "t": 53.647
+    },
+    {
+     "w": "tout",
+     "t": 53.847
+    },
+    {
+     "w": "le",
+     "t": 54.027
+    },
+    {
+     "w": "monde.",
+     "t": 54.127
+    },
+    {
+     "w": "Il",
+     "t": 54.547
+    },
+    {
+     "w": "risque",
+     "t": 54.647
+    },
+    {
+     "w": "cinq",
+     "t": 54.947
+    },
+    {
+     "w": "ans",
+     "t": 55.247
+    },
+    {
+     "w": "de",
+     "t": 55.387
+    },
+    {
+     "w": "prison",
+     "t": 55.467
+    },
+    {
+     "w": "et",
+     "t": 55.807
+    },
+    {
+     "w": "soixante-quinze",
+     "t": 56.187
+    },
+    {
+     "w": "mille",
+     "t": 56.567
+    },
+    {
+     "w": "euros",
+     "t": 56.947
+    },
+    {
+     "w": "d'amende.",
+     "t": 57.344
+    }
+   ]
+  },
+  {
+   "id": "11-eurovision",
+   "who": "avocate",
+   "text": "Mon client n'est pas homophobe. Il a regardé l'Eurovision. En entier.",
+   "start": 57.987,
+   "dur": 3.08,
+   "words": [
+    {
+     "w": "Mon",
+     "t": 57.987
+    },
+    {
+     "w": "client",
+     "t": 58.127
+    },
+    {
+     "w": "n'est",
+     "t": 58.347
+    },
+    {
+     "w": "pas",
+     "t": 58.567
+    },
+    {
+     "w": "homophobe.",
+     "t": 58.687
+    },
+    {
+     "w": "Il",
+     "t": 59.367
+    },
+    {
+     "w": "a",
+     "t": 59.427
+    },
+    {
+     "w": "regardé",
+     "t": 59.507
+    },
+    {
+     "w": "l'Eurovision.",
+     "t": 59.987
+    },
+    {
+     "w": "En",
+     "t": 60.467
+    },
+    {
+     "w": "entier.",
+     "t": 60.547
+    }
+   ]
+  },
+  {
+   "id": "12-oui",
+   "who": "procureur",
+   "text": "Deux hommes. Un même amour. Un même « oui ». La seule chose qui ne marchait pas ce jour-là… ce n'était pas le stylo.",
+   "start": 61.317,
+   "dur": 5.77,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 61.317
+    },
+    {
+     "w": "hommes.",
+     "t": 61.537
+    },
+    {
+     "w": "Un",
+     "t": 62.077
+    },
+    {
+     "w": "même",
+     "t": 62.217
+    },
+    {
+     "w": "amour.",
+     "t": 62.397
+    },
+    {
+     "w": "Un",
+     "t": 63.017
+    },
+    {
+     "w": "même «",
+     "t": 63.157
+    },
+    {
+     "w": "oui ».",
+     "t": 63.417
+    },
+    {
+     "w": "La",
+     "t": 64.097
+    },
+    {
+     "w": "seule",
+     "t": 64.177
+    },
+    {
+     "w": "chose",
+     "t": 64.337
+    },
+    {
+     "w": "qui",
+     "t": 64.557
+    },
+    {
+     "w": "ne",
+     "t": 64.717
+    },
+    {
+     "w": "marchait",
+     "t": 64.817
+    },
+    {
+     "w": "pas",
+     "t": 65.117
+    },
+    {
+     "w": "ce",
+     "t": 65.277
+    },
+    {
+     "w": "jour-là…",
+     "t": 65.617
+    },
+    {
+     "w": "ce",
+     "t": 65.957
+    },
+    {
+     "w": "n'était",
+     "t": 66.127
+    },
+    {
+     "w": "pas",
+     "t": 66.297
+    },
+    {
+     "w": "le",
+     "t": 66.497
+    },
+    {
+     "w": "stylo.",
+     "t": 66.597
+    }
+   ]
+  },
+  {
+   "id": "13-visio",
+   "who": "avocate",
+   "text": "Cinq ans ? Mon client est prêt à faire un geste. Il veut bien les marier… par visio. Caméra éteinte.",
+   "start": 67.337,
+   "dur": 4.146,
+   "words": [
+    {
+     "w": "Cinq",
+     "t": 67.437
+    },
+    {
+     "w": "ans ?",
+     "t": 67.537
+    },
+    {
+     "w": "Mon",
+     "t": 67.857
+    },
+    {
+     "w": "client",
+     "t": 67.957
+    },
+    {
+     "w": "est",
+     "t": 68.157
+    },
+    {
+     "w": "prêt",
+     "t": 68.337
+    },
+    {
+     "w": "à",
+     "t": 68.497
+    },
+    {
+     "w": "faire",
+     "t": 68.617
+    },
+    {
+     "w": "un",
+     "t": 68.697
+    },
+    {
+     "w": "geste.",
+     "t": 68.817
+    },
+    {
+     "w": "Il",
+     "t": 69.277
+    },
+    {
+     "w": "veut",
+     "t": 69.337
+    },
+    {
+     "w": "bien",
+     "t": 69.457
+    },
+    {
+     "w": "les",
+     "t": 69.597
+    },
+    {
+     "w": "marier…",
+     "t": 69.697
+    },
+    {
+     "w": "par",
+     "t": 70.137
+    },
+    {
+     "w": "visio.",
+     "t": 70.277
+    },
+    {
+     "w": "Caméra",
+     "t": 70.697
+    },
+    {
+     "w": "éteinte.",
+     "t": 70.997
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Un : relaxe. Deux : coupable, sans prison. Trois : prison. Écris ton chiffre en commentaire.",
+   "start": 71.733,
+   "dur": 5.81,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 71.733
+    },
+    {
+     "w": "es",
+     "t": 71.893
+    },
+    {
+     "w": "le",
+     "t": 71.963
+    },
+    {
+     "w": "juré.",
+     "t": 72.033
+    },
+    {
+     "w": "Un :",
+     "t": 72.523
+    },
+    {
+     "w": "relaxe.",
+     "t": 73.013
+    },
+    {
+     "w": "Deux :",
+     "t": 73.503
+    },
+    {
+     "w": "coupable,",
+     "t": 73.993
+    },
+    {
+     "w": "sans",
+     "t": 74.373
+    },
+    {
+     "w": "prison.",
+     "t": 74.773
+    },
+    {
+     "w": "Trois :",
+     "t": 75.293
+    },
+    {
+     "w": "prison.",
+     "t": 75.813
+    },
+    {
+     "w": "Écris",
+     "t": 76.193
+    },
+    {
+     "w": "ton",
+     "t": 76.473
+    },
+    {
+     "w": "chiffre",
+     "t": 76.553
+    },
+    {
+     "w": "en",
+     "t": 76.873
+    },
+    {
+     "w": "commentaire.",
+     "t": 76.893
+    }
+   ]
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
+   "start": 77.793,
+   "dur": 5.856,
+   "words": [
+    {
+     "w": "Le",
+     "t": 77.793
+    },
+    {
+     "w": "verdict",
+     "t": 77.933
+    },
+    {
+     "w": "tombe",
+     "t": 78.213
+    },
+    {
+     "w": "dans",
+     "t": 78.773
+    },
+    {
+     "w": "la",
+     "t": 78.933
+    },
+    {
+     "w": "prochaine",
+     "t": 79.053
+    },
+    {
+     "w": "vidéo.",
+     "t": 79.333
+    },
+    {
+     "w": "Appuie",
+     "t": 79.873
+    },
+    {
+     "w": "sur",
+     "t": 80.133
+    },
+    {
+     "w": "le",
+     "t": 80.213
+    },
+    {
+     "w": "plus",
+     "t": 80.313
+    },
+    {
+     "w": "pour",
+     "t": 80.533
+    },
+    {
+     "w": "devenir",
+     "t": 80.773
+    },
+    {
+     "w": "juré",
+     "t": 81.053
+    },
+    {
+     "w": "officiel…",
+     "t": 81.473
+    },
+    {
+     "w": "sinon,",
+     "t": 82.193
+    },
+    {
+     "w": "tu",
+     "t": 82.433
+    },
+    {
+     "w": "ne",
+     "t": 82.853
+    },
+    {
+     "w": "sauras",
+     "t": 83.033
+    },
+    {
+     "w": "jamais.",
+     "t": 83.213
+    }
+   ]
+  }
+ ]
+}

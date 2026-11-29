@@ -1,6 +1,6 @@
 {
  "_doc": "Généré par voix.py : ne pas modifier à la main.",
- "duration": 87.05,
+ "duration": 85.0,
  "lines": [
   {
    "id": "01-stylo",
@@ -1126,9 +1126,9 @@
   {
    "id": "14-jury",
    "who": "narrateur",
-   "text": "Tu es le juré. Un : relaxe. Deux : coupable, sans prison. Trois : prison. Écris ton chiffre en commentaire.",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
    "start": 71.733,
-   "dur": 5.81,
+   "dur": 3.76,
    "words": [
     {
      "w": "Tu",
@@ -1136,67 +1136,51 @@
     },
     {
      "w": "es",
-     "t": 71.893
+     "t": 71.873
     },
     {
      "w": "le",
-     "t": 71.963
+     "t": 71.953
     },
     {
      "w": "juré.",
-     "t": 72.033
+     "t": 72.053
     },
     {
-     "w": "Un :",
-     "t": 72.523
+     "w": "Coupable…",
+     "t": 72.553
     },
     {
-     "w": "relaxe.",
-     "t": 73.013
+     "w": "ou",
+     "t": 72.913
     },
     {
-     "w": "Deux :",
-     "t": 73.503
+     "w": "non",
+     "t": 73.313
     },
     {
-     "w": "coupable,",
-     "t": 73.993
-    },
-    {
-     "w": "sans",
-     "t": 74.373
-    },
-    {
-     "w": "prison.",
-     "t": 74.773
-    },
-    {
-     "w": "Trois :",
-     "t": 75.293
-    },
-    {
-     "w": "prison.",
-     "t": 75.813
+     "w": "coupable ?",
+     "t": 73.453
     },
     {
      "w": "Écris",
-     "t": 76.193
+     "t": 74.093
     },
     {
      "w": "ton",
-     "t": 76.473
+     "t": 74.313
     },
     {
-     "w": "chiffre",
-     "t": 76.553
+     "w": "verdict",
+     "t": 74.413
     },
     {
      "w": "en",
-     "t": 76.873
+     "t": 74.633
     },
     {
      "w": "commentaire.",
-     "t": 76.893
+     "t": 74.853
     }
    ]
   },
@@ -1204,88 +1188,88 @@
    "id": "15-abonne",
    "who": "narrateur",
    "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
-   "start": 77.793,
+   "start": 75.743,
    "dur": 5.856,
    "words": [
     {
      "w": "Le",
-     "t": 77.793
+     "t": 75.743
     },
     {
      "w": "verdict",
-     "t": 77.933
+     "t": 75.883
     },
     {
      "w": "tombe",
-     "t": 78.213
+     "t": 76.163
     },
     {
      "w": "dans",
-     "t": 78.773
+     "t": 76.723
     },
     {
      "w": "la",
-     "t": 78.933
+     "t": 76.883
     },
     {
      "w": "prochaine",
-     "t": 79.053
+     "t": 77.003
     },
     {
      "w": "vidéo.",
-     "t": 79.333
+     "t": 77.283
     },
     {
      "w": "Appuie",
-     "t": 79.873
+     "t": 77.823
     },
     {
      "w": "sur",
-     "t": 80.133
+     "t": 78.083
     },
     {
      "w": "le",
-     "t": 80.213
+     "t": 78.163
     },
     {
      "w": "plus",
-     "t": 80.313
+     "t": 78.263
     },
     {
      "w": "pour",
-     "t": 80.533
+     "t": 78.483
     },
     {
      "w": "devenir",
-     "t": 80.773
+     "t": 78.723
     },
     {
      "w": "juré",
-     "t": 81.053
+     "t": 79.003
     },
     {
      "w": "officiel…",
-     "t": 81.473
+     "t": 79.423
     },
     {
      "w": "sinon,",
-     "t": 82.193
+     "t": 80.143
     },
     {
      "w": "tu",
-     "t": 82.433
+     "t": 80.383
     },
     {
      "w": "ne",
-     "t": 82.853
+     "t": 80.803
     },
     {
      "w": "sauras",
-     "t": 83.033
+     "t": 80.983
     },
     {
      "w": "jamais.",
-     "t": 83.213
+     "t": 81.163
     }
    ]
   }

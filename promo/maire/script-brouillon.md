@@ -12,5 +12,5 @@
 11-eurovision (avo) Mon client n'est pas homophobe. Il a regardé l'Eurovision. En entier. [TÉLÉCHARGÉ]
 12-oui (proc) Deux hommes. Un même amour. Un même « oui ». La seule chose qui ne marchait pas ce jour-là… ce n'était pas le stylo. [TÉLÉCHARGÉ]
 13-visio (avo) Cinq ans ? Mon client est prêt à faire un geste. Il veut bien les marier… par visio. Caméra éteinte. [TÉLÉCHARGÉ]
-14-jury (narr) Tu es le juré. Un : relaxe. Deux : coupable, sans prison. Trois : prison. Écris ton chiffre en commentaire. [TÉLÉCHARGÉ]
+14-jury (narr) Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. [TÉLÉCHARGÉ]
 15-abonne (narr) Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais. [TÉLÉCHARGÉ]

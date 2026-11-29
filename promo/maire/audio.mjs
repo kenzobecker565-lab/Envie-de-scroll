@@ -281,7 +281,8 @@ function score() {
   boom(W('13', 'visio') - 0.1, 0.45, 60, 30, 0.9)
   // Le vote, puis l'abonnement.
   boom(W('14', 'jure') - 0.15, 0.4, 60, 30, 1.2)
-  for (const w of ['un', 'deux', 'trois']) boom(W('14', w) - 0.1, 0.25, 90, 45, 0.5)
+  boom(W('14', 'coupable') - 0.1, 0.25, 90, 45, 0.5)
+  boom(W('14', 'non') - 0.1, 0.25, 90, 45, 0.5)
   pop(W('14', 'ecris') - 0.1, 0.1, 1200, 600)
   sweep(W('15', 'appuie') - 0.5, 0.5, { f0: 400, f1: 2600, gain: 0.12 })
   click(W('15', 'plus') - 0.02, 0.3)

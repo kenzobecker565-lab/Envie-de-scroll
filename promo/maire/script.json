@@ -1,95 +1,95 @@
 {
- "_doc": "« Le maire » (affaire fictive, satire d'une homophobie ridicule). Voix ElevenLabs : Nicolas, Paul K, Ilan.",
- "voices": {
-  "narrateur": {
-   "name": "narrateur",
-   "file": "media/narrateur.wav"
+  "_doc": "« Le maire » (affaire fictive, satire d'une homophobie ridicule). Voix ElevenLabs : Nicolas, Paul K, Ilan.",
+  "voices": {
+    "narrateur": {
+      "name": "narrateur",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "procureur",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "avocate",
+      "file": "media/avocate.wav"
+    }
   },
-  "procureur": {
-   "name": "procureur",
-   "file": "media/procureur.wav"
-  },
-  "avocate": {
-   "name": "avocate",
-   "file": "media/avocate.wav"
-  }
- },
- "lines": [
-  {
-   "id": "01-stylo",
-   "who": "narrateur",
-   "text": "Un maire a refusé de marier deux hommes. Son excuse ? Son stylo ne marchait plus. Le même stylo a signé trois autres mariages… dans l'après-midi. Aujourd'hui, c'est lui qu'on juge.",
-   "gap": 0
-  },
-  {
-   "id": "02-echarpe",
-   "who": "narrateur",
-   "text": "Sur la vidéo d'un invité, la salle applaudit. Le maire voit les deux mariés… retire son écharpe… et quitte la salle par la petite porte."
-  },
-  {
-   "id": "03-gerald",
-   "who": "narrateur",
-   "text": "Il s'appelle Gérald. Soixante-sept ans. Maire du village depuis vingt-deux ans. Aujourd'hui, il est jugé pour discrimination."
-  },
-  {
-   "id": "04-invites",
-   "who": "procureur",
-   "text": "Mathis et Antoine. Neuf ans ensemble. Cent vingt invités. Des mois de préparation. Et un maire qui s'enfuit par la petite porte."
-  },
-  {
-   "id": "05-dentiste",
-   "who": "avocate",
-   "text": "Mon client ne s'est pas enfui. Il avait un rendez-vous urgent. Chez le dentiste."
-  },
-  {
-   "id": "06-samedi",
-   "who": "procureur",
-   "text": "Un samedi à quinze heures ? Il a pourtant marié un autre couple à quinze heures trente. Avec le même stylo."
-  },
-  {
-   "id": "07-formulaire",
-   "who": "avocate",
-   "text": "Le formulaire n'était pas prévu pour ça. Il y avait une case « époux »… et une case « épouse »."
-  },
-  {
-   "id": "08-depuis",
-   "who": "procureur",
-   "text": "Le mariage pour tous existe depuis 2013. Treize ans. Même les formulaires se sont adaptés."
-  },
-  {
-   "id": "09-tradition",
-   "who": "avocate",
-   "text": "Mon client voulait protéger la tradition. Sa mairie a trois cents ans."
-  },
-  {
-   "id": "10-loi",
-   "who": "procureur",
-   "text": "La mairie a trois cents ans. La loi, elle, est la même pour tout le monde. Il risque cinq ans de prison et soixante-quinze mille euros d'amende."
-  },
-  {
-   "id": "11-eurovision",
-   "who": "avocate",
-   "text": "Mon client n'est pas homophobe. Il a regardé l'Eurovision. En entier."
-  },
-  {
-   "id": "12-oui",
-   "who": "procureur",
-   "text": "Deux hommes. Un même amour. Un même « oui ». La seule chose qui ne marchait pas ce jour-là… ce n'était pas le stylo."
-  },
-  {
-   "id": "13-visio",
-   "who": "avocate",
-   "text": "Cinq ans ? Mon client est prêt à faire un geste. Il veut bien les marier… par visio. Caméra éteinte."
-  },
-  {
-   "id": "14-jury",
-   "who": "narrateur",
-   "text": "Tu es le juré. Un : relaxe. Deux : coupable, sans prison. Trois : prison. Écris ton chiffre en commentaire."
-  },
-  {
-   "id": "15-abonne",
-   "who": "narrateur",
-   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais."
-  }
- ]
+  "lines": [
+    {
+      "id": "01-stylo",
+      "who": "narrateur",
+      "text": "Un maire a refusé de marier deux hommes. Son excuse ? Son stylo ne marchait plus. Le même stylo a signé trois autres mariages… dans l'après-midi. Aujourd'hui, c'est lui qu'on juge.",
+      "gap": 0
+    },
+    {
+      "id": "02-echarpe",
+      "who": "narrateur",
+      "text": "Sur la vidéo d'un invité, la salle applaudit. Le maire voit les deux mariés… retire son écharpe… et quitte la salle par la petite porte."
+    },
+    {
+      "id": "03-gerald",
+      "who": "narrateur",
+      "text": "Il s'appelle Gérald. Soixante-sept ans. Maire du village depuis vingt-deux ans. Aujourd'hui, il est jugé pour discrimination."
+    },
+    {
+      "id": "04-invites",
+      "who": "procureur",
+      "text": "Mathis et Antoine. Neuf ans ensemble. Cent vingt invités. Des mois de préparation. Et un maire qui s'enfuit par la petite porte."
+    },
+    {
+      "id": "05-dentiste",
+      "who": "avocate",
+      "text": "Mon client ne s'est pas enfui. Il avait un rendez-vous urgent. Chez le dentiste."
+    },
+    {
+      "id": "06-samedi",
+      "who": "procureur",
+      "text": "Un samedi à quinze heures ? Il a pourtant marié un autre couple à quinze heures trente. Avec le même stylo."
+    },
+    {
+      "id": "07-formulaire",
+      "who": "avocate",
+      "text": "Le formulaire n'était pas prévu pour ça. Il y avait une case « époux »… et une case « épouse »."
+    },
+    {
+      "id": "08-depuis",
+      "who": "procureur",
+      "text": "Le mariage pour tous existe depuis 2013. Treize ans. Même les formulaires se sont adaptés."
+    },
+    {
+      "id": "09-tradition",
+      "who": "avocate",
+      "text": "Mon client voulait protéger la tradition. Sa mairie a trois cents ans."
+    },
+    {
+      "id": "10-loi",
+      "who": "procureur",
+      "text": "La mairie a trois cents ans. La loi, elle, est la même pour tout le monde. Il risque cinq ans de prison et soixante-quinze mille euros d'amende."
+    },
+    {
+      "id": "11-eurovision",
+      "who": "avocate",
+      "text": "Mon client n'est pas homophobe. Il a regardé l'Eurovision. En entier."
+    },
+    {
+      "id": "12-oui",
+      "who": "procureur",
+      "text": "Deux hommes. Un même amour. Un même « oui ». La seule chose qui ne marchait pas ce jour-là… ce n'était pas le stylo."
+    },
+    {
+      "id": "13-visio",
+      "who": "avocate",
+      "text": "Cinq ans ? Mon client est prêt à faire un geste. Il veut bien les marier… par visio. Caméra éteinte."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire."
+    },
+    {
+      "id": "15-abonne",
+      "who": "narrateur",
+      "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais."
+    }
+  ]
 }

@@ -512,15 +512,14 @@ tag('UN MÊME AMOUR.', 'pill yellow', { t0: Wd('12', 'amour') - 0.2, t1: Wd('12'
 fs(tag('CE N’ÉTAIT PAS LE STYLO.', 'slam white', { t0: Wd('12', 'netait') - 0.06, t1: E('12') + 0.15, y: 320, rot: -3, from: 2.4, dur: 0.2 }), 74)
 tag('« UN GESTE… »', 'pill', { t0: Wd('13', 'geste') - 0.2, t1: Wd('13', 'visio') - 0.1, y: 300, rot: -2 })
 fs(tag('« PAR VISIO. CAMÉRA ÉTEINTE. »', 'slam yellow', { t0: Wd('13', 'visio') - 0.1, t1: E('13') + 0.15, y: 320, rot: -3, from: 3, dur: 0.2 }), 62)
-// Le vote en trois choix.
+// Le vote : coupable ou non coupable, le débat reste ouvert.
 const T_CTA = S('15')
 const T_TAP = Wd('15', 'plus') - 0.02
 const T_RESET = Wd('15', 'jamais') + 0.7
-fs(tag('TU ES LE JURÉ', 'big white', { t0: Wd('14', 'jure') - 0.15, t1: T_CTA, y: 300, from: 1.4, dur: 0.5 }), 110)
-fs(tag('1 · RELAXE', 'vote blue', { t0: Wd('14', 'un') - 0.1, t1: T_CTA, y: 480, rot: -2 }), 84)
-fs(tag('2 · COUPABLE SANS PRISON', 'vote yellow', { t0: Wd('14', 'deux') - 0.1, t1: T_CTA, y: 650, rot: 2 }), 62)
-fs(tag('3 · PRISON', 'vote red', { t0: Wd('14', 'trois') - 0.1, t1: T_CTA, y: 820, rot: -2 }), 84)
-fs(tag('ÉCRIS 1, 2 OU 3 EN COMMENTAIRE', 'pill yellow', { t0: Wd('14', 'ecris') - 0.1, t1: T_CTA, y: 975, rot: -1 }), 44)
+fs(tag('TU ES LE JURÉ', 'big white', { t0: Wd('14', 'jure') - 0.15, t1: T_CTA, y: 330, from: 1.4, dur: 0.5 }), 110)
+tag('COUPABLE', 'vote red', { t0: Wd('14', 'coupable') - 0.1, t1: T_CTA, y: 560, rot: -3 })
+tag('NON COUPABLE', 'vote blue', { t0: Wd('14', 'non') - 0.1, t1: T_CTA, y: 750, rot: 3 })
+fs(tag('ÉCRIS TON VERDICT EN COMMENTAIRE', 'pill yellow', { t0: Wd('14', 'ecris') - 0.1, t1: T_CTA, y: 930, rot: -1 }), 42)
 // L'abonnement.
 fs(tag('LE VERDICT : DEMAIN 20 H', 'pill yellow', { t0: Wd('15', 'verdict') - 0.1, y: 250, rot: -1 }), 50)
 
@@ -595,9 +594,8 @@ const IMPACTS = [
   [Wd('12', 'netait') - 0.06, 16],
   [Wd('13', 'visio') - 0.1, 14],
   [Wd('14', 'jure') - 0.15, 8],
-  [Wd('14', 'un') - 0.1, 5],
-  [Wd('14', 'deux') - 0.1, 5],
-  [Wd('14', 'trois') - 0.1, 5],
+  [Wd('14', 'coupable') - 0.1, 5],
+  [Wd('14', 'non') - 0.1, 5],
   [T_TAP, 6],
   [Wd('15', 'officiel') - 0.05, 8],
 ]

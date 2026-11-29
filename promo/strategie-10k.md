@@ -78,13 +78,13 @@ Point de départ : **2 311 abonnés, 71,4 K j'aime, 30 vidéos.** Il en manque e
 2. **Le « truc » secret dans les 8 premières secondes** : un registre, une étiquette, un mot de code, un faux carton…
 3. **Viser un vote à 60/40, pas à 95/5.** On garde l'héroïne sympathique, mais on ajoute **un argument du procureur qui fait douter** : un détail gênant, une conséquence réelle pour quelqu'un d'innocent. Le débat fait les commentaires, et les commentaires font la portée.
 4. **Un badge visible dès la 3e seconde et jusqu'à la fin : « ⚖️ VERDICT DEMAIN 20 H ».** Celui qui part à la moitié sait quand même qu'il y a une suite. C'est la vraie raison de s'abonner.
-5. **Le vote en 3 choix avec une peine**, à l'écran et en légende :
-   *« Ton verdict ? 1 = relaxe · 2 = coupable sans prison · 3 = prison »*.
-   L'option 2 récupère tous les « non coupable mais amende ».
+5. **Le vote reste ouvert : « Coupable… ou non coupable ? Écris ton verdict en commentaire. »**
+   (Testé une fois en 3 choix numérotés — abandonné : le chiffre remplace la phrase, les gens
+   n'expliquent plus leur raisonnement et le débat s'éteint. On veut des verdicts argumentés.)
 6. **L'appel à l'abonnement animé de fin** (déjà en place), avec ta **vraie photo de profil** : je l'ai récupérée.
 7. **Le verdict le lendemain à 20 h** pour toute affaire qui dépasse 20 K vues en 48 h. Il ouvre sur « *73 % d'entre vous ont voté…* », montre 2 ou 3 vrais commentaires (avec leurs j'aime), puis un rebondissement. Il se termine sur le hook de l'affaire suivante. On enchaîne ainsi les vidéos les unes dans les autres.
 8. **Tu réponds en vidéo au commentaire le plus aimé** (fonction « répondre avec une vidéo » : la bulle du commentaire s'affiche dans la vidéo). Les gens commentent pour être repris.
-9. **Légende :** mots-clés en 1re ligne, vote numéroté, « *Affaire fictive inspirée de situations réelles* » en fin de légende, plus un commentaire épinglé « 📊 Résultat du vote demain 20 h ». Les commentaires demandent si c'est réel : le dire honnêtement évite les signalements pour fausse information, et ça relance le débat.
+9. **Légende :** mots-clés en 1re ligne, la question du verdict en clair, « *Affaire fictive inspirée de situations réelles* » en fin de légende, plus un commentaire épinglé « 📊 Résultat du vote demain 20 h ». Les commentaires demandent si c'est réel : le dire honnêtement évite les signalements pour fausse information, et ça relance le débat.
 10. **Bio :** « *Un procès chaque jour à 12 h 30. Le verdict le lendemain à 20 h. Tu es le juré ⚖️* ». Ça donne une promesse de rendez-vous, donc une raison de s'abonner.
 
 **Rythme :** un nouveau procès par jour à 12 h 30 (tes succès sont sortis entre 12 h et 13 h 20 ou vers 21 h 30) et un verdict à 20 h les jours où une affaire s'est qualifiée. Jamais deux vidéos à moins de 6 h d'écart.

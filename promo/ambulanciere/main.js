@@ -134,113 +134,73 @@ function doudou(parent, s = 1) {
   svg('circle', { cx: 0, cy: -34, r: 7, fill: '#e86aa6' }, g)
   return g
 }
-// Une croix bleue de secours (pas de logo réel).
-function croix(parent, s = 1, c = '#2d7dd2') {
-  const g = svg('g', { transform: `scale(${s})` }, parent)
-  svg('path', { d: 'M -18 -54 L 18 -54 L 18 -18 L 54 -18 L 54 18 L 18 18 L 18 54 L -18 54 L -18 18 L -54 18 L -54 -18 L -18 -18 Z', fill: c, stroke: '#10121a', 'stroke-width': 5 }, g)
-  return g
-}
-
-// 1 · La route, la nuit : l'ambulance en coupe, Sandrine devant, Lina derrière.
-function route(L, { camera = false } = {}) {
-  svg('rect', { x: -400, y: -400, width: W + 800, height: H + 800, fill: '#0a0f20' }, L.far)
-  svg('ellipse', { cx: 540, cy: 1180, rx: 900, ry: 700, fill: '#16203c', opacity: 0.9 }, L.far)
-  const r0 = rng(5)
-  for (let i = 0; i < 60; i++) svg('circle', { cx: r0() * W, cy: 60 + r0() * 700, r: 1.5 + r0() * 2.5, fill: '#ffffff', opacity: 0.1 + r0() * 0.4 }, L.far)
-  // Les lampadaires défilent.
-  const lampes = svg('g', {}, L.far)
-  const LAMP = [0, 1, 2, 3].map((k) => {
-    const g = svg('g', {}, lampes)
-    svg('rect', { x: -7, y: -620, width: 14, height: 620, fill: '#2a3250' }, g)
-    svg('path', { d: 'M 0 -620 Q 0 -680 70 -680', fill: 'none', stroke: '#2a3250', 'stroke-width': 14 }, g)
-    svg('ellipse', { cx: 80, cy: -672, rx: 34, ry: 14, fill: '#ffd166' }, g)
-    svg('path', { d: 'M 80 -660 L 250 180 L -90 180 Z', fill: '#ffd166', opacity: 0.1 }, g)
-    return g
+// 1 et 2 · Le centre de dialyse : une seule pièce, vue de face.
+function centre(L) {
+  svg('rect', { x: -400, y: -400, width: W + 800, height: H + 800, fill: '#e9f0e7' }, L.far)
+  svg('rect', { x: -400, y: -400, width: W + 800, height: 1000, fill: '#dfe9dd' }, L.far)
+  // Le panneau du centre.
+  const panneau = svg('g', { transform: 'translate(540 318)' }, L.far)
+  svg('rect', { x: -330, y: -74, width: 660, height: 148, rx: 18, fill: '#ffffff', stroke: '#10121a', 'stroke-width': 9 }, panneau)
+  svg('path', { d: 'M -316 -46 L -256 -46 L -256 -106 L -196 -106 L -196 -46 L -136 -46 L -136 14 L -196 14 L -196 74 L -256 74 L -256 14 L -316 14 Z', fill: '#2a9d5c', stroke: '#10121a', 'stroke-width': 7, transform: 'translate(-28 12) scale(0.62)' }, panneau)
+  txt(panneau, 'CENTRE DE', { x: 86, y: -10, 'font-size': 46, fill: '#1d2a5c' })
+  txt(panneau, 'DIALYSE', { x: 86, y: 44, 'font-size': 54, fill: '#2a9d5c' })
+  // Les trois générateurs de dialyse, au fond.
+  for (let k = 0; k < 3; k++) {
+    const m = svg('g', { transform: `translate(${190 + k * 350} 880)` }, L.far)
+    svg('rect', { x: -96, y: -200, width: 192, height: 380, rx: 16, fill: '#f4f6fa', stroke: '#10121a', 'stroke-width': 7 }, m)
+    svg('rect', { x: -68, y: -166, width: 136, height: 104, rx: 8, fill: '#0f1526' }, m)
+    svg('path', { d: 'M -50 -114 L -18 -114 L -4 -150 L 12 -80 L 26 -114 L 52 -114', fill: 'none', stroke: '#4ee08a', 'stroke-width': 6, 'stroke-linecap': 'round' }, m)
+    for (const dx of [-36, 36]) svg('circle', { cx: dx, cy: 10, r: 30, fill: 'none', stroke: '#e5484d', 'stroke-width': 9 }, m)
+    svg('path', { d: 'M 96 40 Q 150 90 150 180', fill: 'none', stroke: '#e5484d', 'stroke-width': 9 }, m)
+  }
+  // Le comptoir d'accueil.
+  const comptoir = svg('g', {}, L.front)
+  svg('rect', { x: -200, y: 1290, width: W + 400, height: 300, fill: '#2a9d5c', stroke: '#10121a', 'stroke-width': 9 }, comptoir)
+  svg('rect', { x: -200, y: 1250, width: W + 400, height: 56, rx: 12, fill: '#f4f6fa', stroke: '#10121a', 'stroke-width': 9 }, comptoir)
+  for (let k = 0; k < 7; k++) svg('rect', { x: -60 + k * 180, y: 1330, width: 110, height: 220, rx: 10, fill: '#248a50' }, comptoir)
+  // La feuille de route posée sur le comptoir.
+  const feuille = svg('g', {}, L.front)
+  svg('rect', { x: -150, y: -195, width: 300, height: 390, rx: 10, fill: '#b07a52', stroke: '#10121a', 'stroke-width': 7 }, feuille)
+  svg('rect', { x: -132, y: -165, width: 264, height: 336, rx: 6, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 5 }, feuille)
+  svg('rect', { x: -56, y: -212, width: 112, height: 36, rx: 8, fill: '#8a93a6', stroke: '#10121a', 'stroke-width': 6 }, feuille)
+  txt(feuille, 'FEUILLE DE ROUTE', { x: 0, y: -120, 'font-size': 24, fill: '#1d2a5c' })
+  ;[['06:10', 'DIALYSE'], ['09:40', 'RETOUR'], ['14:00', 'TRANSFERT']].forEach((l, k) => {
+    txt(feuille, l[0], { x: -108, y: -56 + k * 58, 'font-size': 22, fill: '#10121a', 'text-anchor': 'start' })
+    txt(feuille, l[1], { x: -24, y: -56 + k * 58, 'font-size': 22, fill: '#6b7280', 'text-anchor': 'start' })
   })
-  // La chaussée.
-  svg('rect', { x: -400, y: 1500, width: W + 800, height: 700, fill: '#171c2e' }, L.far)
-  svg('rect', { x: -400, y: 1500, width: W + 800, height: 10, fill: '#2a3250' }, L.far)
-  const bandes = svg('g', {}, L.far)
-  const BAND = [0, 1, 2, 3, 4, 5].map(() => svg('rect', { x: -70, y: 1700, width: 140, height: 16, rx: 8, fill: '#e8e3d3', opacity: 0.6 }, bandes))
-  // L'ambulance, vue en coupe.
-  const amb = svg('g', {}, L.mid)
-  svg('rect', { x: -470, y: -300, width: 960, height: 520, rx: 44, fill: '#f4f6fa', stroke: '#10121a', 'stroke-width': 10 }, amb)
-  svg('path', { d: 'M -470 -120 L 490 -120', stroke: '#2d7dd2', 'stroke-width': 26 }, amb)
-  svg('rect', { x: -470, y: 120, width: 960, height: 100, rx: 20, fill: '#dfe5ee' }, amb)
-  // La cabine et la cellule : une coupe, on voit l'intérieur.
-  const inner = svg('rect', { x: -430, y: -262, width: 880, height: 330, rx: 26, fill: '#39466b' }, amb)
-  const cut = svg('clipPath', { id: 'ambCut' }, defs)
-  svg('rect', { x: 110, y: 898, width: 880, height: 330, rx: 26 }, cut)
-  const dedans = svg('g', { 'clip-path': 'url(#ambCut)' }, L.mid)
-  const sandrine = makePerson(dedans, SANDRINE)
-  const lina = makePerson(dedans, LINA)
-  const dou = svg('g', {}, dedans)
-  doudou(dou, 0.5)
-  // Le volant, le brancard.
-  svg('ellipse', { cx: 196, cy: 1130, rx: 52, ry: 52, fill: 'none', stroke: '#0e1322', 'stroke-width': 16 }, L.mid)
-  svg('rect', { x: 640, y: 1196, width: 320, height: 18, rx: 9, fill: '#7a8296' }, L.mid)
-  // Le gyrophare.
-  const gyro = svg('g', {}, amb)
-  svg('rect', { x: -170, y: -356, width: 340, height: 60, rx: 22, fill: '#2a3250', stroke: '#10121a', 'stroke-width': 8 }, gyro)
-  const bleu = svg('rect', { x: -150, y: -344, width: 140, height: 36, rx: 16, fill: '#4ea8ff' }, gyro)
-  const blanc = svg('rect', { x: 10, y: -344, width: 140, height: 36, rx: 16, fill: '#eef4ff' }, gyro)
-  croix(svg('g', { transform: 'translate(300 60)' }, amb), 0.9)
-  // Les roues.
-  const roues = [-280, 300].map((dx) => {
-    const g = svg('g', { transform: `translate(${dx} 250)` }, amb)
-    svg('circle', { r: 96, fill: '#13182a', stroke: '#10121a', 'stroke-width': 8 }, g)
-    const j = svg('g', {}, g)
-    svg('circle', { r: 46, fill: '#aab3c6' }, j)
-    for (let k = 0; k < 5; k++) svg('rect', { x: -7, y: -46, width: 14, height: 46, fill: '#7a8296', transform: `rotate(${k * 72})` }, j)
-    return j
-  })
-  return { amb, sandrine, lina, dou, roues, LAMP, BAND, bleu, blanc, inner }
+  const vide = svg('g', { opacity: 0 }, feuille)
+  svg('rect', { x: -120, y: 92, width: 240, height: 56, rx: 10, fill: '#ffd166', stroke: '#10121a', 'stroke-width': 5 }, vide)
+  txt(vide, 'TRAJET À VIDE', { x: 0, y: 130, 'font-size': 28, fill: '#10121a' })
+  // Les fauteuils de la salle d'attente, à droite.
+  for (let k = 0; k < 2; k++) {
+    const f = svg('g', { transform: `translate(${880 + k * 170} ${1660 + k * 40})` }, L.front)
+    svg('rect', { x: -80, y: -120, width: 160, height: 170, rx: 24, fill: '#5b7fb5', stroke: '#10121a', 'stroke-width': 8 }, f)
+    svg('rect', { x: -94, y: 30, width: 188, height: 60, rx: 18, fill: '#49699a', stroke: '#10121a', 'stroke-width': 8 }, f)
+  }
+  const sandrine = makePerson(L.mid, SANDRINE)
+  const lina = makePerson(L.front, LINA)
+  const dou = svg('g', {}, L.front)
+  doudou(dou, 0.6)
+  return { sandrine, lina, dou, feuille, vide, panneau }
 }
 
 const EMEUTE = scene('emeute', (L) => {
-  const B = route(L)
-  // Le compteur de trajets et les trois jours de la semaine.
-  B.jours = ['LUN', 'MER', 'VEN'].map((s, k) => {
-    const g = svg('g', { transform: `translate(${260 + k * 280} 690)`, opacity: 0 }, L.fx)
-    svg('rect', { x: -95, y: -50, width: 190, height: 100, rx: 18, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 7 }, g)
-    txt(g, s, { x: 0, y: 16, 'font-size': 48, fill: '#1d2a5c' })
-    return g
-  })
+  const B = centre(L)
+  B.rythme = svg('g', { opacity: 0 }, L.fx)
+  svg('rect', { x: -300, y: -66, width: 600, height: 132, rx: 22, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 8, transform: 'translate(540 760) rotate(-2)' }, B.rythme)
+  txt(B.rythme, '3× PAR SEMAINE', { x: 540, y: 780, 'font-size': 64, fill: '#1d2a5c', transform: 'rotate(-2 540 760)' })
   B.gratuit = svg('g', { opacity: 0 }, L.fx)
-  svg('rect', { x: -250, y: -62, width: 500, height: 124, rx: 24, fill: '#12a150', stroke: '#10121a', 'stroke-width': 8, transform: 'translate(540 1700) rotate(-4)' }, B.gratuit)
-  txt(B.gratuit, '0 €', { x: 540, y: 1722, 'font-size': 92, fill: '#ffffff', transform: 'rotate(-4 540 1700)' })
+  svg('rect', { x: -250, y: -70, width: 500, height: 140, rx: 24, fill: '#12a150', stroke: '#10121a', 'stroke-width': 8, transform: 'translate(540 760) rotate(-4)' }, B.gratuit)
+  txt(B.gratuit, '0 €', { x: 540, y: 786, 'font-size': 100, fill: '#ffffff', transform: 'rotate(-4 540 760)' })
   return B
 })
 
-// 2 · La caméra embarquée : la feuille de route, puis Lina à l'arrière.
+// 2 · La caméra de l'accueil : la feuille de route, puis l'enfant.
 const VIDEO = scene('video', (L) => {
-  svg('rect', { x: -400, y: -400, width: W + 800, height: H + 800, fill: '#141a2c' }, L.far)
-  svg('ellipse', { cx: 540, cy: 1150, rx: 820, ry: 820, fill: '#222c46', opacity: 0.9 }, L.far)
-  for (let i = 0; i < 7; i++) svg('rect', { x: 60 + i * 150, y: 300, width: 70, height: 1500, fill: '#1a2238', opacity: 0.6 }, L.far)
-  // Le brancard et Lina endormie.
-  svg('rect', { x: 150, y: 1430, width: 800, height: 40, rx: 20, fill: '#7a8296', stroke: '#10121a', 'stroke-width': 6 }, L.mid)
-  svg('rect', { x: 190, y: 1300, width: 720, height: 140, rx: 30, fill: '#e8edf6', stroke: '#10121a', 'stroke-width': 6 }, L.mid)
-  const lina = makePerson(L.mid, LINA)
-  const dou = svg('g', {}, L.mid)
-  doudou(dou, 0.72)
-  // La feuille de route sur sa planchette.
-  const feuille = svg('g', {}, L.fx)
-  svg('rect', { x: -300, y: -390, width: 600, height: 760, rx: 16, fill: '#b07a52', stroke: '#10121a', 'stroke-width': 8 }, feuille)
-  svg('rect', { x: -268, y: -330, width: 536, height: 672, rx: 8, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 5 }, feuille)
-  svg('rect', { x: -110, y: -420, width: 220, height: 70, rx: 14, fill: '#8a93a6', stroke: '#10121a', 'stroke-width': 6 }, feuille)
-  txt(feuille, 'FEUILLE DE ROUTE', { x: 0, y: -266, 'font-size': 38, fill: '#1d2a5c' })
-  const lignes = [['06:10', 'CENTRE · DIALYSE'], ['09:40', 'RETOUR'], ['14:00', 'TRANSFERT'], ['18:30', '— — —']]
-  lignes.forEach((l, k) => {
-    const g = svg('g', { transform: `translate(0 ${-180 + k * 96})` }, feuille)
-    txt(g, l[0], { x: -230, y: 14, 'font-size': 34, fill: '#10121a', 'text-anchor': 'start' })
-    txt(g, l[1], { x: -90, y: 14, 'font-size': 32, fill: '#6b7280', 'text-anchor': 'start' })
-  })
-  const vide = svg('g', { opacity: 0 }, feuille)
-  svg('rect', { x: -250, y: 180, width: 500, height: 96, rx: 14, fill: '#ffd166', stroke: '#10121a', 'stroke-width': 6 }, vide)
-  txt(vide, 'TRAJET À VIDE', { x: 0, y: 246, 'font-size': 52, fill: '#10121a' })
+  const B = centre(L)
   const ring = svg('circle', { cx: 0, cy: 0, r: 190, fill: 'none', stroke: '#e5484d', 'stroke-width': 12, 'stroke-dasharray': 1200, 'stroke-dashoffset': 1200 }, L.fx)
   for (let y = -200; y < H + 200; y += 12) svg('rect', { x: -400, y, width: W + 800, height: 3, fill: '#000', opacity: 0.1 }, L.fx)
-  return { lina, dou, feuille, vide, ring }
+  return { ...B, ring }
 })
 
 // 3 · Sa fiche : la photo, les mentions, puis « JUGÉE ».
@@ -457,7 +417,7 @@ svg('rect', { x: 40, y: 140, width: W - 80, height: H - 280, fill: 'none', strok
 svg('rect', { x: 70, y: 232, width: 470, height: 58, rx: 29, fill: 'rgba(10,12,20,0.72)' }, rec)
 svg('rect', { x: W - 330, y: 232, width: 260, height: 58, rx: 29, fill: 'rgba(10,12,20,0.72)' }, rec)
 const recDot = svg('circle', { cx: 104, cy: 261, r: 14, fill: '#ff3b30' }, rec)
-txt(rec, 'REC · CAMÉRA EMBARQUÉE', { x: 132, y: 272, 'font-size': 30, fill: '#ffffff', 'text-anchor': 'start' })
+txt(rec, 'REC · CAM 01 · ACCUEIL', { x: 132, y: 272, 'font-size': 30, fill: '#ffffff', 'text-anchor': 'start' })
 const recTime = svg('text', { x: W - 100, y: 273, 'text-anchor': 'end', 'font-family': 'DejaVu Sans Mono, monospace', 'font-weight': 700, 'font-size': 34, fill: '#ffffff' }, rec)
 const freeze = svg('g', { display: 'none' }, root)
 svg('rect', { x: 0, y: 0, width: W, height: H, fill: '#000', opacity: 0.35 }, freeze)
@@ -496,12 +456,11 @@ function counterTag(t0, t1, to, unit, { y = 420, x = 540, fmt = (v) => String(v)
 
 // Le hook (titres dans la zone visible de la grille du profil, entre 240 et 1680 px).
 const T_CONSOLE = Wd('02', 'doudou') - 0.05
-fs(tag('ELLE CONDUIT UNE ENFANT À SA DIALYSE', 'pill red', { t0: 0, t1: Wd('01', 'trois') - 0.1, y: 320, rot: -2 }), 46)
-fs(tag('3 FOIS PAR SEMAINE', 'slam white', { t0: Wd('01', 'trois') - 0.06, t1: Wd('01', 'gratuitement') - 0.1, y: 330, rot: -3, from: 2.4, dur: 0.2 }), 88)
-fs(tag('GRATUITEMENT. PENDANT 14 MOIS.', 'slam yellow', { t0: Wd('01', 'gratuitement') - 0.06, t1: SEC.emeute.t1, y: 330, rot: -3, from: 2.6, dur: 0.2 }), 56)
-fs(tag('SUR LE PAPIER : « TRAJET À VIDE »', 'pill', { t0: Wd('02', 'ecrivait') - 0.1, t1: Wd('02', 'larriere') - 0.1, y: 400, rot: -2 }), 48)
-tag('À L’ARRIÈRE : LINA, 6 ANS', 'pill red', { t0: Wd('02', 'larriere') - 0.1, t1: T_CONSOLE - 0.05, y: 480, rot: -2 })
-fs(tag('ET SON DOUDOU.', 'slam white', { t0: T_CONSOLE, t1: SEC.video.t1, y: 440, rot: -3, from: 2.4, dur: 0.2 }), 110)
+fs(tag('ELLE CONDUIT UNE ENFANT À SA DIALYSE', 'pill red', { t0: 0, t1: Wd('01', 'trois') - 0.1, y: 500, rot: -2 }), 46)
+fs(tag('PENDANT 14 MOIS', 'pill yellow', { t0: Wd('01', 'gratuitement') - 0.06, t1: SEC.emeute.t1, y: 500, rot: -2 }), 56)
+fs(tag('SUR LE PAPIER : « TRAJET À VIDE »', 'pill', { t0: Wd('02', 'ecrivait') - 0.1, t1: Wd('02', 'larriere') - 0.1, y: 500, rot: -2 }), 48)
+tag('DANS LA VOITURE : LINA, 6 ANS', 'pill red', { t0: Wd('02', 'larriere') - 0.1, t1: T_CONSOLE - 0.05, y: 560, rot: -2 })
+fs(tag('ET SON DOUDOU.', 'slam white', { t0: T_CONSOLE, t1: SEC.video.t1, y: 520, rot: -3, from: 2.4, dur: 0.2 }), 110)
 fs(tag('JUGÉE', 'stamp', { t0: Wd('03', 'jugee') - 0.05, t1: SEC.fiche.t1, y: 1130, rot: -10, from: 2.8, dur: 0.2 }), 140)
 // Le badge qui reste à l'écran (masqué pendant le compteur des trajets).
 const BADGE_OFF = [Wd('04', 'cent') - 0.25, Wd('04', 'fois') + 0.05]
@@ -653,43 +612,33 @@ function seek(t) {
   rec.setAttribute('display', cur === VIDEO ? 'inline' : 'none')
   freeze.setAttribute('display', 'none')
 
+  // Le centre de dialyse (scènes 1 et 2).
+  const salle = (B, tt, { mouth = 0 } = {}) => {
+    B.sandrine.update(tt, { x: 540, y: 1140, scale: 0.68, brows: 'neutral', mouth, look: [0, 0.15], armR: [0.2, 0.6], armL: [0.2, 0.6], seed: 1.1 })
+    place(B.feuille, 858, 1140, 1, -4)
+    B.lina.update(tt, { x: 276, y: 1706, scale: 0.6, brows: 'neutral', mouth: 0.12, look: [0.35, -0.25], armR: [0.35, 0.95], armL: [0.3, 0.8], seed: 2.7 })
+    place(B.dou, 432, 1630, 1, Math.sin(tt * 2.6) * 5)
+  }
   if (cur === EMEUTE) {
     const B = EMEUTE
-    const sp = 260
-    B.LAMP.forEach((g, k) => place(g, ((1200 - (t * sp + k * 420)) % 2000 + 2000) % 2000 - 300, 980, 1, 0))
-    B.BAND.forEach((g, k) => g.setAttribute('transform', `translate(${((1200 - (t * sp * 1.6 + k * 300)) % 1800 + 1800) % 1800 - 300} 0)`))
-    B.roues.forEach((j) => j.setAttribute('transform', `rotate(${t * 520})`))
-    const sec = Math.floor(t * 6) % 2
-    B.bleu.setAttribute('opacity', sec ? 1 : 0.25)
-    B.blanc.setAttribute('opacity', sec ? 0.25 : 1)
-    place(B.amb, 540, 1160, 1, Math.sin(t * 6) * 0.35)
-    const sh = Math.sin(t * 6) * 4
-    B.sandrine.update(t, { x: 310, y: 1215 + sh, scale: 0.46, brows: 'neutral', look: [0.35, 0.1], armR: [1.2, 0.5], armL: [1.2, 0.5], seed: 1.1 })
-    B.lina.update(t, { x: 800, y: 1240 + sh, scale: 0.44, brows: 'neutral', mouth: 0.12, look: [-0.35, 0.1], armR: [0.5, 1.0], armL: [0.5, 1.0], seed: 2.7 })
-    place(B.dou, 672, 1150 + sh, 0.92, Math.sin(t * 3) * 5)
-    cam(B, t, { zoom: 1.0 + 0.12 * prog(t, Wd('01', 'trois') - 0.3, 1.2, ease.io3), cx: 540, cy: 1120, push: 0.012, hand: 3 })
-    B.jours.forEach((g, k) => {
-      const s = popS(t, Wd('01', 'trois') - 0.1 + k * 0.16, Wd('01', 'gratuitement') + 1.2, 0.26)
-      g.setAttribute('opacity', Math.min(1, s))
-      g.setAttribute('transform', `translate(${260 + k * 280} 690) scale(${Math.max(0.001, Math.min(1.1, s))})`)
-    })
-    const gr = popS(t, Wd('01', 'gratuitement') - 0.08, Infinity, 0.25)
-    B.gratuit.setAttribute('opacity', Math.min(1, gr))
+    salle(B, t, { mouth: 0.15 })
+    cam(B, t, { zoom: 1.0 + 0.14 * prog(t, Wd('01', 'conduit') - 0.3, 1.6, ease.io3), cx: 540, cy: 1180, push: 0.014, hand: 3 })
+    const ry = popS(t, Wd('01', 'trois') - 0.1, Wd('01', 'gratuitement') - 0.15, 0.3)
+    B.rythme.setAttribute('opacity', Math.min(1, ry))
+    B.rythme.setAttribute('transform', `translate(540 760) scale(${Math.max(0.001, Math.min(1.08, ry))}) translate(-540 -760)`)
+    B.gratuit.setAttribute('opacity', Math.min(1, popS(t, Wd('01', 'gratuitement') - 0.08, Infinity, 0.25)))
   }
   if (cur === VIDEO) {
     const B = VIDEO
     const k = t - VIDEO.t0
     const frozen = t >= T_CONSOLE && t < T_CONSOLE + 0.9
     const tt = frozen ? T_CONSOLE : t
-    const sh = Math.sin(tt * 6) * 4
-    const f = prog(tt, Wd('02', 'larriere') - 0.25, 0.7, ease.io3)
-    place(B.feuille, lerp(540, 268, f), lerp(900, 760, f) + sh, lerp(1, 0.54, f), -3)
+    salle(B, tt)
     B.vide.setAttribute('opacity', tt > Wd('02', 'vide') - 0.1 ? 1 : 0)
-    B.lina.update(tt, { x: 540, y: 1270 + sh, scale: 0.62, brows: 'neutral', mouth: 0, look: [0, 0.4], blink: 1, armR: [0.3, 0.9], armL: [0.3, 0.9], seed: 2.7 })
-    place(B.dou, 740, 1300 + sh, Math.min(1, popS(tt, Wd('02', 'doudou') - 0.25, Infinity, 0.3)), Math.sin(tt * 3) * 6)
-    const zoomC = frozen ? 0.18 * ease.out3(clamp((t - T_CONSOLE) / 0.25)) : 0
-    cam(B, tt, { zoom: 1.0 + 0.1 * f + zoomC * 0.6, cx: 540, cy: lerp(900, 1140, f), push: 0.008, hand: 2 })
-    place(B.ring, 740, 1300, 1, 0)
+    const f = prog(tt, Wd('02', 'larriere') - 0.25, 0.8, ease.io3)
+    const zoomC = frozen ? 0.2 * ease.out3(clamp((t - T_CONSOLE) / 0.25)) : 0
+    cam(B, tt, { zoom: 1.18 + 0.16 * f + zoomC, cx: lerp(820, 380, f), cy: lerp(1140, 1660, f), push: 0.006, hand: 2 })
+    place(B.ring, 432, 1630, 1, 0)
     B.ring.setAttribute('stroke-dashoffset', 1200 * (1 - prog(t, T_CONSOLE + 0.05, 0.45, ease.out3)))
     freeze.setAttribute('display', frozen ? 'inline' : 'none')
     recDot.setAttribute('opacity', Math.floor(t * 2) % 2 ? 0.2 : 1)

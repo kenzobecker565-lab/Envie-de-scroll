@@ -1,0 +1,94 @@
+{
+  "_doc": "« Le maire » (affaire fictive, satire d'une homophobie ridicule). Voix ElevenLabs : Nicolas, Paul K, Ilan.",
+  "voices": {
+    "narrateur": {
+      "name": "narrateur",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "procureur",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "avocate",
+      "file": "media/avocate.wav"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-courses",
+      "who": "narrateur",
+      "text": "Pendant onze mois, une factrice a monté les courses d'un homme de quatre-vingt-neuf ans. Quatrième étage. Sans ascenseur."
+    },
+    {
+      "id": "02-absent",
+      "who": "narrateur",
+      "text": "Sur sa tournée, elle scannait « avisé absent ». La personne absente, c'était elle. Huit minutes, chaque matin."
+    },
+    {
+      "id": "03-veronique",
+      "who": "narrateur",
+      "text": "Elle s'appelle Véronique. Cinquante-trois ans. Factrice depuis vingt-six ans. Aujourd'hui, elle est jugée pour faux."
+    },
+    {
+      "id": "04-scan",
+      "who": "procureur",
+      "text": "Chaque scan est un document officiel. Elle en a falsifié deux cent douze."
+    },
+    {
+      "id": "05-lucien",
+      "who": "avocate",
+      "text": "Cet homme s'appelle Lucien. Quatre-vingt-neuf ans. Une hanche en titane. Quatre étages."
+    },
+    {
+      "id": "06-portage",
+      "who": "procureur",
+      "text": "Il existe le portage de courses. La mairie le finance. Il suffisait d'un appel."
+    },
+    {
+      "id": "07-attente",
+      "who": "avocate",
+      "text": "Elle a appelé. Six mois d'attente. Lucien, lui, mangeait des biscuits."
+    },
+    {
+      "id": "08-recommandes",
+      "who": "procureur",
+      "text": "Pendant ces huit minutes, quarante-trois recommandés ont été marqués « absent »."
+    },
+    {
+      "id": "09-lendemain",
+      "who": "avocate",
+      "text": "Elle les a tous remis le lendemain. Un jour de retard."
+    },
+    {
+      "id": "10-recours",
+      "who": "procureur",
+      "text": "Un jour de retard sur un recommandé, c'est un délai qui court. Un homme a perdu son recours."
+    },
+    {
+      "id": "11-trois",
+      "who": "avocate",
+      "text": "Elle risque trois ans de prison. Pour huit minutes par matin."
+    },
+    {
+      "id": "12-mensonges",
+      "who": "procureur",
+      "text": "Ce ne sont pas huit minutes. Ce sont deux cent douze mensonges dans un registre public."
+    },
+    {
+      "id": "13-anniversaire",
+      "who": "avocate",
+      "text": "Lucien a fêté ses quatre-vingt-dix ans en mars. Il a invité une seule personne. Elle attend son verdict."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire."
+    },
+    {
+      "id": "15-abonne",
+      "who": "narrateur",
+      "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais."
+    }
+  ]
+}

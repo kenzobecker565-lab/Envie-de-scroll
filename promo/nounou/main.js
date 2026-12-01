@@ -664,7 +664,7 @@ function seek(t) {
     FICHE.ines.update(t, { x: 0, y: -120, scale: 0.62, brows: 'neutral', look: [0.1, 0.1], armR: [0.1, 0.6], armL: [0.1, 0.6], seed: 0.8 })
     const keys = ['christelle', 'quarantesept', 'assistante', 'aujourdhui']
     FICHE.rows.forEach((g, k) => {
-      const s = popS(t, Wd('03', keys[k], k === 2 ? 1 : 0) - 0.1, Infinity, 0.3)
+      const s = popS(t, Wd('03', keys[k]) - 0.1, Infinity, 0.3)
       g.setAttribute('opacity', Math.min(1, s))
       g.setAttribute('transform', `translate(0 ${(1 - Math.min(1, s)) * 30})`)
     })

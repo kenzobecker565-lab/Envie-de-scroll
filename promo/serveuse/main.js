@@ -1,14 +1,14 @@
 /**
  * ============================================================================
- *  « Affaire Classée ? » — l'ambulancière (≈ 77 s, 1080 × 1920)
+ *  « Affaire Classée ? » — la serveuse (≈ 67 s, 1080 × 1920)
  * ============================================================================
  *  Style A : motion design 2D vectoriel en SVG, gros sous-titres animés.
  *
- *  1. La route, la nuit : l'ambulance en coupe, Sandrine au volant, Lina à
- *     l'arrière avec son doudou. Trois jours par semaine, zéro euro.
- *  2. La caméra embarquée (cadre REC) : la feuille de route « trajet à vide »,
- *     puis l'arrière du véhicule, où dort une enfant de six ans.
- *  3. Sa fiche : 44 ans, ambulancière… tampon « JUGÉ ».
+ *  1. La brasserie : le bar, l'ardoise du plat du jour, Sonia et son assiette,
+ *     Roger à sa table au premier plan.
+ *  2. La caméra de la salle (cadre REC) : la caisse marque « assiette cassée »,
+ *     puis la caméra descend sur l'homme à sa table.
+ *  3. Sa fiche : 38 ans, serveuse… tampon « JUGÉE ».
  *  4. Le procès (un accessoire par réplique, coupes rapides).
  *  5. Le vote, puis le nouvel appel à l'abonnement : une fausse carte de
  *     profil, un doigt qui appuie sur le « + », confettis, « ABONNÉ », la carte
@@ -117,87 +117,85 @@ const handAt = (x, y, s, arm, side) => {
 }
 
 const PROC = { robe: '#c43a2f', hair: 'short', hairColor: '#1d140e', skin: '#c68a5e', iris: '#2b1d12' }
-const AVO = { robe: '#23262f', jabot: true, hair: 'slick', hairColor: '#4a3a2a', skin: '#8a5a38', iris: '#2b1d12' }
-// Sandrine : blouson d'ambulancière, cheveux attachés.
-const SANDRINE = { robe: '#2d7dd2', jabot: false, collar: '#ffffff', hair: 'bun', hairColor: '#6b4a2a', skin: '#f0c49a', iris: '#4a7a4a', female: true }
-const SANDRINE_BOX = { ...SANDRINE, robe: '#5b6472', collar: '#e5e7eb' }
-// Lina : six ans, peau mate, couettes.
-const LINA = { robe: '#e86aa6', jabot: false, collar: null, hair: 'bun', hairColor: '#1d140e', skin: '#b07a50', iris: '#2b1d12', female: true }
+const AVO = { robe: '#23262f', jabot: true, hair: 'slick', hairColor: '#9a9a9a', skin: '#f0c4a0', iris: '#3b5b8a' }
+// Sonia : chemise blanche et tablier noir de brasserie.
+const SONIA = { robe: '#f4f6fa', jabot: false, collar: '#1d2130', hair: 'bob', hairColor: '#3a2416', skin: '#d9a877', iris: '#3b2a1a', female: true }
+const SONIA_BOX = { ...SONIA, robe: '#5b6472', collar: '#e5e7eb' }
+// Roger : soixante-dix-huit ans, casquette et veste grise.
+const ROGER = { robe: '#6b7280', jabot: false, collar: '#e8e3d3', hair: 'cap', hairColor: '#2a3250', skin: '#efc09a', iris: '#4a6a8a' }
 
-// Le doudou : un petit lapin gris.
-function doudou(parent, s = 1) {
+// L'assiette du plat du jour.
+function assiette(parent, s = 1) {
   const g = svg('g', { transform: `scale(${s})` }, parent)
-  svg('ellipse', { cx: 0, cy: 30, rx: 62, ry: 70, fill: '#cfc6e0', stroke: '#10121a', 'stroke-width': 6 }, g)
-  svg('circle', { cx: 0, cy: -46, r: 46, fill: '#ded6ea', stroke: '#10121a', 'stroke-width': 6 }, g)
-  for (const dx of [-24, 24]) svg('ellipse', { cx: dx, cy: -104, rx: 15, ry: 46, fill: '#ded6ea', stroke: '#10121a', 'stroke-width': 6 }, g)
-  for (const dx of [-16, 16]) svg('circle', { cx: dx, cy: -50, r: 6, fill: '#10121a' }, g)
-  svg('circle', { cx: 0, cy: -34, r: 7, fill: '#e86aa6' }, g)
+  svg('ellipse', { cx: 0, cy: 0, rx: 96, ry: 30, fill: '#ffffff', stroke: '#10121a', 'stroke-width': 7 }, g)
+  svg('ellipse', { cx: 0, cy: -6, rx: 62, ry: 18, fill: '#e8dcc0' }, g)
+  svg('path', { d: 'M -40 -12 Q -20 -30 0 -14 Q 20 -30 40 -12', fill: 'none', stroke: '#b5651d', 'stroke-width': 9, 'stroke-linecap': 'round' }, g)
+  svg('circle', { cx: -16, cy: -16, r: 8, fill: '#4e9a4e' }, g)
+  g.vapeur = svg('g', { opacity: 0.7 }, g)
+  for (const dx of [-34, 0, 34]) svg('path', { d: `M ${dx} -40 q 14 -22 0 -44`, fill: 'none', stroke: '#ffffff', 'stroke-width': 7, 'stroke-linecap': 'round', opacity: 0.6 }, g.vapeur)
   return g
 }
-// 1 et 2 · Le centre de dialyse : une seule pièce, vue de face.
-function centre(L) {
-  svg('rect', { x: -400, y: -400, width: W + 800, height: H + 800, fill: '#e9f0e7' }, L.far)
-  svg('rect', { x: -400, y: -400, width: W + 800, height: 1000, fill: '#dfe9dd' }, L.far)
-  // Le panneau du centre.
+
+// 1 et 2 · La brasserie : une seule salle, vue de face.
+function brasserie(L) {
+  svg('rect', { x: -400, y: -400, width: W + 800, height: H + 800, fill: '#f0e2cc' }, L.far)
+  svg('rect', { x: -400, y: -400, width: W + 800, height: 1040, fill: '#e3d2b6' }, L.far)
+  // L'ardoise du jour.
   const panneau = svg('g', { transform: 'translate(540 318)' }, L.far)
-  svg('rect', { x: -330, y: -74, width: 660, height: 148, rx: 18, fill: '#ffffff', stroke: '#10121a', 'stroke-width': 9 }, panneau)
-  svg('path', { d: 'M -316 -46 L -256 -46 L -256 -106 L -196 -106 L -196 -46 L -136 -46 L -136 14 L -196 14 L -196 74 L -256 74 L -256 14 L -316 14 Z', fill: '#2a9d5c', stroke: '#10121a', 'stroke-width': 7, transform: 'translate(-28 12) scale(0.62)' }, panneau)
-  txt(panneau, 'CENTRE DE', { x: 86, y: -10, 'font-size': 46, fill: '#1d2a5c' })
-  txt(panneau, 'DIALYSE', { x: 86, y: 44, 'font-size': 54, fill: '#2a9d5c' })
-  // Les trois générateurs de dialyse, au fond.
-  for (let k = 0; k < 3; k++) {
-    const m = svg('g', { transform: `translate(${190 + k * 350} 880)` }, L.far)
-    svg('rect', { x: -96, y: -200, width: 192, height: 380, rx: 16, fill: '#f4f6fa', stroke: '#10121a', 'stroke-width': 7 }, m)
-    svg('rect', { x: -68, y: -166, width: 136, height: 104, rx: 8, fill: '#0f1526' }, m)
-    svg('path', { d: 'M -50 -114 L -18 -114 L -4 -150 L 12 -80 L 26 -114 L 52 -114', fill: 'none', stroke: '#4ee08a', 'stroke-width': 6, 'stroke-linecap': 'round' }, m)
-    for (const dx of [-36, 36]) svg('circle', { cx: dx, cy: 10, r: 30, fill: 'none', stroke: '#e5484d', 'stroke-width': 9 }, m)
-    svg('path', { d: 'M 96 40 Q 150 90 150 180', fill: 'none', stroke: '#e5484d', 'stroke-width': 9 }, m)
+  svg('rect', { x: -330, y: -78, width: 660, height: 156, rx: 14, fill: '#2a2a2a', stroke: '#8a6a3a', 'stroke-width': 12 }, panneau)
+  txt(panneau, 'PLAT DU JOUR', { x: 0, y: -14, 'font-size': 48, fill: '#f4f1ea' })
+  txt(panneau, '12,50 €', { x: 0, y: 46, 'font-size': 46, fill: '#f0c419' })
+  // Le bar du fond : les bouteilles et la machine à café.
+  const bar = svg('g', {}, L.far)
+  svg('rect', { x: 60, y: 620, width: 960, height: 560, rx: 10, fill: '#7a4a2a', stroke: '#10121a', 'stroke-width': 9 }, bar)
+  svg('rect', { x: 90, y: 650, width: 900, height: 300, rx: 6, fill: '#5a3620' }, bar)
+  const r0 = rng(4)
+  for (let k = 0; k < 11; k++) {
+    const x = 130 + k * 78
+    const h = 120 + r0() * 70
+    const c = ['#8a2a2a', '#2a5e3a', '#d9a33d', '#3a4a7a'][k % 4]
+    svg('rect', { x: x - 20, y: 920 - h, width: 40, height: h, rx: 8, fill: c, stroke: '#10121a', 'stroke-width': 5 }, bar)
+    svg('rect', { x: x - 8, y: 900 - h - 28, width: 16, height: 30, fill: c, stroke: '#10121a', 'stroke-width': 4 }, bar)
   }
-  // Le comptoir d'accueil.
+  svg('rect', { x: 740, y: 980, width: 220, height: 170, rx: 14, fill: '#b8b8c0', stroke: '#10121a', 'stroke-width': 7 }, bar)
+  svg('rect', { x: 770, y: 1080, width: 60, height: 50, rx: 6, fill: '#3a3a44' }, bar)
+  // Le comptoir.
   const comptoir = svg('g', {}, L.front)
-  svg('rect', { x: -200, y: 1290, width: W + 400, height: 300, fill: '#2a9d5c', stroke: '#10121a', 'stroke-width': 9 }, comptoir)
-  svg('rect', { x: -200, y: 1250, width: W + 400, height: 56, rx: 12, fill: '#f4f6fa', stroke: '#10121a', 'stroke-width': 9 }, comptoir)
-  for (let k = 0; k < 7; k++) svg('rect', { x: -60 + k * 180, y: 1330, width: 110, height: 220, rx: 10, fill: '#248a50' }, comptoir)
-  // La feuille de route posée sur le comptoir.
-  const feuille = svg('g', {}, L.front)
-  svg('rect', { x: -150, y: -195, width: 300, height: 390, rx: 10, fill: '#b07a52', stroke: '#10121a', 'stroke-width': 7 }, feuille)
-  svg('rect', { x: -132, y: -165, width: 264, height: 336, rx: 6, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 5 }, feuille)
-  svg('rect', { x: -56, y: -212, width: 112, height: 36, rx: 8, fill: '#8a93a6', stroke: '#10121a', 'stroke-width': 6 }, feuille)
-  txt(feuille, 'FEUILLE DE ROUTE', { x: 0, y: -120, 'font-size': 24, fill: '#1d2a5c' })
-  ;[['06:10', 'DIALYSE'], ['09:40', 'RETOUR'], ['14:00', 'TRANSFERT']].forEach((l, k) => {
-    txt(feuille, l[0], { x: -108, y: -56 + k * 58, 'font-size': 22, fill: '#10121a', 'text-anchor': 'start' })
-    txt(feuille, l[1], { x: -24, y: -56 + k * 58, 'font-size': 22, fill: '#6b7280', 'text-anchor': 'start' })
-  })
-  const vide = svg('g', { opacity: 0 }, feuille)
-  svg('rect', { x: -120, y: 92, width: 240, height: 56, rx: 10, fill: '#ffd166', stroke: '#10121a', 'stroke-width': 5 }, vide)
-  txt(vide, 'TRAJET À VIDE', { x: 0, y: 130, 'font-size': 28, fill: '#10121a' })
-  // Les fauteuils de la salle d'attente, à droite.
-  for (let k = 0; k < 2; k++) {
-    const f = svg('g', { transform: `translate(${880 + k * 170} ${1660 + k * 40})` }, L.front)
-    svg('rect', { x: -80, y: -120, width: 160, height: 170, rx: 24, fill: '#5b7fb5', stroke: '#10121a', 'stroke-width': 8 }, f)
-    svg('rect', { x: -94, y: 30, width: 188, height: 60, rx: 18, fill: '#49699a', stroke: '#10121a', 'stroke-width': 8 }, f)
-  }
-  const sandrine = makePerson(L.mid, SANDRINE)
-  const lina = makePerson(L.front, LINA)
-  const dou = svg('g', {}, L.front)
-  doudou(dou, 0.6)
-  return { sandrine, lina, dou, feuille, vide, panneau }
+  svg('rect', { x: -200, y: 1290, width: W + 400, height: 300, fill: '#8a5a3a', stroke: '#10121a', 'stroke-width': 9 }, comptoir)
+  svg('rect', { x: -200, y: 1250, width: W + 400, height: 56, rx: 12, fill: '#c9a66b', stroke: '#10121a', 'stroke-width': 9 }, comptoir)
+  for (let k = 0; k < 7; k++) svg('rect', { x: -60 + k * 180, y: 1330, width: 110, height: 220, rx: 10, fill: '#7a4a2a' }, comptoir)
+  // La caisse enregistreuse, posée sur le comptoir.
+  const caisse = svg('g', {}, L.front)
+  svg('rect', { x: -130, y: -120, width: 260, height: 190, rx: 16, fill: '#3a3a44', stroke: '#10121a', 'stroke-width': 8 }, caisse)
+  svg('rect', { x: -104, y: -96, width: 208, height: 86, rx: 8, fill: '#0f1526' }, caisse)
+  caisse.ecran = svg('g', { opacity: 0 }, caisse)
+  txt(caisse.ecran, 'ASSIETTE', { x: 0, y: -62, 'font-size': 26, fill: '#ffd166' })
+  txt(caisse.ecran, 'CASSÉE', { x: 0, y: -32, 'font-size': 26, fill: '#ffd166' })
+  for (let i = 0; i < 2; i++) for (let j = 0; j < 4; j++) svg('rect', { x: -96 + j * 50, y: 6 + i * 32, width: 38, height: 24, rx: 5, fill: '#6b7280' }, caisse)
+  // La table de Roger, au premier plan.
+  const table = svg('g', {}, L.front)
+  svg('rect', { x: -230, y: -24, width: 460, height: 40, rx: 12, fill: '#c9a66b', stroke: '#10121a', 'stroke-width': 8 }, table)
+  svg('rect', { x: -230, y: 16, width: 460, height: 26, fill: '#8a5a3a' }, table)
+  const sonia = makePerson(L.mid, SONIA)
+  const plat = assiette(L.mid, 1.35)
+  const roger = makePerson(L.front, ROGER)
+  return { sonia, roger, plat, caisse, table, panneau }
 }
 
 const EMEUTE = scene('emeute', (L) => {
-  const B = centre(L)
-  B.rythme = svg('g', { opacity: 0 }, L.fx)
-  svg('rect', { x: -300, y: -66, width: 600, height: 132, rx: 22, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 8, transform: 'translate(540 760) rotate(-2)' }, B.rythme)
-  txt(B.rythme, '3× PAR SEMAINE', { x: 540, y: 780, 'font-size': 64, fill: '#1d2a5c', transform: 'rotate(-2 540 760)' })
+  const B = brasserie(L)
+  B.trois = svg('g', { opacity: 0 }, L.fx)
+  svg('rect', { x: -300, y: -66, width: 600, height: 132, rx: 22, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 8, transform: 'translate(540 880) rotate(-2)' }, B.trois)
+  txt(B.trois, '3 ANS', { x: 540, y: 902, 'font-size': 76, fill: '#1d2a5c', transform: 'rotate(-2 540 880)' })
   B.gratuit = svg('g', { opacity: 0 }, L.fx)
-  svg('rect', { x: -250, y: -70, width: 500, height: 140, rx: 24, fill: '#12a150', stroke: '#10121a', 'stroke-width': 8, transform: 'translate(540 760) rotate(-4)' }, B.gratuit)
-  txt(B.gratuit, '0 €', { x: 540, y: 786, 'font-size': 100, fill: '#ffffff', transform: 'rotate(-4 540 760)' })
+  svg('rect', { x: -300, y: -70, width: 600, height: 140, rx: 24, fill: '#12a150', stroke: '#10121a', 'stroke-width': 8, transform: 'translate(540 880) rotate(-4)' }, B.gratuit)
+  txt(B.gratuit, 'MIDI APRÈS MIDI', { x: 540, y: 902, 'font-size': 62, fill: '#ffffff', transform: 'rotate(-4 540 880)' })
   return B
 })
 
-// 2 · La caméra de l'accueil : la feuille de route, puis l'enfant.
+// 2 · La caméra de la salle : la caisse, puis l'homme à sa table.
 const VIDEO = scene('video', (L) => {
-  const B = centre(L)
+  const B = brasserie(L)
   const ring = svg('circle', { cx: 0, cy: 0, r: 190, fill: 'none', stroke: '#e5484d', 'stroke-width': 12, 'stroke-dasharray': 1200, 'stroke-dashoffset': 1200 }, L.fx)
   for (let y = -200; y < H + 200; y += 12) svg('rect', { x: -400, y, width: W + 800, height: 3, fill: '#000', opacity: 0.1 }, L.fx)
   return { ...B, ring }
@@ -215,10 +213,10 @@ const FICHE = scene('fiche', (L) => {
   const photo = svg('g', { 'clip-path': 'url(#photoClip)' }, card)
   const clip = svg('clipPath', { id: 'photoClip' }, defs)
   svg('rect', { x: -170, y: -400, width: 340, height: 380, rx: 16 }, clip)
-  const ines = makePerson(photo, SANDRINE)
-  const rows = ['SANDRINE', '44 ANS', 'AMBULANCIÈRE DEPUIS 17 ANS', 'JAMAIS UN ACCIDENT'].map((s, k) => {
+  const ines = makePerson(photo, SONIA)
+  const rows = ['SONIA', '38 ANS', 'SERVEUSE DEPUIS 15 ANS', 'JAMAIS UN ÉCART DE CAISSE'].map((s, k) => {
     const g = svg('g', {}, card)
-    txt(g, s, { x: 0, y: 60 + k * 100, 'font-size': k === 0 ? 76 : 50, fill: '#1d2a5c' })
+    txt(g, s, { x: 0, y: 60 + k * 100, 'font-size': k === 0 ? 76 : 46, fill: '#1d2a5c' })
     return g
   })
   return { card, ines, rows }
@@ -251,102 +249,91 @@ const TRIB = scene('tribunal', (L) => {
     build(g)
     return g
   }
-  // Ce qui ne lui appartenait pas : le véhicule, le carburant, les heures.
-  const trajets = prop((g) => {
-    ;['LE VÉHICULE', 'LE CARBURANT', 'LES HEURES'].forEach((lab, k) => {
-      const r = svg('g', { transform: `translate(0 ${-190 + k * 190}) rotate(${(k - 1) * 2})` }, g)
-      svg('rect', { x: -290, y: -72, width: 580, height: 144, rx: 24, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 8 }, r)
-      txt(r, lab, { x: -36, y: 22, 'font-size': 56, fill: '#1d2a5c' })
-      const c = svg('g', { transform: 'translate(206 0)' }, r)
-      svg('circle', { r: 48, fill: '#e5484d', stroke: '#10121a', 'stroke-width': 6 }, c)
-      svg('path', { d: 'M -22 -22 L 22 22 M 22 -22 L -22 22', stroke: '#ffffff', 'stroke-width': 13, 'stroke-linecap': 'round' }, c)
+  // Le ticket de caisse et les 2 400 €.
+  const ticket = prop((g) => {
+    svg('path', { d: 'M -170 -310 L 170 -310 L 170 280 L 130 310 L 90 280 L 50 310 L 10 280 L -30 310 L -70 280 L -110 310 L -150 280 L -170 300 Z', fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 8 }, g)
+    txt(g, 'RESTAURANT', { x: 0, y: -250, 'font-size': 32, fill: '#1d2a5c' })
+    ;['PLAT DU JOUR', 'PLAT DU JOUR', 'PLAT DU JOUR'].forEach((s, k) => {
+      txt(g, s, { x: -140, y: -180 + k * 54, 'font-size': 26, fill: '#6b7280', 'text-anchor': 'start' })
+      txt(g, '0,00', { x: 140, y: -180 + k * 54, 'font-size': 26, fill: '#6b7280', 'text-anchor': 'end' })
     })
+    svg('path', { d: 'M -140 -10 L 140 -10', stroke: '#10121a', 'stroke-width': 5 }, g)
+    txt(g, 'TOTAL', { x: -140, y: 50, 'font-size': 34, fill: '#10121a', 'text-anchor': 'start' })
+    txt(g, '2 400 €', { x: 140, y: 50, 'font-size': 40, fill: '#b23b3b', 'text-anchor': 'end' })
+    txt(g, 'VAISSELLE', { x: 0, y: 130, 'font-size': 34, fill: '#1d2a5c' })
+    txt(g, 'QUI N’A JAMAIS EXISTÉ', { x: 0, y: 180, 'font-size': 26, fill: '#b23b3b' })
   })
-  // La dialyse : la machine et les tubes.
-  const machine = prop((g) => {
-    svg('rect', { x: -200, y: -300, width: 400, height: 600, rx: 22, fill: '#e8edf6', stroke: '#10121a', 'stroke-width': 8 }, g)
-    svg('rect', { x: -150, y: -250, width: 300, height: 190, rx: 10, fill: '#0f1526' }, g)
-    g.onde = svg('path', { d: 'M -130 -150 L -70 -150 L -40 -210 L -10 -90 L 20 -150 L 130 -150', fill: 'none', stroke: '#4ee08a', 'stroke-width': 8, 'stroke-linecap': 'round' }, g)
-    for (const dx of [-70, 70]) svg('circle', { cx: dx, cy: 10, r: 52, fill: 'none', stroke: '#e5484d', 'stroke-width': 14 }, g)
-    svg('path', { d: 'M -200 120 Q -300 180 -300 300', fill: 'none', stroke: '#e5484d', 'stroke-width': 14 }, g)
-    txt(g, 'DIALYSE', { x: 0, y: 200, 'font-size': 56, fill: '#1d2a5c' })
-    txt(g, '3× PAR SEMAINE', { x: 0, y: 260, 'font-size': 36, fill: '#6b7280' })
+  // La retraite de Roger.
+  const retraite = prop((g) => {
+    svg('rect', { x: -280, y: -220, width: 560, height: 440, rx: 20, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 9 }, g)
+    svg('rect', { x: -280, y: -220, width: 560, height: 110, rx: 20, fill: '#1d4ed8' }, g)
+    txt(g, 'RETRAITE', { x: 0, y: -146, 'font-size': 50, fill: '#ffffff' })
+    txt(g, '630 €', { x: 0, y: 20, 'font-size': 120, fill: '#1d2a5c' })
+    txt(g, 'PAR MOIS', { x: 0, y: 100, 'font-size': 44, fill: '#6b7280' })
+    g.repas = svg('g', { transform: 'translate(20 280) rotate(-4)', opacity: 0 }, g)
+    svg('rect', { x: -270, y: -58, width: 540, height: 116, rx: 18, fill: '#ffd166', stroke: '#10121a', 'stroke-width': 8 }, g.repas)
+    txt(g.repas, 'SON SEUL REPAS CHAUD', { x: 0, y: 18, 'font-size': 44, fill: '#10121a' })
   })
-  // La demande de prise en charge.
-  const demande = prop((g) => {
-    svg('rect', { x: -260, y: -330, width: 520, height: 660, rx: 12, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 8 }, g)
-    svg('rect', { x: -260, y: -330, width: 520, height: 110, rx: 12, fill: '#2d7dd2' }, g)
-    txt(g, 'PRISE EN CHARGE', { x: 0, y: -258, 'font-size': 42, fill: '#ffffff' })
-    txt(g, 'TRANSPORT · DIALYSE', { x: 0, y: -150, 'font-size': 34, fill: '#1d2a5c' })
-    for (let i = 0; i < 5; i++) svg('rect', { x: -200, y: -90 + i * 56, width: 400, height: 16, rx: 8, fill: '#c9d6e8' }, g)
-    g.refus = [0, 1, 2].map((k) => {
-      const r = svg('g', { transform: `translate(${-70 + k * 70} ${120 + k * 60}) rotate(${-10 + k * 9})`, opacity: 0 }, g)
-      svg('rect', { x: -150, y: -46, width: 300, height: 92, rx: 12, fill: 'rgba(255,255,255,0.92)', stroke: '#e5484d', 'stroke-width': 9 }, r)
-      txt(r, 'REFUSÉ', { x: 0, y: 22, 'font-size': 60, fill: '#e5484d' })
-      return r
+  // Le patron a dit non. Deux fois.
+  const refus = prop((g) => {
+    ;[0, 1].forEach((k) => {
+      const r = svg('g', { transform: `translate(${-30 + k * 60} ${-120 + k * 240}) rotate(${k ? 5 : -5})` }, g)
+      svg('rect', { x: -240, y: -84, width: 480, height: 168, rx: 26, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 9 }, r)
+      txt(r, 'NON', { x: 0, y: 32, 'font-size': 104, fill: '#b23b3b' })
     })
+    txt(g, '2 FOIS', { x: 0, y: 330, 'font-size': 56, fill: '#ffd166', stroke: '#10121a', 'stroke-width': 8, 'paint-order': 'stroke' })
   })
-  // Le régulateur : l'écran radio et les quarante minutes.
-  const radio = prop((g) => {
-    svg('rect', { x: -320, y: -250, width: 640, height: 500, rx: 24, fill: '#1b2236', stroke: '#10121a', 'stroke-width': 8 }, g)
-    svg('rect', { x: -280, y: -210, width: 560, height: 300, rx: 12, fill: '#05070f' }, g)
-    txt(g, 'VÉHICULE 7', { x: 0, y: -130, 'font-size': 50, fill: '#4ee08a' })
-    g.etat = txt(g, 'À VIDE · DISPONIBLE', { x: 0, y: -60, 'font-size': 44, fill: '#ffd166' })
-    txt(g, '90 km', { x: 0, y: 30, 'font-size': 44, fill: '#e5484d' })
-    g.chrono = svg('g', { transform: 'translate(0 170)', opacity: 0 }, g)
-    svg('rect', { x: -170, y: -48, width: 340, height: 96, rx: 16, fill: '#e5484d', stroke: '#10121a', 'stroke-width': 7 }, g.chrono)
-    txt(g.chrono, '40 MIN', { x: 0, y: 20, 'font-size': 62, fill: '#ffffff' })
+  // Trois ans de midis.
+  const calendrier = prop((g) => {
+    svg('rect', { x: -290, y: -260, width: 580, height: 520, rx: 20, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 9 }, g)
+    svg('rect', { x: -290, y: -260, width: 580, height: 100, rx: 20, fill: '#b23b3b' }, g)
+    txt(g, '3 ANS DE MIDIS', { x: 0, y: -190, 'font-size': 50, fill: '#ffffff' })
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 8; c++) svg('rect', { x: -250 + c * 62, y: -120 + r * 86, width: 48, height: 68, rx: 8, fill: '#e8a33d', stroke: '#10121a', 'stroke-width': 4 }, g)
   })
-  // L'appel de ce soir-là : la fiche du régulateur.
-  const cheville = prop((g) => {
-    svg('rect', { x: -320, y: -260, width: 640, height: 520, rx: 24, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 9 }, g)
-    svg('rect', { x: -320, y: -260, width: 640, height: 110, rx: 24, fill: '#2d7dd2' }, g)
-    txt(g, 'APPEL · 20 H 14', { x: 0, y: -186, 'font-size': 50, fill: '#ffffff' })
-    txt(g, 'CHEVILLE CASSÉE', { x: 0, y: -60, 'font-size': 62, fill: '#1d2a5c' })
-    svg('rect', { x: -230, y: 10, width: 460, height: 96, rx: 20, fill: '#ffd166', stroke: '#10121a', 'stroke-width': 7 }, g)
-    txt(g, 'URGENCE : NON', { x: 0, y: 76, 'font-size': 50, fill: '#10121a' })
-    txt(g, 'TRANSPORT SIMPLE', { x: 0, y: 190, 'font-size': 42, fill: '#6b7280' })
+  // Le jeune serveur licencié.
+  const licencie = prop((g) => {
+    svg('rect', { x: -280, y: -300, width: 560, height: 600, rx: 14, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 9 }, g)
+    txt(g, 'LICENCIEMENT', { x: 0, y: -210, 'font-size': 48, fill: '#1d2a5c' })
+    txt(g, '22 ANS', { x: 0, y: -130, 'font-size': 60, fill: '#10121a' })
+    for (let i = 0; i < 4; i++) svg('rect', { x: -200, y: -70 + i * 50, width: 400, height: 14, rx: 7, fill: '#c9d6e8' }, g)
+    g.faute = svg('g', { transform: 'translate(10 190) rotate(-9)' }, g)
+    svg('rect', { x: -230, y: -58, width: 460, height: 116, rx: 16, fill: 'rgba(255,255,255,0.94)', stroke: '#e5484d', 'stroke-width': 10 }, g.faute)
+    txt(g.faute, 'FAUTE GRAVE', { x: 0, y: 18, 'font-size': 52, fill: '#e5484d' })
   })
-  // L'arrêt cardiaque : le tracé qui s'éteint.
-  const ecg = prop((g) => {
-    svg('rect', { x: -340, y: -200, width: 680, height: 400, rx: 20, fill: '#0f1526', stroke: '#10121a', 'stroke-width': 8 }, g)
-    svg('path', { d: 'M -300 0 L -180 0 L -150 -110 L -110 120 L -70 0 L 40 0', fill: 'none', stroke: '#4ee08a', 'stroke-width': 10, 'stroke-linecap': 'round' }, g)
-    g.plat = svg('path', { d: 'M 40 0 L 300 0', fill: 'none', stroke: '#e5484d', 'stroke-width': 10, 'stroke-linecap': 'round', opacity: 0 }, g)
-    svg('path', { d: 'M -220 -230 Q -220 -300 -160 -300 Q -100 -300 -100 -240 Q -100 -300 -40 -300 Q 20 -300 20 -230 Q 20 -170 -100 -90 Q -220 -170 -220 -230 Z', fill: '#e5484d', stroke: '#10121a', 'stroke-width': 7 }, g)
+  // Elle s'est dénoncée, elle a remboursé.
+  const rembourse = prop((g) => {
+    svg('rect', { x: -260, y: -180, width: 520, height: 360, rx: 24, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 9 }, g)
+    svg('path', { d: 'M -110 10 L -40 80 L 120 -80', fill: 'none', stroke: '#12a150', 'stroke-width': 26, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g)
+    txt(g, 'TOUT REMBOURSÉ', { x: 0, y: 260, 'font-size': 52, fill: '#ffd166', stroke: '#10121a', 'stroke-width': 8, 'paint-order': 'stroke' })
   })
-  // Sa carte bancaire à elle.
-  const carte = prop((g) => {
-    svg('rect', { x: -280, y: -180, width: 560, height: 360, rx: 28, fill: '#2d7dd2', stroke: '#10121a', 'stroke-width': 8, transform: 'rotate(-6)' }, g)
-    svg('rect', { x: -220, y: -90, width: 110, height: 86, rx: 12, fill: '#ffd166', stroke: '#10121a', 'stroke-width': 5, transform: 'rotate(-6)' }, g)
-    txt(g, 'S. — AMBULANCIÈRE', { x: 0, y: 100, 'font-size': 38, fill: '#dbe7f7', transform: 'rotate(-6)' })
-    g.somme = svg('g', { transform: 'translate(40 230)', opacity: 0 }, g)
-    svg('rect', { x: -230, y: -58, width: 460, height: 116, rx: 20, fill: '#12a150', stroke: '#10121a', 'stroke-width': 8 }, g.somme)
-    txt(g.somme, '2 300 €', { x: 0, y: 22, 'font-size': 72, fill: '#ffffff' })
+  // Le logement perdu.
+  const logement = prop((g) => {
+    svg('path', { d: 'M -230 60 L 0 -160 L 230 60 Z', fill: '#b23b3b', stroke: '#10121a', 'stroke-width': 9 }, g)
+    svg('rect', { x: -170, y: 60, width: 340, height: 220, fill: '#d9cfba', stroke: '#10121a', 'stroke-width': 9 }, g)
+    svg('rect', { x: -50, y: 140, width: 100, height: 140, rx: 8, fill: '#7a4a2a', stroke: '#10121a', 'stroke-width': 7 }, g)
+    const c = svg('g', { transform: 'translate(170 -70)' }, g)
+    svg('circle', { r: 80, fill: '#e5484d', stroke: '#10121a', 'stroke-width': 8 }, c)
+    svg('path', { d: 'M -36 -36 L 36 36 M 36 -36 L -36 36', stroke: '#ffffff', 'stroke-width': 20, 'stroke-linecap': 'round' }, c)
   })
-  // Cinq ans.
-  const peine = prop((g) => {
-    svg('rect', { x: -300, y: -260, width: 600, height: 520, rx: 20, fill: '#1d2130', stroke: '#10121a', 'stroke-width': 8 }, g)
-    txt(g, '5 ANS', { x: 0, y: 40, 'font-size': 170, fill: '#e5484d' })
-    for (let i = 0; i < 6; i++) svg('rect', { x: -270 + i * 104, y: -260, width: 22, height: 520, rx: 11, fill: 'url(#bar)' }, g)
+  // Le jeune serveur revenu témoigner.
+  const temoin = prop((g) => {
+    svg('rect', { x: -290, y: -230, width: 580, height: 460, rx: 22, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 9 }, g)
+    svg('rect', { x: -290, y: -230, width: 580, height: 104, rx: 22, fill: '#2a9d5c' }, g)
+    txt(g, 'RÉEMBAUCHÉ', { x: 0, y: -156, 'font-size': 48, fill: '#ffffff' })
+    txt(g, 'IL EST VENU', { x: 0, y: -40, 'font-size': 52, fill: '#1d2a5c' })
+    txt(g, 'TÉMOIGNER', { x: 0, y: 30, 'font-size': 60, fill: '#1d2a5c' })
+    g.pour = svg('g', { transform: 'translate(0 150)', opacity: 0 }, g)
+    svg('rect', { x: -200, y: -52, width: 400, height: 104, rx: 18, fill: '#ffd166', stroke: '#10121a', 'stroke-width': 8 }, g.pour)
+    txt(g.pour, 'POUR ELLE', { x: 0, y: 18, 'font-size': 52, fill: '#10121a' })
   })
-  // Lina à l'école.
-  const ecole = prop((g) => {
-    svg('rect', { x: -330, y: -300, width: 660, height: 560, rx: 20, fill: '#fbf8f0', stroke: '#10121a', 'stroke-width': 8 }, g)
-    svg('rect', { x: -270, y: -240, width: 540, height: 330, rx: 10, fill: '#2a5e3a', stroke: '#10121a', 'stroke-width': 6 }, g)
-    txt(g, 'CP', { x: 0, y: -60, 'font-size': 140, fill: '#f4f1ea' })
-    txt(g, 'SEPTEMBRE', { x: 0, y: 190, 'font-size': 54, fill: '#1d2a5c' })
-    const sac = svg('g', { transform: 'translate(250 230)' }, g)
-    svg('rect', { x: -70, y: -70, width: 140, height: 150, rx: 24, fill: '#e86aa6', stroke: '#10121a', 'stroke-width': 7 }, sac)
-    svg('path', { d: 'M -46 -70 Q 0 -140 46 -70', fill: 'none', stroke: '#10121a', 'stroke-width': 7 }, sac)
-  })
-  return { procBg, avoBg, hotBg, hotFill, proc, avo, trajets, machine, demande, radio, cheville, ecg, carte, peine, ecole }
+  return { procBg, avoBg, hotBg, hotFill, proc, avo, ticket, retraite, refus, calendrier, licencie, rembourse, logement, temoin }
 })
 
 // 5 · Le vote, puis l'appel à l'abonnement : la démo du « + ».
 const VOTE = scene('vote', (L) => {
   bg(L, 'url(#courtDark)')
   svg('ellipse', { cx: 540, cy: 900, rx: 560, ry: 900, fill: 'url(#spot)' }, L.far)
-  const actor = makePerson(L.actor, SANDRINE_BOX)
+  const actor = makePerson(L.actor, SONIA_BOX)
   for (let i = 0; i < 9; i++) svg('rect', { x: 20 + i * 130, y: -200, width: 26, height: 2100, rx: 13, fill: 'url(#bar)', opacity: 0.8 }, L.front)
   svg('rect', { x: -100, y: 1700, width: W + 200, height: 400, fill: '#0b0f22' }, L.front)
   // Hors caméra : l'écran d'abonnement.
@@ -417,7 +404,7 @@ svg('rect', { x: 40, y: 140, width: W - 80, height: H - 280, fill: 'none', strok
 svg('rect', { x: 70, y: 232, width: 470, height: 58, rx: 29, fill: 'rgba(10,12,20,0.72)' }, rec)
 svg('rect', { x: W - 330, y: 232, width: 260, height: 58, rx: 29, fill: 'rgba(10,12,20,0.72)' }, rec)
 const recDot = svg('circle', { cx: 104, cy: 261, r: 14, fill: '#ff3b30' }, rec)
-txt(rec, 'REC · CAM 01 · ACCUEIL', { x: 132, y: 272, 'font-size': 30, fill: '#ffffff', 'text-anchor': 'start' })
+txt(rec, 'REC · CAM 02 · SALLE', { x: 132, y: 272, 'font-size': 30, fill: '#ffffff', 'text-anchor': 'start' })
 const recTime = svg('text', { x: W - 100, y: 273, 'text-anchor': 'end', 'font-family': 'DejaVu Sans Mono, monospace', 'font-weight': 700, 'font-size': 34, fill: '#ffffff' }, rec)
 const freeze = svg('g', { display: 'none' }, root)
 svg('rect', { x: 0, y: 0, width: W, height: H, fill: '#000', opacity: 0.35 }, freeze)
@@ -455,38 +442,34 @@ function counterTag(t0, t1, to, unit, { y = 420, x = 540, fmt = (v) => String(v)
 }
 
 // Le hook (titres dans la zone visible de la grille du profil, entre 240 et 1680 px).
-const T_CONSOLE = Wd('02', 'doudou') - 0.05
-fs(tag('ELLE CONDUIT UNE ENFANT À SA DIALYSE', 'pill red', { t0: 0, t1: Wd('01', 'trois') - 0.1, y: 500, rot: -2 }), 46)
-fs(tag('PENDANT 14 MOIS', 'pill yellow', { t0: Wd('01', 'gratuitement') - 0.06, t1: SEC.emeute.t1, y: 500, rot: -2 }), 56)
-fs(tag('SUR LE PAPIER : « TRAJET À VIDE »', 'pill', { t0: Wd('02', 'ecrivait') - 0.1, t1: Wd('02', 'larriere') - 0.1, y: 500, rot: -2 }), 48)
-tag('DANS LA VOITURE : LINA, 6 ANS', 'pill red', { t0: Wd('02', 'larriere') - 0.1, t1: T_CONSOLE - 0.05, y: 560, rot: -2 })
-fs(tag('ET SON DOUDOU.', 'slam white', { t0: T_CONSOLE, t1: SEC.video.t1, y: 520, rot: -3, from: 2.4, dur: 0.2 }), 110)
+const T_CONSOLE = Wd('02', 'deux') - 0.05
+fs(tag('ELLE SERT UN HOMME QUI NE PAIE PLUS', 'pill red', { t0: 0, t1: SEC.emeute.t1, y: 440, rot: -2 }), 46)
+fs(tag('SUR LA CAISSE : « ASSIETTE CASSÉE »', 'pill', { t0: Wd('02', 'tapait') - 0.1, t1: T_CONSOLE - 0.05, y: 440, rot: -2 }), 46)
+fs(tag('2 400 € DE VAISSELLE.', 'slam white', { t0: T_CONSOLE, t1: SEC.video.t1, y: 520, rot: -3, from: 2.4, dur: 0.2 }), 82)
 fs(tag('JUGÉE', 'stamp', { t0: Wd('03', 'jugee') - 0.05, t1: SEC.fiche.t1, y: 1130, rot: -10, from: 2.8, dur: 0.2 }), 140)
-// Le badge qui reste à l'écran (masqué pendant le compteur des trajets).
-const BADGE_OFF = [Wd('04', 'cent') - 0.25, Wd('04', 'fois') + 0.05]
+// Le badge qui reste à l'écran (masqué pendant le compteur des euros).
+const BADGE_OFF = [Wd('04', 'deux') - 0.25, Wd('04', 'euros') + 0.25]
 ;[[2.9, BADGE_OFF[0]], [BADGE_OFF[1], S('14') - 0.2]].forEach(([t0, t1], k) =>
   tag('<span class="dot"></span>VERDICT DEMAIN 20 H', 'badge', { t0, t1, y: 192, from: k ? 1 : 1.4, dur: k ? 0.15 : 0.35 }),
 )
 // Le procès.
-tag('LE VÉHICULE N’ÉTAIT PAS À ELLE', 'pill', { t0: Wd('04', 'rien') - 0.15, t1: Wd('04', 'cent') - 0.1, y: 290, rot: -2 }).el.style.fontSize = '46px'
-fs(tag('168 FOIS.', 'slam white', { t0: Wd('04', 'cent') - 0.06, t1: E('04') + 0.1, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 130)
-tag('SIX ANS. DEUX REINS À L’ARRÊT.', 'pill yellow', { t0: Wd('05', 'six') - 0.15, t1: Wd('05', 'sans') - 0.1, y: 290, rot: -2 }).el.style.fontSize = '46px'
-fs(tag('SANS DIALYSE : L’HÔPITAL.', 'slam white', { t0: Wd('05', 'sans') - 0.06, t1: E('05') + 0.15, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 72)
-tag('« LA SÉCU REMBOURSE CES TRAJETS »', 'pill', { t0: Wd('06', 'securite') - 0.2, t1: E('06') + 0.1, y: 290, rot: -2 }).el.style.fontSize = '44px'
-tag('SA MÈRE L’A DEMANDÉE 3 FOIS', 'pill yellow', { t0: Wd('07', 'mere') - 0.15, t1: Wd('07', 'refusee') - 0.1, y: 290, rot: -2 }).el.style.fontSize = '48px'
-fs(tag('REFUSÉE 3 FOIS.', 'slam white', { t0: Wd('07', 'refusee') - 0.06, t1: Wd('07', 'lina') - 0.1, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 104)
-fs(tag('UN PAPIER MANQUANT.', 'slam yellow', { t0: Wd('07', 'lina') - 0.1, t1: E('07') + 0.15, y: 310, rot: -3, from: 2.6, dur: 0.2 }), 84)
-tag('CE SOIR-LÀ, ELLE ÉTAIT À 90 KM', 'pill red', { t0: Wd('08', 'elle') - 0.15, t1: Wd('08', 'quarante') - 0.1, y: 290, rot: -2 }).el.style.fontSize = '48px'
-fs(tag('40 MINUTES D’ATTENTE.', 'slam white', { t0: Wd('08', 'quarante') - 0.06, t1: E('08') + 0.1, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 80)
-fs(tag('« UNE CHEVILLE CASSÉE. »', 'slam yellow', { t0: Wd('09', 'cheville') - 0.06, t1: E('09') + 0.2, y: 310, rot: -3, from: 2.6, dur: 0.2 }), 78)
-fs(tag('ET DEMAIN ?', 'slam white', { t0: Wd('10', 'demain') - 0.06, t1: Wd('10', 'ambulance') - 0.1, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 130)
-tag('UNE AMBULANCE QUI MENT, C’EST QUELQU’UN QUI ATTEND', 'pill red', { t0: Wd('10', 'ambulance') - 0.1, t1: E('10') + 0.1, y: 300, rot: -2 }).el.style.fontSize = '40px'
-tag('ELLE A PAYÉ CHAQUE PLEIN', 'pill', { t0: Wd('11', 'chaque') - 0.15, t1: Wd('11', 'deux') - 0.1, y: 290, rot: -2 })
-fs(tag('2 300 € DE SA POCHE.', 'slam yellow', { t0: Wd('11', 'deux') - 0.06, t1: E('11') + 0.15, y: 310, rot: -3, from: 2.6, dur: 0.2 }), 88)
-fs(tag('5 ANS DE PRISON', 'slam white', { t0: Wd('12', 'cinq') - 0.06, t1: Wd('12', 'justice') - 0.1, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 104)
-tag('« LA JUSTICE REGARDE LES PAPIERS »', 'pill', { t0: Wd('12', 'justice') - 0.1, t1: E('12') + 0.1, y: 290, rot: -2 }).el.style.fontSize = '44px'
-tag('GREFFÉE EN MARS. CP EN SEPTEMBRE.', 'pill yellow', { t0: Wd('13', 'greffee') - 0.15, t1: Wd('13', 'femme') - 0.1, y: 300, rot: -2 }).el.style.fontSize = '44px'
-fs(tag('ET C’EST ELLE QU’ON JUGE.', 'slam white', { t0: Wd('13', 'femme') - 0.1, t1: E('13') + 0.15, y: 320, rot: -3, from: 2.4, dur: 0.2 }), 74)
+tag('LES PLATS ÉTAIENT À SON PATRON', 'pill', { t0: Wd('04', 'ces') - 0.15, t1: Wd('04', 'deux') - 0.1, y: 290, rot: -2 }).el.style.fontSize = '46px'
+counterTag(Wd('04', 'deux') - 0.1, Wd('04', 'euros') + 0.2, 2400, '€', { y: 300, dur: 0.5 })
+tag('78 ANS. 630 € PAR MOIS.', 'pill yellow', { t0: Wd('05', 'soixantedixhuit') - 0.15, t1: E('05') + 0.1, y: 290, rot: -2 })
+tag('« IL FALLAIT DEMANDER AU PATRON »', 'pill', { t0: Wd('06', 'demander') - 0.2, t1: E('06') + 0.1, y: 290, rot: -2 }).el.style.fontSize = '44px'
+fs(tag('ELLE A DEMANDÉ. IL A DIT NON.', 'slam white', { t0: Wd('07', 'non') - 0.2, t1: Wd('07', 'deux') - 0.1, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 58)
+fs(tag('DEUX FOIS.', 'slam yellow', { t0: Wd('07', 'deux') - 0.1, t1: E('07') + 0.15, y: 310, rot: -3, from: 2.6, dur: 0.2 }), 120)
+fs(tag('ELLE L’A FAIT QUAND MÊME.', 'slam white', { t0: Wd('08', 'quand') - 0.1, t1: Wd('08', 'pendant') - 0.1, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 70)
+tag('PENDANT 3 ANS', 'pill red', { t0: Wd('08', 'pendant') - 0.1, t1: E('08') + 0.1, y: 290, rot: -2 })
+tag('SON SEUL REPAS CHAUD', 'pill yellow', { t0: Wd('09', 'seul') - 0.15, t1: E('09') + 0.15, y: 290, rot: -2 })
+tag('LE PATRON A LICENCIÉ UN SERVEUR', 'pill red', { t0: Wd('10', 'licencie') - 0.15, t1: Wd('10', 'navait') - 0.1, y: 290, rot: -2 }).el.style.fontSize = '44px'
+fs(tag('IL N’AVAIT RIEN FAIT.', 'slam white', { t0: Wd('10', 'navait') - 0.1, t1: E('10') + 0.1, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 88)
+tag('ELLE S’EST DÉNONCÉE. ELLE A TOUT REMBOURSÉ.', 'pill yellow', { t0: Wd('11', 'denoncee') - 0.15, t1: E('11') + 0.15, y: 290, rot: -2 }).el.style.fontSize = '40px'
+tag('IL AVAIT PERDU SON EMPLOI…', 'pill', { t0: Wd('12', 'emploi') - 0.2, t1: Wd('12', 'generosite') - 0.1, y: 290, rot: -2 })
+fs(tag('ET SON LOGEMENT.', 'slam white', { t0: Wd('12', 'logement') - 0.1, t1: Wd('12', 'generosite') - 0.1, y: 310, rot: -3, from: 2.4, dur: 0.2 }), 96)
+fs(tag('UNE DEUXIÈME VICTIME.', 'slam yellow', { t0: Wd('12', 'generosite') - 0.1, t1: E('12') + 0.1, y: 310, rot: -3, from: 2.6, dur: 0.2 }), 80)
+tag('LE JEUNE A ÉTÉ RÉEMBAUCHÉ', 'pill yellow', { t0: Wd('13', 'reembauche') - 0.2, t1: Wd('13', 'pour') - 0.1, y: 300, rot: -2 })
+fs(tag('IL EST VENU TÉMOIGNER. POUR ELLE.', 'slam white', { t0: Wd('13', 'pour') - 0.1, t1: E('13') + 0.15, y: 320, rot: -3, from: 2.4, dur: 0.2 }), 58)
 // Le vote : coupable ou non coupable, le débat reste ouvert.
 const T_CTA = S('15')
 const T_TAP = Wd('15', 'plus') - 0.02
@@ -552,21 +535,22 @@ function updateCaptions(t) {
 
 const IMPACTS = [
   [0.05, 8],
-  [Wd('01', 'trois') - 0.06, 12],
-  [Wd('01', 'gratuitement') - 0.06, 14],
-  [Wd('02', 'vide') - 0.1, 8],
+  [Wd('01', 'midi') - 0.06, 12],
+  [Wd('02', 'assiette') - 0.1, 8],
   [T_CONSOLE, 16],
   [Wd('03', 'jugee') - 0.05, 16],
-  [Wd('04', 'fois') - 0.05, 12],
-  [Wd('05', 'sans') - 0.06, 12],
-  [Wd('07', 'refusee') - 0.06, 14],
-  [Wd('07', 'lina') - 0.1, 10],
-  [Wd('08', 'quarante') - 0.06, 16],
-  [Wd('09', 'cheville') - 0.06, 10],
-  [Wd('10', 'demain') - 0.06, 14],
-  [Wd('11', 'deux') - 0.06, 10],
-  [Wd('12', 'cinq') - 0.06, 14],
-  [Wd('13', 'femme') - 0.1, 16],
+  [Wd('04', 'euros') + 0.15, 12],
+  [Wd('05', 'six') - 0.1, 10],
+  [Wd('07', 'non') - 0.15, 12],
+  [Wd('07', 'deux') - 0.1, 14],
+  [Wd('08', 'quand') - 0.1, 12],
+  [Wd('09', 'seul') - 0.1, 8],
+  [Wd('10', 'licencie') - 0.1, 14],
+  [Wd('10', 'navait') - 0.1, 16],
+  [Wd('11', 'denoncee') - 0.1, 10],
+  [Wd('12', 'logement') - 0.1, 14],
+  [Wd('12', 'generosite') - 0.1, 16],
+  [Wd('13', 'pour') - 0.1, 14],
   [Wd('14', 'jure') - 0.15, 8],
   [Wd('14', 'coupable') - 0.1, 5],
   [Wd('14', 'non') - 0.1, 5],
@@ -612,21 +596,26 @@ function seek(t) {
   rec.setAttribute('display', cur === VIDEO ? 'inline' : 'none')
   freeze.setAttribute('display', 'none')
 
-  // Le centre de dialyse (scènes 1 et 2).
+  // La brasserie (scènes 1 et 2).
   const salle = (B, tt, { mouth = 0 } = {}) => {
-    B.sandrine.update(tt, { x: 540, y: 1140, scale: 0.68, brows: 'neutral', mouth, look: [0, 0.15], armR: [0.2, 0.6], armL: [0.2, 0.6], seed: 1.1 })
-    place(B.feuille, 858, 1140, 1, -4)
-    B.lina.update(tt, { x: 276, y: 1706, scale: 0.6, brows: 'neutral', mouth: 0.12, look: [0.35, -0.25], armR: [0.35, 0.95], armL: [0.3, 0.8], seed: 2.7 })
-    place(B.dou, 432, 1630, 1, Math.sin(tt * 2.6) * 5)
+    const armR = [1.0, 0.6]
+    B.sonia.update(tt, { x: 560, y: 1150, scale: 0.66, brows: 'neutral', mouth, look: [-0.15, 0.2], armR, armL: [0.2, 0.6], seed: 1.1 })
+    place(B.plat, 800, 1244, 1, 0)
+    B.plat.vapeur.setAttribute('opacity', 0.4 + 0.3 * Math.sin(tt * 3))
+    place(B.caisse, 170, 1178, 1, -2)
+    B.roger.update(tt, { x: 262, y: 1648, scale: 0.64, brows: 'neutral', mouth: 0.08, look: [0.45, -0.2], armR: [0.35, 0.9], armL: [0.3, 0.8], seed: 3.3 })
+    place(B.table, 262, 1742, 1, 0)
   }
   if (cur === EMEUTE) {
     const B = EMEUTE
-    salle(B, t, { mouth: 0.15 })
-    cam(B, t, { zoom: 1.0 + 0.14 * prog(t, Wd('01', 'conduit') - 0.3, 1.6, ease.io3), cx: 540, cy: 1180, push: 0.014, hand: 3 })
-    const ry = popS(t, Wd('01', 'trois') - 0.1, Wd('01', 'gratuitement') - 0.15, 0.3)
-    B.rythme.setAttribute('opacity', Math.min(1, ry))
-    B.rythme.setAttribute('transform', `translate(540 760) scale(${Math.max(0.001, Math.min(1.08, ry))}) translate(-540 -760)`)
-    B.gratuit.setAttribute('opacity', Math.min(1, popS(t, Wd('01', 'gratuitement') - 0.08, Infinity, 0.25)))
+    salle(B, t, { mouth: 0.14 })
+    cam(B, t, { zoom: 1.0 + 0.14 * prog(t, Wd('01', 'servi') - 0.3, 1.6, ease.io3), cx: 540, cy: 1180, push: 0.014, hand: 3 })
+    const e = popS(t, Wd('01', 'trois') - 0.1, Wd('01', 'midi') - 0.12, 0.28)
+    B.trois.setAttribute('opacity', Math.min(1, e))
+    B.trois.setAttribute('transform', `translate(540 880) scale(${Math.max(0.001, Math.min(1.08, e))}) translate(-540 -880)`)
+    const s = popS(t, Wd('01', 'midi') - 0.08, Infinity, 0.26)
+    B.gratuit.setAttribute('opacity', Math.min(1, s))
+    B.gratuit.setAttribute('transform', `translate(540 880) scale(${Math.max(0.001, Math.min(1.08, s))}) translate(-540 -880)`)
   }
   if (cur === VIDEO) {
     const B = VIDEO
@@ -634,22 +623,22 @@ function seek(t) {
     const frozen = t >= T_CONSOLE && t < T_CONSOLE + 0.9
     const tt = frozen ? T_CONSOLE : t
     salle(B, tt)
-    B.vide.setAttribute('opacity', tt > Wd('02', 'vide') - 0.1 ? 1 : 0)
-    const f = prog(tt, Wd('02', 'larriere') - 0.25, 0.8, ease.io3)
+    B.caisse.ecran.setAttribute('opacity', tt > Wd('02', 'assiette') - 0.1 ? 1 : 0)
+    const f = prog(tt, Wd('02', 'cassee') + 0.1, 0.8, ease.io3)
     const zoomC = frozen ? 0.2 * ease.out3(clamp((t - T_CONSOLE) / 0.25)) : 0
-    cam(B, tt, { zoom: 1.18 + 0.16 * f + zoomC, cx: lerp(820, 380, f), cy: lerp(1140, 1660, f), push: 0.006, hand: 2 })
-    place(B.ring, 432, 1630, 1, 0)
+    cam(B, tt, { zoom: 1.24 + 0.1 * f + zoomC, cx: lerp(230, 300, f), cy: lerp(1150, 1600, f), push: 0.006, hand: 2 })
+    place(B.ring, 262, 1596, 1, 0)
     B.ring.setAttribute('stroke-dashoffset', 1200 * (1 - prog(t, T_CONSOLE + 0.05, 0.45, ease.out3)))
     freeze.setAttribute('display', frozen ? 'inline' : 'none')
     recDot.setAttribute('opacity', Math.floor(t * 2) % 2 ? 0.2 : 1)
-    recTime.textContent = `06:10:${String(10 + Math.floor(frozen ? T_CONSOLE - VIDEO.t0 : k)).padStart(2, '0')}`
+    recTime.textContent = `12:36:${String(10 + Math.floor(frozen ? T_CONSOLE - VIDEO.t0 : k)).padStart(2, '0')}`
   }
   if (cur === FICHE) {
     cam(FICHE, t, { zoom: 1.0, cy: 960, push: 0.02 })
     const a = popS(t, FICHE.t0 + 0.05, Infinity, 0.45)
     place(FICHE.card, 540, 920, a * 0.95, -2)
     FICHE.ines.update(t, { x: 0, y: -120, scale: 0.62, brows: 'neutral', look: [0.1, 0.1], armR: [0.1, 0.6], armL: [0.1, 0.6], seed: 0.8 })
-    const keys = ['sandrine', 'quarantequatre', 'ambulanciere', 'aujourdhui']
+    const keys = ['sonia', 'trentehuit', 'serveuse', 'aujourdhui']
     FICHE.rows.forEach((g, k) => {
       const s = popS(t, Wd('03', keys[k]) - 0.1, Infinity, 0.3)
       g.setAttribute('opacity', Math.min(1, s))
@@ -692,34 +681,29 @@ function seek(t) {
       if (v > 0.01) place(el, x, y + 8 * Math.sin(t * 2), v * s, r)
       return v
     }
-    if (prop(TRIB.trajets, id === '04', Wd('04', 'vehicule') - 0.2, E('04') + 0.05, 540, 640, 0.62, -1) > 0) {
-      TRIB.trajets.setAttribute('opacity', 1)
+    prop(TRIB.ticket, id === '04', Wd('04', 'ces') - 0.2, E('04') + 0.1, 540, 620, 0.62, -2)
+    if (prop(TRIB.retraite, id === '05' || id === '09', Wd('05', 'soixantedixhuit') - 0.2, E('05') + 0.05, 540, 600, 0.62) > 0) {
+      TRIB.retraite.repas.setAttribute('opacity', 0)
     }
-    prop(TRIB.machine, id === '05', Wd('05', 'six') - 0.2, E('05') + 0.05, 540, 600, 0.62)
-    if (prop(TRIB.demande, id === '06' || id === '07', Wd('06', 'prise') - 0.2, E('07') + 0.05, 540, 600, 0.6) > 0) {
-      TRIB.demande.refus.forEach((r, k) => {
-        const s = popS(t, Wd('07', 'refusee') - 0.05 + k * 0.18, Infinity, 0.22)
-        r.setAttribute('opacity', s > 0.01 ? 1 : 0)
-        r.setAttribute('transform', `translate(${-70 + k * 70} ${120 + k * 60}) rotate(${-10 + k * 9}) scale(${Math.max(0.001, lerp(2.2, 1, Math.min(1, s)))})`)
-      })
+    prop(TRIB.refus, id === '06' || id === '07', Wd('06', 'demander') - 0.2, E('07') + 0.05, 540, 620, 0.56)
+    prop(TRIB.calendrier, id === '08', Wd('08', 'quand') - 0.15, E('08') + 0.05, 540, 600, 0.6)
+    if (prop(TRIB.retraite, id === '09', Wd('09', 'seul') - 0.2, E('09') + 0.1, 540, 580, 0.6) > 0) {
+      const s = popS(t, Wd('09', 'seul') - 0.1, Infinity, 0.24)
+      TRIB.retraite.repas.setAttribute('opacity', s > 0.01 ? 1 : 0)
+      TRIB.retraite.repas.setAttribute('transform', `translate(20 280) rotate(-4) scale(${Math.max(0.001, lerp(2.2, 1, Math.min(1, s)))})`)
     }
-    if (prop(TRIB.radio, id === '08', Wd('08', 'feuille') - 0.2, E('08') + 0.05, 540, 580, 0.62) > 0) {
-      TRIB.radio.etat.setAttribute('opacity', Math.floor(t * 3) % 2 ? 1 : 0.35)
-      const s = popS(t, Wd('08', 'quarante') - 0.06, Infinity, 0.25)
-      TRIB.radio.chrono.setAttribute('opacity', s > 0.01 ? 1 : 0)
-      TRIB.radio.chrono.setAttribute('transform', `translate(0 170) scale(${Math.max(0.001, lerp(2.2, 1, Math.min(1, s)))})`)
+    if (prop(TRIB.licencie, id === '10', Wd('10', 'licencie') - 0.2, E('10') + 0.05, 540, 600, 0.58) > 0) {
+      const s = popS(t, Wd('10', 'faute') - 0.08, Infinity, 0.24)
+      TRIB.licencie.faute.setAttribute('opacity', s > 0.01 ? 1 : 0)
+      TRIB.licencie.faute.setAttribute('transform', `translate(10 190) rotate(-9) scale(${Math.max(0.001, lerp(2.2, 1, Math.min(1, s)))})`)
     }
-    prop(TRIB.cheville, id === '09', S('09') - 0.05, E('09') + 0.15, 540, 600, 0.64)
-    if (prop(TRIB.ecg, id === '10', S('10') - 0.05, E('10') + 0.05, 540, 600, 0.64) > 0) {
-      TRIB.ecg.plat.setAttribute('opacity', t > Wd('10', 'cardiaque') - 0.1 ? 1 : 0)
+    prop(TRIB.rembourse, id === '11', Wd('11', 'denoncee') - 0.2, E('11') + 0.05, 540, 620, 0.62)
+    prop(TRIB.logement, id === '12', Wd('12', 'logement') - 0.2, E('12') + 0.05, 540, 600, 0.6)
+    if (prop(TRIB.temoin, id === '13', S('13') - 0.05, E('13') + 0.05, 540, 600, 0.62) > 0) {
+      const s = popS(t, Wd('13', 'pour') - 0.08, Infinity, 0.24)
+      TRIB.temoin.pour.setAttribute('opacity', s > 0.01 ? 1 : 0)
+      TRIB.temoin.pour.setAttribute('transform', `translate(0 150) scale(${Math.max(0.001, lerp(2.2, 1, Math.min(1, s)))})`)
     }
-    if (prop(TRIB.carte, id === '11', S('11') - 0.05, E('11') + 0.1, 540, 590, 0.66) > 0) {
-      const s = popS(t, Wd('11', 'deux') - 0.06, Infinity, 0.25)
-      TRIB.carte.somme.setAttribute('opacity', s > 0.01 ? 1 : 0)
-      TRIB.carte.somme.setAttribute('transform', `translate(40 230) scale(${Math.max(0.001, lerp(2.2, 1, Math.min(1, s)))})`)
-    }
-    prop(TRIB.peine, id === '12', Wd('12', 'cinq') - 0.15, Wd('12', 'justice') - 0.1, 540, 560, 0.56)
-    prop(TRIB.ecole, id === '13', Wd('13', 'cp') - 0.3, E('13') + 0.05, 540, 600, 0.62)
   }
   if (cur === VOTE) {
     cam(VOTE, t, { zoom: 1.0, cy: 1000, push: 0.015 })

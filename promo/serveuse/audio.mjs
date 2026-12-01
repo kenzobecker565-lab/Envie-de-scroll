@@ -1,16 +1,15 @@
 /**
  * ============================================================================
- *  Bande-son de l'ambulancière : musique, bruitages, voix.
+ *  Bande-son de la serveuse : musique, bruitages, voix.
  * ============================================================================
  *  - Musique : la même ambiance de thriller judiciaire que les autres affaires
  *    (identité de la série).
- *  - Bruitages calés sur cues.js : moteur de nuit, stylo sur la feuille,
- *    bips du régulateur, tampons, marteau, booms des phrases-chocs, abonnement.
+ *  - Bruitages calés sur cues.js : salle de brasserie, couverts, touches de caisse, tampons, marteau, booms des phrases-chocs, abonnement.
  *  - Voix : voice/<id>.wav (Chatterbox, voir ../voix-libres), placées d'après
  *    timeline.json ; une légère réverbération de salle sur les avocats.
  *  Sonie : −14 LUFS.
  *
- *   node ambulanciere/audio.mjs [sortie.wav]
+ *   node serveuse/audio.mjs [sortie.wav]
  */
 
 import fs from 'node:fs'
@@ -20,14 +19,14 @@ import { Biquad, SR, TAU, clamp, compress, expInterp, filterBus, limit, loudness
 import { makeCues } from './cues.js'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
-const BUILD = path.join(HERE, '..', 'build', 'ambulanciere')
+const BUILD = path.join(HERE, '..', 'build', 'serveuse')
 const C = makeCues(JSON.parse(fs.readFileSync(path.join(HERE, 'timeline.json'), 'utf8')))
 const { S, E, W } = C
 const DURATION = C.duration
 const SEC = (id) => C.sections.find((s) => s.id === id)
 // Le coup (la musique se tait un temps).
-const IMPACT = W('13', 'femme')
-const T_CONSOLE = W('02', 'doudou') - 0.05
+const IMPACT = W('13', 'pour')
+const T_CONSOLE = W('02', 'deux') - 0.05
 const N = Math.ceil(DURATION * SR)
 
 let seed = 0x7a11
@@ -232,47 +231,43 @@ function score() {
     if (sec.cut === 'wipe') sweep(sec.t0 - 0.24, 0.5, { f0: 300, f1: 3500, gain: 0.18 })
     else flashHit(sec.t0)
   }
-  // La route, la nuit : le moteur, le clignotant, les trois jours.
+  // La brasserie : la salle, les couverts, la caisse.
   const em = SEC('emeute')
-  engine(0, em.t1, 0.05, -1)
-  hum(0, em.t1, 0.03)
-  for (let k = 0; k < 3; k++) pop(W('01', 'trois') - 0.05 + k * 0.16, 0.12, 1200, 700)
-  ding(W('01', 'gratuitement') - 0.05, 0.07)
-  boom(W('01', 'gratuitement') - 0.06, 0.4, 60, 30, 0.7)
-  // La caméra embarquée : le stylo sur la feuille, puis l'arrière.
+  crowd(0, em.t1, 0.045)
+  for (let k = 0; k < 6; k++) clank(1.0 + k * 0.6, 0.05)
+  pop(W('01', 'trois') - 0.08, 0.12, 1200, 700)
+  boom(W('01', 'midi') - 0.06, 0.4, 60, 30, 0.7)
+  // La caméra de la salle : la caisse, puis l'homme à sa table.
   const vd = SEC('video')
-  engine(vd.t0, vd.t1 - vd.t0, 0.035, -1)
-  for (let k = 0; k < 5; k++) tick(W('02', 'ecrivait') + k * 0.09, 0.04, 2600)
-  stamp(W('02', 'vide') - 0.05, 0.3)
-  sweep(W('02', 'larriere') - 0.2, 0.6, { f0: 2200, f1: 500, gain: 0.08 })
+  crowd(vd.t0, vd.t1 - vd.t0, 0.035)
+  for (let k = 0; k < 5; k++) click(W('02', 'tapait') + k * 0.12, 0.12)
+  beep(W('02', 'assiette') - 0.08, 0.05, 1500)
+  stamp(W('02', 'cassee') - 0.05, 0.3)
+  ding(W('02', 'cassee') + 0.3, 0.06)
   stamp(T_CONSOLE, 0.4)
   boom(T_CONSOLE, 0.45, 60, 30, 0.8)
   // La fiche.
-  for (const w of ['sandrine', 'quarantequatre', 'ambulanciere', 'aujourdhui']) pop(W('03', w) - 0.1, 0.1, 1200, 600)
+  for (const w of ['sonia', 'trentehuit', 'serveuse', 'aujourdhui']) pop(W('03', w) - 0.1, 0.1, 1200, 600)
   stamp(W('03', 'jugee') - 0.05, 0.4)
   boom(W('03', 'jugee') - 0.05, 0.4, 70, 34, 0.8)
   gavel(SEC('tribunal').t0 + 0.3)
   gavel(SEC('tribunal').t0 + 0.62, 0.45)
   // Le procès.
-  for (let k = 0; k < 10; k++) tick(W('04', 'cent') + k * 0.08, 0.03, 2000)
-  boom(W('04', 'fois') - 0.05, 0.35, 70, 34, 0.6)
-  beep(W('05', 'six') - 0.15, 0.05, 1300)
-  boom(W('05', 'sans') - 0.06, 0.35, 70, 34, 0.6)
-  pop(W('06', 'prise') - 0.1, 0.1, 900, 400)
-  for (let k = 0; k < 3; k++) stamp(W('07', 'refusee') - 0.05 + k * 0.18, 0.32)
-  boom(W('07', 'refusee') - 0.06, 0.4, 65, 32, 0.7)
-  for (let k = 0; k < 4; k++) beep(W('08', 'feuille') + k * 0.22, 0.045, 1500)
-  stamp(W('08', 'quarante') - 0.06, 0.4)
-  boom(W('08', 'quarante') - 0.06, 0.45, 60, 30, 0.8)
-  clank(W('09', 'cheville') - 0.05, 0.08)
-  for (let k = 0; k < 3; k++) beep(W('10', 'demain') - 0.1 + k * 0.2, 0.05, 1100)
-  boom(W('10', 'demain') - 0.06, 0.4, 60, 30, 0.8)
-  click(W('11', 'chaque') - 0.1, 0.18)
-  ding(W('11', 'deux') - 0.05, 0.07)
-  boom(W('12', 'cinq') - 0.06, 0.45, 60, 30, 0.9)
-  clank(W('12', 'cinq') + 0.2, 0.08)
-  jingle(W('13', 'cp') - 0.1, 0.05)
-  boom(W('13', 'femme') - 0.1, 0.55, 55, 28, 1.2)
+  for (let k = 0; k < 12; k++) tick(W('04', 'deux') + k * 0.07, 0.03, 2000)
+  boom(W('04', 'euros') + 0.15, 0.35, 70, 34, 0.6)
+  pop(W('05', 'six') - 0.1, 0.12, 900, 400)
+  stamp(W('07', 'non') - 0.15, 0.32)
+  stamp(W('07', 'deux') - 0.08, 0.36)
+  boom(W('07', 'deux') - 0.08, 0.4, 65, 32, 0.7)
+  boom(W('08', 'quand') - 0.08, 0.38, 65, 32, 0.6)
+  ding(W('09', 'seul') - 0.05, 0.06)
+  stamp(W('10', 'licencie') - 0.08, 0.35)
+  boom(W('10', 'navait') - 0.08, 0.5, 58, 28, 0.9)
+  ding(W('11', 'denoncee') - 0.05, 0.06)
+  crash(W('12', 'logement') - 0.08, 0.1)
+  boom(W('12', 'generosite') - 0.08, 0.5, 58, 28, 1.0)
+  jingle(W('13', 'reembauche') - 0.1, 0.05)
+  boom(W('13', 'pour') - 0.08, 0.55, 55, 28, 1.2)
   // Le vote, puis l'abonnement.
   boom(W('14', 'jure') - 0.15, 0.4, 60, 30, 1.2)
   boom(W('14', 'coupable') - 0.1, 0.25, 90, 45, 0.5)

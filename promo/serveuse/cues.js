@@ -1,5 +1,5 @@
 /**
- * Instants clés de l’affaire de l’ambulancière, calculés à partir de
+ * Instants clés de l’affaire de la serveuse, calculés à partir de
  * timeline.json (écrit par voix.py). Partagés par l'image (main.js) et le son.
  */
 

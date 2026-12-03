@@ -17,11 +17,11 @@ export const PLANS = {
   // Très gros plan : pas d'accessoire, le visage porte la réplique.
   serre: { cam: { zoom: 1.42, cy: 1060, push: 0.032, hand: 1.2 }, actor: { x: 540, y: 1215, scale: 1.72 }, prop: null },
   // Personnage à gauche, accessoire à droite.
-  coteG: { cam: { zoom: 1.04, cy: 1015, push: 0.02 }, actor: { x: 318, y: 1185, scale: 1.28 }, prop: { x: 752, y: 830, s: 0.5 } },
+  coteG: { cam: { zoom: 1.04, cy: 1015, push: 0.02 }, actor: { x: 318, y: 1185, scale: 1.28 }, prop: { x: 756, y: 872, s: 0.56 } },
   // Personnage à droite, accessoire à gauche.
-  coteD: { cam: { zoom: 1.04, cy: 1015, push: 0.02 }, actor: { x: 762, y: 1185, scale: 1.28 }, prop: { x: 328, y: 830, s: 0.5 } },
+  coteD: { cam: { zoom: 1.04, cy: 1015, push: 0.02 }, actor: { x: 762, y: 1185, scale: 1.28 }, prop: { x: 324, y: 872, s: 0.56 } },
   // L'accessoire remplit le cadre : le monde du procureur, les documents.
-  piece: { cam: { zoom: 1.22, cy: 770, push: 0.034, hand: 1.4 }, actor: { x: 540, y: 1545, scale: 1.15 }, prop: { x: 540, y: 770, s: 0.92 } },
+  piece: { cam: { zoom: 1.22, cy: 780, push: 0.034, hand: 1.4 }, actor: { x: 540, y: 1468, scale: 1.04 }, prop: { x: 540, y: 700, s: 0.88 } },
   // L'accusée dans le box : plus bas, légèrement de biais.
   box: { cam: { zoom: 1.1, cy: 1085, push: 0.018, rot: 1.4 }, actor: { x: 540, y: 1250, scale: 1.22 }, prop: { x: 540, y: 625, s: 0.56 } },
 }

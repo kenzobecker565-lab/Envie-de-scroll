@@ -34,14 +34,19 @@ export function makePerson(parent, o = {}) {
   // Bras gauche (derrière), le torse, puis le bras droit (devant).
   const arm = (side) => {
     const g = svg('g', {}, body)
-    const upper = svg('path', { fill: 'none', stroke: robe, 'stroke-width': 92, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g)
+    const upper = svg('path', { fill: 'none', stroke: robe, 'stroke-width': 96, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g)
+    // L'avant-bras est plus fin que le bras : sans ça le membre est un tube.
+    const fore = svg('path', { fill: 'none', stroke: robe, 'stroke-width': 78, 'stroke-linecap': 'round' }, g)
     const upperShade = svg('path', { fill: 'none', stroke: shade(robe, -0.25), 'stroke-width': 40, 'stroke-linecap': 'round', opacity: 0.55 }, g)
-    const cuff = svg('circle', { r: 40, fill: shade(robe, 0.55) }, g)
+    const cuff = svg('circle', { r: 33, fill: shade(robe, 0.38) }, g)
     const hand = svg('g', {}, g)
-    svg('circle', { r: 44, fill: handColor }, hand)
-    svg('circle', { r: 44, fill: ink, opacity: 0.12, cx: side * 8, cy: 8 }, hand)
+    // Un poing, pas une bille : le groupe est tourné pour que -y suive l'avant-bras.
+    svg('rect', { x: -42, y: -48, width: 84, height: 94, rx: 34, fill: handColor }, hand)
+    svg('ellipse', { cx: side * 15, cy: 20, rx: 27, ry: 28, fill: ink, opacity: 0.13 }, hand)
+    svg('path', { d: 'M -19 -42 L -19 -14 M 4 -45 L 4 -14 M 26 -39 L 26 -13', fill: 'none', stroke: ink, 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0.22 }, hand)
+    svg('path', { d: 'M -40 -24 Q -14 -36 14 -34', fill: 'none', stroke: shade(handColor, 0.3), 'stroke-width': 6, 'stroke-linecap': 'round', opacity: 0.5 }, hand)
     const finger = svg('rect', { x: -14, y: -96, width: 28, height: 70, rx: 14, fill: handColor }, hand)
-    return { g, upper, upperShade, cuff, hand, finger, side }
+    return { g, upper, fore, upperShade, cuff, hand, finger, side }
   }
   const armL = arm(-1)
   // Torse : robe aux épaules arrondies.
@@ -49,6 +54,7 @@ export function makePerson(parent, o = {}) {
   svg('path', { d: 'M -260 340 C -270 160 -230 40 -150 10 L 150 10 C 230 40 270 160 260 340 Z', fill: robe }, torso)
   svg('path', { d: 'M 60 20 L 150 10 C 230 40 270 160 260 340 L 90 340 Z', fill: shade(robe, -0.22), opacity: 0.6 }, torso)
   svg('path', { d: 'M -240 300 C -250 170 -220 60 -150 20', fill: 'none', stroke: shade(robe, 0.35), 'stroke-width': 10, 'stroke-linecap': 'round', opacity: 0.7 }, torso)
+  svg('path', { d: 'M -138 130 C -116 206 -108 274 -116 338 M 138 130 C 116 206 108 274 116 338', fill: 'none', stroke: shade(robe, -0.3), 'stroke-width': 9, 'stroke-linecap': 'round', opacity: 0.3 }, torso)
   // Tenue de bloc : col en V.
   if (vneck) svg('path', { d: 'M -70 12 L 0 120 L 70 12 Z', fill: vneck }, torso)
   if (collar) {
@@ -77,24 +83,28 @@ export function makePerson(parent, o = {}) {
   // Côté à l'ombre (la lumière vient de la gauche).
   svg('path', { d: 'M 40 -298 C 130 -290 150 -210 148 -130 C 146 -40 100 20 0 22 C 70 0 110 -60 112 -140 C 114 -220 90 -280 40 -298 Z', fill: ink, opacity: 0.14 }, face)
   // Joues.
-  for (const s of [-1, 1]) svg('ellipse', { cx: s * 82, cy: -70, rx: 30, ry: 18, fill: '#ff7b6b', opacity: 0.28 }, face)
+  for (const s of [-1, 1]) svg('ellipse', { cx: s * 82, cy: -70, rx: 30, ry: 18, fill: '#ff7b6b', opacity: 0.24 }, face)
   // Barbe.
   if (beard) svg('path', { d: 'M -140 -110 C -140 -10 -80 40 0 42 C 80 40 140 -10 140 -110 C 120 -60 90 -30 60 -40 C 30 -50 -30 -50 -60 -40 C -90 -30 -120 -60 -140 -110 Z', fill: hairColor }, face)
   // Yeux.
   const eyes = [-1, 1].map((s) => {
     const g = svg('g', { transform: `translate(${s * 56} -140)` }, face)
     const inner = svg('g', {}, g)
-    svg('ellipse', { rx: 34, ry: 38, fill: '#ffffff' }, inner)
+    svg('ellipse', { rx: 33, ry: 37, fill: '#f7f3ee' }, inner)
     const pupil = svg('g', {}, inner)
     svg('circle', { r: 21, fill: iris }, pupil)
     svg('circle', { r: 11, fill: '#120c08' }, pupil)
     svg('circle', { r: 7, cx: 7, cy: -8, fill: '#ffffff' }, pupil)
+    // Paupière supérieure : sans cette ligne l'œil reste une bille posée sur la joue.
+    svg('path', { d: 'M -33 -13 Q 0 -45 33 -13', fill: 'none', stroke: ink, 'stroke-width': 10, 'stroke-linecap': 'round', opacity: 0.6 }, inner)
+    svg('path', { d: 'M -24 29 Q 0 36 24 29', fill: 'none', stroke: ink, 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0.22 }, inner)
     if (female) svg('path', { d: `M ${-s * 38} -16 Q 0 -52 ${s * 40} -20 L ${s * 50} -34`, fill: 'none', stroke: '#1d1410', 'stroke-width': 7, 'stroke-linecap': 'round' }, inner)
     return { g, inner, pupil }
   })
   // Sourcils.
   const browEls = [-1, 1].map(() => svg('path', { fill: 'none', stroke: hairColor, 'stroke-width': 20, 'stroke-linecap': 'round' }, face))
-  // Nez.
+  // Nez : une ombre sous l'aile, puis le trait.
+  svg('ellipse', { cx: 8, cy: -64, rx: 22, ry: 11, fill: ink, opacity: 0.11 }, face)
   svg('path', { d: 'M -6 -112 Q -20 -70 -4 -62 Q 10 -58 22 -66', fill: 'none', stroke: ink, 'stroke-width': 8, 'stroke-linecap': 'round', opacity: 0.5 }, face)
   // Bouche.
   const mouthG = svg('g', { transform: 'translate(0 -24)' }, face)
@@ -153,7 +163,8 @@ export function makePerson(parent, o = {}) {
       const a2 = Math.PI / 2 - s * (sh + el)
       const hx = ex + Math.cos(a2) * 160
       const hy = ey + Math.sin(a2) * 160
-      A.upper.setAttribute('d', `M ${sx} ${sy} L ${ex} ${ey} L ${hx} ${hy}`)
+      A.upper.setAttribute('d', `M ${sx} ${sy} L ${ex} ${ey}`)
+      A.fore.setAttribute('d', `M ${ex} ${ey} L ${hx} ${hy}`)
       A.upperShade.setAttribute('d', `M ${sx + 18 * s} ${sy + 10} L ${ex + 14 * s} ${ey}`)
       A.cuff.setAttribute('cx', hx)
       A.cuff.setAttribute('cy', hy)

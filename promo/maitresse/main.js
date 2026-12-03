@@ -126,8 +126,10 @@ const handAt = (x, y, s, arm, side) => {
   return [x + hx * s, y + hy * s]
 }
 
-const PROC = { robe: '#c43a2f', hair: 'short', hairColor: '#1d140e', skin: '#c68a5e', iris: '#2b1d12' }
-const AVO = { robe: '#23262f', jabot: true, hair: 'slick', hairColor: '#3a2f28', skin: '#8a5a38', iris: '#2b1d12' }
+// Les deux avocats de la série : le procureur brun et barbu, la défense plus âgée,
+// cheveux gris. Il faut qu'on les distingue en vignette, sans la couleur de la robe.
+const PROC = { robe: '#c43a2f', hair: 'short', hairColor: '#1d140e', skin: '#c68a5e', iris: '#2b1d12', beard: true }
+const AVO = { robe: '#23262f', jabot: true, hair: 'slick', hairColor: '#9a9a9a', skin: '#f0c4a0', iris: '#3b5b8a' }
 // Pascale : gilet moutarde sur chemise blanche, cheveux châtains attachés.
 const PASCALE = { robe: '#d9a13b', jabot: false, collar: '#ffffff', hair: 'bun', hairColor: '#5c4433', skin: '#f0c4a0', iris: '#4a6a52', female: true }
 const PASCALE_BOX = { ...PASCALE, robe: '#5b6472', collar: '#e5e7eb' }

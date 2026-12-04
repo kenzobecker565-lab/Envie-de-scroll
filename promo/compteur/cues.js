@@ -74,5 +74,7 @@ export function makeCues(tl) {
     ['fin', M('16', 'reponds')],
   ]
   const shots = list.map(([id, t0], i) => ({ id, t0: Math.max(0, t0), t1: i + 1 < list.length ? list[i + 1][1] : tl.duration }))
-  return { S, E, W, line, shots, duration: tl.duration, lines: tl.lines }
+  // Le bandeau s'efface quand les trois choix arrivent : c'est la signature de fin.
+  const signature = M('16', 'zero') + 0.2
+  return { S, E, W, line, shots, signature, duration: tl.duration, lines: tl.lines }
 }

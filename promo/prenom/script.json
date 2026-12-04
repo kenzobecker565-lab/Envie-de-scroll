@@ -1,0 +1,95 @@
+{
+ "_doc": "« Le prénom » (affaire fictive, satire d'un racisme ridicule). Voix ElevenLabs : Nicolas, Paul K, Ilan.",
+ "voices": {
+  "narrateur": {
+   "name": "narrateur",
+   "file": "media/narrateur.wav"
+  },
+  "procureur": {
+   "name": "procureur",
+   "file": "media/procureur.wav"
+  },
+  "avocate": {
+   "name": "avocate",
+   "file": "media/avocate.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "01-loue",
+   "who": "narrateur",
+   "text": "Un propriétaire a refusé un locataire : « Déjà loué. » Dix minutes plus tard, le même dossier arrive avec un autre prénom… et là, comme par magie, l'appartement est libre. Aujourd'hui, c'est lui qu'on juge.",
+   "gap": 0
+  },
+  {
+   "id": "02-visite",
+   "who": "narrateur",
+   "text": "Sur la vidéo du candidat, on voit tout. Moussa vient à la visite sous le nom de Thomas. Le propriétaire ouvre, le regarde de haut en bas… et dit : « Ah. C'est loué. »"
+  },
+  {
+   "id": "03-bernard",
+   "who": "narrateur",
+   "text": "Il s'appelle Bernard. Soixante-deux ans. Propriétaire de six appartements. Aujourd'hui, il est jugé pour discrimination."
+  },
+  {
+   "id": "04-dossier",
+   "who": "procureur",
+   "text": "Moussa, vingt-neuf ans. Ingénieur. CDI. Trois fois le loyer en salaire. Un dossier parfait… refusé en dix minutes."
+  },
+  {
+   "id": "05-deloue",
+   "who": "avocate",
+   "text": "Mon client n'a rien contre ce monsieur. L'appartement était loué. Puis il s'est… dé-loué. Ça arrive."
+  },
+  {
+   "id": "06-thomas",
+   "who": "procureur",
+   "text": "En dix minutes ? Pile le temps qu'un certain « Thomas » envoie exactement le même dossier ?"
+  },
+  {
+   "id": "07-boite",
+   "who": "avocate",
+   "text": "Le prénom Moussa ne rentrait pas sur la boîte aux lettres. C'est une question de place. Pas de couleur."
+  },
+  {
+   "id": "08-lettres",
+   "who": "procureur",
+   "text": "Moussa : six lettres. Thomas : six lettres. Vous voulez qu'on mesure la boîte aux lettres ?"
+  },
+  {
+   "id": "09-voisins",
+   "who": "avocate",
+   "text": "Mon client voulait le protéger. Les voisins sont un peu… comment dire… à l'ancienne."
+  },
+  {
+   "id": "10-service",
+   "who": "procureur",
+   "text": "Donc il est raciste pour rendre service. Il risque trois ans de prison et quarante-cinq mille euros d'amende."
+  },
+  {
+   "id": "11-couscous",
+   "who": "avocate",
+   "text": "Mon client n'est pas raciste. Il mange un couscous tous les jeudis."
+  },
+  {
+   "id": "12-sourire",
+   "who": "procureur",
+   "text": "Même dossier. Même salaire. Même sourire à la porte. La seule chose qui a changé… ce n'était pas le prénom."
+  },
+  {
+   "id": "13-boulanger",
+   "who": "avocate",
+   "text": "Trois ans ? Pour un prénom ? Mon client a même un ami qui s'appelle Mohamed. Enfin… c'est son boulanger."
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Un : relaxe. Deux : coupable, sans prison. Trois : prison. Écris ton chiffre en commentaire."
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais."
+  }
+ ]
+}

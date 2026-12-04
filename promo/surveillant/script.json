@@ -1,0 +1,144 @@
+{
+  "_doc": "« Le surveillant » (affaire fictive). Voix ElevenLabs : Nicolas (narrateur), Dorian (procureur), Imrane (défense), et une quatrième voix masculine pour Fabrice. Le champ « plan » vient de promo/plans.js : verifiePlans() refuse deux plans identiques à la suite.",
+  "voices": {
+    "narrateur": {
+      "name": "narrateur",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "procureur",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "avocate",
+      "file": "media/avocate.wav"
+    },
+    "accusee": {
+      "name": "accusee",
+      "file": "media/accusee.wav"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-coursive",
+      "who": "narrateur",
+      "text": "En mars, un détenu a passé un appel de trois minutes. Pas au parloir : avec le portable d'un surveillant."
+    },
+    {
+      "id": "02-quatorze",
+      "who": "narrateur",
+      "text": "Puis tous les dimanches. Quatorze appels en six mois, toujours au même numéro : un foyer de l'enfance.",
+      "gap": 0.3
+    },
+    {
+      "id": "03-fabrice",
+      "who": "narrateur",
+      "text": "Il s'appelle Fabrice. Trente-huit ans. Onze ans de maison d'arrêt. Aujourd'hui, il est jugé pour remise illicite d'objet à un détenu.",
+      "gap": 0.55
+    },
+    {
+      "id": "04-porte",
+      "who": "procureur",
+      "text": "Un portable en détention, ce n'est pas un portable. C'est une porte. Et celui qui l'ouvre ne choisit pas ce qui passe derrière.",
+      "gap": 0.6,
+      "plan": "piece"
+    },
+    {
+      "id": "05-ayoub",
+      "who": "avocate",
+      "text": "À l'autre bout du fil, un garçon de neuf ans. Son petit frère. Placé. Quatre mois sans adresser la parole à qui que ce soit.",
+      "gap": 0.35,
+      "plan": "coteD"
+    },
+    {
+      "id": "06-adresse",
+      "who": "procureur",
+      "text": "Au quatorzième appel, une adresse est sortie de cette cellule. Celle du témoin qui avait fait condamner ce détenu.",
+      "gap": 0.35,
+      "plan": "face"
+    },
+    {
+      "id": "07-touche",
+      "who": "avocate",
+      "text": "Ce témoin n'a pas reçu un coup. Pas une vitre cassée. Pas une lettre.",
+      "gap": 0.35,
+      "plan": "serre"
+    },
+    {
+      "id": "08-poche",
+      "who": "procureur",
+      "text": "Monsieur, ce téléphone, vous l'avez sorti de votre poche en connaissance de cause.",
+      "gap": 0.45,
+      "plan": "coteG"
+    },
+    {
+      "id": "09-oui",
+      "who": "accusee",
+      "text": "Oui.",
+      "gap": 0.3,
+      "plan": "box"
+    },
+    {
+      "id": "10-minutes",
+      "who": "procureur",
+      "text": "Et vous saviez ce qu'un détenu peut faire de trois minutes.",
+      "gap": 0.3,
+      "plan": "coteG"
+    },
+    {
+      "id": "11-aussi",
+      "who": "accusee",
+      "text": "Ça aussi.",
+      "gap": 0.3,
+      "plan": "box"
+    },
+    {
+      "id": "12-parloir",
+      "who": "procureur",
+      "text": "Alors pourquoi ne pas être passé par un parloir exceptionnel ?",
+      "gap": 0.35,
+      "plan": "coteG"
+    },
+    {
+      "id": "13-delai",
+      "who": "accusee",
+      "text": "J'ai monté le dossier. On m'a dit qu'il fallait l'accord du juge d'application des peines. Qu'il y en avait pour quatre mois.",
+      "gap": 0.3,
+      "plan": "box"
+    },
+    {
+      "id": "14-famille",
+      "who": "procureur",
+      "text": "Et cette famille qui a déménagé en trois semaines ? Qui a décidé à leur place ?",
+      "gap": 0.45,
+      "plan": "face"
+    },
+    {
+      "id": "15-moi",
+      "who": "accusee",
+      "text": "Pas eux. Moi.",
+      "gap": 0.35,
+      "plan": "serre"
+    },
+    {
+      "id": "16-peine",
+      "who": "procureur",
+      "text": "Le code ne prévoit pas d'exception pour les bonnes intentions. Trois ans. Quarante-cinq mille euros. Et la révocation.",
+      "gap": 0.5,
+      "plan": "piece"
+    },
+    {
+      "id": "17-fugues",
+      "who": "avocate",
+      "text": "De novembre à février, Ayoub a fugué quatre fois de son foyer. Depuis le premier appel : plus une seule.",
+      "gap": 0.4,
+      "plan": "coteD"
+    },
+    {
+      "id": "18-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi : une nouvelle affaire chaque jour à midi trente.",
+      "gap": 0.6
+    }
+  ]
+}

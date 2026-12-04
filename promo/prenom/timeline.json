@@ -1,0 +1,1261 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 87.89,
+ "lines": [
+  {
+   "id": "01-loue",
+   "who": "narrateur",
+   "text": "Un propriétaire a refusé un locataire : « Déjà loué. » Dix minutes plus tard, le même dossier arrive avec un autre prénom… et là, comme par magie, l'appartement est libre. Aujourd'hui, c'est lui qu'on juge.",
+   "start": 0.25,
+   "dur": 9.62,
+   "words": [
+    {
+     "w": "Un",
+     "t": 0.25
+    },
+    {
+     "w": "propriétaire",
+     "t": 0.37
+    },
+    {
+     "w": "a",
+     "t": 0.97
+    },
+    {
+     "w": "refusé",
+     "t": 1.03
+    },
+    {
+     "w": "un",
+     "t": 1.45
+    },
+    {
+     "w": "locataire : «",
+     "t": 1.51
+    },
+    {
+     "w": "Déjà",
+     "t": 2.21
+    },
+    {
+     "w": "loué. »",
+     "t": 2.39
+    },
+    {
+     "w": "Dix",
+     "t": 2.72
+    },
+    {
+     "w": "minutes",
+     "t": 3.05
+    },
+    {
+     "w": "plus",
+     "t": 3.17
+    },
+    {
+     "w": "tard,",
+     "t": 3.35
+    },
+    {
+     "w": "le",
+     "t": 3.89
+    },
+    {
+     "w": "même",
+     "t": 3.99
+    },
+    {
+     "w": "dossier",
+     "t": 4.19
+    },
+    {
+     "w": "arrive",
+     "t": 4.61
+    },
+    {
+     "w": "avec",
+     "t": 4.87
+    },
+    {
+     "w": "un",
+     "t": 5.09
+    },
+    {
+     "w": "autre",
+     "t": 5.21
+    },
+    {
+     "w": "prénom…",
+     "t": 5.43
+    },
+    {
+     "w": "et",
+     "t": 6.01
+    },
+    {
+     "w": "là,",
+     "t": 6.13
+    },
+    {
+     "w": "comme",
+     "t": 6.51
+    },
+    {
+     "w": "par",
+     "t": 6.63
+    },
+    {
+     "w": "magie,",
+     "t": 6.79
+    },
+    {
+     "w": "l'appartement",
+     "t": 7.29
+    },
+    {
+     "w": "est",
+     "t": 7.79
+    },
+    {
+     "w": "libre.",
+     "t": 7.93
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 8.323
+    },
+    {
+     "w": "c'est",
+     "t": 8.717
+    },
+    {
+     "w": "lui",
+     "t": 9.11
+    },
+    {
+     "w": "qu'on",
+     "t": 9.27
+    },
+    {
+     "w": "juge.",
+     "t": 9.43
+    }
+   ]
+  },
+  {
+   "id": "02-visite",
+   "who": "narrateur",
+   "text": "Sur la vidéo du candidat, on voit tout. Moussa vient à la visite sous le nom de Thomas. Le propriétaire ouvre, le regarde de haut en bas… et dit : « Ah. C'est loué. »",
+   "start": 10.12,
+   "dur": 8.32,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 10.12
+    },
+    {
+     "w": "la",
+     "t": 10.3
+    },
+    {
+     "w": "vidéo",
+     "t": 10.42
+    },
+    {
+     "w": "du",
+     "t": 10.64
+    },
+    {
+     "w": "candidat,",
+     "t": 10.8
+    },
+    {
+     "w": "on",
+     "t": 11.52
+    },
+    {
+     "w": "voit",
+     "t": 11.54
+    },
+    {
+     "w": "tout.",
+     "t": 11.7
+    },
+    {
+     "w": "Moussa",
+     "t": 12.1
+    },
+    {
+     "w": "vient",
+     "t": 12.42
+    },
+    {
+     "w": "à",
+     "t": 12.56
+    },
+    {
+     "w": "la",
+     "t": 12.72
+    },
+    {
+     "w": "visite",
+     "t": 12.8
+    },
+    {
+     "w": "sous",
+     "t": 13.14
+    },
+    {
+     "w": "le",
+     "t": 13.34
+    },
+    {
+     "w": "nom",
+     "t": 13.42
+    },
+    {
+     "w": "de",
+     "t": 13.54
+    },
+    {
+     "w": "Thomas.",
+     "t": 13.66
+    },
+    {
+     "w": "Le",
+     "t": 14.22
+    },
+    {
+     "w": "propriétaire",
+     "t": 14.26
+    },
+    {
+     "w": "ouvre,",
+     "t": 14.86
+    },
+    {
+     "w": "le",
+     "t": 15.3
+    },
+    {
+     "w": "regarde",
+     "t": 15.62
+    },
+    {
+     "w": "de",
+     "t": 15.94
+    },
+    {
+     "w": "haut",
+     "t": 16.2
+    },
+    {
+     "w": "en",
+     "t": 16.4
+    },
+    {
+     "w": "bas…",
+     "t": 16.54
+    },
+    {
+     "w": "et",
+     "t": 16.76
+    },
+    {
+     "w": "dit : «",
+     "t": 17.16
+    },
+    {
+     "w": "Ah.",
+     "t": 17.58
+    },
+    {
+     "w": "C'est",
+     "t": 17.83
+    },
+    {
+     "w": "loué. »",
+     "t": 18.08
+    }
+   ]
+  },
+  {
+   "id": "03-bernard",
+   "who": "narrateur",
+   "text": "Il s'appelle Bernard. Soixante-deux ans. Propriétaire de six appartements. Aujourd'hui, il est jugé pour discrimination.",
+   "start": 18.69,
+   "dur": 5.57,
+   "words": [
+    {
+     "w": "Il",
+     "t": 18.69
+    },
+    {
+     "w": "s'appelle",
+     "t": 18.91
+    },
+    {
+     "w": "Bernard.",
+     "t": 19.13
+    },
+    {
+     "w": "Soixante-deux",
+     "t": 19.67
+    },
+    {
+     "w": "ans.",
+     "t": 20.21
+    },
+    {
+     "w": "Propriétaire",
+     "t": 20.61
+    },
+    {
+     "w": "de",
+     "t": 21.15
+    },
+    {
+     "w": "six",
+     "t": 21.29
+    },
+    {
+     "w": "appartements.",
+     "t": 21.43
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 22.09
+    },
+    {
+     "w": "il",
+     "t": 22.75
+    },
+    {
+     "w": "est",
+     "t": 22.87
+    },
+    {
+     "w": "jugé",
+     "t": 22.95
+    },
+    {
+     "w": "pour",
+     "t": 23.23
+    },
+    {
+     "w": "discrimination.",
+     "t": 23.37
+    }
+   ]
+  },
+  {
+   "id": "04-dossier",
+   "who": "procureur",
+   "text": "Moussa, vingt-neuf ans. Ingénieur. CDI. Trois fois le loyer en salaire. Un dossier parfait… refusé en dix minutes.",
+   "start": 24.51,
+   "dur": 6.63,
+   "words": [
+    {
+     "w": "Moussa,",
+     "t": 24.51
+    },
+    {
+     "w": "vingt-neuf",
+     "t": 24.94
+    },
+    {
+     "w": "ans.",
+     "t": 25.37
+    },
+    {
+     "w": "Ingénieur.",
+     "t": 25.71
+    },
+    {
+     "w": "CDI.",
+     "t": 26.39
+    },
+    {
+     "w": "Trois",
+     "t": 26.82
+    },
+    {
+     "w": "fois",
+     "t": 27.25
+    },
+    {
+     "w": "le",
+     "t": 27.45
+    },
+    {
+     "w": "loyer",
+     "t": 27.59
+    },
+    {
+     "w": "en",
+     "t": 27.87
+    },
+    {
+     "w": "salaire.",
+     "t": 27.99
+    },
+    {
+     "w": "Un",
+     "t": 28.55
+    },
+    {
+     "w": "dossier",
+     "t": 28.63
+    },
+    {
+     "w": "parfait…",
+     "t": 29.01
+    },
+    {
+     "w": "refusé",
+     "t": 29.65
+    },
+    {
+     "w": "en",
+     "t": 30.17
+    },
+    {
+     "w": "dix",
+     "t": 30.4
+    },
+    {
+     "w": "minutes.",
+     "t": 30.63
+    }
+   ]
+  },
+  {
+   "id": "05-deloue",
+   "who": "avocate",
+   "text": "Mon client n'a rien contre ce monsieur. L'appartement était loué. Puis il s'est… dé-loué. Ça arrive.",
+   "start": 31.39,
+   "dur": 4.968,
+   "words": [
+    {
+     "w": "Mon",
+     "t": 31.39
+    },
+    {
+     "w": "client",
+     "t": 31.51
+    },
+    {
+     "w": "n'a",
+     "t": 31.71
+    },
+    {
+     "w": "rien",
+     "t": 31.91
+    },
+    {
+     "w": "contre",
+     "t": 32.09
+    },
+    {
+     "w": "ce",
+     "t": 32.31
+    },
+    {
+     "w": "monsieur.",
+     "t": 32.49
+    },
+    {
+     "w": "L'appartement",
+     "t": 32.94
+    },
+    {
+     "w": "était",
+     "t": 33.39
+    },
+    {
+     "w": "loué.",
+     "t": 33.55
+    },
+    {
+     "w": "Puis",
+     "t": 34.01
+    },
+    {
+     "w": "il",
+     "t": 34.21
+    },
+    {
+     "w": "s'est…",
+     "t": 34.65
+    },
+    {
+     "w": "dé-loué.",
+     "t": 35.09
+    },
+    {
+     "w": "Ça",
+     "t": 35.75
+    },
+    {
+     "w": "arrive.",
+     "t": 35.87
+    }
+   ]
+  },
+  {
+   "id": "06-thomas",
+   "who": "procureur",
+   "text": "En dix minutes ? Pile le temps qu'un certain « Thomas » envoie exactement le même dossier ?",
+   "start": 36.608,
+   "dur": 4.09,
+   "words": [
+    {
+     "w": "En",
+     "t": 36.608
+    },
+    {
+     "w": "dix",
+     "t": 36.788
+    },
+    {
+     "w": "minutes ?",
+     "t": 36.988
+    },
+    {
+     "w": "Pile",
+     "t": 37.448
+    },
+    {
+     "w": "le",
+     "t": 37.588
+    },
+    {
+     "w": "temps",
+     "t": 37.748
+    },
+    {
+     "w": "qu'un",
+     "t": 37.918
+    },
+    {
+     "w": "certain «",
+     "t": 38.088
+    },
+    {
+     "w": "Thomas »",
+     "t": 38.328
+    },
+    {
+     "w": "envoie",
+     "t": 38.848
+    },
+    {
+     "w": "exactement",
+     "t": 39.328
+    },
+    {
+     "w": "le",
+     "t": 39.708
+    },
+    {
+     "w": "même",
+     "t": 40.048
+    },
+    {
+     "w": "dossier ?",
+     "t": 40.168
+    }
+   ]
+  },
+  {
+   "id": "07-boite",
+   "who": "avocate",
+   "text": "Le prénom Moussa ne rentrait pas sur la boîte aux lettres. C'est une question de place. Pas de couleur.",
+   "start": 40.948,
+   "dur": 4.09,
+   "words": [
+    {
+     "w": "Le",
+     "t": 40.948
+    },
+    {
+     "w": "prénom",
+     "t": 41.088
+    },
+    {
+     "w": "Moussa",
+     "t": 41.368
+    },
+    {
+     "w": "ne",
+     "t": 41.768
+    },
+    {
+     "w": "rentrait",
+     "t": 41.928
+    },
+    {
+     "w": "pas",
+     "t": 42.208
+    },
+    {
+     "w": "sur",
+     "t": 42.348
+    },
+    {
+     "w": "la",
+     "t": 42.528
+    },
+    {
+     "w": "boîte",
+     "t": 42.628
+    },
+    {
+     "w": "aux",
+     "t": 42.828
+    },
+    {
+     "w": "lettres.",
+     "t": 42.848
+    },
+    {
+     "w": "C'est",
+     "t": 43.128
+    },
+    {
+     "w": "une",
+     "t": 43.408
+    },
+    {
+     "w": "question",
+     "t": 43.528
+    },
+    {
+     "w": "de",
+     "t": 43.768
+    },
+    {
+     "w": "place.",
+     "t": 43.908
+    },
+    {
+     "w": "Pas",
+     "t": 44.388
+    },
+    {
+     "w": "de",
+     "t": 44.488
+    },
+    {
+     "w": "couleur.",
+     "t": 44.588
+    }
+   ]
+  },
+  {
+   "id": "08-lettres",
+   "who": "procureur",
+   "text": "Moussa : six lettres. Thomas : six lettres. Vous voulez qu'on mesure la boîte aux lettres ?",
+   "start": 45.288,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "Moussa :",
+     "t": 45.288
+    },
+    {
+     "w": "six",
+     "t": 45.678
+    },
+    {
+     "w": "lettres.",
+     "t": 46.068
+    },
+    {
+     "w": "Thomas :",
+     "t": 46.528
+    },
+    {
+     "w": "six",
+     "t": 46.828
+    },
+    {
+     "w": "lettres.",
+     "t": 47.128
+    },
+    {
+     "w": "Vous",
+     "t": 47.648
+    },
+    {
+     "w": "voulez",
+     "t": 47.708
+    },
+    {
+     "w": "qu'on",
+     "t": 47.888
+    },
+    {
+     "w": "mesure",
+     "t": 48.068
+    },
+    {
+     "w": "la",
+     "t": 48.308
+    },
+    {
+     "w": "boîte",
+     "t": 48.448
+    },
+    {
+     "w": "aux",
+     "t": 48.668
+    },
+    {
+     "w": "lettres ?",
+     "t": 48.668
+    }
+   ]
+  },
+  {
+   "id": "09-voisins",
+   "who": "avocate",
+   "text": "Mon client voulait le protéger. Les voisins sont un peu… comment dire… à l'ancienne.",
+   "start": 49.298,
+   "dur": 4.29,
+   "words": [
+    {
+     "w": "Mon",
+     "t": 49.298
+    },
+    {
+     "w": "client",
+     "t": 49.438
+    },
+    {
+     "w": "voulait",
+     "t": 49.678
+    },
+    {
+     "w": "le",
+     "t": 49.978
+    },
+    {
+     "w": "protéger.",
+     "t": 50.038
+    },
+    {
+     "w": "Les",
+     "t": 50.778
+    },
+    {
+     "w": "voisins",
+     "t": 50.898
+    },
+    {
+     "w": "sont",
+     "t": 51.178
+    },
+    {
+     "w": "un",
+     "t": 51.338
+    },
+    {
+     "w": "peu…",
+     "t": 51.478
+    },
+    {
+     "w": "comment",
+     "t": 52.038
+    },
+    {
+     "w": "dire…",
+     "t": 52.338
+    },
+    {
+     "w": "à",
+     "t": 52.958
+    },
+    {
+     "w": "l'ancienne.",
+     "t": 53.311
+    }
+   ]
+  },
+  {
+   "id": "10-service",
+   "who": "procureur",
+   "text": "Donc il est raciste pour rendre service. Il risque trois ans de prison et quarante-cinq mille euros d'amende.",
+   "start": 53.838,
+   "dur": 5.21,
+   "words": [
+    {
+     "w": "Donc",
+     "t": 53.838
+    },
+    {
+     "w": "il",
+     "t": 54.078
+    },
+    {
+     "w": "est",
+     "t": 54.398
+    },
+    {
+     "w": "raciste",
+     "t": 54.518
+    },
+    {
+     "w": "pour",
+     "t": 54.978
+    },
+    {
+     "w": "rendre",
+     "t": 55.198
+    },
+    {
+     "w": "service.",
+     "t": 55.458
+    },
+    {
+     "w": "Il",
+     "t": 56.178
+    },
+    {
+     "w": "risque",
+     "t": 56.258
+    },
+    {
+     "w": "trois",
+     "t": 56.498
+    },
+    {
+     "w": "ans",
+     "t": 56.838
+    },
+    {
+     "w": "de",
+     "t": 56.998
+    },
+    {
+     "w": "prison",
+     "t": 57.058
+    },
+    {
+     "w": "et",
+     "t": 57.358
+    },
+    {
+     "w": "quarante-cinq",
+     "t": 57.678
+    },
+    {
+     "w": "mille",
+     "t": 57.998
+    },
+    {
+     "w": "euros",
+     "t": 58.318
+    },
+    {
+     "w": "d'amende.",
+     "t": 58.718
+    }
+   ]
+  },
+  {
+   "id": "11-couscous",
+   "who": "avocate",
+   "text": "Mon client n'est pas raciste. Il mange un couscous tous les jeudis.",
+   "start": 59.298,
+   "dur": 2.72,
+   "words": [
+    {
+     "w": "Mon",
+     "t": 59.298
+    },
+    {
+     "w": "client",
+     "t": 59.438
+    },
+    {
+     "w": "n'est",
+     "t": 59.658
+    },
+    {
+     "w": "pas",
+     "t": 59.878
+    },
+    {
+     "w": "raciste.",
+     "t": 59.998
+    },
+    {
+     "w": "Il",
+     "t": 60.658
+    },
+    {
+     "w": "mange",
+     "t": 60.738
+    },
+    {
+     "w": "un",
+     "t": 60.898
+    },
+    {
+     "w": "couscous",
+     "t": 60.978
+    },
+    {
+     "w": "tous",
+     "t": 61.278
+    },
+    {
+     "w": "les",
+     "t": 61.518
+    },
+    {
+     "w": "jeudis.",
+     "t": 61.791
+    }
+   ]
+  },
+  {
+   "id": "12-sourire",
+   "who": "procureur",
+   "text": "Même dossier. Même salaire. Même sourire à la porte. La seule chose qui a changé… ce n'était pas le prénom.",
+   "start": 62.268,
+   "dur": 5.31,
+   "words": [
+    {
+     "w": "Même",
+     "t": 62.268
+    },
+    {
+     "w": "dossier.",
+     "t": 62.468
+    },
+    {
+     "w": "Même",
+     "t": 63.168
+    },
+    {
+     "w": "salaire.",
+     "t": 63.248
+    },
+    {
+     "w": "Même",
+     "t": 64.008
+    },
+    {
+     "w": "sourire",
+     "t": 64.128
+    },
+    {
+     "w": "à",
+     "t": 64.508
+    },
+    {
+     "w": "la",
+     "t": 64.568
+    },
+    {
+     "w": "porte.",
+     "t": 64.648
+    },
+    {
+     "w": "La",
+     "t": 65.188
+    },
+    {
+     "w": "seule",
+     "t": 65.268
+    },
+    {
+     "w": "chose",
+     "t": 65.468
+    },
+    {
+     "w": "qui",
+     "t": 65.708
+    },
+    {
+     "w": "a",
+     "t": 65.888
+    },
+    {
+     "w": "changé…",
+     "t": 65.968
+    },
+    {
+     "w": "ce",
+     "t": 66.548
+    },
+    {
+     "w": "n'était",
+     "t": 66.738
+    },
+    {
+     "w": "pas",
+     "t": 66.928
+    },
+    {
+     "w": "le",
+     "t": 67.088
+    },
+    {
+     "w": "prénom.",
+     "t": 67.148
+    }
+   ]
+  },
+  {
+   "id": "13-boulanger",
+   "who": "avocate",
+   "text": "Trois ans ? Pour un prénom ? Mon client a même un ami qui s'appelle Mohamed. Enfin… c'est son boulanger.",
+   "start": 67.828,
+   "dur": 4.5,
+   "words": [
+    {
+     "w": "Trois",
+     "t": 67.828
+    },
+    {
+     "w": "ans ?",
+     "t": 68.148
+    },
+    {
+     "w": "Pour",
+     "t": 68.448
+    },
+    {
+     "w": "un",
+     "t": 68.528
+    },
+    {
+     "w": "prénom ?",
+     "t": 68.668
+    },
+    {
+     "w": "Mon",
+     "t": 69.108
+    },
+    {
+     "w": "client",
+     "t": 69.228
+    },
+    {
+     "w": "a",
+     "t": 69.428
+    },
+    {
+     "w": "même",
+     "t": 69.568
+    },
+    {
+     "w": "un",
+     "t": 69.668
+    },
+    {
+     "w": "ami",
+     "t": 69.768
+    },
+    {
+     "w": "qui",
+     "t": 70.028
+    },
+    {
+     "w": "s'appelle",
+     "t": 70.218
+    },
+    {
+     "w": "Mohamed.",
+     "t": 70.408
+    },
+    {
+     "w": "Enfin…",
+     "t": 70.908
+    },
+    {
+     "w": "c'est",
+     "t": 71.298
+    },
+    {
+     "w": "son",
+     "t": 71.688
+    },
+    {
+     "w": "boulanger.",
+     "t": 71.788
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Un : relaxe. Deux : coupable, sans prison. Trois : prison. Écris ton chiffre en commentaire.",
+   "start": 72.578,
+   "dur": 5.81,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 72.578
+    },
+    {
+     "w": "es",
+     "t": 72.738
+    },
+    {
+     "w": "le",
+     "t": 72.808
+    },
+    {
+     "w": "juré.",
+     "t": 72.878
+    },
+    {
+     "w": "Un :",
+     "t": 73.368
+    },
+    {
+     "w": "relaxe.",
+     "t": 73.858
+    },
+    {
+     "w": "Deux :",
+     "t": 74.348
+    },
+    {
+     "w": "coupable,",
+     "t": 74.838
+    },
+    {
+     "w": "sans",
+     "t": 75.218
+    },
+    {
+     "w": "prison.",
+     "t": 75.618
+    },
+    {
+     "w": "Trois :",
+     "t": 76.138
+    },
+    {
+     "w": "prison.",
+     "t": 76.658
+    },
+    {
+     "w": "Écris",
+     "t": 77.038
+    },
+    {
+     "w": "ton",
+     "t": 77.318
+    },
+    {
+     "w": "chiffre",
+     "t": 77.398
+    },
+    {
+     "w": "en",
+     "t": 77.718
+    },
+    {
+     "w": "commentaire.",
+     "t": 77.738
+    }
+   ]
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
+   "start": 78.638,
+   "dur": 5.856,
+   "words": [
+    {
+     "w": "Le",
+     "t": 78.638
+    },
+    {
+     "w": "verdict",
+     "t": 78.778
+    },
+    {
+     "w": "tombe",
+     "t": 79.058
+    },
+    {
+     "w": "dans",
+     "t": 79.618
+    },
+    {
+     "w": "la",
+     "t": 79.778
+    },
+    {
+     "w": "prochaine",
+     "t": 79.898
+    },
+    {
+     "w": "vidéo.",
+     "t": 80.178
+    },
+    {
+     "w": "Appuie",
+     "t": 80.718
+    },
+    {
+     "w": "sur",
+     "t": 80.978
+    },
+    {
+     "w": "le",
+     "t": 81.058
+    },
+    {
+     "w": "plus",
+     "t": 81.158
+    },
+    {
+     "w": "pour",
+     "t": 81.378
+    },
+    {
+     "w": "devenir",
+     "t": 81.618
+    },
+    {
+     "w": "juré",
+     "t": 81.898
+    },
+    {
+     "w": "officiel…",
+     "t": 82.318
+    },
+    {
+     "w": "sinon,",
+     "t": 83.038
+    },
+    {
+     "w": "tu",
+     "t": 83.278
+    },
+    {
+     "w": "ne",
+     "t": 83.698
+    },
+    {
+     "w": "sauras",
+     "t": 83.878
+    },
+    {
+     "w": "jamais.",
+     "t": 84.058
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 42.47,
+ "lines": [
+  {
+   "id": "01-hook",
+   "who": "narrateur",
+   "text": "Tu es cantinière dans une école. Dis-moi à partir de quel niveau tu deviens coupable.",
+   "start": 0.25,
+   "dur": 4.31,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 0.25
+    },
+    {
+     "w": "es",
+     "t": 0.39
+    },
+    {
+     "w": "cantinière",
+     "t": 0.47
+    },
+    {
+     "w": "dans",
+     "t": 1.01
+    },
+    {
+     "w": "une",
+     "t": 1.13
+    },
+    {
+     "w": "école.",
+     "t": 1.29
+    },
+    {
+     "w": "Dis-moi",
+     "t": 1.87
+    },
+    {
+     "w": "à",
+     "t": 2.45
+    },
+    {
+     "w": "partir",
+     "t": 2.53
+    },
+    {
+     "w": "de",
+     "t": 2.73
+    },
+    {
+     "w": "quel",
+     "t": 2.89
+    },
+    {
+     "w": "niveau",
+     "t": 3.09
+    },
+    {
+     "w": "tu",
+     "t": 3.43
+    },
+    {
+     "w": "deviens",
+     "t": 3.65
+    },
+    {
+     "w": "coupable.",
+     "t": 3.93
+    }
+   ]
+  },
+  {
+   "id": "02-un",
+   "who": "narrateur",
+   "text": "Niveau un. Un gamin arrive sans ticket. Tu lui donnes ton dessert. Le tien.",
+   "start": 5.11,
+   "dur": 4.17,
+   "words": [
+    {
+     "w": "Niveau",
+     "t": 5.11
+    },
+    {
+     "w": "un.",
+     "t": 5.54
+    },
+    {
+     "w": "Un",
+     "t": 5.97
+    },
+    {
+     "w": "gamin",
+     "t": 6.07
+    },
+    {
+     "w": "arrive",
+     "t": 6.37
+    },
+    {
+     "w": "sans",
+     "t": 6.763
+    },
+    {
+     "w": "ticket.",
+     "t": 7.157
+    },
+    {
+     "w": "Tu",
+     "t": 7.55
+    },
+    {
+     "w": "lui",
+     "t": 7.63
+    },
+    {
+     "w": "donnes",
+     "t": 7.75
+    },
+    {
+     "w": "ton",
+     "t": 7.97
+    },
+    {
+     "w": "dessert.",
+     "t": 8.03
+    },
+    {
+     "w": "Le",
+     "t": 8.77
+    },
+    {
+     "w": "tien.",
+     "t": 9.056
+    }
+   ]
+  },
+  {
+   "id": "03-deux",
+   "who": "narrateur",
+   "text": "Niveau deux. Tu ne lui donnes plus ton dessert. Tu lui sers un vrai repas, sur les stocks de la cantine.",
+   "start": 10.33,
+   "dur": 4.96,
+   "words": [
+    {
+     "w": "Niveau",
+     "t": 10.33
+    },
+    {
+     "w": "deux.",
+     "t": 10.74
+    },
+    {
+     "w": "Tu",
+     "t": 11.15
+    },
+    {
+     "w": "ne",
+     "t": 11.23
+    },
+    {
+     "w": "lui",
+     "t": 11.33
+    },
+    {
+     "w": "donnes",
+     "t": 11.45
+    },
+    {
+     "w": "plus",
+     "t": 11.67
+    },
+    {
+     "w": "ton",
+     "t": 11.79
+    },
+    {
+     "w": "dessert.",
+     "t": 11.93
+    },
+    {
+     "w": "Tu",
+     "t": 12.69
+    },
+    {
+     "w": "lui",
+     "t": 12.75
+    },
+    {
+     "w": "sers",
+     "t": 12.89
+    },
+    {
+     "w": "un",
+     "t": 13.15
+    },
+    {
+     "w": "vrai",
+     "t": 13.31
+    },
+    {
+     "w": "repas,",
+     "t": 13.57
+    },
+    {
+     "w": "sur",
+     "t": 13.97
+    },
+    {
+     "w": "les",
+     "t": 14.27
+    },
+    {
+     "w": "stocks",
+     "t": 14.39
+    },
+    {
+     "w": "de",
+     "t": 14.55
+    },
+    {
+     "w": "la",
+     "t": 14.65
+    },
+    {
+     "w": "cantine.",
+     "t": 14.75
+    }
+   ]
+  },
+  {
+   "id": "04-trois",
+   "who": "narrateur",
+   "text": "Niveau trois. Tu le fais tous les midis. Pendant un an.",
+   "start": 16.34,
+   "dur": 2.99,
+   "words": [
+    {
+     "w": "Niveau",
+     "t": 16.34
+    },
+    {
+     "w": "trois.",
+     "t": 16.78
+    },
+    {
+     "w": "Tu",
+     "t": 17.22
+    },
+    {
+     "w": "le",
+     "t": 17.32
+    },
+    {
+     "w": "fais",
+     "t": 17.42
+    },
+    {
+     "w": "tous",
+     "t": 17.58
+    },
+    {
+     "w": "les",
+     "t": 17.78
+    },
+    {
+     "w": "midis.",
+     "t": 17.9
+    },
+    {
+     "w": "Pendant",
+     "t": 18.24
+    },
+    {
+     "w": "un",
+     "t": 18.62
+    },
+    {
+     "w": "an.",
+     "t": 19.0
+    }
+   ]
+  },
+  {
+   "id": "05-quatre",
+   "who": "narrateur",
+   "text": "Niveau quatre. Pour que personne ne compte, tu écris « absent » sur le registre. De ta main.",
+   "start": 20.38,
+   "dur": 4.75,
+   "words": [
+    {
+     "w": "Niveau",
+     "t": 20.38
+    },
+    {
+     "w": "quatre.",
+     "t": 20.85
+    },
+    {
+     "w": "Pour",
+     "t": 21.32
+    },
+    {
+     "w": "que",
+     "t": 21.4
+    },
+    {
+     "w": "personne",
+     "t": 21.52
+    },
+    {
+     "w": "ne",
+     "t": 21.8
+    },
+    {
+     "w": "compte,",
+     "t": 22.04
+    },
+    {
+     "w": "tu",
+     "t": 22.6
+    },
+    {
+     "w": "écris «",
+     "t": 22.66
+    },
+    {
+     "w": "absent »",
+     "t": 23.0
+    },
+    {
+     "w": "sur",
+     "t": 23.4
+    },
+    {
+     "w": "le",
+     "t": 23.72
+    },
+    {
+     "w": "registre.",
+     "t": 23.84
+    },
+    {
+     "w": "De",
+     "t": 24.46
+    },
+    {
+     "w": "ta",
+     "t": 24.7
+    },
+    {
+     "w": "main.",
+     "t": 24.82
+    }
+   ]
+  },
+  {
+   "id": "06-cinq",
+   "who": "narrateur",
+   "text": "Niveau cinq. Ils sont neuf. Au bout d'un an, ça fait quatre mille deux cents euros. Sur le papier, ça s'appelle un détournement.",
+   "start": 26.23,
+   "dur": 6.39,
+   "words": [
+    {
+     "w": "Niveau",
+     "t": 26.23
+    },
+    {
+     "w": "cinq.",
+     "t": 26.68
+    },
+    {
+     "w": "Ils",
+     "t": 27.13
+    },
+    {
+     "w": "sont",
+     "t": 27.29
+    },
+    {
+     "w": "neuf.",
+     "t": 27.69
+    },
+    {
+     "w": "Au",
+     "t": 28.09
+    },
+    {
+     "w": "bout",
+     "t": 28.21
+    },
+    {
+     "w": "d'un",
+     "t": 28.36
+    },
+    {
+     "w": "an,",
+     "t": 28.51
+    },
+    {
+     "w": "ça",
+     "t": 28.89
+    },
+    {
+     "w": "fait",
+     "t": 29.05
+    },
+    {
+     "w": "quatre",
+     "t": 29.226
+    },
+    {
+     "w": "mille",
+     "t": 29.402
+    },
+    {
+     "w": "deux",
+     "t": 29.578
+    },
+    {
+     "w": "cents",
+     "t": 29.754
+    },
+    {
+     "w": "euros.",
+     "t": 29.93
+    },
+    {
+     "w": "Sur",
+     "t": 30.65
+    },
+    {
+     "w": "le",
+     "t": 30.79
+    },
+    {
+     "w": "papier,",
+     "t": 30.87
+    },
+    {
+     "w": "ça",
+     "t": 31.45
+    },
+    {
+     "w": "s'appelle",
+     "t": 31.62
+    },
+    {
+     "w": "un",
+     "t": 31.79
+    },
+    {
+     "w": "détournement.",
+     "t": 31.91
+    }
+   ]
+  },
+  {
+   "id": "07-sortie",
+   "who": "narrateur",
+   "text": "Alors, à partir de quel niveau ? Réponds avec le numéro. Et abonne-toi : une nouvelle affaire chaque jour à midi trente.",
+   "start": 33.47,
+   "dur": 6.4,
+   "words": [
+    {
+     "w": "Alors,",
+     "t": 33.47
+    },
+    {
+     "w": "à",
+     "t": 34.09
+    },
+    {
+     "w": "partir",
+     "t": 34.17
+    },
+    {
+     "w": "de",
+     "t": 34.37
+    },
+    {
+     "w": "quel",
+     "t": 34.51
+    },
+    {
+     "w": "niveau ?",
+     "t": 34.67
+    },
+    {
+     "w": "Réponds",
+     "t": 35.47
+    },
+    {
+     "w": "avec",
+     "t": 35.69
+    },
+    {
+     "w": "le",
+     "t": 35.81
+    },
+    {
+     "w": "numéro.",
+     "t": 35.97
+    },
+    {
+     "w": "Et",
+     "t": 36.63
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 37.05
+    },
+    {
+     "w": "une",
+     "t": 37.47
+    },
+    {
+     "w": "nouvelle",
+     "t": 37.59
+    },
+    {
+     "w": "affaire",
+     "t": 37.81
+    },
+    {
+     "w": "chaque",
+     "t": 38.31
+    },
+    {
+     "w": "jour",
+     "t": 38.61
+    },
+    {
+     "w": "à",
+     "t": 38.93
+    },
+    {
+     "w": "midi",
+     "t": 39.15
+    },
+    {
+     "w": "trente.",
+     "t": 39.519
+    }
+   ]
+  }
+ ]
+}

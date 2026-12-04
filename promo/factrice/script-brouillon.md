@@ -1,0 +1,17 @@
+# La factrice — le hall d'immeuble, le « avisé absent ». 14 et 15 repris de l'ambulancière.
+
+01-courses (narr) Pendant onze mois, une factrice a monté les courses d'un homme de quatre-vingt-neuf ans. Quatrième étage. Sans ascenseur. [TÉLÉCHARGÉ]
+02-absent (narr) Sur sa tournée, elle scannait « avisé absent ». La personne absente, c'était elle. Huit minutes, chaque matin. [TÉLÉCHARGÉ]
+03-veronique (narr) Elle s'appelle Véronique. Cinquante-trois ans. Factrice depuis vingt-six ans. Aujourd'hui, elle est jugée pour faux. [TÉLÉCHARGÉ]
+04-scan (proc) Chaque scan est un document officiel. Elle en a falsifié deux cent douze. [TÉLÉCHARGÉ]
+05-lucien (avo) Cet homme s'appelle Lucien. Quatre-vingt-neuf ans. Une hanche en titane. Quatre étages. [TÉLÉCHARGÉ]
+06-portage (proc) Il existe le portage de courses. La mairie le finance. Il suffisait d'un appel. [TÉLÉCHARGÉ]
+07-attente (avo) Elle a appelé. Six mois d'attente. Lucien, lui, mangeait des biscuits. [TÉLÉCHARGÉ]
+08-recommandes (proc) Pendant ces huit minutes, quarante-trois recommandés ont été marqués « absent ». [TÉLÉCHARGÉ]
+09-lendemain (avo) Elle les a tous remis le lendemain. Un jour de retard. [TÉLÉCHARGÉ]
+10-recours (proc) Un jour de retard sur un recommandé, c'est un délai qui court. Un homme a perdu son recours. [TÉLÉCHARGÉ]
+11-trois (avo) Elle risque trois ans de prison. Pour huit minutes par matin. [TÉLÉCHARGÉ]
+12-mensonges (proc) Ce ne sont pas huit minutes. Ce sont deux cent douze mensonges dans un registre public. [TÉLÉCHARGÉ]
+13-anniversaire (avo) Lucien a fêté ses quatre-vingt-dix ans en mars. Il a invité une seule personne. Elle attend son verdict. [TÉLÉCHARGÉ]
+14-jury (narr) Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. [TÉLÉCHARGÉ]
+15-abonne (narr) Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais. [TÉLÉCHARGÉ]

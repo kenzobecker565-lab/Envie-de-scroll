@@ -85,6 +85,7 @@ const ADS = {
   laverie: { page: 'promo/laverie/index.html', audio: './laverie/audio.mjs', build: 'build/laverie', out: 'laverie.mp4' },
   maitresse: { page: 'promo/maitresse/index.html', audio: './maitresse/audio.mjs', build: 'build/maitresse', out: 'maitresse.mp4' },
   surveillant: { page: 'promo/surveillant/index.html', audio: './surveillant/audio.mjs', build: 'build/surveillant', out: 'surveillant.mp4' },
+  voisine: { page: 'promo/voisine/index.html', audio: './voisine/audio.mjs', build: 'build/voisine', out: 'voisine.mp4' },
   frere: { page: 'promo/frere/index.html', audio: './frere/audio.mjs', build: 'build/frere', out: 'sauf-moi.mp4' },
   'frere-hq': { page: 'promo/frere/hq.html', audio: './frere/audio.mjs', build: 'build/frere-hq', out: 'sauf-moi-hq.mp4' },
   bijoutier: { page: 'promo/bijoutier/index.html', audio: './bijoutier/audio.mjs', build: 'build/bijoutier', out: 'bijoutier.mp4' },

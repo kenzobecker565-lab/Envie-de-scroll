@@ -1,0 +1,29 @@
+{
+  "_doc": "« La voisine » (affaire fictive). Voix ElevenLabs : Nicolas (narrateur), Dorian (procureur), Imrane (défense), Corinne (Murielle). Le champ « plan » vient de promo/plans.js : verifiePlans() refuse deux plans identiques à la suite. Sujet choisi dans promo/strategie-10k.md (idée n° 5) : une femme, un être fragile, un besoin vital, une phrase.",
+  "voices": {
+    "narrateur": { "id": "aQROLel5sQbj1vuIVi6B", "nom": "Nicolas - Narrator" },
+    "procureur": { "id": "R2zfCl7xyI0UyX6zoGu4", "nom": "Dorian - Parisian" },
+    "avocate": { "id": "Jz6CeJpSltCE3dOtpcCo", "nom": "Imrane" },
+    "accusee": { "id": "b9MUGtGAP6nQ8OvTjnzf", "nom": "Corinne" }
+  },
+  "lines": [
+    { "id": "01-pleurs", "who": "narrateur", "text": "Pendant deux jours, un bébé a pleuré derrière le mur du quatrième étage. Presque sans s'arrêter." },
+    { "id": "02-porte", "who": "narrateur", "text": "Le troisième matin, la voisine a frappé. Personne. Elle a appelé. Personne. Alors elle a défoncé la porte.", "gap": 0.3 },
+    { "id": "03-murielle", "who": "narrateur", "text": "Elle s'appelle Murielle. Cinquante-deux ans. Aide à domicile. Aujourd'hui, elle est jugée pour violation de domicile et dégradation.", "gap": 0.55 },
+    { "id": "04-salon", "who": "procureur", "text": "Une porte arrachée. Un appartement où elle n'avait rien à faire. Et un père réveillé par une inconnue dans son salon.", "gap": 0.6, "plan": "piece" },
+    { "id": "05-heures", "who": "avocate", "text": "Quarante-huit heures. C'est le temps qu'un nourrisson a pleuré sans que personne ne vienne.", "gap": 0.35, "plan": "coteD" },
+    { "id": "06-allait", "who": "procureur", "text": "Cet enfant allait bien. Ni faim, ni fièvre, ni la moindre marque. Il était avec son père.", "gap": 0.35, "plan": "face" },
+    { "id": "07-entend", "who": "avocate", "text": "Un père qui n'entend pas. Elle, elle ne le savait pas.", "gap": 0.35, "plan": "serre" },
+    { "id": "08-coups", "who": "procureur", "text": "Madame, vous avez donné trois coups de pied dans cette porte. En connaissance de cause.", "gap": 0.45, "plan": "coteG" },
+    { "id": "09-oui", "who": "accusee", "text": "Oui.", "gap": 0.3, "plan": "box" },
+    { "id": "10-police", "who": "procureur", "text": "Et vous n'aviez prévenu ni la police, ni les pompiers.", "gap": 0.3, "plan": "coteG" },
+    { "id": "11-non", "who": "accusee", "text": "Si. Deux fois.", "gap": 0.3, "plan": "box" },
+    { "id": "12-alors", "who": "procureur", "text": "Alors pourquoi ne pas avoir attendu qu'ils arrivent ?", "gap": 0.35, "plan": "coteG" },
+    { "id": "13-dixsept", "who": "accusee", "text": "J'ai appelé le dix-sept le premier soir. On m'a dit de rappeler si ça continuait. J'ai rappelé le lendemain. Personne n'est venu.", "gap": 0.3, "plan": "box" },
+    { "id": "14-matin", "who": "procureur", "text": "Et ce matin-là, qu'est-ce qui a changé ? Qui a décidé que c'était le moment ?", "gap": 0.45, "plan": "face" },
+    { "id": "15-arretes", "who": "accusee", "text": "Les pleurs. Ils se sont arrêtés.", "gap": 0.35, "plan": "serre" },
+    { "id": "16-peine", "who": "procureur", "text": "Un an avec sursis. Deux mille euros de dégâts. Et l'interdiction de reparaître dans cet immeuble.", "gap": 0.5, "plan": "piece" },
+    { "id": "17-syndic", "who": "avocate", "text": "Le père, lui, n'a jamais porté plainte. C'est le syndic de l'immeuble qui l'a fait.", "gap": 0.4, "plan": "coteD" },
+    { "id": "18-jury", "who": "narrateur", "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi : une nouvelle affaire chaque jour à midi trente.", "gap": 0.6 }
+  ]
+}

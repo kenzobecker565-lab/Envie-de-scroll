@@ -130,8 +130,8 @@ const handAt = (x, y, s, arm, side) => {
 // cheveux gris. Il faut qu'on les distingue en vignette, sans la couleur de la robe.
 // Les deux avocats portent un costume trois pièces sous la veste de leur camp :
 // même silhouette que les épisodes précédents, un cran plus habillé.
-const PROC = { robe: '#c43a2f', jabot: false, costume: true, gilet: '#5a2a24', cravate: '#2f1f1c', chemise: '#f7f3ea', pochette: '#f7f3ea', hair: 'short', hairColor: '#1d140e', skin: '#c68a5e', iris: '#2b1d12', beard: true }
-const AVO = { robe: '#23262f', jabot: false, costume: true, gilet: '#3b4150', cravate: '#8e1f2c', chemise: '#f7f3ea', pochette: '#c9d2e0', hair: 'slick', hairColor: '#9a9a9a', skin: '#f0c4a0', iris: '#3b5b8a' }
+const PROC = { robe: '#3a63c4', jabot: false, costume: true, gilet: '#27417f', cravate: '#8e1f2c', chemise: '#f7f3ea', pochette: '#f7f3ea', hair: 'short', hairColor: '#1d140e', skin: '#c68a5e', iris: '#2b1d12', beard: true }
+const AVO = { robe: '#1b1d24', jabot: false, costume: true, gilet: '#3b4150', cravate: '#8e1f2c', chemise: '#f7f3ea', pochette: '#c9d2e0', hair: 'slick', hairColor: '#d4ab5e', skin: '#f0c4a0', iris: '#3b5b8a' }
 // Pascale : gilet moutarde sur chemise blanche, cheveux châtains attachés.
 const PASCALE = { robe: '#d9a13b', jabot: false, collar: '#ffffff', hair: 'bun', hairColor: '#5c4433', skin: '#f0c4a0', iris: '#4a6a52', female: true }
 const PASCALE_BOX = { ...PASCALE, robe: '#5b6472', collar: '#e5e7eb' }

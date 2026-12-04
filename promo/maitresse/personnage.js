@@ -117,9 +117,6 @@ export function makePerson(parent, o = {}) {
     svg('circle', { r: 21, fill: iris }, pupil)
     svg('circle', { r: 11, fill: '#120c08' }, pupil)
     svg('circle', { r: 7, cx: 7, cy: -8, fill: '#ffffff' }, pupil)
-    // Paupière supérieure : sans cette ligne l'œil reste une bille posée sur la joue.
-    svg('path', { d: 'M -33 -13 Q 0 -45 33 -13', fill: 'none', stroke: ink, 'stroke-width': 10, 'stroke-linecap': 'round', opacity: 0.6 }, inner)
-    svg('path', { d: 'M -24 29 Q 0 36 24 29', fill: 'none', stroke: ink, 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0.22 }, inner)
     if (female) svg('path', { d: `M ${-s * 38} -16 Q 0 -52 ${s * 40} -20 L ${s * 50} -34`, fill: 'none', stroke: '#1d1410', 'stroke-width': 7, 'stroke-linecap': 'round' }, inner)
     return { g, inner, pupil }
   })

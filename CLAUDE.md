@@ -56,3 +56,27 @@ il n'y a pas de gabarit partagé, les changements se propagent par copie.
 Chaîne : voix ElevenLabs → wav dans `media/lignes/` → `python3 voix.py` → `timeline.json`
 → `python3 ../demo-v2/levres.py <nom>` → `levres.json`. Puis enregistrer l'épisode dans
 `promo/render.mjs` et lancer le rendu.
+
+## L'ouverture : les cinq premières secondes
+
+Toute nouvelle affaire ouvre sur un **montage de quatre ou cinq plans courts**, pas sur
+un plan large unique avec un lent travelling : c'est le pire profil de rétention, et ça
+contredit notre propre constat (`promo/strategie-10k.md`, enseignement n° 2) — ce qui
+accroche, c'est **un détail vu de près**, pas un décor vu de loin.
+
+Le module `promo/ouverture.js` fait ce travail. `montage([…])` prend des plans
+`{ t, cx, cy, zoom, rot?, push?, hand? }` et rend `plan(t)`, `punch(t)`, `eclair(t)`
+et `impacts()`. La règle :
+
+1. **Plan 1** : gros plan sur l'objet de l'affaire (la plaque « 42 », le guichet, le
+   cageot). Zoom 2,5 à 3,5, une inclinaison de 2 ou 3 degrés.
+2. **Plan 2 et 3** : le signe du drame (les arcs de pleurs), puis **le visage de l'héroïne**.
+3. **Plan 4** : la révélation du décor entier, à plat, sans inclinaison.
+4. Les coupes sont calées sur les **mots du narrateur** (`Wd('01', '…') - 0.05`).
+5. Chaque coupe porte un éclair blanc, un coup de zoom et une secousse :
+   `...OUV.impacts(12)` dans `IMPACTS`, et `OUV.eclair(t)` dans le bloc Transitions.
+6. Les cartons de la scène 1 deviennent **trois titres HTML successifs** qui suivent les
+   coupes (« 2 JOURS » → « UN BÉBÉ PLEURE » → « DERRIÈRE LE MUR DU VOISIN »), pas une
+   seule pastille tenue cinq secondes.
+
+Référence à recopier : `promo/voisine/main.js`, constante `OUV`.

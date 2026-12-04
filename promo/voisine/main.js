@@ -23,6 +23,7 @@ import { clamp, ease, lerp, prog, rng } from '../engine.js'
 import { FPS, HEIGHT as H, WIDTH as W, makeCues } from './cues.js'
 import { makePerson } from './personnage.js'
 import { PLANS, verifiePlans } from '../plans.js'
+import { montage } from '../ouverture.js'
 
 const timeline = await (await fetch('timeline.json')).json()
 const C = makeCues(timeline)
@@ -486,9 +487,23 @@ function counterTag(t0, t1, to, unit, { y = 420, x = 540, fmt = (v) => String(v)
   return T
 }
 
+// L'ouverture : cinq plans coupés net au lieu d'un seul travelling. On ouvre sur
+// la plaque du 42, puis les pleurs, puis son visage ; le palier n'est révélé qu'au
+// quatrième plan. Les coupes sont calées sur les mots du narrateur.
+const OUV = montage([
+  { t: 0, cx: 790, cy: 752, zoom: 3.5, rot: 2.2, push: 0.05, hand: 4 },
+  { t: Wd('01', 'deux') - 0.04, cx: 606, cy: 788, zoom: 2.75, rot: -2.4, push: 0.05, hand: 5 },
+  { t: Wd('01', 'bebe') - 0.06, cx: 398, cy: 1016, zoom: 2.3, rot: 1.4, push: 0.04, hand: 4 },
+  { t: Wd('01', 'derriere') - 0.06, cx: 560, cy: 1072, zoom: 1.02, rot: 0, push: 0.02, hand: 3 },
+  { t: Wd('01', 'etage') - 0.06, cx: 562, cy: 1096, zoom: 1.2, rot: 0, push: 0.03, hand: 3 },
+])
+
 // Le hook (titres dans la zone visible de la grille du profil, entre 240 et 1680 px).
 const T_CONSOLE = Wd('02', 'defonce') - 0.05
-fs(tag('UN BÉBÉ PLEURE DEPUIS DEUX JOURS', 'pill red', { t0: 0, t1: SEC.emeute.t1, y: 440, rot: -2 }), 44)
+// Un mot par plan : le titre complet n'arrive qu'avec le plan large.
+fs(tag('2 JOURS', 'slam white', { t0: 0.02, t1: OUV.plans[2].t - 0.02, y: 430, rot: -3, from: 2.2, dur: 0.16 }), 155)
+fs(tag('UN BÉBÉ PLEURE', 'slam yellow', { t0: OUV.plans[2].t - 0.02, t1: OUV.plans[3].t - 0.02, y: 430, rot: -3, from: 2.4, dur: 0.16 }), 104)
+fs(tag('DERRIÈRE LE MUR DU VOISIN', 'pill red', { t0: OUV.plans[3].t - 0.02, t1: SEC.emeute.t1, y: 440, rot: -2, from: 1.5, dur: 0.22 }), 48)
 fs(tag('ELLE FRAPPE. PERSONNE.', 'pill', { t0: Wd('02', 'frappe') - 0.1, t1: T_CONSOLE - 0.05, y: 440, rot: -2 }), 50)
 fs(tag('TROIS COUPS DE PIED', 'slam white', { t0: T_CONSOLE, t1: Wd('02', 'porte') - 0.1, y: 520, rot: -3, from: 2.4, dur: 0.2 }), 78)
 fs(tag('ELLE DÉFONCE LA PORTE.', 'slam yellow', { t0: Wd('02', 'porte') - 0.1, t1: SEC.video.t1, y: 520, rot: -3, from: 2.4, dur: 0.2 }), 62)
@@ -587,8 +602,8 @@ function updateCaptions(t) {
 
 const IMPACTS = [
   [0.05, 8],
-  [Wd('01', 'bebe') - 0.06, 10],
-  [Wd('01', 'derriere') - 0.06, 12],
+  // Une secousse par coupe d'ouverture : la caméra « encaisse » chaque plan.
+  ...OUV.impacts(12),
   [Wd('02', 'frappe') - 0.1, 8],
   [T_CONSOLE, 18],
   [Wd('02', 'porte') - 0.1, 12],
@@ -659,7 +674,7 @@ function seek(t) {
   const pal = (B, tt, { mouth = 0, poing = false } = {}) => {
     // Le bras droit monte quand elle frappe : c'est la seule gestuelle de la scène.
     const up = poing ? -0.35 : 0.22
-    B.murielle.update(tt, { x: 400, y: 1208, scale: 0.68, brows: 'neutral', mouth, look: [0.45, 0.05], armR: [up, 0.52], armL: [0.18, 0.44], seed: 1.1 })
+    B.murielle.update(tt, { x: 400, y: 1208, scale: 0.68, brows: 'neutral', mouth, look: [0.45, 0.05], armR: [up, 0.30], armL: [0.12, 0.28], seed: 1.1 })
     // Les pleurs pulsent : trois arcs qui partent de la porte, décalés.
     B.cris.arcs.forEach((arc, k) => {
       const u = (tt * 1.35 + k * 0.33) % 1
@@ -670,13 +685,12 @@ function seek(t) {
     const B = EMEUTE
     pal(B, t, { mouth: 0 })
     show(B.porte42Cassee, false)
-    cam(B, t, { zoom: 1.08 + 0.12 * prog(t, Wd('01', 'bebe') - 0.3, 1.6, ease.io3), cx: 560, cy: 1120, push: 0.014, hand: 3 })
-    const e = popS(t, Wd('01', 'deux') - 0.1, Wd('01', 'derriere') - 0.12, 0.28)
-    B.joursTag.setAttribute('opacity', Math.min(1, e))
-    B.joursTag.setAttribute('transform', `translate(540 1010) scale(${Math.max(0.001, Math.min(1.08, e))}) translate(-540 -1010)`)
-    const m = popS(t, Wd('01', 'derriere') - 0.08, Infinity, 0.26)
-    B.murTag.setAttribute('opacity', Math.min(1, m))
-    B.murTag.setAttribute('transform', `translate(540 1010) scale(${Math.max(0.001, Math.min(1.08, m))}) translate(-540 -1010)`)
+    // Les deux cartons de la scène 1 ont été remplacés par les titres HTML, qui
+    // tiennent le rythme des coupes ; on les laisse hors champ.
+    B.joursTag.setAttribute('opacity', 0)
+    B.murTag.setAttribute('opacity', 0)
+    const p = OUV.plan(t)
+    cam(B, t, { zoom: p.zoom * (1 + OUV.punch(t)), cx: p.cx, cy: p.cy, rot: p.rot, push: p.push, hand: p.hand, from: p.t })
   }
   if (cur === VIDEO) {
     const B = VIDEO
@@ -829,6 +843,7 @@ function seek(t) {
   let f = 0
   for (const s of C.sections.filter((x) => x.cut === 'flash')) if (t >= s.t0 && t < s.t0 + 0.25) f = Math.max(f, 0.9 * (1 - (t - s.t0) / 0.25) ** 2)
   for (const [t0, a] of IMPACTS) if (a >= 10 && t >= t0 && t < t0 + 0.1) f = Math.max(f, 0.35 * (1 - (t - t0) / 0.1))
+  if (cur === EMEUTE) f = Math.max(f, OUV.eclair(t))
   flash.setAttribute('opacity', f.toFixed(3))
   for (const { el, d } of DOTS) {
     let r = 0

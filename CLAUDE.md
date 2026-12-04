@@ -80,3 +80,32 @@ et `impacts()`. La règle :
    seule pastille tenue cinq secondes.
 
 Référence à recopier : `promo/voisine/main.js`, constante `OUV`.
+
+## Le format « À quel moment ça devient coupable ? »
+
+Deuxième pilier de la chaîne, à côté du procès. **42 s, un seul narrateur, cinq paliers.**
+Référence : `promo/niveaux/`.
+
+Le procès pose sa question une fois, vers la dixième seconde, et ne la rebouge plus :
+passé ce point le spectateur peut déjà voter, donc il peut déjà partir. Ici **la
+question se repose toutes les cinq secondes** et il ne peut pas y répondre sans aller
+jusqu'au bout.
+
+Les règles d'écriture :
+
+1. **Seconde personne** : « Tu es cantinière. » Aucun prénom à inventer, donc aucun
+   risque de doublon, et le spectateur est déjà dans le rôle.
+2. **Chaque palier franchit une ligne de plus**, pas « la même chose en plus gros » :
+   c'est à toi → ce n'est plus à toi → c'est un système → tu mens par écrit → un chiffre.
+3. **Le palier qui doit couper l'audience en deux est le 4**, celui où l'héroïne cesse
+   d'être généreuse pour devenir menteuse. Si le 4 ne divise pas, durcir le 5.
+4. **Un accessoire par palier, et il apparaît dès la coupe** — jamais au mot qui le
+   nomme, sinon on coupe sur un gros plan vide. Et **il disparaît au palier suivant** :
+   quatre accessoires empilés ne se lisent plus.
+5. **Une jauge à cinq crans**, vert vers rouge, fixée à l'écran : c'est le seul élément
+   qui dit « ça devient plus dur » sans une ligne de dialogue.
+6. **`voix.py` se règle autrement** : le narrateur porte toute la vidéo, donc
+   `TEMPO_NARRATEUR` descend à 1.12 (au lieu de 1.26) et `MAX_PAUSE` monte à 0.34.
+   Le silence après chaque palier est le moment où le spectateur décide.
+7. **La sortie est un chiffre** : « Réponds avec le numéro. » Ça ne coûte rien à écrire
+   et ça range le spectateur dans un camp, donc les camps se répondent.

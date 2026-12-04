@@ -82,3 +82,21 @@ débat meurt et la vidéo ne tourne pas. Le contrepoids, c'est la réplique 7
 (personne n'a été touché) et le chiffre de la 17. Si les commentaires sont
 déséquilibrés à plus de 75 / 25 sur les cinq cents premiers, il faudra
 durcir la défense dans l'épisode suivant.
+
+## Ce qui a été construit (décor et accessoires)
+
+| Scène | À l'écran |
+|---|---|
+| 1 · La coursive | Quartier B, coursive 2 : néons crus, fenêtre barreaudée, portes 112/113/114, le guichet de la 114 rabattu, un bras qui sort et attend, Fabrice derrière la banque, son portable à la main |
+| 2 · La pièce n° 1 | Le registre de coursive, cerclé de rouge ; compteur « 14 APPELS » en haut à droite |
+| 3 · La fiche | FABRICE · 38 ANS · SURVEILLANT DEPUIS 11 ANS · JAMAIS UNE SANCTION, tampon « JUGÉ » |
+| 04 | Vignette « CELLULE 114 » : la porte, le guichet ouvert, le portable, mention « remise illicite · art. 434-35 » |
+| 05 | Ayoub de dos, capuche rouge, dans le couloir du foyer |
+| 06 | Le papier plié, l'adresse brouillée, « L'ADRESSE DU TÉMOIN » |
+| 13 | Le dossier de parloir exceptionnel, tampon « DÉLAI : 4 MOIS » |
+| 16 | « 3 ANS » derrière des barreaux, puis « + 45 000 € » |
+| 17 | « AYOUB · FUGUES » : quatre croix de novembre à février, puis « AUCUNE » |
+
+Casting à l'image : procureur en costume bleu, barbe, peau foncée ; défense blond
+en costume noir ; Fabrice en chemise d'uniforme bleu-gris. Les deux avocats portent
+le costume trois pièces ajouté à `personnage.js` pour cette affaire.

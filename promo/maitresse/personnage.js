@@ -22,7 +22,7 @@ const shade = (hex, k) => {
 }
 
 export function makePerson(parent, o = {}) {
-  const { skin = '#f1c6a0', robe = '#c0392b', jabot = true, hair = 'slick', hairColor = '#3b2416', beard = false, iris = '#3b2a1a', collar = null, female = false, vneck = null, mask = false, gloves = null, cap = null } = o
+  const { skin = '#f1c6a0', robe = '#c0392b', jabot = true, hair = 'slick', hairColor = '#3b2416', beard = false, iris = '#3b2a1a', collar = null, female = false, vneck = null, mask = false, gloves = null, cap = null, costume = false, chemise = '#f7f3ea', gilet = null, cravate = '#8e1f2c', pochette = null } = o
   const handColor = gloves ?? skin
   const root = svg('g', {}, parent)
   const body = svg('g', {}, root)
@@ -55,6 +55,28 @@ export function makePerson(parent, o = {}) {
   svg('path', { d: 'M 60 20 L 150 10 C 230 40 270 160 260 340 L 90 340 Z', fill: shade(robe, -0.22), opacity: 0.6 }, torso)
   svg('path', { d: 'M -240 300 C -250 170 -220 60 -150 20', fill: 'none', stroke: shade(robe, 0.35), 'stroke-width': 10, 'stroke-linecap': 'round', opacity: 0.7 }, torso)
   svg('path', { d: 'M -138 130 C -116 206 -108 274 -116 338 M 138 130 C 116 206 108 274 116 338', fill: 'none', stroke: shade(robe, -0.3), 'stroke-width': 9, 'stroke-linecap': 'round', opacity: 0.3 }, torso)
+  // Costume trois pièces : chemise, gilet, cravate, puis les revers de la veste.
+  // Les revers passent par-dessus pour que le gilet n'apparaisse qu'entre eux.
+  if (costume) {
+    const gil = gilet ?? shade(robe, -0.3)
+    svg('path', { d: 'M -68 10 L 0 146 L 68 10 Z', fill: chemise }, torso)
+    svg('path', { d: 'M -68 8 L -20 74 L -44 12 Z M 68 8 L 20 74 L 44 12 Z', fill: shade(chemise, -0.12) }, torso)
+    // Le gilet : c'est lui, la troisième pièce. Pointe en bas, trois boutons.
+    svg('path', { d: 'M -98 58 L -12 158 L 12 158 L 98 58 C 108 150 104 240 96 294 L 0 330 L -96 294 C -104 240 -108 150 -98 58 Z', fill: gil }, torso)
+    svg('path', { d: 'M 12 158 L 98 58 C 108 150 104 240 96 294 L 0 330 Z', fill: ink, opacity: 0.16 }, torso)
+    for (const cy of [196, 234, 272]) svg('circle', { cx: 0, cy, r: 8, fill: shade(gil, 0.45), opacity: 0.85 }, torso)
+    if (cravate) {
+      svg('path', { d: 'M -20 108 L 0 88 L 20 108 L 11 132 L -11 132 Z', fill: cravate }, torso)
+      svg('path', { d: 'M -15 132 L 15 132 L 22 264 L 0 290 L -22 264 Z', fill: cravate }, torso)
+      svg('path', { d: 'M 2 132 L 15 132 L 22 264 L 2 288 Z', fill: ink, opacity: 0.18 }, torso)
+    }
+    svg('path', { d: 'M -150 10 L -46 10 L -106 214 L -150 150 Z', fill: shade(robe, -0.34) }, torso)
+    svg('path', { d: 'M 150 10 L 46 10 L 106 214 L 150 150 Z', fill: shade(robe, -0.34) }, torso)
+    svg('path', { d: 'M -150 10 L -46 10 L -106 214 M 150 10 L 46 10 L 106 214', fill: 'none', stroke: ink, 'stroke-width': 5, opacity: 0.22 }, torso)
+    // Poches passepoilées et pochette : les détails qui disent « costume ».
+    svg('path', { d: 'M -214 236 L -140 222 M 214 236 L 140 222', fill: 'none', stroke: ink, 'stroke-width': 7, 'stroke-linecap': 'round', opacity: 0.3 }, torso)
+    if (pochette) svg('path', { d: 'M -176 140 L -132 132 L -150 112 Z', fill: pochette }, torso)
+  }
   // Tenue de bloc : col en V.
   if (vneck) svg('path', { d: 'M -70 12 L 0 120 L 70 12 Z', fill: vneck }, torso)
   if (collar) {

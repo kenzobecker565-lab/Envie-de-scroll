@@ -90,6 +90,7 @@ const ADS = {
   frere: { page: 'promo/frere/index.html', audio: './frere/audio.mjs', build: 'build/frere', out: 'sauf-moi.mp4' },
   'cantiniere-3d': { page: 'promo/cantiniere-3d/index.html', audio: './cantiniere-3d/audio.mjs', build: 'build/cantiniere-3d', out: 'cantiniere-3d.mp4' },
   compteur: { page: 'promo/compteur/index.html', audio: './compteur/audio.mjs', build: 'build/compteur', out: 'compteur.mp4' },
+  gymnase: { page: 'promo/gymnase/index.html', audio: './gymnase/audio.mjs', build: 'build/gymnase', out: 'gymnase.mp4' },
   'frere-hq': { page: 'promo/frere/hq.html', audio: './frere/audio.mjs', build: 'build/frere-hq', out: 'sauf-moi-hq.mp4' },
   bijoutier: { page: 'promo/bijoutier/index.html', audio: './bijoutier/audio.mjs', build: 'build/bijoutier', out: 'bijoutier.mp4' },
   promesse: { page: 'promo/promesse/index.html', audio: './promesse/audio.mjs', build: 'build/promesse', out: 'promesse.mp4' },

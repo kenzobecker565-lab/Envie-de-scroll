@@ -1,0 +1,1021 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 66.09,
+ "lines": [
+  {
+   "id": "01-ferme",
+   "who": "narrateur",
+   "text": "Vingt-trois heures quarante. Le casino du Grand-Phare ferme ses tables.",
+   "start": 0.25,
+   "dur": 2.94,
+   "words": [
+    {
+     "w": "Vingt-trois",
+     "t": 0.525
+    },
+    {
+     "w": "heures",
+     "t": 0.8
+    },
+    {
+     "w": "quarante.",
+     "t": 1.075
+    },
+    {
+     "w": "Le",
+     "t": 1.35
+    },
+    {
+     "w": "casino",
+     "t": 1.45
+    },
+    {
+     "w": "du",
+     "t": 1.69
+    },
+    {
+     "w": "Grand-Phare",
+     "t": 2.0
+    },
+    {
+     "w": "ferme",
+     "t": 2.31
+    },
+    {
+     "w": "ses",
+     "t": 2.65
+    },
+    {
+     "w": "tables.",
+     "t": 2.75
+    }
+   ]
+  },
+  {
+   "id": "02-quai",
+   "who": "narrateur",
+   "text": "Six personnes entrent par le quai de livraison. Elles ont les codes.",
+   "start": 3.44,
+   "dur": 2.56,
+   "words": [
+    {
+     "w": "Six",
+     "t": 3.53
+    },
+    {
+     "w": "personnes",
+     "t": 3.62
+    },
+    {
+     "w": "entrent",
+     "t": 3.96
+    },
+    {
+     "w": "par",
+     "t": 4.34
+    },
+    {
+     "w": "le",
+     "t": 4.44
+    },
+    {
+     "w": "quai",
+     "t": 4.58
+    },
+    {
+     "w": "de",
+     "t": 4.7
+    },
+    {
+     "w": "livraison.",
+     "t": 4.78
+    },
+    {
+     "w": "Elles",
+     "t": 5.26
+    },
+    {
+     "w": "ont",
+     "t": 5.44
+    },
+    {
+     "w": "les",
+     "t": 5.52
+    },
+    {
+     "w": "codes.",
+     "t": 5.6
+    }
+   ]
+  },
+  {
+   "id": "03-machines",
+   "who": "narrateur",
+   "text": "Elles traversent la salle des machines sans courir.",
+   "start": 6.25,
+   "dur": 2.02,
+   "words": [
+    {
+     "w": "Elles",
+     "t": 6.39
+    },
+    {
+     "w": "traversent",
+     "t": 6.53
+    },
+    {
+     "w": "la",
+     "t": 6.67
+    },
+    {
+     "w": "salle",
+     "t": 6.83
+    },
+    {
+     "w": "des",
+     "t": 7.01
+    },
+    {
+     "w": "machines",
+     "t": 7.11
+    },
+    {
+     "w": "sans",
+     "t": 7.41
+    },
+    {
+     "w": "courir.",
+     "t": 7.75
+    }
+   ]
+  },
+  {
+   "id": "04-coffres",
+   "who": "narrateur",
+   "text": "La salle des coffres est au sous-sol. Deux clés et un code.",
+   "start": 8.52,
+   "dur": 2.69,
+   "words": [
+    {
+     "w": "La",
+     "t": 8.52
+    },
+    {
+     "w": "salle",
+     "t": 8.66
+    },
+    {
+     "w": "des",
+     "t": 8.88
+    },
+    {
+     "w": "coffres",
+     "t": 8.98
+    },
+    {
+     "w": "est",
+     "t": 9.26
+    },
+    {
+     "w": "au",
+     "t": 9.34
+    },
+    {
+     "w": "sous-sol.",
+     "t": 9.68
+    },
+    {
+     "w": "Deux",
+     "t": 10.02
+    },
+    {
+     "w": "clés",
+     "t": 10.18
+    },
+    {
+     "w": "et",
+     "t": 10.52
+    },
+    {
+     "w": "un",
+     "t": 10.64
+    },
+    {
+     "w": "code.",
+     "t": 10.8
+    }
+   ]
+  },
+  {
+   "id": "05-cles",
+   "who": "narrateur",
+   "text": "Elles avaient les deux clés.",
+   "start": 11.46,
+   "dur": 1.09,
+   "words": [
+    {
+     "w": "Elles",
+     "t": 11.46
+    },
+    {
+     "w": "avaient",
+     "t": 11.68
+    },
+    {
+     "w": "les",
+     "t": 11.86
+    },
+    {
+     "w": "deux",
+     "t": 12.02
+    },
+    {
+     "w": "clés.",
+     "t": 12.2
+    }
+   ]
+  },
+  {
+   "id": "06-millions",
+   "who": "narrateur",
+   "text": "Douze millions d'euros, chargés dans une camionnette de blanchisserie.",
+   "start": 12.8,
+   "dur": 2.65,
+   "words": [
+    {
+     "w": "Douze",
+     "t": 12.91
+    },
+    {
+     "w": "millions",
+     "t": 13.02
+    },
+    {
+     "w": "d'euros,",
+     "t": 13.41
+    },
+    {
+     "w": "chargés",
+     "t": 13.8
+    },
+    {
+     "w": "dans",
+     "t": 14.14
+    },
+    {
+     "w": "une",
+     "t": 14.22
+    },
+    {
+     "w": "camionnette",
+     "t": 14.38
+    },
+    {
+     "w": "de",
+     "t": 14.76
+    },
+    {
+     "w": "blanchisserie.",
+     "t": 14.86
+    }
+   ]
+  },
+  {
+   "id": "07-parties",
+   "who": "narrateur",
+   "text": "À zéro heure onze, elles sont parties.",
+   "start": 15.7,
+   "dur": 1.71,
+   "words": [
+    {
+     "w": "À",
+     "t": 15.7
+    },
+    {
+     "w": "zéro",
+     "t": 15.95
+    },
+    {
+     "w": "heure",
+     "t": 16.22
+    },
+    {
+     "w": "onze,",
+     "t": 16.49
+    },
+    {
+     "w": "elles",
+     "t": 16.76
+    },
+    {
+     "w": "sont",
+     "t": 16.84
+    },
+    {
+     "w": "parties.",
+     "t": 16.96
+    }
+   ]
+  },
+  {
+   "id": "08-cameras",
+   "who": "narrateur",
+   "text": "Et quarante-six caméras les ont filmées du début à la fin.",
+   "start": 17.66,
+   "dur": 2.65,
+   "words": [
+    {
+     "w": "Et",
+     "t": 17.66
+    },
+    {
+     "w": "quarante-six",
+     "t": 17.93
+    },
+    {
+     "w": "caméras",
+     "t": 18.2
+    },
+    {
+     "w": "les",
+     "t": 18.66
+    },
+    {
+     "w": "ont",
+     "t": 18.76
+    },
+    {
+     "w": "filmées",
+     "t": 19.0
+    },
+    {
+     "w": "du",
+     "t": 19.24
+    },
+    {
+     "w": "début",
+     "t": 19.34
+    },
+    {
+     "w": "à",
+     "t": 19.72
+    },
+    {
+     "w": "la",
+     "t": 19.92
+    },
+    {
+     "w": "fin.",
+     "t": 19.98
+    }
+   ]
+  },
+  {
+   "id": "09-oriane",
+   "who": "narrateur",
+   "text": "Six interpellations en onze jours. Oriane Vasseur, trente-quatre ans, chef d'équipe. Elle risquait dix ans.",
+   "start": 20.56,
+   "dur": 4.81,
+   "words": [
+    {
+     "w": "Six",
+     "t": 20.69
+    },
+    {
+     "w": "interpellations",
+     "t": 20.82
+    },
+    {
+     "w": "en",
+     "t": 21.48
+    },
+    {
+     "w": "onze",
+     "t": 21.73
+    },
+    {
+     "w": "jours.",
+     "t": 21.98
+    },
+    {
+     "w": "Oriane",
+     "t": 22.38
+    },
+    {
+     "w": "Vasseur,",
+     "t": 22.62
+    },
+    {
+     "w": "trente-quatre",
+     "t": 23.0
+    },
+    {
+     "w": "ans,",
+     "t": 23.38
+    },
+    {
+     "w": "chef",
+     "t": 23.8
+    },
+    {
+     "w": "d'équipe.",
+     "t": 24.15
+    },
+    {
+     "w": "Elle",
+     "t": 24.5
+    },
+    {
+     "w": "risquait",
+     "t": 24.6
+    },
+    {
+     "w": "dix",
+     "t": 24.87
+    },
+    {
+     "w": "ans.",
+     "t": 25.14
+    }
+   ]
+  },
+  {
+   "id": "10-simple",
+   "who": "procureur",
+   "text": "Quarante-six caméras. Deux cent dix minutes d'images. On voit son visage à la septième minute, sans masque. C'est le dossier le plus simple de ma carrière.",
+   "start": 25.62,
+   "dur": 6.29,
+   "words": [
+    {
+     "w": "Quarante-six",
+     "t": 25.82
+    },
+    {
+     "w": "caméras.",
+     "t": 26.02
+    },
+    {
+     "w": "Deux",
+     "t": 26.265
+    },
+    {
+     "w": "cent",
+     "t": 26.51
+    },
+    {
+     "w": "dix",
+     "t": 26.755
+    },
+    {
+     "w": "minutes",
+     "t": 27.0
+    },
+    {
+     "w": "d'images.",
+     "t": 27.5
+    },
+    {
+     "w": "On",
+     "t": 28.0
+    },
+    {
+     "w": "voit",
+     "t": 28.04
+    },
+    {
+     "w": "son",
+     "t": 28.14
+    },
+    {
+     "w": "visage",
+     "t": 28.28
+    },
+    {
+     "w": "à",
+     "t": 28.64
+    },
+    {
+     "w": "la",
+     "t": 28.74
+    },
+    {
+     "w": "septième",
+     "t": 28.98
+    },
+    {
+     "w": "minute,",
+     "t": 29.22
+    },
+    {
+     "w": "sans",
+     "t": 29.6
+    },
+    {
+     "w": "masque.",
+     "t": 29.76
+    },
+    {
+     "w": "C'est",
+     "t": 30.01
+    },
+    {
+     "w": "le",
+     "t": 30.26
+    },
+    {
+     "w": "dossier",
+     "t": 30.34
+    },
+    {
+     "w": "le",
+     "t": 30.62
+    },
+    {
+     "w": "plus",
+     "t": 30.7
+    },
+    {
+     "w": "simple",
+     "t": 30.86
+    },
+    {
+     "w": "de",
+     "t": 31.14
+    },
+    {
+     "w": "ma",
+     "t": 31.32
+    },
+    {
+     "w": "carrière.",
+     "t": 31.42
+    }
+   ]
+  },
+  {
+   "id": "11-combien",
+   "who": "avocate",
+   "text": "Combien de temps dure une autorisation de vidéoprotection, monsieur le procureur ?",
+   "start": 32.16,
+   "dur": 3.5,
+   "words": [
+    {
+     "w": "Combien",
+     "t": 32.16
+    },
+    {
+     "w": "de",
+     "t": 32.46
+    },
+    {
+     "w": "temps",
+     "t": 32.56
+    },
+    {
+     "w": "dure",
+     "t": 32.74
+    },
+    {
+     "w": "une",
+     "t": 33.02
+    },
+    {
+     "w": "autorisation",
+     "t": 33.16
+    },
+    {
+     "w": "de",
+     "t": 33.68
+    },
+    {
+     "w": "vidéoprotection,",
+     "t": 34.21
+    },
+    {
+     "w": "monsieur",
+     "t": 34.74
+    },
+    {
+     "w": "le",
+     "t": 34.9
+    },
+    {
+     "w": "procureur ?",
+     "t": 35.02
+    }
+   ]
+  },
+  {
+   "id": "12-cinqans",
+   "who": "procureur",
+   "text": "Cinq ans.",
+   "start": 35.91,
+   "dur": 0.584,
+   "words": [
+    {
+     "w": "Cinq",
+     "t": 35.91
+    },
+    {
+     "w": "ans.",
+     "t": 36.192
+    }
+   ]
+  },
+  {
+   "id": "13-expire",
+   "who": "avocate",
+   "text": "Celle du Grand-Phare a expiré le trois février de l'année dernière. Personne ne l'a renouvelée.",
+   "start": 36.744,
+   "dur": 4.32,
+   "words": [
+    {
+     "w": "Celle",
+     "t": 36.744
+    },
+    {
+     "w": "du",
+     "t": 36.944
+    },
+    {
+     "w": "Grand-Phare",
+     "t": 37.294
+    },
+    {
+     "w": "a",
+     "t": 37.644
+    },
+    {
+     "w": "expiré",
+     "t": 37.764
+    },
+    {
+     "w": "le",
+     "t": 38.224
+    },
+    {
+     "w": "trois",
+     "t": 38.384
+    },
+    {
+     "w": "février",
+     "t": 38.544
+    },
+    {
+     "w": "de",
+     "t": 38.964
+    },
+    {
+     "w": "l'année",
+     "t": 39.124
+    },
+    {
+     "w": "dernière.",
+     "t": 39.284
+    },
+    {
+     "w": "Personne",
+     "t": 39.984
+    },
+    {
+     "w": "ne",
+     "t": 40.304
+    },
+    {
+     "w": "l'a",
+     "t": 40.561
+    },
+    {
+     "w": "renouvelée.",
+     "t": 40.819
+    }
+   ]
+  },
+  {
+   "id": "14-quatorze",
+   "who": "avocate",
+   "text": "Quatorze mois. Quarante-six caméras ont tourné quatorze mois sans autorisation. Y compris cette nuit-là.",
+   "start": 41.314,
+   "dur": 4.86,
+   "words": [
+    {
+     "w": "Quatorze",
+     "t": 41.444
+    },
+    {
+     "w": "mois.",
+     "t": 41.574
+    },
+    {
+     "w": "Quarante-six",
+     "t": 41.984
+    },
+    {
+     "w": "caméras",
+     "t": 42.394
+    },
+    {
+     "w": "ont",
+     "t": 42.914
+    },
+    {
+     "w": "tourné",
+     "t": 43.054
+    },
+    {
+     "w": "quatorze",
+     "t": 43.384
+    },
+    {
+     "w": "mois",
+     "t": 43.714
+    },
+    {
+     "w": "sans",
+     "t": 44.094
+    },
+    {
+     "w": "autorisation.",
+     "t": 44.334
+    },
+    {
+     "w": "Y",
+     "t": 45.114
+    },
+    {
+     "w": "compris",
+     "t": 45.194
+    },
+    {
+     "w": "cette",
+     "t": 45.434
+    },
+    {
+     "w": "nuit-là.",
+     "t": 45.811
+    }
+   ]
+  },
+  {
+   "id": "15-victime",
+   "who": "procureur",
+   "text": "C'est une négligence du casino. De la victime. Pas d'elle.",
+   "start": 46.424,
+   "dur": 2.74,
+   "words": [
+    {
+     "w": "C'est",
+     "t": 46.494
+    },
+    {
+     "w": "une",
+     "t": 46.604
+    },
+    {
+     "w": "négligence",
+     "t": 46.744
+    },
+    {
+     "w": "du",
+     "t": 47.224
+    },
+    {
+     "w": "casino.",
+     "t": 47.364
+    },
+    {
+     "w": "De",
+     "t": 47.924
+    },
+    {
+     "w": "la",
+     "t": 48.004
+    },
+    {
+     "w": "victime.",
+     "t": 48.104
+    },
+    {
+     "w": "Pas",
+     "t": 48.624
+    },
+    {
+     "w": "d'elle.",
+     "t": 48.923
+    }
+   ]
+  },
+  {
+   "id": "16-illegal",
+   "who": "avocate",
+   "text": "C'est un système illégal. On ne condamne personne avec des preuves illégales. Même quand on sait.",
+   "start": 49.414,
+   "dur": 4.51,
+   "words": [
+    {
+     "w": "C'est",
+     "t": 49.504
+    },
+    {
+     "w": "un",
+     "t": 49.594
+    },
+    {
+     "w": "système",
+     "t": 49.674
+    },
+    {
+     "w": "illégal.",
+     "t": 49.994
+    },
+    {
+     "w": "On",
+     "t": 50.814
+    },
+    {
+     "w": "ne",
+     "t": 50.894
+    },
+    {
+     "w": "condamne",
+     "t": 50.974
+    },
+    {
+     "w": "personne",
+     "t": 51.334
+    },
+    {
+     "w": "avec",
+     "t": 51.714
+    },
+    {
+     "w": "des",
+     "t": 51.954
+    },
+    {
+     "w": "preuves",
+     "t": 52.114
+    },
+    {
+     "w": "illégales.",
+     "t": 52.374
+    },
+    {
+     "w": "Même",
+     "t": 52.974
+    },
+    {
+     "w": "quand",
+     "t": 53.154
+    },
+    {
+     "w": "on",
+     "t": 53.354
+    },
+    {
+     "w": "sait.",
+     "t": 53.534
+    }
+   ]
+  },
+  {
+   "id": "17-formulaire",
+   "who": "procureur",
+   "text": "Douze millions. Et tout le monde rentre chez soi à cause d'un formulaire.",
+   "start": 54.174,
+   "dur": 3.23,
+   "words": [
+    {
+     "w": "Douze",
+     "t": 54.284
+    },
+    {
+     "w": "millions.",
+     "t": 54.394
+    },
+    {
+     "w": "Et",
+     "t": 54.714
+    },
+    {
+     "w": "tout",
+     "t": 55.034
+    },
+    {
+     "w": "le",
+     "t": 55.254
+    },
+    {
+     "w": "monde",
+     "t": 55.354
+    },
+    {
+     "w": "rentre",
+     "t": 55.494
+    },
+    {
+     "w": "chez",
+     "t": 55.794
+    },
+    {
+     "w": "soi",
+     "t": 55.934
+    },
+    {
+     "w": "à",
+     "t": 56.234
+    },
+    {
+     "w": "cause",
+     "t": 56.474
+    },
+    {
+     "w": "d'un",
+     "t": 56.644
+    },
+    {
+     "w": "formulaire.",
+     "t": 56.814
+    }
+   ]
+  },
+  {
+   "id": "18-libre",
+   "who": "narrateur",
+   "text": "Oriane Vasseur est sortie libre. Les douze millions n'ont jamais été retrouvés.",
+   "start": 57.654,
+   "dur": 3.49,
+   "words": [
+    {
+     "w": "Oriane",
+     "t": 57.784
+    },
+    {
+     "w": "Vasseur",
+     "t": 57.934
+    },
+    {
+     "w": "est",
+     "t": 58.374
+    },
+    {
+     "w": "sortie",
+     "t": 58.594
+    },
+    {
+     "w": "libre.",
+     "t": 58.814
+    },
+    {
+     "w": "Les",
+     "t": 59.254
+    },
+    {
+     "w": "douze",
+     "t": 59.394
+    },
+    {
+     "w": "millions",
+     "t": 59.534
+    },
+    {
+     "w": "n'ont",
+     "t": 59.824
+    },
+    {
+     "w": "jamais",
+     "t": 60.114
+    },
+    {
+     "w": "été",
+     "t": 60.374
+    },
+    {
+     "w": "retrouvés.",
+     "t": 60.614
+    }
+   ]
+  },
+  {
+   "id": "19-scandale",
+   "who": "narrateur",
+   "text": "Justice, ou scandale ?",
+   "start": 61.394,
+   "dur": 1.5,
+   "words": [
+    {
+     "w": "Justice,",
+     "t": 61.394
+    },
+    {
+     "w": "ou",
+     "t": 61.794
+    },
+    {
+     "w": "scandale ?",
+     "t": 62.214
+    }
+   ]
+  }
+ ]
+}

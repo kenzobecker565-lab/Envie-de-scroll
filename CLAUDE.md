@@ -36,6 +36,29 @@ les commentaires font la portée.
   visuellement distincts (un barbu peau foncée en costume bleu, un blond en costume noir).
 - Un **épisode « verdict »** seulement pour les vidéos qui ont marché.
 
+## Le squelette d'une affaire : 18 répliques, quatre voix
+
+**C'est le seul format de la chaîne.** Quatre voix — narrateur, procureur, avocate,
+accusée — et cinq scènes : `emeute` → `video` → `fiche` → `tribunal` → `vote`.
+Références : `promo/voisine/`, `promo/maitresse/`, `promo/surveillant/`.
+
+| Répliques | Ce qu'elles font |
+|---|---|
+| 01–02 | le narrateur pose le geste, daté et chiffré |
+| 03 | « Elle s'appelle Murielle. Cinquante-deux ans. Aide à domicile. Aujourd'hui, elle est jugée. » |
+| 04–07 | deux passes procureur / avocate : la charge, puis l'image qui la retourne |
+| 08–09 | « en connaissance de cause » → « Oui. » |
+| 10–11 | « vous saviez que… » → « Je le savais. » |
+| 12–13 | « Alors pourquoi ne pas avoir… ? » → la démarche officielle qui a échoué, avec son délai |
+| 14–15 | « Et les autres ? Qui a décidé ? » → « Moi. » |
+| 16–17 | la peine chiffrée, puis le chiffre d'après qui renverse |
+| 18 | « Tu es le juré. Coupable… ou non coupable ? » |
+
+**Les temps sont fixes, les mots ne le sont pas.** Dans les trois épisodes de référence,
+les répliques 08 à 15 sont presque mot pour mot identiques (« Oui. » / « Je le savais. » /
+« Moi. »). À une vidéo par jour, ceux qui suivent la chaîne le sentent. Garder la
+mécanique exacte, réécrire la formulation à chaque affaire.
+
 ## Publication
 
 - **Une vidéo par jour, à 12 h 30.**
@@ -81,31 +104,16 @@ et `impacts()`. La règle :
 
 Référence à recopier : `promo/voisine/main.js`, constante `OUV`.
 
-## Le format « À quel moment ça devient coupable ? »
+## Essayé, puis abandonné — ne pas y revenir
 
-Deuxième pilier de la chaîne, à côté du procès. **42 s, un seul narrateur, cinq paliers.**
-Référence : `promo/niveaux/`.
+Ces dossiers restent dans le dépôt, mais la chaîne ne les reprend pas. Ne pas les
+reproposer : ce sont des décisions prises, pas des pistes ouvertes.
 
-Le procès pose sa question une fois, vers la dixième seconde, et ne la rebouge plus :
-passé ce point le spectateur peut déjà voter, donc il peut déjà partir. Ici **la
-question se repose toutes les cinq secondes** et il ne peut pas y répondre sans aller
-jusqu'au bout.
+- **Le style 3D en blocs** (`promo/cantiniere-3d/`, `promo/compteur/`, `promo/gymnase/`).
+  On reste en motion design 2D SVG.
+- **Le format à cinq paliers « À quel moment ça devient coupable ? »** (`promo/niveaux/`).
+- **Le compteur d'euros à l'écran** qui monte pendant le récit (`promo/compteur/`).
+- **La narration « Dans cette ville » avec le narrateur en juré n° 7** (`promo/gymnase/`).
 
-Les règles d'écriture :
-
-1. **Seconde personne** : « Tu es cantinière. » Aucun prénom à inventer, donc aucun
-   risque de doublon, et le spectateur est déjà dans le rôle.
-2. **Chaque palier franchit une ligne de plus**, pas « la même chose en plus gros » :
-   c'est à toi → ce n'est plus à toi → c'est un système → tu mens par écrit → un chiffre.
-3. **Le palier qui doit couper l'audience en deux est le 4**, celui où l'héroïne cesse
-   d'être généreuse pour devenir menteuse. Si le 4 ne divise pas, durcir le 5.
-4. **Un accessoire par palier, et il apparaît dès la coupe** — jamais au mot qui le
-   nomme, sinon on coupe sur un gros plan vide. Et **il disparaît au palier suivant** :
-   quatre accessoires empilés ne se lisent plus.
-5. **Une jauge à cinq crans**, vert vers rouge, fixée à l'écran : c'est le seul élément
-   qui dit « ça devient plus dur » sans une ligne de dialogue.
-6. **`voix.py` se règle autrement** : le narrateur porte toute la vidéo, donc
-   `TEMPO_NARRATEUR` descend à 1.12 (au lieu de 1.26) et `MAX_PAUSE` monte à 0.34.
-   Le silence après chaque palier est le moment où le spectateur décide.
-7. **La sortie est un chiffre** : « Réponds avec le numéro. » Ça ne coûte rien à écrire
-   et ça range le spectateur dans un camp, donc les camps se répondent.
+La seule chose retenue de ces essais est **l'ouverture en montage**, décrite ci-dessus,
+et elle existe déjà en 2D dans `promo/voisine/`.

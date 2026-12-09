@@ -43,15 +43,15 @@ celles-là.
 
 ## Le squelette : quinze répliques
 
-Trois voix : **narrateur**, **procureur**, **avocat de la défense** — plus **une seule
-réplique de l'accusée** (voir n° 11).
+Trois voix : **narrateur**, **procureur**, **avocat de la défense**. **L'accusée ne
+parle pas** : une réplique isolée au milieu d'un duel ne porte rien, et on l'a écartée.
 
 | | Réplique |
 |---|---|
 | **01** | Le geste, daté et chiffré, en une phrase. « Pendant deux ans, une cantinière a nourri des enfants dont les parents ne payaient plus la cantine. » |
 | **02** | **La preuve** : la caméra de surveillance, le registre, la photo. « Sur le registre, elle cochait "absent". Mais tous les midis, ils étaient là. » |
 | **03** | **La fiche** : « Elle s'appelle X. N ans. Tel métier depuis N ans. Jamais un incident. Aujourd'hui, elle est jugée pour Y — **et elle risque Z ans.** » |
-| **04–11** | **Huit répliques en miroir**, procureur / défense en alternance. La défense **reprend les derniers mots du procureur sous forme de question** — « Chez lui ? », « Dans son dos ? », « Falsifié ? » — mais **trois fois au maximum** (voir plus bas). La **11 est la réplique de l'accusée**. |
+| **04–11** | **Huit répliques en miroir**, quatre pour le procureur, quatre pour la défense. La défense **reprend les derniers mots du procureur sous forme de question** — « Chez lui ? », « Dans son dos ? », « Falsifié ? » — mais **trois fois au maximum** (voir plus bas). |
 | **12** | Le procureur **requiert** la peine et pose la formule froide : « Le cœur ne remplace pas la loi. » |
 | **13** | La défense **fait entrer en collision deux chiffres** : « Dix ans… pour quarante-trois enfants qui savent nager. » |
 | **14** | « Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. » |
@@ -71,10 +71,10 @@ changements à appliquer à partir de maintenant.
    concret avec un innocent nommé qui a payé le geste** : la mère qui, elle, payait plein
    tarif et s'est endettée ; l'enfant qui a perdu sa place. Sans ça, il n'y a pas de débat,
    donc pas de commentaires.
-3. **L'accusée parle une fois, à la réplique 11.** Dans les cinq, elle est muette du
-   début à la fin ; on parle d'elle, jamais elle. Une seule phrase, courte, factuelle,
-   sans plaidoirie — « Je savais. J'ai regardé l'assiette, et j'ai servi. » C'est le
-   sommet émotionnel, et c'est sur son intention que l'audience se dispute.
+3. **Des arguments, pas des postures.** Chaque réplique du duel porte un fait
+   vérifiable : un nombre d'appels et ses relevés, une date, une somme, un nom. « C'est
+   un drame, mais ce n'est pas à elle de décider » ne contre rien. « Le 115, la mère
+   l'a appelé quarante et une fois ; trente-neuf fois "pas de place" » contre.
 4. **Ne pas répéter la forme de la maxime.** « La loi ne connaît pas les canicules »,
    « Le cœur ne remplace pas la loi », « La colère, même juste, ne donne aucun droit » :
    trois fois la même tournure. Varier, ou couper court.

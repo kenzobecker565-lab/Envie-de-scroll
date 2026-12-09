@@ -1,0 +1,94 @@
+{
+  "_doc": "« La chambre 214 » (affaire fictive). Premier épisode écrit avec les règles révisées de CLAUDE.md : quinze répliques, peine annoncée dès la fiche, question en écho plafonnée à trois, procureur doté d'un argument concret avec un innocent nommé (Delphine), accusée muette, duel qui accélère, sortie fondue en une seule réplique. Écrit pour qu'un verdict « coupable » tienne debout : Sylvie a laissé une autre femme porter la faute pendant deux mois. Voix : narrateur, procureur, défense.",
+  "voices": {
+    "narrateur": { "name": "narrateur", "file": "media/narrateur.wav" },
+    "procureur": { "name": "procureur", "file": "media/procureur.wav" },
+    "defense": { "name": "defense", "file": "media/defense.wav" }
+  },
+  "lines": [
+    {
+      "id": "01-chambre",
+      "voice": "narrateur",
+      "cible": 5.5,
+      "text": "Pendant cinq mois, une femme de chambre a logé une mère et son fils de six ans dans les chambres vides de son hôtel. Chaque nuit, de vingt-trois heures à six heures."
+    },
+    {
+      "id": "02-logiciel",
+      "voice": "narrateur",
+      "cible": 4.5,
+      "text": "Dans le logiciel de l'hôtel, la chambre passait en « hors service, fuite d'eau ». Cent quarante-huit fois. Et chaque matin, le lit était refait."
+    },
+    {
+      "id": "03-sylvie",
+      "voice": "narrateur",
+      "cible": 5.0,
+      "text": "Elle s'appelle Sylvie. Quarante-neuf ans. Femme de chambre depuis vingt-deux ans. Jamais un avertissement. Aujourd'hui elle est jugée pour abus de confiance et faux. Elle risque cinq ans."
+    },
+    {
+      "id": "04-passe",
+      "voice": "procureur",
+      "cible": 6.0,
+      "text": "Ces chambres ne lui appartiennent pas. Elle les a ouvertes avec un passe qu'on lui confie pour refaire les lits, pas pour y installer des gens. Cinq mois. Cent quarante-huit nuits."
+    },
+    {
+      "id": "05-clio",
+      "voice": "defense",
+      "cible": 6.0,
+      "text": "Installer des gens ? Il y avait un enfant de six ans. On était en novembre. La veille, ils dormaient dans une Clio, sur le parking du centre commercial."
+    },
+    {
+      "id": "06-delphine",
+      "voice": "procureur",
+      "cible": 5.4,
+      "text": "Pendant ce temps, l'hôtel a cherché qui bloquait ses chambres. Il a trouvé Delphine. Vingt-trois ans, réceptionniste de nuit, en période d'essai. Licenciée pour faute lourde."
+    },
+    {
+      "id": "07-lettre",
+      "voice": "defense",
+      "cible": 5.4,
+      "text": "Sylvie s'est dénoncée. Elle a écrit au directeur, elle a tout repris à son compte, nom par nom, date par date. C'est sa lettre qui l'a mise sur ce banc."
+    },
+    {
+      "id": "08-deuxmois",
+      "voice": "procureur",
+      "cible": 4.6,
+      "text": "Deux mois plus tard. Delphine avait déjà vidé son casier. Elle avait déjà expliqué à sa mère pourquoi elle rentrait. Deux mois pendant lesquels Sylvie savait."
+    },
+    {
+      "id": "09-choix",
+      "voice": "defense",
+      "cible": 4.6,
+      "text": "Deux mois pendant lesquels, si elle parlait, l'enfant retournait dans la voiture. Elle a choisi. Et le jour où la mère a eu un logement, elle a parlé."
+    },
+    {
+      "id": "10-115",
+      "voice": "procureur",
+      "cible": 3.8,
+      "text": "Ce choix ne lui revenait pas. Il y a le cent quinze. Il y a les associations, la mairie, les services sociaux."
+    },
+    {
+      "id": "11-releves",
+      "voice": "defense",
+      "cible": 3.8,
+      "text": "Le cent quinze, la mère l'a appelé quarante et une fois. Elle a les relevés. Trente-neuf fois : pas de place. Deux fois, personne n'a décroché."
+    },
+    {
+      "id": "12-requiers",
+      "voice": "procureur",
+      "cible": 3.2,
+      "text": "Je requiers cinq ans. On ne répare pas une injustice en en fabriquant une autre."
+    },
+    {
+      "id": "13-chiffres",
+      "voice": "defense",
+      "cible": 3.2,
+      "text": "Cinq ans de prison. Cent quarante-huit nuits au chaud pour un enfant de six ans. Dites-moi lequel de ces deux chiffres est le scandale."
+    },
+    {
+      "id": "14-jury",
+      "voice": "narrateur",
+      "cible": 4.0,
+      "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures."
+    }
+  ]
+}

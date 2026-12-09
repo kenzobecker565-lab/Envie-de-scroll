@@ -288,14 +288,15 @@ const COULOIR = scene('couloir', (L) => {
     fill: 'url(#warm)',
     opacity: 0.85,
   }, L.actor)
-  // Pas d'ombre portée : à cette perspective elle ne se lit pas comme quelqu'un.
-  // C'est la nappe de lumière, les petites chaussures et le chariot qui racontent.
+  // Sylvie, debout dans le couloir devant la 214 : c'est elle le premier visage,
+  // comme la cantinière derrière son comptoir dans l'épisode à 399 K.
+  const sylvie = makePerson(L.actor, SYLVIE)
   // Les petites chaussures, au bord de la lumière.
   const sh = shoes(L.actor)
   place(sh, 744, 1336, 1.16, -6)
   // Le chariot, au premier plan.
   const cart = chariot(L.front)
-  place(cart, 158, 1880, 0.78, -1)
+  place(cart, 252, 2070, 1.18, -1)
   // Les poussières qui montent dans la lumière.
   const r = rng(11)
   const motes = Array.from({ length: 44 }, () => ({
@@ -306,7 +307,7 @@ const COULOIR = scene('couloir', (L) => {
     ph: r() * 6,
     a: 0.12 + r() * 0.35,
   }))
-  return { slit, wedge, motes, cart }
+  return { slit, wedge, sylvie, motes, cart }
 })
 
 // --------------------------------------- 2 · la preuve : le logiciel, puis le lit
@@ -830,11 +831,23 @@ function seek(t) {
     // au moment où la chambre 214 est nommée.
     const dive = prog(t, T_CHBS - 0.5, 1.2, ease.io3)
     cam(COULOIR, t, {
-      zoom: lerp(1.04, 1.26, dive) * (1 + 0.012 * t),
+      zoom: lerp(1.04, 1.18, dive) * (1 + 0.012 * t),
       cx: lerp(540, 566, dive),
       cy: lerp(1120, 1040, dive),
       push: 0.004,
       hand: 1.6,
+    })
+    // Sylvie : respiration, le regard qui glisse vers la porte entrouverte.
+    COULOIR.sylvie.update(t, {
+      x: 322,
+      y: 1346,
+      scale: 0.8,
+      brows: t > T_CHBS - 0.4 ? 'sad' : 'neutral',
+      look: [0.16 + 0.05 * Math.sin(t * 0.8), -0.04],
+      armR: [0.02 + 0.02 * Math.sin(t * 1.1), 0.42],
+      armL: [0.02, 0.48],
+      seed: 3.1,
+      headTilt: 0.05 + 0.03 * Math.sin(t * 0.9),
     })
     // La lumière respire ; l'ombre bouge à peine.
     const breath = 0.78 + 0.1 * Math.sin(t * 1.7) + 0.04 * Math.sin(t * 5.3)

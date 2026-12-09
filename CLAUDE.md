@@ -192,6 +192,32 @@ une passe complète coûte sept minutes, une planche d'images en coûte deux.
 
 `cues.js` doit exporter `signature`, sinon `proces/marque.mjs` échoue.
 
+### Le son : les bruitages ne doivent jamais couvrir la voix
+
+Mesuré sur `chambre` et `troisieme` : la voix est normalisée à −16 LUFS, la
+musique à −26, **mais le bus `sfx` n'est normalisé nulle part** — il vaut la
+somme des gains individuels, donc il dérive dès qu'on ajoute des sons, sans
+que rien ne le signale. Il sort à environ −18,6 LUFS, soit **2,6 dB seulement
+sous la voix**, quand la musique est 10 dB dessous. Et dans `mix`, il ne baisse
+que de 25 % sous la voix (`[B.sfx, 1, 0.25]`) contre 40 % pour la musique.
+
+À appliquer au prochain épisode :
+
+- **Normaliser le bus `sfx`** comme les deux autres : `setLoudness(B.sfx, -24)`.
+  Sans ça, chaque nouvel épisode monte un peu plus que le précédent.
+- **Passer son ducking à `0.45`** dans `mix`, au moins autant que la musique.
+- **Les sons tenus sont les coupables, pas les impacts.** Un tampon ou un boom
+  dure 0,3 s et ne gêne rien ; le feu qui crépite, l'essence qui coule, la
+  pluie, le vent, la rumeur de foule durent plusieurs secondes et masquent la
+  voix en continu. Les tenir **8 dB sous les sons d'impact**, et les laisser
+  surtout dans les respirations entre deux répliques.
+- **Un bandpass dont la fréquence passe sous zéro diverge** et peut envoyer le
+  bus à plusieurs centaines (vu sur `pour()` dans `troisieme`, pic à 791, toute
+  la piste écrasée de 22 dB à la normalisation). Toute fréquence modulée doit
+  rester franchement positive.
+- **Vérifier avant de rendre** : la médiane du RMS par seconde doit tomber vers
+  −16 dB, comme `chambre`. Nettement plus bas, un bus explose quelque part.
+
 ## Archive : le 3D en blocs
 
 Trois épisodes ont été fabriqués en motion design 3D en blocs (Three.js) :

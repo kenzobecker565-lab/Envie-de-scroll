@@ -722,9 +722,9 @@ fs(tag('1er · 2e', 'pill', { t0: Wd('10', 'frappe') - 0.1, t1: Wd('10', 'pas') 
 fs(tag('PAS AU TROISIÈME', 'slam white', { t0: Wd('10', 'pas') - 0.06, t1: E('10') + 0.1, y: 256, rot: -3, from: 2.6, dur: 0.2 }), 92)
 fs(tag('LES POMPIERS L’ONT ÉCRIT', 'pill', { t0: S('11') + 0.05, t1: Wd('11', 'essaye') - 0.1, y: 250, rot: -2 }), 46)
 fs(tag('ELLE S’EST EFFONDRÉE', 'slam yellow', { t0: Wd('11', 'effondree') - 0.06, t1: E('11') + 0.1, y: 256, rot: -3, from: 2.4, dur: 0.2 }), 76)
-fs(tag('40 PERSONNES DORMAIENT', 'slam white', { t0: Wd('12', 'quarante') - 0.06, t1: Wd('12', 'requiers') - 0.1, y: 372, rot: -2, from: 2.4, dur: 0.2 }), 72)
+fs(tag('40 PERSONNES DORMAIENT', 'slam white', { t0: Wd('12', 'quarante') - 0.06, t1: Wd('12', 'requiers') - 0.1, y: 372, rot: -2, from: 2.4, dur: 0.2 }), 64)
 fs(tag('20 ANS', 'slam yellow', { t0: Wd('13', 'vingt') - 0.06, t1: Wd('13', 'quatorze') - 0.1, y: 356, rot: -3, from: 2.6, dur: 0.2 }), 170)
-fs(tag('14 APPELS SANS RÉPONSE', 'slam yellow', { t0: Wd('13', 'quatorze') - 0.06, t1: E('13') + 0.15, y: 356, rot: -3, from: 3, dur: 0.2 }), 78)
+fs(tag('SANS RÉPONSE', 'slam yellow', { t0: Wd('13', 'quatorze') - 0.06, t1: E('13') + 0.15, y: 356, rot: -3, from: 3, dur: 0.2 }), 86)
 
 // --- La sortie, en une seule fois.
 fs(tag('TU ES LE JURÉ', 'big white', { t0: Wd('14', 'jure') - 0.15, y: 320, from: 1.4, dur: 0.5 }), 110)

@@ -1,0 +1,104 @@
+{
+ "_doc": "« Le troisième » (affaire fictive). Première affaire criminelle de la chaîne, et la première écrite pour que le procureur puisse gagner : Carole a mis le feu à la porte du dealer qui recrutait son fils, et Yvette, 81 ans, sa propre patiente, est morte au troisième étage. Quinze répliques ramenées à quatorze (sortie fondue). Peine encourue à la fiche (03), peine requise à la 12. Une seule question en écho (« Yvette ? », 07). L'accusée ne parle pas. Le feu et le corps ne sont jamais montrés. Voix ElevenLabs : Nicolas, Paul K, Ilan.",
+ "voices": {
+  "narrateur": {
+   "name": "narrateur",
+   "file": "media/narrateur.wav"
+  },
+  "procureur": {
+   "name": "procureur",
+   "file": "media/procureur.wav"
+  },
+  "avocate": {
+   "name": "avocate",
+   "file": "media/avocate.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "01-feu",
+   "who": "narrateur",
+   "text": "Une mère a mis le feu à la porte du dealer qui recrutait son fils de quatorze ans.",
+   "cible": 4.6,
+   "gap": 0
+  },
+  {
+   "id": "02-ticket",
+   "who": "narrateur",
+   "text": "Ticket de caisse, une heure douze : cinq litres d'essence. Quarante minutes plus tard, le feu monte l'escalier. Au troisième, Yvette ne sort pas.",
+   "cible": 5.5
+  },
+  {
+   "id": "03-carole",
+   "who": "narrateur",
+   "text": "Elle s'appelle Carole. Trente-neuf ans. Aide-soignante, trois enfants, jamais condamnée. Aujourd'hui, elle risque la perpétuité.",
+   "cible": 5.2
+  },
+  {
+   "id": "04-escalier",
+   "who": "procureur",
+   "text": "Deux heures du matin. Vingt-trois logements, une seule cage d'escalier. Elle a versé l'essence au pied de la porte, puis elle est sortie par là.",
+   "cible": 5.4
+  },
+  {
+   "id": "05-mains",
+   "who": "avocate",
+   "text": "Quatorze mains courantes en dix-huit mois. Neuf signalements du point de deal. En février, son fils a été planté en bas de l'immeuble.",
+   "cible": 5.4
+  },
+  {
+   "id": "06-yvette",
+   "who": "procureur",
+   "text": "Yvette dormait au troisième. Elle a appelé les pompiers à deux heures sept. On l'a retrouvée derrière sa porte.",
+   "cible": 5.1
+  },
+  {
+   "id": "07-soins",
+   "who": "avocate",
+   "text": "Yvette ? Elle connaissait Carole. C'est Carole qui lui faisait ses soins trois matins par semaine, depuis quatre ans.",
+   "cible": 5.0
+  },
+  {
+   "id": "08-savait",
+   "who": "procureur",
+   "text": "Elle savait qui dormait au-dessus. Elle connaissait l'escalier, les horaires. Et elle a versé l'essence.",
+   "cible": 4.4
+  },
+  {
+   "id": "09-fumee",
+   "who": "avocate",
+   "text": "Elle a tapé à toutes les portes du premier et du deuxième. Les pompiers l'ont sortie de la fumée, intubée douze jours.",
+   "cible": 4.4
+  },
+  {
+   "id": "10-troisieme",
+   "who": "procureur",
+   "text": "Elle a frappé au premier et au deuxième. Pas au troisième. Le troisième, c'était Yvette.",
+   "cible": 4.0
+  },
+  {
+   "id": "11-pompiers",
+   "who": "avocate",
+   "text": "Les pompiers l'ont écrit : au-dessus du deuxième, personne ne passait plus. Elle a essayé. Elle s'est effondrée.",
+   "cible": 4.2
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Pas une porte. Un immeuble. Quarante personnes qui dormaient. Je requiers vingt ans.",
+   "cible": 3.5
+  },
+  {
+   "id": "13-chiffres",
+   "who": "avocate",
+   "text": "Vingt ans de prison… pour quatorze mains courantes auxquelles personne n'a jamais répondu.",
+   "cible": 3.4
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures.",
+   "cible": 3.6
+  }
+ ]
+}

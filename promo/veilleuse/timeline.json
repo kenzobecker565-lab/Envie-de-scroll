@@ -1,0 +1,1196 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 68.42,
+ "lines": [
+  {
+   "id": "01-code",
+   "who": "narrateur",
+   "text": "Une veilleuse de nuit a donné le code d'un local chauffé à une mère et son bébé qui dormaient dans une voiture.",
+   "start": 0.25,
+   "dur": 4.561,
+   "words": [
+    {
+     "w": "Une",
+     "t": 0.25
+    },
+    {
+     "w": "veilleuse",
+     "t": 0.39
+    },
+    {
+     "w": "de",
+     "t": 0.67
+    },
+    {
+     "w": "nuit",
+     "t": 0.79
+    },
+    {
+     "w": "a",
+     "t": 0.99
+    },
+    {
+     "w": "donné",
+     "t": 1.21
+    },
+    {
+     "w": "le",
+     "t": 1.37
+    },
+    {
+     "w": "code",
+     "t": 1.47
+    },
+    {
+     "w": "d'un",
+     "t": 1.66
+    },
+    {
+     "w": "local",
+     "t": 1.85
+    },
+    {
+     "w": "chauffé",
+     "t": 2.09
+    },
+    {
+     "w": "à",
+     "t": 2.57
+    },
+    {
+     "w": "une",
+     "t": 2.69
+    },
+    {
+     "w": "mère",
+     "t": 2.79
+    },
+    {
+     "w": "et",
+     "t": 3.03
+    },
+    {
+     "w": "son",
+     "t": 3.15
+    },
+    {
+     "w": "bébé",
+     "t": 3.27
+    },
+    {
+     "w": "qui",
+     "t": 3.63
+    },
+    {
+     "w": "dormaient",
+     "t": 3.77
+    },
+    {
+     "w": "dans",
+     "t": 4.07
+    },
+    {
+     "w": "une",
+     "t": 4.15
+    },
+    {
+     "w": "voiture.",
+     "t": 4.27
+    }
+   ]
+  },
+  {
+   "id": "02-registre",
+   "who": "narrateur",
+   "text": "Sur le registre de ronde, deux cent douze fois la même ligne : local technique, vérifié, vide. Le local n'était pas vide.",
+   "start": 5.061,
+   "dur": 4.85,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 5.061
+    },
+    {
+     "w": "le",
+     "t": 5.201
+    },
+    {
+     "w": "registre",
+     "t": 5.281
+    },
+    {
+     "w": "de",
+     "t": 5.581
+    },
+    {
+     "w": "ronde,",
+     "t": 5.641
+    },
+    {
+     "w": "deux",
+     "t": 5.831
+    },
+    {
+     "w": "cent",
+     "t": 6.021
+    },
+    {
+     "w": "douze",
+     "t": 6.211
+    },
+    {
+     "w": "fois",
+     "t": 6.401
+    },
+    {
+     "w": "la",
+     "t": 6.621
+    },
+    {
+     "w": "même",
+     "t": 6.701
+    },
+    {
+     "w": "ligne :",
+     "t": 6.781
+    },
+    {
+     "w": "local",
+     "t": 7.161
+    },
+    {
+     "w": "technique,",
+     "t": 7.321
+    },
+    {
+     "w": "vérifié,",
+     "t": 7.921
+    },
+    {
+     "w": "vide.",
+     "t": 8.501
+    },
+    {
+     "w": "Le",
+     "t": 8.861
+    },
+    {
+     "w": "local",
+     "t": 8.941
+    },
+    {
+     "w": "n'était",
+     "t": 9.151
+    },
+    {
+     "w": "pas",
+     "t": 9.361
+    },
+    {
+     "w": "vide.",
+     "t": 9.501
+    }
+   ]
+  },
+  {
+   "id": "03-agnes",
+   "who": "narrateur",
+   "text": "Elle s'appelle Agnès. Cinquante-deux ans. Veilleuse de nuit depuis onze ans. Jamais un incident. Aujourd'hui, elle risque cinq ans.",
+   "start": 10.161,
+   "dur": 4.77,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.161
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.331
+    },
+    {
+     "w": "Agnès.",
+     "t": 10.501
+    },
+    {
+     "w": "Cinquante-deux",
+     "t": 10.911
+    },
+    {
+     "w": "ans.",
+     "t": 11.321
+    },
+    {
+     "w": "Veilleuse",
+     "t": 11.661
+    },
+    {
+     "w": "de",
+     "t": 11.901
+    },
+    {
+     "w": "nuit",
+     "t": 12.001
+    },
+    {
+     "w": "depuis",
+     "t": 12.141
+    },
+    {
+     "w": "onze",
+     "t": 12.361
+    },
+    {
+     "w": "ans.",
+     "t": 12.581
+    },
+    {
+     "w": "Jamais",
+     "t": 12.821
+    },
+    {
+     "w": "un",
+     "t": 13.081
+    },
+    {
+     "w": "incident.",
+     "t": 13.241
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 13.711
+    },
+    {
+     "w": "elle",
+     "t": 14.181
+    },
+    {
+     "w": "risque",
+     "t": 14.261
+    },
+    {
+     "w": "cinq",
+     "t": 14.471
+    },
+    {
+     "w": "ans.",
+     "t": 14.681
+    }
+   ]
+  },
+  {
+   "id": "04-poste",
+   "who": "procureur",
+   "text": "Cent quatre-vingts logements. Une veilleuse, un poste, un bouton d'appel. Les nuits de janvier, elle était deux étages plus bas.",
+   "start": 15.181,
+   "dur": 5.12,
+   "words": [
+    {
+     "w": "Cent",
+     "t": 15.281
+    },
+    {
+     "w": "quatre-vingts",
+     "t": 15.381
+    },
+    {
+     "w": "logements.",
+     "t": 15.481
+    },
+    {
+     "w": "Une",
+     "t": 16.041
+    },
+    {
+     "w": "veilleuse,",
+     "t": 16.241
+    },
+    {
+     "w": "un",
+     "t": 16.681
+    },
+    {
+     "w": "poste,",
+     "t": 16.921
+    },
+    {
+     "w": "un",
+     "t": 17.381
+    },
+    {
+     "w": "bouton",
+     "t": 17.501
+    },
+    {
+     "w": "d'appel.",
+     "t": 17.771
+    },
+    {
+     "w": "Les",
+     "t": 18.041
+    },
+    {
+     "w": "nuits",
+     "t": 18.281
+    },
+    {
+     "w": "de",
+     "t": 18.441
+    },
+    {
+     "w": "janvier,",
+     "t": 18.521
+    },
+    {
+     "w": "elle",
+     "t": 18.961
+    },
+    {
+     "w": "était",
+     "t": 19.161
+    },
+    {
+     "w": "deux",
+     "t": 19.301
+    },
+    {
+     "w": "étages",
+     "t": 19.541
+    },
+    {
+     "w": "plus",
+     "t": 19.841
+    },
+    {
+     "w": "bas.",
+     "t": 19.981
+    }
+   ]
+  },
+  {
+   "id": "05-nino",
+   "who": "avocate",
+   "text": "Le bébé s'appelle Nino. Huit mois, trois bronchiolites en six semaines. La nuit du neuf janvier, dehors, il faisait moins quatre.",
+   "start": 20.551,
+   "dur": 4.98,
+   "words": [
+    {
+     "w": "Le",
+     "t": 20.551
+    },
+    {
+     "w": "bébé",
+     "t": 20.671
+    },
+    {
+     "w": "s'appelle",
+     "t": 20.911
+    },
+    {
+     "w": "Nino.",
+     "t": 21.151
+    },
+    {
+     "w": "Huit",
+     "t": 21.431
+    },
+    {
+     "w": "mois,",
+     "t": 21.711
+    },
+    {
+     "w": "trois",
+     "t": 21.941
+    },
+    {
+     "w": "bronchiolites",
+     "t": 22.171
+    },
+    {
+     "w": "en",
+     "t": 22.591
+    },
+    {
+     "w": "six",
+     "t": 22.701
+    },
+    {
+     "w": "semaines.",
+     "t": 22.811
+    },
+    {
+     "w": "La",
+     "t": 23.231
+    },
+    {
+     "w": "nuit",
+     "t": 23.311
+    },
+    {
+     "w": "du",
+     "t": 23.411
+    },
+    {
+     "w": "neuf",
+     "t": 23.531
+    },
+    {
+     "w": "janvier,",
+     "t": 23.651
+    },
+    {
+     "w": "dehors,",
+     "t": 24.231
+    },
+    {
+     "w": "il",
+     "t": 24.691
+    },
+    {
+     "w": "faisait",
+     "t": 24.751
+    },
+    {
+     "w": "moins",
+     "t": 24.931
+    },
+    {
+     "w": "quatre.",
+     "t": 25.241
+    }
+   ]
+  },
+  {
+   "id": "06-lemoine",
+   "who": "procureur",
+   "text": "Le quatorze février, monsieur Lemoine, quatre-vingt-un ans, est tombé dans l'escalier du bâtiment C. Il a appuyé sur son bouton. Deux heures au sol.",
+   "start": 25.781,
+   "dur": 5.85,
+   "words": [
+    {
+     "w": "Le",
+     "t": 25.781
+    },
+    {
+     "w": "quatorze",
+     "t": 25.971
+    },
+    {
+     "w": "février,",
+     "t": 26.161
+    },
+    {
+     "w": "monsieur",
+     "t": 26.571
+    },
+    {
+     "w": "Lemoine,",
+     "t": 26.981
+    },
+    {
+     "w": "quatre-vingt-un",
+     "t": 27.391
+    },
+    {
+     "w": "ans,",
+     "t": 27.801
+    },
+    {
+     "w": "est",
+     "t": 28.161
+    },
+    {
+     "w": "tombé",
+     "t": 28.241
+    },
+    {
+     "w": "dans",
+     "t": 28.481
+    },
+    {
+     "w": "l'escalier",
+     "t": 28.711
+    },
+    {
+     "w": "du",
+     "t": 28.941
+    },
+    {
+     "w": "bâtiment",
+     "t": 29.041
+    },
+    {
+     "w": "C.",
+     "t": 29.301
+    },
+    {
+     "w": "Il",
+     "t": 29.681
+    },
+    {
+     "w": "a",
+     "t": 29.761
+    },
+    {
+     "w": "appuyé",
+     "t": 29.841
+    },
+    {
+     "w": "sur",
+     "t": 30.161
+    },
+    {
+     "w": "son",
+     "t": 30.261
+    },
+    {
+     "w": "bouton.",
+     "t": 30.401
+    },
+    {
+     "w": "Deux",
+     "t": 30.701
+    },
+    {
+     "w": "heures",
+     "t": 30.941
+    },
+    {
+     "w": "au",
+     "t": 31.181
+    },
+    {
+     "w": "sol.",
+     "t": 31.281
+    }
+   ]
+  },
+  {
+   "id": "07-central",
+   "who": "avocate",
+   "text": "Deux heures ? Le bouton de monsieur Lemoine sonnait au central, pas dans la loge. Agnès l'avait signalé onze fois.",
+   "start": 31.881,
+   "dur": 4.61,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 31.881
+    },
+    {
+     "w": "heures ?",
+     "t": 32.141
+    },
+    {
+     "w": "Le",
+     "t": 32.521
+    },
+    {
+     "w": "bouton",
+     "t": 32.581
+    },
+    {
+     "w": "de",
+     "t": 32.841
+    },
+    {
+     "w": "monsieur",
+     "t": 32.971
+    },
+    {
+     "w": "Lemoine",
+     "t": 33.101
+    },
+    {
+     "w": "sonnait",
+     "t": 33.381
+    },
+    {
+     "w": "au",
+     "t": 33.661
+    },
+    {
+     "w": "central,",
+     "t": 33.701
+    },
+    {
+     "w": "pas",
+     "t": 34.261
+    },
+    {
+     "w": "dans",
+     "t": 34.381
+    },
+    {
+     "w": "la",
+     "t": 34.481
+    },
+    {
+     "w": "loge.",
+     "t": 34.581
+    },
+    {
+     "w": "Agnès",
+     "t": 34.921
+    },
+    {
+     "w": "l'avait",
+     "t": 35.161
+    },
+    {
+     "w": "signalé",
+     "t": 35.401
+    },
+    {
+     "w": "onze",
+     "t": 35.821
+    },
+    {
+     "w": "fois.",
+     "t": 36.041
+    }
+   ]
+  },
+  {
+   "id": "08-vide",
+   "who": "procureur",
+   "text": "Elle a donné un code qui n'était pas le sien. Le tableau électrique, les produits, les vannes. Et elle a écrit : vide.",
+   "start": 36.741,
+   "dur": 4.68,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 36.741
+    },
+    {
+     "w": "a",
+     "t": 36.841
+    },
+    {
+     "w": "donné",
+     "t": 36.921
+    },
+    {
+     "w": "un",
+     "t": 37.041
+    },
+    {
+     "w": "code",
+     "t": 37.161
+    },
+    {
+     "w": "qui",
+     "t": 37.361
+    },
+    {
+     "w": "n'était",
+     "t": 37.491
+    },
+    {
+     "w": "pas",
+     "t": 37.621
+    },
+    {
+     "w": "le",
+     "t": 37.781
+    },
+    {
+     "w": "sien.",
+     "t": 37.881
+    },
+    {
+     "w": "Le",
+     "t": 38.221
+    },
+    {
+     "w": "tableau",
+     "t": 38.281
+    },
+    {
+     "w": "électrique,",
+     "t": 38.521
+    },
+    {
+     "w": "les",
+     "t": 39.101
+    },
+    {
+     "w": "produits,",
+     "t": 39.161
+    },
+    {
+     "w": "les",
+     "t": 39.741
+    },
+    {
+     "w": "vannes.",
+     "t": 39.841
+    },
+    {
+     "w": "Et",
+     "t": 40.301
+    },
+    {
+     "w": "elle",
+     "t": 40.341
+    },
+    {
+     "w": "a",
+     "t": 40.461
+    },
+    {
+     "w": "écrit :",
+     "t": 40.521
+    },
+    {
+     "w": "vide.",
+     "t": 41.041
+    }
+   ]
+  },
+  {
+   "id": "09-mars",
+   "who": "avocate",
+   "text": "La demande de logement d'urgence de Sabrina a été déposée en mars. En décembre, elle était toujours en cours d'instruction.",
+   "start": 41.671,
+   "dur": 4.47,
+   "words": [
+    {
+     "w": "La",
+     "t": 41.671
+    },
+    {
+     "w": "demande",
+     "t": 41.791
+    },
+    {
+     "w": "de",
+     "t": 41.971
+    },
+    {
+     "w": "logement",
+     "t": 42.131
+    },
+    {
+     "w": "d'urgence",
+     "t": 42.371
+    },
+    {
+     "w": "de",
+     "t": 42.611
+    },
+    {
+     "w": "Sabrina",
+     "t": 42.751
+    },
+    {
+     "w": "a",
+     "t": 43.051
+    },
+    {
+     "w": "été",
+     "t": 43.311
+    },
+    {
+     "w": "déposée",
+     "t": 43.411
+    },
+    {
+     "w": "en",
+     "t": 43.771
+    },
+    {
+     "w": "mars.",
+     "t": 43.831
+    },
+    {
+     "w": "En",
+     "t": 44.271
+    },
+    {
+     "w": "décembre,",
+     "t": 44.291
+    },
+    {
+     "w": "elle",
+     "t": 44.811
+    },
+    {
+     "w": "était",
+     "t": 44.891
+    },
+    {
+     "w": "toujours",
+     "t": 45.011
+    },
+    {
+     "w": "en",
+     "t": 45.331
+    },
+    {
+     "w": "cours",
+     "t": 45.511
+    },
+    {
+     "w": "d'instruction.",
+     "t": 45.839
+    }
+   ]
+  },
+  {
+   "id": "10-signe",
+   "who": "procureur",
+   "text": "Onze ans de métier. Elle connaissait le règlement. Elle a signé deux cent douze fois une ligne fausse.",
+   "start": 46.391,
+   "dur": 4.08,
+   "words": [
+    {
+     "w": "Onze",
+     "t": 46.521
+    },
+    {
+     "w": "ans",
+     "t": 46.651
+    },
+    {
+     "w": "de",
+     "t": 46.771
+    },
+    {
+     "w": "métier.",
+     "t": 46.871
+    },
+    {
+     "w": "Elle",
+     "t": 47.311
+    },
+    {
+     "w": "connaissait",
+     "t": 47.391
+    },
+    {
+     "w": "le",
+     "t": 47.791
+    },
+    {
+     "w": "règlement.",
+     "t": 47.851
+    },
+    {
+     "w": "Elle",
+     "t": 48.331
+    },
+    {
+     "w": "a",
+     "t": 48.411
+    },
+    {
+     "w": "signé",
+     "t": 48.511
+    },
+    {
+     "w": "deux",
+     "t": 48.706
+    },
+    {
+     "w": "cent",
+     "t": 48.901
+    },
+    {
+     "w": "douze",
+     "t": 49.096
+    },
+    {
+     "w": "fois",
+     "t": 49.291
+    },
+    {
+     "w": "une",
+     "t": 49.571
+    },
+    {
+     "w": "ligne",
+     "t": 49.751
+    },
+    {
+     "w": "fausse.",
+     "t": 49.931
+    }
+   ]
+  },
+  {
+   "id": "11-propre",
+   "who": "avocate",
+   "text": "Deux cent douze nuits. Pas un vol, pas une dégradation, pas un accident. Le matin, le local était propre.",
+   "start": 50.721,
+   "dur": 4.11,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 50.881
+    },
+    {
+     "w": "cent",
+     "t": 51.041
+    },
+    {
+     "w": "douze",
+     "t": 51.201
+    },
+    {
+     "w": "nuits.",
+     "t": 51.361
+    },
+    {
+     "w": "Pas",
+     "t": 51.521
+    },
+    {
+     "w": "un",
+     "t": 51.581
+    },
+    {
+     "w": "vol,",
+     "t": 51.721
+    },
+    {
+     "w": "pas",
+     "t": 52.081
+    },
+    {
+     "w": "une",
+     "t": 52.181
+    },
+    {
+     "w": "dégradation,",
+     "t": 52.301
+    },
+    {
+     "w": "pas",
+     "t": 52.901
+    },
+    {
+     "w": "un",
+     "t": 53.001
+    },
+    {
+     "w": "accident.",
+     "t": 53.101
+    },
+    {
+     "w": "Le",
+     "t": 53.541
+    },
+    {
+     "w": "matin,",
+     "t": 53.601
+    },
+    {
+     "w": "le",
+     "t": 54.001
+    },
+    {
+     "w": "local",
+     "t": 54.081
+    },
+    {
+     "w": "était",
+     "t": 54.241
+    },
+    {
+     "w": "propre.",
+     "t": 54.401
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Pas un oubli. Deux cent douze mensonges. Je requiers cinq ans.",
+   "start": 55.081,
+   "dur": 3.0,
+   "words": [
+    {
+     "w": "Pas",
+     "t": 55.081
+    },
+    {
+     "w": "un",
+     "t": 55.221
+    },
+    {
+     "w": "oubli.",
+     "t": 55.461
+    },
+    {
+     "w": "Deux",
+     "t": 55.701
+    },
+    {
+     "w": "cent",
+     "t": 55.941
+    },
+    {
+     "w": "douze",
+     "t": 56.181
+    },
+    {
+     "w": "mensonges.",
+     "t": 56.421
+    },
+    {
+     "w": "Je",
+     "t": 57.081
+    },
+    {
+     "w": "requiers",
+     "t": 57.314
+    },
+    {
+     "w": "cinq",
+     "t": 57.548
+    },
+    {
+     "w": "ans.",
+     "t": 57.781
+    }
+   ]
+  },
+  {
+   "id": "13-chiffres",
+   "who": "avocate",
+   "text": "Cinq ans de prison… pour un bébé de huit mois qui n'a pas dormi dehors.",
+   "start": 58.331,
+   "dur": 3.06,
+   "words": [
+    {
+     "w": "Cinq",
+     "t": 58.331
+    },
+    {
+     "w": "ans",
+     "t": 58.691
+    },
+    {
+     "w": "de",
+     "t": 58.731
+    },
+    {
+     "w": "prison…",
+     "t": 58.791
+    },
+    {
+     "w": "pour",
+     "t": 59.091
+    },
+    {
+     "w": "un",
+     "t": 59.451
+    },
+    {
+     "w": "bébé",
+     "t": 59.591
+    },
+    {
+     "w": "de",
+     "t": 59.791
+    },
+    {
+     "w": "huit",
+     "t": 59.891
+    },
+    {
+     "w": "mois",
+     "t": 60.111
+    },
+    {
+     "w": "qui",
+     "t": 60.271
+    },
+    {
+     "w": "n'a",
+     "t": 60.421
+    },
+    {
+     "w": "pas",
+     "t": 60.571
+    },
+    {
+     "w": "dormi",
+     "t": 60.671
+    },
+    {
+     "w": "dehors.",
+     "t": 60.971
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures.",
+   "start": 61.641,
+   "dur": 3.579,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 61.641
+    },
+    {
+     "w": "es",
+     "t": 61.761
+    },
+    {
+     "w": "le",
+     "t": 61.841
+    },
+    {
+     "w": "juré.",
+     "t": 61.901
+    },
+    {
+     "w": "Coupable…",
+     "t": 62.301
+    },
+    {
+     "w": "ou",
+     "t": 62.621
+    },
+    {
+     "w": "non",
+     "t": 62.901
+    },
+    {
+     "w": "coupable ?",
+     "t": 63.101
+    },
+    {
+     "w": "Le",
+     "t": 63.641
+    },
+    {
+     "w": "vrai",
+     "t": 63.661
+    },
+    {
+     "w": "verdict",
+     "t": 63.801
+    },
+    {
+     "w": "tombe",
+     "t": 63.981
+    },
+    {
+     "w": "demain,",
+     "t": 64.341
+    },
+    {
+     "w": "vingt",
+     "t": 64.634
+    },
+    {
+     "w": "heures.",
+     "t": 64.927
+    }
+   ]
+  }
+ ]
+}

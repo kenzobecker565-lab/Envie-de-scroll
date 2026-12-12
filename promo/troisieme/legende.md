@@ -1,25 +1,27 @@
-# Le troisième — publication
+# « Le troisième » — légende TikTok
 
-## Légende TikTok
+Gabarit et justification : `promo/legendes.md`.
+298 caractères · 1re ligne 62.
 
-procès incendie dealer mère justice verdict
+## Légende
 
-Une mère met le feu à la porte du dealer qui recrutait son fils de 14 ans.
-Au troisième, Yvette ne sort pas.
+```
+Procès : elle a mis le feu à la porte du dealer de son fils ⚖️
+Il a 14 ans. Au troisième, Yvette n'est pas sortie. Le procureur requiert 20 ans.
 
-Elle a tapé au premier, au deuxième. Pas au troisième.
-Le procureur requiert 20 ans.
+Coupable ou non coupable ? Et tu lui mets quoi : relaxe, amende, sursis ?
 
-Coupable… ou non coupable ? Écris ton verdict en commentaire. ⚖️
-
-#proces #justice #tribunal #verdict #debat #coupablounoncoupable #tiktokfrance
+#proces #justice #storytime
 
 Affaire fictive, inspirée de situations réelles.
+```
 
-## Commentaire épinglé
+## Commentaire à épingler
 
-Le vrai verdict tombe demain à 20 h — et il dépend de vos votes.
-Dites-moi surtout POURQUOI : c'est ce qui départage.
+```
+Le verdict demain à 20 h : je compte vos votes et je donne le pourcentage.
+Dites surtout POURQUOI — c'est ce qui départage.
+```
 
 ## Publication
 

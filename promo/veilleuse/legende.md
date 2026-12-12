@@ -1,32 +1,26 @@
-# « La veilleuse » — publication
+# « La veilleuse » — légende TikTok
 
-## Légende TikTok
+Gabarit et justification : `promo/legendes.md`.
+301 caractères · 1re ligne 69.
+
+## Légende
 
 ```
-veilleuse de nuit, bébé de 8 mois, local technique chauffé, procès, verdict
+Procès : elle logeait une mère et son bébé dans un local technique ⚖️
+212 nuits. Le 14 février, un résident de 81 ans est resté deux heures au sol.
 
-Pendant 212 nuits, elle a donné le code d'un local chauffé à une mère et son
-bébé qui dormaient dans leur voiture. Sur le registre de ronde, elle a écrit
-212 fois la même ligne : « local technique, vérifié, vide. »
+Coupable ou non coupable ? Et tu lui mets quoi : relaxe, amende, sursis ?
 
-Le 14 février, un résident de 81 ans est resté deux heures au sol.
-Son bouton d'appel sonnait au central. Elle l'avait signalé onze fois.
-
-Elle risque 5 ans.
-
-Coupable… ou non coupable ? Écris ton verdict en commentaire.
-
-#proces #justice #verdict #tribunal #coupable #noncoupable #debat
-#affaireclassee #tiktokfrance
+#proces #justice #storytime
 
 Affaire fictive, inspirée de situations réelles.
 ```
 
-## Commentaire épinglé
+## Commentaire à épingler
 
 ```
-Le vrai verdict demain à 20 h — je lirai vos arguments avant de le donner.
-Pour vous : coupable, ou non coupable ?
+Le verdict demain à 20 h : je compte vos votes et je donne le pourcentage.
+Dites surtout POURQUOI — c'est ce qui départage.
 ```
 
 ## Publication

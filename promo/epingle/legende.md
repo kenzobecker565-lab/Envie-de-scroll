@@ -1,21 +1,26 @@
 # « L'épingle » — légende TikTok
 
-## Légende à copier
+Gabarit et justification : `promo/legendes.md`.
+301 caractères · 1re ligne 65.
+
+## Légende
 
 ```
-Vol par salarié, lait infantile, supermarché, procès — pendant onze mois elle a percé les couvercles pour que les boîtes partent à la casse. 309 boîtes, 19 mères, 6 800 €. Son chef de rayon a été licencié pour cette casse. Un bébé a passé trois jours à l'hôpital.
+Procès : elle perçait les boîtes de lait infantile à l'épingle ⚖️
+309 boîtes données à 19 mères. Son chef de rayon a été licencié pour cette casse.
 
-Coupable, ou non coupable ? Écris ton verdict en commentaire.
+Coupable ou non coupable ? Et tu lui mets quoi : relaxe, amende, sursis ?
+
+#proces #justice #storytime
 
 Affaire fictive, inspirée de situations réelles.
-
-#proces #justice #verdict #tribunal #coupableounoncoupable #supermarche #debat #affaireclassee
 ```
 
 ## Commentaire à épingler
 
 ```
-Le verdict demain à 20 h : je lis vos commentaires et je donne le pourcentage. Vous êtes combien à l'acquitter ?
+Le verdict demain à 20 h : je compte vos votes et je donne le pourcentage.
+Dites surtout POURQUOI — c'est ce qui départage.
 ```
 
 ## Publication

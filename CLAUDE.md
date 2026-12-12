@@ -162,8 +162,14 @@ Ce qui est en place et qu'on garde :
   avec leurs j'aime, puis un rebondissement, et se termine sur le hook de l'affaire
   suivante. C'est le meilleur format de la chaîne pour l'engagement (12 % de j'aime).
 - **Jamais deux publications à moins de 6 h d'intervalle.**
-- **Légende** : mots-clés en 1re ligne, la question du verdict en clair, mention
-  « affaire fictive » à la fin. Commentaire épinglé annonçant le vote du lendemain.
+- **Légende** : gabarit et chiffres dans `promo/legendes.md`. En résumé —
+  **300 caractères en tout**, mention et hashtags compris ; 1re ligne d'au plus
+  70 caractères contenant « procès » et le métier, écrite comme un second hook et
+  jamais comme une liste de mots-clés ; une seule ligne de corps, celle qui porte
+  le chiffre du procureur ; **trois hashtags** (`#proces #justice #storytime`),
+  pas sept ; un emoji ; les deux questions (« Coupable ou non coupable ? Et tu lui
+  mets quoi : relaxe, amende, sursis ? ») ; mention « affaire fictive » à la fin.
+  Commentaire épinglé annonçant le vote du lendemain.
 
 ## Ton attendu de l'assistant
 

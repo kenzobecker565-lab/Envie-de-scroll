@@ -1,27 +1,26 @@
-# Légende TikTok — « Une lettre »
+# « Une lettre » — légende TikTok
+
+Gabarit et justification : `promo/legendes.md`.
+296 caractères · 1re ligne 59.
 
 ## Légende
 
 ```
-détournement de fonds · fausse facture · 3 100 000 € · procès · tribunal
+Procès : elle a inventé un fournisseur à une lettre près ⚖️
+SOTRALUX existe, SOTRALU non. 147 virements, 3 100 000 €, et 412 € sur son compte.
 
-Elle a créé un fournisseur qui n'existe pas. Même adresse, même logo,
-une lettre en moins. 147 virements en quatre ans.
-Le jour de son arrestation, il restait 412 € sur son compte.
+Coupable ou non coupable ? Et tu lui mets quoi : relaxe, amende, sursis ?
 
-Coupable… ou non coupable ? Écris ton verdict en commentaire.
-
-#proces #tribunal #justice #verdict #affaireclassee #arnaque #escroquerie
-#debat #coupableounoncoupable
+#proces #justice #storytime
 
 Affaire fictive, inspirée de situations réelles.
 ```
 
-## Commentaire épinglé
+## Commentaire à épingler
 
 ```
-Dix-huit personnes ont perdu leur travail. Elle n'a pas gardé un euro.
-Verdict demain 20 h — je lis vos arguments avant de le publier.
+Le verdict demain à 20 h : je compte vos votes et je donne le pourcentage.
+Dites surtout POURQUOI — c'est ce qui départage.
 ```
 
 ## Publication

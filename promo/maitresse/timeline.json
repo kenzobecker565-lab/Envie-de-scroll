@@ -1,0 +1,1072 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 69.78,
+ "lines": [
+  {
+   "id": "01-tongs",
+   "who": "narrateur",
+   "text": "En janvier, un enfant est arrivé à l'école en tongs. Sa maîtresse lui a acheté des bottes.",
+   "start": 0.25,
+   "dur": 4.23,
+   "words": [
+    {
+     "w": "En",
+     "t": 0.25
+    },
+    {
+     "w": "janvier,",
+     "t": 0.39
+    },
+    {
+     "w": "un",
+     "t": 1.05
+    },
+    {
+     "w": "enfant",
+     "t": 1.17
+    },
+    {
+     "w": "est",
+     "t": 1.43
+    },
+    {
+     "w": "arrivé",
+     "t": 1.55
+    },
+    {
+     "w": "à",
+     "t": 1.77
+    },
+    {
+     "w": "l'école",
+     "t": 1.95
+    },
+    {
+     "w": "en",
+     "t": 2.13
+    },
+    {
+     "w": "tongs.",
+     "t": 2.51
+    },
+    {
+     "w": "Sa",
+     "t": 2.89
+    },
+    {
+     "w": "maîtresse",
+     "t": 2.99
+    },
+    {
+     "w": "lui",
+     "t": 3.37
+    },
+    {
+     "w": "a",
+     "t": 3.55
+    },
+    {
+     "w": "acheté",
+     "t": 3.65
+    },
+    {
+     "w": "des",
+     "t": 3.91
+    },
+    {
+     "w": "bottes.",
+     "t": 4.01
+    }
+   ]
+  },
+  {
+   "id": "02-caisse",
+   "who": "narrateur",
+   "text": "Puis un manteau. Puis des gants. Puis la même chose pour trois autres. Sept cent quarante euros, pris dans la caisse de la classe.",
+   "start": 4.78,
+   "dur": 5.41,
+   "words": [
+    {
+     "w": "Puis",
+     "t": 4.78
+    },
+    {
+     "w": "un",
+     "t": 4.96
+    },
+    {
+     "w": "manteau.",
+     "t": 5.24
+    },
+    {
+     "w": "Puis",
+     "t": 5.82
+    },
+    {
+     "w": "des",
+     "t": 5.86
+    },
+    {
+     "w": "gants.",
+     "t": 6.02
+    },
+    {
+     "w": "Puis",
+     "t": 6.38
+    },
+    {
+     "w": "la",
+     "t": 6.48
+    },
+    {
+     "w": "même",
+     "t": 6.6
+    },
+    {
+     "w": "chose",
+     "t": 6.72
+    },
+    {
+     "w": "pour",
+     "t": 6.96
+    },
+    {
+     "w": "trois",
+     "t": 7.18
+    },
+    {
+     "w": "autres.",
+     "t": 7.4
+    },
+    {
+     "w": "Sept",
+     "t": 7.66
+    },
+    {
+     "w": "cent",
+     "t": 7.92
+    },
+    {
+     "w": "quarante",
+     "t": 8.18
+    },
+    {
+     "w": "euros,",
+     "t": 8.44
+    },
+    {
+     "w": "pris",
+     "t": 8.92
+    },
+    {
+     "w": "dans",
+     "t": 9.08
+    },
+    {
+     "w": "la",
+     "t": 9.2
+    },
+    {
+     "w": "caisse",
+     "t": 9.3
+    },
+    {
+     "w": "de",
+     "t": 9.5
+    },
+    {
+     "w": "la",
+     "t": 9.58
+    },
+    {
+     "w": "classe.",
+     "t": 9.68
+    }
+   ]
+  },
+  {
+   "id": "03-pascale",
+   "who": "narrateur",
+   "text": "Elle s'appelle Pascale. Quarante-trois ans. Institutrice depuis dix-neuf ans. Aujourd'hui, elle est jugée pour vol.",
+   "start": 10.74,
+   "dur": 5.22,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.74
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.095
+    },
+    {
+     "w": "Pascale.",
+     "t": 11.45
+    },
+    {
+     "w": "Quarante-trois",
+     "t": 11.805
+    },
+    {
+     "w": "ans.",
+     "t": 12.16
+    },
+    {
+     "w": "Institutrice",
+     "t": 12.54
+    },
+    {
+     "w": "depuis",
+     "t": 13.16
+    },
+    {
+     "w": "dix-neuf",
+     "t": 13.49
+    },
+    {
+     "w": "ans.",
+     "t": 13.82
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 14.32
+    },
+    {
+     "w": "elle",
+     "t": 14.82
+    },
+    {
+     "w": "est",
+     "t": 14.92
+    },
+    {
+     "w": "jugée",
+     "t": 15.0
+    },
+    {
+     "w": "pour",
+     "t": 15.3
+    },
+    {
+     "w": "vol.",
+     "t": 15.44
+    }
+   ]
+  },
+  {
+   "id": "04-parents",
+   "who": "procureur",
+   "text": "Cette caisse, ce sont les parents qui la remplissent. Deux euros par semaine. Pendant trois ans.",
+   "start": 16.56,
+   "dur": 3.79,
+   "words": [
+    {
+     "w": "Cette",
+     "t": 16.56
+    },
+    {
+     "w": "caisse,",
+     "t": 16.74
+    },
+    {
+     "w": "ce",
+     "t": 17.22
+    },
+    {
+     "w": "sont",
+     "t": 17.4
+    },
+    {
+     "w": "les",
+     "t": 17.54
+    },
+    {
+     "w": "parents",
+     "t": 17.64
+    },
+    {
+     "w": "qui",
+     "t": 17.86
+    },
+    {
+     "w": "la",
+     "t": 18.04
+    },
+    {
+     "w": "remplissent.",
+     "t": 18.16
+    },
+    {
+     "w": "Deux",
+     "t": 18.5
+    },
+    {
+     "w": "euros",
+     "t": 18.84
+    },
+    {
+     "w": "par",
+     "t": 19.02
+    },
+    {
+     "w": "semaine.",
+     "t": 19.2
+    },
+    {
+     "w": "Pendant",
+     "t": 19.46
+    },
+    {
+     "w": "trois",
+     "t": 19.77
+    },
+    {
+     "w": "ans.",
+     "t": 20.08
+    }
+   ]
+  },
+  {
+   "id": "05-janvier",
+   "who": "avocate",
+   "text": "Un enfant de six ans. En tongs. Au mois de janvier. Dans une cour de récréation.",
+   "start": 20.7,
+   "dur": 3.84,
+   "words": [
+    {
+     "w": "Un",
+     "t": 20.7
+    },
+    {
+     "w": "enfant",
+     "t": 20.84
+    },
+    {
+     "w": "de",
+     "t": 21.14
+    },
+    {
+     "w": "six",
+     "t": 21.28
+    },
+    {
+     "w": "ans.",
+     "t": 21.48
+    },
+    {
+     "w": "En",
+     "t": 21.64
+    },
+    {
+     "w": "tongs.",
+     "t": 21.97
+    },
+    {
+     "w": "Au",
+     "t": 22.3
+    },
+    {
+     "w": "mois",
+     "t": 22.52
+    },
+    {
+     "w": "de",
+     "t": 22.68
+    },
+    {
+     "w": "janvier.",
+     "t": 22.78
+    },
+    {
+     "w": "Dans",
+     "t": 23.16
+    },
+    {
+     "w": "une",
+     "t": 23.4
+    },
+    {
+     "w": "cour",
+     "t": 23.56
+    },
+    {
+     "w": "de",
+     "t": 23.76
+    },
+    {
+     "w": "récréation.",
+     "t": 23.88
+    }
+   ]
+  },
+  {
+   "id": "06-voyage",
+   "who": "procureur",
+   "text": "Au mois de juin, le voyage scolaire a été annulé. Vingt-huit enfants ne sont pas partis.",
+   "start": 24.89,
+   "dur": 3.68,
+   "words": [
+    {
+     "w": "Au",
+     "t": 24.89
+    },
+    {
+     "w": "mois",
+     "t": 24.99
+    },
+    {
+     "w": "de",
+     "t": 25.11
+    },
+    {
+     "w": "juin,",
+     "t": 25.21
+    },
+    {
+     "w": "le",
+     "t": 25.71
+    },
+    {
+     "w": "voyage",
+     "t": 25.81
+    },
+    {
+     "w": "scolaire",
+     "t": 26.03
+    },
+    {
+     "w": "a",
+     "t": 26.43
+    },
+    {
+     "w": "été",
+     "t": 26.51
+    },
+    {
+     "w": "annulé.",
+     "t": 26.63
+    },
+    {
+     "w": "Vingt-huit",
+     "t": 26.97
+    },
+    {
+     "w": "enfants",
+     "t": 27.31
+    },
+    {
+     "w": "ne",
+     "t": 27.65
+    },
+    {
+     "w": "sont",
+     "t": 27.81
+    },
+    {
+     "w": "pas",
+     "t": 27.93
+    },
+    {
+     "w": "partis.",
+     "t": 28.07
+    }
+   ]
+  },
+  {
+   "id": "07-chaud",
+   "who": "avocate",
+   "text": "Vingt-huit enfants ont raté un car. Quatre enfants ont passé l'hiver au chaud.",
+   "start": 28.92,
+   "dur": 3.52,
+   "words": [
+    {
+     "w": "Vingt-huit",
+     "t": 29.07
+    },
+    {
+     "w": "enfants",
+     "t": 29.22
+    },
+    {
+     "w": "ont",
+     "t": 29.58
+    },
+    {
+     "w": "raté",
+     "t": 29.82
+    },
+    {
+     "w": "un",
+     "t": 30.12
+    },
+    {
+     "w": "car.",
+     "t": 30.347
+    },
+    {
+     "w": "Quatre",
+     "t": 30.573
+    },
+    {
+     "w": "enfants",
+     "t": 30.8
+    },
+    {
+     "w": "ont",
+     "t": 31.18
+    },
+    {
+     "w": "passé",
+     "t": 31.38
+    },
+    {
+     "w": "l'hiver",
+     "t": 31.64
+    },
+    {
+     "w": "au",
+     "t": 31.9
+    },
+    {
+     "w": "chaud.",
+     "t": 32.1
+    }
+   ]
+  },
+  {
+   "id": "08-demander",
+   "who": "procureur",
+   "text": "Madame, vous avez pris cet argent sans demander à personne.",
+   "start": 32.89,
+   "dur": 2.803,
+   "words": [
+    {
+     "w": "Madame,",
+     "t": 32.89
+    },
+    {
+     "w": "vous",
+     "t": 33.51
+    },
+    {
+     "w": "avez",
+     "t": 33.63
+    },
+    {
+     "w": "pris",
+     "t": 33.79
+    },
+    {
+     "w": "cet",
+     "t": 33.97
+    },
+    {
+     "w": "argent",
+     "t": 34.13
+    },
+    {
+     "w": "sans",
+     "t": 34.41
+    },
+    {
+     "w": "demander",
+     "t": 34.67
+    },
+    {
+     "w": "à",
+     "t": 34.99
+    },
+    {
+     "w": "personne.",
+     "t": 35.09
+    }
+   ]
+  },
+  {
+   "id": "09-oui",
+   "who": "accusee",
+   "text": "Oui.",
+   "start": 35.993,
+   "dur": 0.514,
+   "words": [
+    {
+     "w": "Oui.",
+     "t": 35.993
+    }
+   ]
+  },
+  {
+   "id": "10-votre",
+   "who": "procureur",
+   "text": "Vous saviez que ce n'était pas le vôtre.",
+   "start": 36.806,
+   "dur": 1.456,
+   "words": [
+    {
+     "w": "Vous",
+     "t": 36.806
+    },
+    {
+     "w": "saviez",
+     "t": 36.926
+    },
+    {
+     "w": "que",
+     "t": 37.226
+    },
+    {
+     "w": "ce",
+     "t": 37.306
+    },
+    {
+     "w": "n'était",
+     "t": 37.436
+    },
+    {
+     "w": "pas",
+     "t": 37.566
+    },
+    {
+     "w": "le",
+     "t": 37.706
+    },
+    {
+     "w": "vôtre.",
+     "t": 37.766
+    }
+   ]
+  },
+  {
+   "id": "11-savais",
+   "who": "accusee",
+   "text": "Je le savais.",
+   "start": 38.562,
+   "dur": 1.11,
+   "words": [
+    {
+     "w": "Je",
+     "t": 38.562
+    },
+    {
+     "w": "le",
+     "t": 38.762
+    },
+    {
+     "w": "savais.",
+     "t": 38.882
+    }
+   ]
+  },
+  {
+   "id": "12-directrice",
+   "who": "procureur",
+   "text": "Alors pourquoi ne pas avoir prévenu la directrice ?",
+   "start": 40.022,
+   "dur": 2.264,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 40.022
+    },
+    {
+     "w": "pourquoi",
+     "t": 40.222
+    },
+    {
+     "w": "ne",
+     "t": 40.662
+    },
+    {
+     "w": "pas",
+     "t": 40.822
+    },
+    {
+     "w": "avoir",
+     "t": 40.962
+    },
+    {
+     "w": "prévenu",
+     "t": 41.162
+    },
+    {
+     "w": "la",
+     "t": 41.522
+    },
+    {
+     "w": "directrice ?",
+     "t": 41.582
+    }
+   ]
+  },
+  {
+   "id": "13-dossier",
+   "who": "accusee",
+   "text": "Je l'ai prévenue. Elle m'a dit qu'il fallait monter un dossier. Que ça prenait six semaines.",
+   "start": 42.586,
+   "dur": 4.501,
+   "words": [
+    {
+     "w": "Je",
+     "t": 42.586
+    },
+    {
+     "w": "l'ai",
+     "t": 42.946
+    },
+    {
+     "w": "prévenue.",
+     "t": 43.306
+    },
+    {
+     "w": "Elle",
+     "t": 43.666
+    },
+    {
+     "w": "m'a",
+     "t": 43.816
+    },
+    {
+     "w": "dit",
+     "t": 43.966
+    },
+    {
+     "w": "qu'il",
+     "t": 44.096
+    },
+    {
+     "w": "fallait",
+     "t": 44.226
+    },
+    {
+     "w": "monter",
+     "t": 44.386
+    },
+    {
+     "w": "un",
+     "t": 44.646
+    },
+    {
+     "w": "dossier.",
+     "t": 44.826
+    },
+    {
+     "w": "Que",
+     "t": 45.406
+    },
+    {
+     "w": "ça",
+     "t": 45.606
+    },
+    {
+     "w": "prenait",
+     "t": 45.726
+    },
+    {
+     "w": "six",
+     "t": 46.106
+    },
+    {
+     "w": "semaines.",
+     "t": 46.346
+    }
+   ]
+  },
+  {
+   "id": "14-qui",
+   "who": "procureur",
+   "text": "Et les vingt-huit autres ? Qui a décidé qu'ils ne partiraient pas ?",
+   "start": 47.536,
+   "dur": 2.28,
+   "words": [
+    {
+     "w": "Et",
+     "t": 47.536
+    },
+    {
+     "w": "les",
+     "t": 47.656
+    },
+    {
+     "w": "vingt-huit",
+     "t": 47.816
+    },
+    {
+     "w": "autres ?",
+     "t": 47.976
+    },
+    {
+     "w": "Qui",
+     "t": 48.336
+    },
+    {
+     "w": "a",
+     "t": 48.556
+    },
+    {
+     "w": "décidé",
+     "t": 48.636
+    },
+    {
+     "w": "qu'ils",
+     "t": 48.856
+    },
+    {
+     "w": "ne",
+     "t": 49.076
+    },
+    {
+     "w": "partiraient",
+     "t": 49.176
+    },
+    {
+     "w": "pas ?",
+     "t": 49.536
+    }
+   ]
+  },
+  {
+   "id": "15-moi",
+   "who": "accusee",
+   "text": "Personne. Moi.",
+   "start": 50.166,
+   "dur": 1.36,
+   "words": [
+    {
+     "w": "Personne.",
+     "t": 50.166
+    },
+    {
+     "w": "Moi.",
+     "t": 51.006
+    }
+   ]
+  },
+  {
+   "id": "16-peine",
+   "who": "procureur",
+   "text": "La loi ne fait pas de différence. Trois ans de prison. Quarante-cinq mille euros.",
+   "start": 52.026,
+   "dur": 3.13,
+   "words": [
+    {
+     "w": "La",
+     "t": 52.026
+    },
+    {
+     "w": "loi",
+     "t": 52.146
+    },
+    {
+     "w": "ne",
+     "t": 52.266
+    },
+    {
+     "w": "fait",
+     "t": 52.406
+    },
+    {
+     "w": "pas",
+     "t": 52.546
+    },
+    {
+     "w": "de",
+     "t": 52.666
+    },
+    {
+     "w": "différence.",
+     "t": 52.706
+    },
+    {
+     "w": "Trois",
+     "t": 53.176
+    },
+    {
+     "w": "ans",
+     "t": 53.646
+    },
+    {
+     "w": "de",
+     "t": 53.786
+    },
+    {
+     "w": "prison.",
+     "t": 53.826
+    },
+    {
+     "w": "Quarante-cinq",
+     "t": 54.159
+    },
+    {
+     "w": "mille",
+     "t": 54.493
+    },
+    {
+     "w": "euros.",
+     "t": 54.826
+    }
+   ]
+  },
+  {
+   "id": "17-absences",
+   "who": "avocate",
+   "text": "L'hiver d'avant, Gabin avait manqué trente et un jours d'école. Cet hiver : zéro.",
+   "start": 55.556,
+   "dur": 4.0,
+   "words": [
+    {
+     "w": "L'hiver",
+     "t": 55.843
+    },
+    {
+     "w": "d'avant,",
+     "t": 56.129
+    },
+    {
+     "w": "Gabin",
+     "t": 56.416
+    },
+    {
+     "w": "avait",
+     "t": 56.756
+    },
+    {
+     "w": "manqué",
+     "t": 56.876
+    },
+    {
+     "w": "trente",
+     "t": 57.036
+    },
+    {
+     "w": "et",
+     "t": 57.196
+    },
+    {
+     "w": "un",
+     "t": 57.356
+    },
+    {
+     "w": "jours",
+     "t": 57.516
+    },
+    {
+     "w": "d'école.",
+     "t": 57.996
+    },
+    {
+     "w": "Cet",
+     "t": 58.476
+    },
+    {
+     "w": "hiver :",
+     "t": 58.636
+    },
+    {
+     "w": "zéro.",
+     "t": 59.076
+    }
+   ]
+  },
+  {
+   "id": "18-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi : une nouvelle affaire chaque jour à midi trente.",
+   "start": 60.156,
+   "dur": 7.02,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 60.156
+    },
+    {
+     "w": "es",
+     "t": 60.316
+    },
+    {
+     "w": "le",
+     "t": 60.396
+    },
+    {
+     "w": "juré.",
+     "t": 60.496
+    },
+    {
+     "w": "Coupable…",
+     "t": 60.996
+    },
+    {
+     "w": "ou",
+     "t": 61.396
+    },
+    {
+     "w": "non",
+     "t": 61.816
+    },
+    {
+     "w": "coupable ?",
+     "t": 62.076
+    },
+    {
+     "w": "Écris",
+     "t": 62.716
+    },
+    {
+     "w": "ton",
+     "t": 62.916
+    },
+    {
+     "w": "verdict",
+     "t": 63.036
+    },
+    {
+     "w": "en",
+     "t": 63.256
+    },
+    {
+     "w": "commentaire.",
+     "t": 63.456
+    },
+    {
+     "w": "Et",
+     "t": 64.036
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 64.446
+    },
+    {
+     "w": "une",
+     "t": 64.856
+    },
+    {
+     "w": "nouvelle",
+     "t": 64.956
+    },
+    {
+     "w": "affaire",
+     "t": 65.176
+    },
+    {
+     "w": "chaque",
+     "t": 65.636
+    },
+    {
+     "w": "jour",
+     "t": 65.936
+    },
+    {
+     "w": "à",
+     "t": 66.256
+    },
+    {
+     "w": "midi",
+     "t": 66.476
+    },
+    {
+     "w": "trente.",
+     "t": 66.736
+    }
+   ]
+  }
+ ]
+}

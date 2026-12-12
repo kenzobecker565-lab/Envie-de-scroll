@@ -1,0 +1,24 @@
+{
+  "_doc": "« La veilleuse » (affaire fictive). Retour au registre qui marche : une femme protège quelqu'un de fragile sur un besoin vital — dormir au chaud. Le « truc » des huit premières secondes est la ligne du registre de ronde, « local technique, vérifié, vide », signée deux cent douze fois. Le procureur gagne vraiment une manche en 06 : monsieur Lemoine, 81 ans, deux heures au sol pendant qu'elle était deux étages plus bas. Une seule question en écho (07). Peine encourue à la 03, requise à la 12.",
+  "voices": {
+    "narrateur": { "name": "Nicolas - Narrator", "voice_id": "aQROLel5sQbj1vuIVi6B", "file": "media/narrateur.wav" },
+    "procureur": { "name": "Paul K — Deep French Narrator", "voice_id": "5l4ttmr4SKNgi0HnOelT", "file": "media/procureur.wav" },
+    "avocate": { "name": "Ilan - Amical et professionnel", "voice_id": "ozVFcYMzEYF561D1IKA0", "file": "media/avocate.wav" }
+  },
+  "lines": [
+    { "id": "01-code", "who": "narrateur", "text": "Une veilleuse de nuit a donné le code d'un local chauffé à une mère et son bébé qui dormaient dans une voiture." },
+    { "id": "02-registre", "who": "narrateur", "text": "Sur le registre de ronde, deux cent douze fois la même ligne : local technique, vérifié, vide. Le local n'était pas vide." },
+    { "id": "03-agnes", "who": "narrateur", "text": "Elle s'appelle Agnès. Cinquante-deux ans. Veilleuse de nuit depuis onze ans. Jamais un incident. Aujourd'hui, elle risque cinq ans." },
+    { "id": "04-poste", "who": "procureur", "text": "Cent quatre-vingts logements. Une veilleuse, un poste, un bouton d'appel. Les nuits de janvier, elle était deux étages plus bas." },
+    { "id": "05-nino", "who": "avocate", "text": "Le bébé s'appelle Nino. Huit mois, trois bronchiolites en six semaines. La nuit du neuf janvier, dehors, il faisait moins quatre." },
+    { "id": "06-lemoine", "who": "procureur", "text": "Le quatorze février, monsieur Lemoine, quatre-vingt-un ans, est tombé dans l'escalier du bâtiment C. Il a appuyé sur son bouton. Deux heures au sol." },
+    { "id": "07-central", "who": "avocate", "text": "Deux heures ? Le bouton de monsieur Lemoine sonnait au central, pas dans la loge. Agnès l'avait signalé onze fois." },
+    { "id": "08-vide", "who": "procureur", "text": "Elle a donné un code qui n'était pas le sien. Le tableau électrique, les produits, les vannes. Et elle a écrit : vide." },
+    { "id": "09-mars", "who": "avocate", "text": "La demande de logement d'urgence de Sabrina a été déposée en mars. En décembre, elle était toujours en cours d'instruction." },
+    { "id": "10-signe", "who": "procureur", "text": "Onze ans de métier. Elle connaissait le règlement. Elle a signé deux cent douze fois une ligne fausse." },
+    { "id": "11-propre", "who": "avocate", "text": "Deux cent douze nuits. Pas un vol, pas une dégradation, pas un accident. Le matin, le local était propre." },
+    { "id": "12-requiers", "who": "procureur", "text": "Pas un oubli. Deux cent douze mensonges. Je requiers cinq ans." },
+    { "id": "13-chiffres", "who": "avocate", "text": "Cinq ans de prison… pour un bébé de huit mois qui n'a pas dormi dehors." },
+    { "id": "14-jury", "who": "narrateur", "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures." }
+  ]
+}

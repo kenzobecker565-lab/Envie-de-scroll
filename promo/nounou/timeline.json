@@ -1,0 +1,1001 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 67.65,
+ "lines": [
+  {
+   "id": "01-garde",
+   "who": "narrateur",
+   "text": "Pendant deux ans, une assistante maternelle a gardé un petit garçon deux heures de plus chaque soir. Gratuitement.",
+   "start": 0.25,
+   "dur": 5.42,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "deux",
+     "t": 0.53
+    },
+    {
+     "w": "ans,",
+     "t": 0.69
+    },
+    {
+     "w": "une",
+     "t": 1.19
+    },
+    {
+     "w": "assistante",
+     "t": 1.29
+    },
+    {
+     "w": "maternelle",
+     "t": 1.67
+    },
+    {
+     "w": "a",
+     "t": 2.15
+    },
+    {
+     "w": "gardé",
+     "t": 2.21
+    },
+    {
+     "w": "un",
+     "t": 2.51
+    },
+    {
+     "w": "petit",
+     "t": 2.59
+    },
+    {
+     "w": "garçon",
+     "t": 2.77
+    },
+    {
+     "w": "deux",
+     "t": 3.19
+    },
+    {
+     "w": "heures",
+     "t": 3.49
+    },
+    {
+     "w": "de",
+     "t": 3.69
+    },
+    {
+     "w": "plus",
+     "t": 3.79
+    },
+    {
+     "w": "chaque",
+     "t": 4.09
+    },
+    {
+     "w": "soir.",
+     "t": 4.39
+    },
+    {
+     "w": "Gratuitement.",
+     "t": 4.93
+    }
+   ]
+  },
+  {
+   "id": "02-registre",
+   "who": "narrateur",
+   "text": "Sur le registre, elle écrivait « départ dix-huit heures ». Noah, lui, partait à vingt heures.",
+   "start": 5.92,
+   "dur": 4.85,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 5.92
+    },
+    {
+     "w": "le",
+     "t": 6.08
+    },
+    {
+     "w": "registre,",
+     "t": 6.2
+    },
+    {
+     "w": "elle",
+     "t": 6.82
+    },
+    {
+     "w": "écrivait «",
+     "t": 6.9
+    },
+    {
+     "w": "départ",
+     "t": 7.68
+    },
+    {
+     "w": "dix-huit",
+     "t": 8.1
+    },
+    {
+     "w": "heures ».",
+     "t": 8.52
+    },
+    {
+     "w": "Noah,",
+     "t": 8.94
+    },
+    {
+     "w": "lui,",
+     "t": 9.32
+    },
+    {
+     "w": "partait",
+     "t": 9.82
+    },
+    {
+     "w": "à",
+     "t": 10.06
+    },
+    {
+     "w": "vingt",
+     "t": 10.317
+    },
+    {
+     "w": "heures.",
+     "t": 10.574
+    }
+   ]
+  },
+  {
+   "id": "03-christelle",
+   "who": "narrateur",
+   "text": "Elle s'appelle Christelle. Quarante-sept ans. Assistante maternelle depuis dix-neuf ans. Aujourd'hui, elle est jugée pour faux.",
+   "start": 11.02,
+   "dur": 5.27,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.02
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.2
+    },
+    {
+     "w": "Christelle.",
+     "t": 11.38
+    },
+    {
+     "w": "Quarante-sept",
+     "t": 11.9
+    },
+    {
+     "w": "ans.",
+     "t": 12.42
+    },
+    {
+     "w": "Assistante",
+     "t": 12.82
+    },
+    {
+     "w": "maternelle",
+     "t": 13.24
+    },
+    {
+     "w": "depuis",
+     "t": 13.68
+    },
+    {
+     "w": "dix-neuf",
+     "t": 13.96
+    },
+    {
+     "w": "ans.",
+     "t": 14.24
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 14.72
+    },
+    {
+     "w": "elle",
+     "t": 15.2
+    },
+    {
+     "w": "est",
+     "t": 15.36
+    },
+    {
+     "w": "jugée",
+     "t": 15.44
+    },
+    {
+     "w": "pour",
+     "t": 15.7
+    },
+    {
+     "w": "faux.",
+     "t": 15.86
+    }
+   ]
+  },
+  {
+   "id": "04-document",
+   "who": "procureur",
+   "text": "Le registre de présence est un document légal. Elle l'a falsifié quatre cent douze fois.",
+   "start": 16.54,
+   "dur": 4.51,
+   "words": [
+    {
+     "w": "Le",
+     "t": 16.54
+    },
+    {
+     "w": "registre",
+     "t": 16.66
+    },
+    {
+     "w": "de",
+     "t": 17.14
+    },
+    {
+     "w": "présence",
+     "t": 17.2
+    },
+    {
+     "w": "est",
+     "t": 17.7
+    },
+    {
+     "w": "un",
+     "t": 17.88
+    },
+    {
+     "w": "document",
+     "t": 18.02
+    },
+    {
+     "w": "légal.",
+     "t": 18.32
+    },
+    {
+     "w": "Elle",
+     "t": 19.04
+    },
+    {
+     "w": "l'a",
+     "t": 19.16
+    },
+    {
+     "w": "falsifié",
+     "t": 19.28
+    },
+    {
+     "w": "quatre",
+     "t": 19.595
+    },
+    {
+     "w": "cent",
+     "t": 19.91
+    },
+    {
+     "w": "douze",
+     "t": 20.225
+    },
+    {
+     "w": "fois.",
+     "t": 20.54
+    }
+   ]
+  },
+  {
+   "id": "05-noah",
+   "who": "avocate",
+   "text": "Cet enfant s'appelle Noah. Trois ans. Sa mère est aide-soignante. Elle finit à dix-neuf heures trente.",
+   "start": 21.3,
+   "dur": 4.318,
+   "words": [
+    {
+     "w": "Cet",
+     "t": 21.39
+    },
+    {
+     "w": "enfant",
+     "t": 21.48
+    },
+    {
+     "w": "s'appelle",
+     "t": 21.78
+    },
+    {
+     "w": "Noah.",
+     "t": 22.08
+    },
+    {
+     "w": "Trois",
+     "t": 22.54
+    },
+    {
+     "w": "ans.",
+     "t": 22.76
+    },
+    {
+     "w": "Sa",
+     "t": 23.06
+    },
+    {
+     "w": "mère",
+     "t": 23.18
+    },
+    {
+     "w": "est",
+     "t": 23.52
+    },
+    {
+     "w": "aide-soignante.",
+     "t": 23.86
+    },
+    {
+     "w": "Elle",
+     "t": 24.2
+    },
+    {
+     "w": "finit",
+     "t": 24.3
+    },
+    {
+     "w": "à",
+     "t": 24.62
+    },
+    {
+     "w": "dix-neuf",
+     "t": 24.869
+    },
+    {
+     "w": "heures",
+     "t": 25.119
+    },
+    {
+     "w": "trente.",
+     "t": 25.368
+    }
+   ]
+  },
+  {
+   "id": "06-contrat",
+   "who": "procureur",
+   "text": "Il existe un contrat. Un tarif. Il suffisait de déclarer les heures.",
+   "start": 25.868,
+   "dur": 3.24,
+   "words": [
+    {
+     "w": "Il",
+     "t": 25.868
+    },
+    {
+     "w": "existe",
+     "t": 26.008
+    },
+    {
+     "w": "un",
+     "t": 26.288
+    },
+    {
+     "w": "contrat.",
+     "t": 26.428
+    },
+    {
+     "w": "Un",
+     "t": 26.968
+    },
+    {
+     "w": "tarif.",
+     "t": 27.048
+    },
+    {
+     "w": "Il",
+     "t": 27.608
+    },
+    {
+     "w": "suffisait",
+     "t": 27.688
+    },
+    {
+     "w": "de",
+     "t": 28.148
+    },
+    {
+     "w": "déclarer",
+     "t": 28.228
+    },
+    {
+     "w": "les",
+     "t": 28.628
+    },
+    {
+     "w": "heures.",
+     "t": 28.728
+    }
+   ]
+  },
+  {
+   "id": "07-euros",
+   "who": "avocate",
+   "text": "Déclarées, elles coûtaient deux cent quatre-vingt-dix euros par mois. La mère en gagne mille trois cents.",
+   "start": 29.358,
+   "dur": 3.97,
+   "words": [
+    {
+     "w": "Déclarées,",
+     "t": 29.612
+    },
+    {
+     "w": "elles",
+     "t": 29.867
+    },
+    {
+     "w": "coûtaient",
+     "t": 30.121
+    },
+    {
+     "w": "deux",
+     "t": 30.375
+    },
+    {
+     "w": "cent",
+     "t": 30.629
+    },
+    {
+     "w": "quatre-vingt-dix",
+     "t": 30.884
+    },
+    {
+     "w": "euros",
+     "t": 31.138
+    },
+    {
+     "w": "par",
+     "t": 31.398
+    },
+    {
+     "w": "mois.",
+     "t": 31.578
+    },
+    {
+     "w": "La",
+     "t": 31.958
+    },
+    {
+     "w": "mère",
+     "t": 32.058
+    },
+    {
+     "w": "en",
+     "t": 32.218
+    },
+    {
+     "w": "gagne",
+     "t": 32.378
+    },
+    {
+     "w": "mille",
+     "t": 32.657
+    },
+    {
+     "w": "trois",
+     "t": 32.935
+    },
+    {
+     "w": "cents.",
+     "t": 33.214
+    }
+   ]
+  },
+  {
+   "id": "08-refuser",
+   "who": "procureur",
+   "text": "Alors il fallait refuser.",
+   "start": 33.578,
+   "dur": 1.5,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 33.578
+    },
+    {
+     "w": "il",
+     "t": 34.108
+    },
+    {
+     "w": "fallait",
+     "t": 34.208
+    },
+    {
+     "w": "refuser.",
+     "t": 34.428
+    }
+   ]
+  },
+  {
+   "id": "09-hall",
+   "who": "avocate",
+   "text": "Et laisser un enfant de trois ans dans un hall d'immeuble ?",
+   "start": 35.328,
+   "dur": 2.29,
+   "words": [
+    {
+     "w": "Et",
+     "t": 35.328
+    },
+    {
+     "w": "laisser",
+     "t": 35.448
+    },
+    {
+     "w": "un",
+     "t": 35.708
+    },
+    {
+     "w": "enfant",
+     "t": 35.868
+    },
+    {
+     "w": "de",
+     "t": 36.088
+    },
+    {
+     "w": "trois",
+     "t": 36.208
+    },
+    {
+     "w": "ans",
+     "t": 36.468
+    },
+    {
+     "w": "dans",
+     "t": 36.628
+    },
+    {
+     "w": "un",
+     "t": 36.748
+    },
+    {
+     "w": "hall",
+     "t": 36.908
+    },
+    {
+     "w": "d'immeuble ?",
+     "t": 37.304
+    }
+   ]
+  },
+  {
+   "id": "10-agrement",
+   "who": "procureur",
+   "text": "Deux ans de fausses déclarations. Un agrément maintenu sur des documents faux.",
+   "start": 37.868,
+   "dur": 3.84,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 37.868
+    },
+    {
+     "w": "ans",
+     "t": 38.128
+    },
+    {
+     "w": "de",
+     "t": 38.388
+    },
+    {
+     "w": "fausses",
+     "t": 38.801
+    },
+    {
+     "w": "déclarations.",
+     "t": 39.215
+    },
+    {
+     "w": "Un",
+     "t": 39.628
+    },
+    {
+     "w": "agrément",
+     "t": 39.768
+    },
+    {
+     "w": "maintenu",
+     "t": 40.168
+    },
+    {
+     "w": "sur",
+     "t": 40.628
+    },
+    {
+     "w": "des",
+     "t": 40.788
+    },
+    {
+     "w": "documents",
+     "t": 40.928
+    },
+    {
+     "w": "faux.",
+     "t": 41.248
+    }
+   ]
+  },
+  {
+   "id": "11-perdu",
+   "who": "avocate",
+   "text": "Elle n'a pas gagné un euro. Elle en a perdu. Deux heures par soir, pendant deux ans.",
+   "start": 41.958,
+   "dur": 3.86,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 41.958
+    },
+    {
+     "w": "n'a",
+     "t": 42.078
+    },
+    {
+     "w": "pas",
+     "t": 42.198
+    },
+    {
+     "w": "gagné",
+     "t": 42.318
+    },
+    {
+     "w": "un",
+     "t": 42.638
+    },
+    {
+     "w": "euro.",
+     "t": 42.778
+    },
+    {
+     "w": "Elle",
+     "t": 43.238
+    },
+    {
+     "w": "en",
+     "t": 43.298
+    },
+    {
+     "w": "a",
+     "t": 43.398
+    },
+    {
+     "w": "perdu.",
+     "t": 43.518
+    },
+    {
+     "w": "Deux",
+     "t": 43.758
+    },
+    {
+     "w": "heures",
+     "t": 44.238
+    },
+    {
+     "w": "par",
+     "t": 44.378
+    },
+    {
+     "w": "soir,",
+     "t": 44.518
+    },
+    {
+     "w": "pendant",
+     "t": 44.758
+    },
+    {
+     "w": "deux",
+     "t": 45.198
+    },
+    {
+     "w": "ans.",
+     "t": 45.538
+    }
+   ]
+  },
+  {
+   "id": "12-risque",
+   "who": "procureur",
+   "text": "Elle risque trois ans de prison et le retrait définitif de son agrément.",
+   "start": 46.068,
+   "dur": 3.46,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 46.068
+    },
+    {
+     "w": "risque",
+     "t": 46.208
+    },
+    {
+     "w": "trois",
+     "t": 46.448
+    },
+    {
+     "w": "ans",
+     "t": 46.808
+    },
+    {
+     "w": "de",
+     "t": 47.008
+    },
+    {
+     "w": "prison",
+     "t": 47.088
+    },
+    {
+     "w": "et",
+     "t": 47.408
+    },
+    {
+     "w": "le",
+     "t": 47.728
+    },
+    {
+     "w": "retrait",
+     "t": 47.828
+    },
+    {
+     "w": "définitif",
+     "t": 48.128
+    },
+    {
+     "w": "de",
+     "t": 48.748
+    },
+    {
+     "w": "son",
+     "t": 48.848
+    },
+    {
+     "w": "agrément.",
+     "t": 48.988
+    }
+   ]
+  },
+  {
+   "id": "13-prenom",
+   "who": "avocate",
+   "text": "Noah a cinq ans. Il sait écrire son prénom. Il l'a appris entre dix-huit heures et vingt heures.",
+   "start": 49.778,
+   "dur": 4.36,
+   "words": [
+    {
+     "w": "Noah",
+     "t": 49.778
+    },
+    {
+     "w": "a",
+     "t": 50.018
+    },
+    {
+     "w": "cinq",
+     "t": 50.258
+    },
+    {
+     "w": "ans.",
+     "t": 50.478
+    },
+    {
+     "w": "Il",
+     "t": 50.778
+    },
+    {
+     "w": "sait",
+     "t": 50.945
+    },
+    {
+     "w": "écrire",
+     "t": 51.111
+    },
+    {
+     "w": "son",
+     "t": 51.278
+    },
+    {
+     "w": "prénom.",
+     "t": 51.458
+    },
+    {
+     "w": "Il",
+     "t": 51.918
+    },
+    {
+     "w": "l'a",
+     "t": 52.058
+    },
+    {
+     "w": "appris",
+     "t": 52.198
+    },
+    {
+     "w": "entre",
+     "t": 52.458
+    },
+    {
+     "w": "dix-huit",
+     "t": 52.758
+    },
+    {
+     "w": "heures",
+     "t": 53.058
+    },
+    {
+     "w": "et",
+     "t": 53.358
+    },
+    {
+     "w": "vingt",
+     "t": 53.639
+    },
+    {
+     "w": "heures.",
+     "t": 53.92
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
+   "start": 54.388,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 54.388
+    },
+    {
+     "w": "es",
+     "t": 54.528
+    },
+    {
+     "w": "le",
+     "t": 54.608
+    },
+    {
+     "w": "juré.",
+     "t": 54.708
+    },
+    {
+     "w": "Coupable…",
+     "t": 55.208
+    },
+    {
+     "w": "ou",
+     "t": 55.568
+    },
+    {
+     "w": "non",
+     "t": 55.968
+    },
+    {
+     "w": "coupable ?",
+     "t": 56.108
+    },
+    {
+     "w": "Écris",
+     "t": 56.748
+    },
+    {
+     "w": "ton",
+     "t": 56.968
+    },
+    {
+     "w": "verdict",
+     "t": 57.068
+    },
+    {
+     "w": "en",
+     "t": 57.288
+    },
+    {
+     "w": "commentaire.",
+     "t": 57.508
+    }
+   ]
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
+   "start": 58.398,
+   "dur": 5.856,
+   "words": [
+    {
+     "w": "Le",
+     "t": 58.398
+    },
+    {
+     "w": "verdict",
+     "t": 58.538
+    },
+    {
+     "w": "tombe",
+     "t": 58.818
+    },
+    {
+     "w": "dans",
+     "t": 59.378
+    },
+    {
+     "w": "la",
+     "t": 59.538
+    },
+    {
+     "w": "prochaine",
+     "t": 59.658
+    },
+    {
+     "w": "vidéo.",
+     "t": 59.938
+    },
+    {
+     "w": "Appuie",
+     "t": 60.478
+    },
+    {
+     "w": "sur",
+     "t": 60.738
+    },
+    {
+     "w": "le",
+     "t": 60.818
+    },
+    {
+     "w": "plus",
+     "t": 60.918
+    },
+    {
+     "w": "pour",
+     "t": 61.138
+    },
+    {
+     "w": "devenir",
+     "t": 61.378
+    },
+    {
+     "w": "juré",
+     "t": 61.658
+    },
+    {
+     "w": "officiel…",
+     "t": 62.078
+    },
+    {
+     "w": "sinon,",
+     "t": 62.798
+    },
+    {
+     "w": "tu",
+     "t": 63.038
+    },
+    {
+     "w": "ne",
+     "t": 63.458
+    },
+    {
+     "w": "sauras",
+     "t": 63.638
+    },
+    {
+     "w": "jamais.",
+     "t": 63.818
+    }
+   ]
+  }
+ ]
+}

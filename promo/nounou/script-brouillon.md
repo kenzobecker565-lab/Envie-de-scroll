@@ -1,0 +1,17 @@
+# L'assistante maternelle — le salon, le registre « départ 18 h 00 ». 14 et 15 repris de la serveuse.
+
+01-garde (narr) Pendant deux ans, une assistante maternelle a gardé un petit garçon deux heures de plus chaque soir. Gratuitement. [TÉLÉCHARGÉ]
+02-registre (narr) Sur le registre, elle écrivait « départ dix-huit heures ». Noah, lui, partait à vingt heures. [TÉLÉCHARGÉ]
+03-christelle (narr) Elle s'appelle Christelle. Quarante-sept ans. Assistante maternelle depuis dix-neuf ans. Aujourd'hui, elle est jugée pour faux. [TÉLÉCHARGÉ]
+04-document (proc) Le registre de présence est un document légal. Elle l'a falsifié quatre cent douze fois. [TÉLÉCHARGÉ]
+05-noah (avo) Cet enfant s'appelle Noah. Trois ans. Sa mère est aide-soignante. Elle finit à dix-neuf heures trente. [TÉLÉCHARGÉ]
+06-contrat (proc) Il existe un contrat. Un tarif. Il suffisait de déclarer les heures. [TÉLÉCHARGÉ]
+07-euros (avo) Déclarées, elles coûtaient deux cent quatre-vingt-dix euros par mois. La mère en gagne mille trois cents. [TÉLÉCHARGÉ]
+08-refuser (proc) Alors il fallait refuser. [TÉLÉCHARGÉ]
+09-hall (avo) Et laisser un enfant de trois ans dans un hall d'immeuble ? [TÉLÉCHARGÉ]
+10-agrement (proc) Deux ans de fausses déclarations. Un agrément maintenu sur des documents faux. [TÉLÉCHARGÉ]
+11-perdu (avo) Elle n'a pas gagné un euro. Elle en a perdu. Deux heures par soir, pendant deux ans. [TÉLÉCHARGÉ]
+12-risque (proc) Elle risque trois ans de prison et le retrait définitif de son agrément. [TÉLÉCHARGÉ]
+13-prenom (avo) Noah a cinq ans. Il sait écrire son prénom. Il l'a appris entre dix-huit heures et vingt heures. [TÉLÉCHARGÉ]
+14-jury (narr) Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. [TÉLÉCHARGÉ]
+15-abonne (narr) Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais. [TÉLÉCHARGÉ]

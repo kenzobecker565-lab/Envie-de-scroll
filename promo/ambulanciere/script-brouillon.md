@@ -1,0 +1,17 @@
+# L'ambulancière — formule gagnante (durée + geste vital + enfant fragile + le « truc » + c'est elle qu'on juge). 14 et 15 repris du maire.
+
+01-dialyse (narr) Pendant quatorze mois, une ambulancière a conduit une petite fille à sa dialyse. Trois fois par semaine. Gratuitement. [TÉLÉCHARGÉ]
+02-feuille (narr) Sur sa feuille de route, elle écrivait « trajet à vide ». Mais à l'arrière, il y avait Lina. Six ans. Et son doudou. [TÉLÉCHARGÉ]
+03-sandrine (narr) Elle s'appelle Sandrine. Quarante-quatre ans. Ambulancière depuis dix-sept ans. Aujourd'hui, elle est jugée pour escroquerie. [TÉLÉCHARGÉ]
+04-vehicule (proc) Le véhicule, le carburant, les heures : rien de tout ça ne lui appartenait. Cent soixante-huit fois. [TÉLÉCHARGÉ]
+05-lina (avo) Cette petite s'appelle Lina. Six ans. Sans dialyse, c'est l'hôpital en quelques jours. [TÉLÉCHARGÉ]
+06-charge (proc) Il fallait demander une prise en charge. La Sécurité sociale rembourse ces transports. [TÉLÉCHARGÉ]
+07-refus (avo) Sa mère l'a demandée. Trois fois. Refusée trois fois pour un papier manquant. Lina a raté deux séances. [TÉLÉCHARGÉ]
+08-regulateur (proc) Un soir, sa feuille disait « à vide ». Elle était à quatre-vingt-dix kilomètres. Une autre ambulance a mis quarante minutes. [TÉLÉCHARGÉ]
+09-cheville (avo) Cet appel-là, c'était une cheville cassée. [TÉLÉCHARGÉ]
+10-demain (proc) Aujourd'hui une cheville. Demain, un arrêt cardiaque. Une ambulance qui ment, c'est quelqu'un qui attend. [TÉLÉCHARGÉ]
+11-plein (avo) Chaque plein, elle l'a payé avec sa carte à elle. Deux mille trois cents euros. [TÉLÉCHARGÉ]
+12-papiers (proc) Elle risque cinq ans de prison. La justice ne regarde pas les intentions. Elle regarde les papiers. [TÉLÉCHARGÉ]
+13-greffe (avo) Lina a été greffée en mars. Elle entre au CP en septembre. Et la femme qui l'y a conduite attend qu'on la juge. [TÉLÉCHARGÉ]
+14-jury (narr) Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. [TÉLÉCHARGÉ]
+15-abonne (narr) Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais. [TÉLÉCHARGÉ]

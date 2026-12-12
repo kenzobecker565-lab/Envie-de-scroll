@@ -1,0 +1,17 @@
+# La serveuse — la brasserie du quartier, l'« assiette cassée ». 14 et 15 repris de l'ambulancière.
+
+01-platdujour (narr) Pendant trois ans, une serveuse a servi le plat du jour à un homme qui ne payait plus. Midi après midi. [TÉLÉCHARGÉ]
+02-caisse (narr) Sur la caisse, elle tapait « assiette cassée ». Deux mille quatre cents euros de vaisselle qui n'a jamais existé. [TÉLÉCHARGÉ]
+03-sonia (narr) Elle s'appelle Sonia. Trente-huit ans. Serveuse depuis quinze ans. Aujourd'hui, elle est jugée pour abus de confiance. [TÉLÉCHARGÉ]
+04-patron (proc) Ces plats appartenaient à son patron. Un restaurant de quartier. Deux mille quatre cents euros. [TÉLÉCHARGÉ]
+05-roger (avo) Cet homme s'appelle Roger. Soixante-dix-huit ans. Sa retraite : six cent trente euros par mois. [TÉLÉCHARGÉ]
+06-demander (proc) Alors il fallait demander. Laisser le patron décider. [TÉLÉCHARGÉ]
+07-non (avo) Elle a demandé. Il a dit non. Deux fois. [TÉLÉCHARGÉ]
+08-quandmeme (proc) Il a dit non. Et elle l'a fait quand même. Pendant trois ans. [TÉLÉCHARGÉ]
+09-repaschaud (avo) Le midi, c'était le seul repas chaud de Roger. [TÉLÉCHARGÉ]
+10-licencie (proc) Quand les comptes n'ont plus suivi, le patron a licencié un serveur. Vingt-deux ans. Faute grave. Il n'avait rien fait. [TÉLÉCHARGÉ]
+11-denoncee (avo) Elle s'est dénoncée le jour même. Elle a tout remboursé. [TÉLÉCHARGÉ]
+12-victime (proc) Il avait déjà perdu son emploi. Et son logement avec. Sa générosité a fait une deuxième victime. [TÉLÉCHARGÉ]
+13-temoigner (avo) Le jeune serveur a été réembauché. Aujourd'hui, il est venu témoigner. Pour elle. [TÉLÉCHARGÉ]
+14-jury (narr) Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. [TÉLÉCHARGÉ]
+15-abonne (narr) Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais. [TÉLÉCHARGÉ]

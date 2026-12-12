@@ -1,0 +1,124 @@
+{
+ "_doc": "« La nuit du gymnase » (affaire fictive). Format « Dans cette ville » : narrateur juré, puis débat. Voix ElevenLabs : Nicolas (narrateur), Paul K (procureur), Ilan (avocat), + Awa.",
+ "voices": {
+  "narrateur": {
+   "name": "narrateur",
+   "file": "media/narrateur.wav"
+  },
+  "procureur": {
+   "name": "procureur",
+   "file": "media/procureur.wav"
+  },
+  "avocat": {
+   "name": "avocat",
+   "file": "media/avocat.wav"
+  },
+  "awa": {
+   "name": "awa",
+   "file": "media/awa.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "01-ville",
+   "who": "narrateur",
+   "text": "Dans cette ville, il y a une école. Et une femme qui la nettoie le soir : Awa.",
+   "gap": 0
+  },
+  {
+   "id": "02-froid",
+   "who": "narrateur",
+   "text": "Le quatorze janvier, il fait moins neuf. En sortant, Awa voit une mère et ses trois enfants assis contre le portail. Ils dorment dehors depuis trois jours."
+  },
+  {
+   "id": "03-cles",
+   "who": "narrateur",
+   "text": "Awa a les clés. Elle les fait entrer, et elle les installe dans le gymnase."
+  },
+  {
+   "id": "04-matin",
+   "who": "narrateur",
+   "text": "À six heures du matin, elle les fait sortir. Les élèves arrivent à huit heures. Personne n'a rien vu."
+  },
+  {
+   "id": "05-onze",
+   "who": "narrateur",
+   "text": "Elle recommence le lendemain. Et tous les soirs d'après. Onze nuits."
+  },
+  {
+   "id": "06-camera",
+   "who": "narrateur",
+   "text": "La onzième, une caméra les filme en train d'entrer. Trois jours plus tard, les gendarmes l'attendent devant l'école."
+  },
+  {
+   "id": "07-juge",
+   "who": "narrateur",
+   "text": "Aujourd'hui, Awa est jugée. Pour avoir fait entrer quatre inconnus, la nuit, dans une école. Elle risque deux ans de prison."
+  },
+  {
+   "id": "08-jure",
+   "who": "narrateur",
+   "text": "Et moi, je suis juré numéro sept."
+  },
+  {
+   "id": "09-connaissiez",
+   "who": "procureur",
+   "text": "Madame, cette femme, vous la connaissiez ?"
+  },
+  {
+   "id": "10-non",
+   "who": "awa",
+   "text": "Non."
+  },
+  {
+   "id": "11-onzenuits",
+   "who": "procureur",
+   "text": "Vous l'avez fait dormir dans une école. Onze nuits. Sans prévenir personne."
+  },
+  {
+   "id": "12-cent-quinze",
+   "who": "avocat",
+   "text": "Elle a prévenu. Elle a appelé le cent quinze, le numéro d'urgence pour les gens à la rue. Onze fois. Onze fois, pas de place."
+  },
+  {
+   "id": "13-ecoledesautres",
+   "who": "procureur",
+   "text": "Et quand il n'y a pas de place, on ouvre l'école des autres ?"
+  },
+  {
+   "id": "14-moinsneuf",
+   "who": "avocat",
+   "text": "Il faisait moins neuf. Le plus petit avait deux ans."
+  },
+  {
+   "id": "15-casier",
+   "who": "procureur",
+   "text": "Et si l'un de ces adultes avait un casier ? Vous l'auriez su, vous ?"
+  },
+  {
+   "id": "16-nonsec",
+   "who": "avocat",
+   "text": "Non."
+  },
+  {
+   "id": "17-troiscents",
+   "who": "procureur",
+   "text": "C'est l'école de trois cents enfants. Personne ne leur a demandé leur avis."
+  },
+  {
+   "id": "18-avis",
+   "who": "narrateur",
+   "text": "Là, j'ai changé d'avis deux fois en trente secondes."
+  },
+  {
+   "id": "19-urne",
+   "who": "narrateur",
+   "text": "On a voté. J'ai mis mon papier dans l'urne, je peux plus le reprendre. Je te dirai pas ce que j'ai écrit."
+  },
+  {
+   "id": "20-toi",
+   "who": "narrateur",
+   "text": "Toi, tu es le juré numéro huit. Coupable, ou non coupable ?"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# Les invendus — la supérette, la fiche « jeté ». 14 et 15 repris de l'assistante maternelle.
+
+01-invendus (narr) Pendant dix-huit mois, une employée de supérette a donné les invendus du soir à une mère de trois enfants. [TÉLÉCHARGÉ]
+02-jete (narr) Sur la fiche des invendus, elle cochait « jeté ». Mais les yaourts partaient dans un sac. Pas dans la benne. [TÉLÉCHARGÉ]
+03-aminata (narr) Elle s'appelle Aminata. Trente-neuf ans. Employée depuis onze ans. Aujourd'hui, elle est jugée pour vol. [TÉLÉCHARGÉ]
+04-magasin (proc) Ces produits appartenaient au magasin. Elle en a sorti quatre cents kilos. [TÉLÉCHARGÉ]
+05-benne (avo) Quatre cents kilos qui partaient à la benne. Pas en rayon. À la benne. [TÉLÉCHARGÉ]
+06-contrat (proc) La chaîne interdit le don. C'est écrit dans son contrat. Elle l'a signé. [TÉLÉCHARGÉ]
+07-maelle (avo) Cette famille, c'est une mère seule et trois enfants. La plus petite s'appelle Maëlle. Quatre ans. [TÉLÉCHARGÉ]
+08-chacun (proc) Si on l'excuse, demain chaque employé décidera seul. Pour qui il veut. [TÉLÉCHARGÉ]
+09-choisi (avo) Elle a choisi entre une poubelle et trois enfants. [TÉLÉCHARGÉ]
+10-convention (proc) Les invendus, ça se donne à une association. Avec une convention. Pas dans un sac. [TÉLÉCHARGÉ]
+11-siege (avo) Elle a demandé cette convention. Trois fois. Le siège n'a jamais répondu. [TÉLÉCHARGÉ]
+12-peine (proc) Elle risque trois ans de prison et quarante-cinq mille euros d'amende. Pour du vol. [TÉLÉCHARGÉ]
+13-yaourts (avo) Dix-huit mois de yaourts sauvés de la benne. Et c'est elle qui passe devant un tribunal. [TÉLÉCHARGÉ]
+14-jury (narr) Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. [TÉLÉCHARGÉ]
+15-abonne (narr) Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais. [TÉLÉCHARGÉ]

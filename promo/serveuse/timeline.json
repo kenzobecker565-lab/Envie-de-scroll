@@ -1,0 +1,1009 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 66.51,
+ "lines": [
+  {
+   "id": "01-platdujour",
+   "who": "narrateur",
+   "text": "Pendant trois ans, une serveuse a servi le plat du jour à un homme qui ne payait plus. Midi après midi.",
+   "start": 0.25,
+   "dur": 5.24,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "trois",
+     "t": 0.5
+    },
+    {
+     "w": "ans,",
+     "t": 0.72
+    },
+    {
+     "w": "une",
+     "t": 1.16
+    },
+    {
+     "w": "serveuse",
+     "t": 1.26
+    },
+    {
+     "w": "a",
+     "t": 1.66
+    },
+    {
+     "w": "servi",
+     "t": 1.74
+    },
+    {
+     "w": "le",
+     "t": 1.96
+    },
+    {
+     "w": "plat",
+     "t": 2.1
+    },
+    {
+     "w": "du",
+     "t": 2.26
+    },
+    {
+     "w": "jour",
+     "t": 2.4
+    },
+    {
+     "w": "à",
+     "t": 2.66
+    },
+    {
+     "w": "un",
+     "t": 2.88
+    },
+    {
+     "w": "homme",
+     "t": 2.98
+    },
+    {
+     "w": "qui",
+     "t": 3.2
+    },
+    {
+     "w": "ne",
+     "t": 3.34
+    },
+    {
+     "w": "payait",
+     "t": 3.46
+    },
+    {
+     "w": "plus.",
+     "t": 3.78
+    },
+    {
+     "w": "Midi",
+     "t": 4.2
+    },
+    {
+     "w": "après",
+     "t": 4.6
+    },
+    {
+     "w": "midi.",
+     "t": 4.9
+    }
+   ]
+  },
+  {
+   "id": "02-caisse",
+   "who": "narrateur",
+   "text": "Sur la caisse, elle tapait « assiette cassée ». Deux mille quatre cents euros de vaisselle qui n'a jamais existé.",
+   "start": 5.74,
+   "dur": 5.12,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 5.74
+    },
+    {
+     "w": "la",
+     "t": 5.9
+    },
+    {
+     "w": "caisse,",
+     "t": 6.02
+    },
+    {
+     "w": "elle",
+     "t": 6.48
+    },
+    {
+     "w": "tapait «",
+     "t": 6.58
+    },
+    {
+     "w": "assiette",
+     "t": 7.05
+    },
+    {
+     "w": "cassée ».",
+     "t": 7.52
+    },
+    {
+     "w": "Deux",
+     "t": 7.78
+    },
+    {
+     "w": "mille",
+     "t": 8.04
+    },
+    {
+     "w": "quatre",
+     "t": 8.3
+    },
+    {
+     "w": "cents",
+     "t": 8.56
+    },
+    {
+     "w": "euros",
+     "t": 8.82
+    },
+    {
+     "w": "de",
+     "t": 9.08
+    },
+    {
+     "w": "vaisselle",
+     "t": 9.22
+    },
+    {
+     "w": "qui",
+     "t": 9.62
+    },
+    {
+     "w": "n'a",
+     "t": 9.77
+    },
+    {
+     "w": "jamais",
+     "t": 9.92
+    },
+    {
+     "w": "existé.",
+     "t": 10.18
+    }
+   ]
+  },
+  {
+   "id": "03-sonia",
+   "who": "narrateur",
+   "text": "Elle s'appelle Sonia. Trente-huit ans. Serveuse depuis quinze ans. Aujourd'hui, elle est jugée pour abus de confiance.",
+   "start": 11.11,
+   "dur": 5.05,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.11
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.415
+    },
+    {
+     "w": "Sonia.",
+     "t": 11.72
+    },
+    {
+     "w": "Trente-huit",
+     "t": 12.025
+    },
+    {
+     "w": "ans.",
+     "t": 12.33
+    },
+    {
+     "w": "Serveuse",
+     "t": 12.71
+    },
+    {
+     "w": "depuis",
+     "t": 13.11
+    },
+    {
+     "w": "quinze",
+     "t": 13.34
+    },
+    {
+     "w": "ans.",
+     "t": 13.57
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 14.04
+    },
+    {
+     "w": "elle",
+     "t": 14.51
+    },
+    {
+     "w": "est",
+     "t": 14.63
+    },
+    {
+     "w": "jugée",
+     "t": 14.73
+    },
+    {
+     "w": "pour",
+     "t": 15.01
+    },
+    {
+     "w": "abus",
+     "t": 15.17
+    },
+    {
+     "w": "de",
+     "t": 15.39
+    },
+    {
+     "w": "confiance.",
+     "t": 15.49
+    }
+   ]
+  },
+  {
+   "id": "04-patron",
+   "who": "procureur",
+   "text": "Ces plats appartenaient à son patron. Un restaurant de quartier. Deux mille quatre cents euros.",
+   "start": 16.41,
+   "dur": 4.02,
+   "words": [
+    {
+     "w": "Ces",
+     "t": 16.41
+    },
+    {
+     "w": "plats",
+     "t": 16.57
+    },
+    {
+     "w": "appartenaient",
+     "t": 16.79
+    },
+    {
+     "w": "à",
+     "t": 17.37
+    },
+    {
+     "w": "son",
+     "t": 17.41
+    },
+    {
+     "w": "patron.",
+     "t": 17.53
+    },
+    {
+     "w": "Un",
+     "t": 18.01
+    },
+    {
+     "w": "restaurant",
+     "t": 18.15
+    },
+    {
+     "w": "de",
+     "t": 18.47
+    },
+    {
+     "w": "quartier.",
+     "t": 18.61
+    },
+    {
+     "w": "Deux",
+     "t": 18.89
+    },
+    {
+     "w": "mille",
+     "t": 19.17
+    },
+    {
+     "w": "quatre",
+     "t": 19.45
+    },
+    {
+     "w": "cents",
+     "t": 19.73
+    },
+    {
+     "w": "euros.",
+     "t": 20.01
+    }
+   ]
+  },
+  {
+   "id": "05-roger",
+   "who": "avocate",
+   "text": "Cet homme s'appelle Roger. Soixante-dix-huit ans. Sa retraite : six cent trente euros par mois.",
+   "start": 20.68,
+   "dur": 4.07,
+   "words": [
+    {
+     "w": "Cet",
+     "t": 20.68
+    },
+    {
+     "w": "homme",
+     "t": 20.92
+    },
+    {
+     "w": "s'appelle",
+     "t": 21.14
+    },
+    {
+     "w": "Roger.",
+     "t": 21.36
+    },
+    {
+     "w": "Soixante-dix-huit",
+     "t": 21.86
+    },
+    {
+     "w": "ans.",
+     "t": 22.36
+    },
+    {
+     "w": "Sa",
+     "t": 22.65
+    },
+    {
+     "w": "retraite :",
+     "t": 22.94
+    },
+    {
+     "w": "six",
+     "t": 23.215
+    },
+    {
+     "w": "cent",
+     "t": 23.49
+    },
+    {
+     "w": "trente",
+     "t": 23.765
+    },
+    {
+     "w": "euros",
+     "t": 24.04
+    },
+    {
+     "w": "par",
+     "t": 24.24
+    },
+    {
+     "w": "mois.",
+     "t": 24.42
+    }
+   ]
+  },
+  {
+   "id": "06-demander",
+   "who": "procureur",
+   "text": "Alors il fallait demander. Laisser le patron décider.",
+   "start": 25.0,
+   "dur": 2.66,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 25.0
+    },
+    {
+     "w": "il",
+     "t": 25.2
+    },
+    {
+     "w": "fallait",
+     "t": 25.44
+    },
+    {
+     "w": "demander.",
+     "t": 25.62
+    },
+    {
+     "w": "Laisser",
+     "t": 26.15
+    },
+    {
+     "w": "le",
+     "t": 26.68
+    },
+    {
+     "w": "patron",
+     "t": 26.76
+    },
+    {
+     "w": "décider.",
+     "t": 27.04
+    }
+   ]
+  },
+  {
+   "id": "07-non",
+   "who": "avocate",
+   "text": "Elle a demandé. Il a dit non. Deux fois.",
+   "start": 27.91,
+   "dur": 1.89,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 27.91
+    },
+    {
+     "w": "a",
+     "t": 28.03
+    },
+    {
+     "w": "demandé.",
+     "t": 28.11
+    },
+    {
+     "w": "Il",
+     "t": 28.67
+    },
+    {
+     "w": "a",
+     "t": 28.73
+    },
+    {
+     "w": "dit",
+     "t": 28.85
+    },
+    {
+     "w": "non.",
+     "t": 28.95
+    },
+    {
+     "w": "Deux",
+     "t": 29.09
+    },
+    {
+     "w": "fois.",
+     "t": 29.43
+    }
+   ]
+  },
+  {
+   "id": "08-quandmeme",
+   "who": "procureur",
+   "text": "Il a dit non. Et elle l'a fait quand même. Pendant trois ans.",
+   "start": 30.05,
+   "dur": 2.69,
+   "words": [
+    {
+     "w": "Il",
+     "t": 30.05
+    },
+    {
+     "w": "a",
+     "t": 30.21
+    },
+    {
+     "w": "dit",
+     "t": 30.29
+    },
+    {
+     "w": "non.",
+     "t": 30.43
+    },
+    {
+     "w": "Et",
+     "t": 30.61
+    },
+    {
+     "w": "elle",
+     "t": 30.87
+    },
+    {
+     "w": "l'a",
+     "t": 30.99
+    },
+    {
+     "w": "fait",
+     "t": 31.11
+    },
+    {
+     "w": "quand",
+     "t": 31.25
+    },
+    {
+     "w": "même.",
+     "t": 31.39
+    },
+    {
+     "w": "Pendant",
+     "t": 31.63
+    },
+    {
+     "w": "trois",
+     "t": 31.97
+    },
+    {
+     "w": "ans.",
+     "t": 32.39
+    }
+   ]
+  },
+  {
+   "id": "09-repaschaud",
+   "who": "avocate",
+   "text": "Le midi, c'était le seul repas chaud de Roger.",
+   "start": 32.99,
+   "dur": 2.31,
+   "words": [
+    {
+     "w": "Le",
+     "t": 32.99
+    },
+    {
+     "w": "midi,",
+     "t": 33.13
+    },
+    {
+     "w": "c'était",
+     "t": 33.52
+    },
+    {
+     "w": "le",
+     "t": 33.91
+    },
+    {
+     "w": "seul",
+     "t": 34.03
+    },
+    {
+     "w": "repas",
+     "t": 34.25
+    },
+    {
+     "w": "chaud",
+     "t": 34.55
+    },
+    {
+     "w": "de",
+     "t": 34.67
+    },
+    {
+     "w": "Roger.",
+     "t": 34.81
+    }
+   ]
+  },
+  {
+   "id": "10-licencie",
+   "who": "procureur",
+   "text": "Quand les comptes n'ont plus suivi, le patron a licencié un serveur. Vingt-deux ans. Faute grave. Il n'avait rien fait.",
+   "start": 35.55,
+   "dur": 5.56,
+   "words": [
+    {
+     "w": "Quand",
+     "t": 35.55
+    },
+    {
+     "w": "les",
+     "t": 35.67
+    },
+    {
+     "w": "comptes",
+     "t": 35.81
+    },
+    {
+     "w": "n'ont",
+     "t": 36.03
+    },
+    {
+     "w": "plus",
+     "t": 36.25
+    },
+    {
+     "w": "suivi,",
+     "t": 36.41
+    },
+    {
+     "w": "le",
+     "t": 37.05
+    },
+    {
+     "w": "patron",
+     "t": 37.13
+    },
+    {
+     "w": "a",
+     "t": 37.39
+    },
+    {
+     "w": "licencié",
+     "t": 37.53
+    },
+    {
+     "w": "un",
+     "t": 38.03
+    },
+    {
+     "w": "serveur.",
+     "t": 38.07
+    },
+    {
+     "w": "Vingt-deux",
+     "t": 38.5
+    },
+    {
+     "w": "ans.",
+     "t": 38.93
+    },
+    {
+     "w": "Faute",
+     "t": 39.41
+    },
+    {
+     "w": "grave.",
+     "t": 39.63
+    },
+    {
+     "w": "Il",
+     "t": 40.21
+    },
+    {
+     "w": "n'avait",
+     "t": 40.35
+    },
+    {
+     "w": "rien",
+     "t": 40.49
+    },
+    {
+     "w": "fait.",
+     "t": 40.71
+    }
+   ]
+  },
+  {
+   "id": "11-denoncee",
+   "who": "avocate",
+   "text": "Elle s'est dénoncée le jour même. Elle a tout remboursé.",
+   "start": 41.36,
+   "dur": 2.43,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 41.36
+    },
+    {
+     "w": "s'est",
+     "t": 41.5
+    },
+    {
+     "w": "dénoncée",
+     "t": 41.64
+    },
+    {
+     "w": "le",
+     "t": 42.02
+    },
+    {
+     "w": "jour",
+     "t": 42.1
+    },
+    {
+     "w": "même.",
+     "t": 42.32
+    },
+    {
+     "w": "Elle",
+     "t": 42.8
+    },
+    {
+     "w": "a",
+     "t": 42.88
+    },
+    {
+     "w": "tout",
+     "t": 43.02
+    },
+    {
+     "w": "remboursé.",
+     "t": 43.18
+    }
+   ]
+  },
+  {
+   "id": "12-victime",
+   "who": "procureur",
+   "text": "Il avait déjà perdu son emploi. Et son logement avec. Sa générosité a fait une deuxième victime.",
+   "start": 44.04,
+   "dur": 5.02,
+   "words": [
+    {
+     "w": "Il",
+     "t": 44.04
+    },
+    {
+     "w": "avait",
+     "t": 44.17
+    },
+    {
+     "w": "déjà",
+     "t": 44.31
+    },
+    {
+     "w": "perdu",
+     "t": 44.57
+    },
+    {
+     "w": "son",
+     "t": 44.83
+    },
+    {
+     "w": "emploi.",
+     "t": 45.03
+    },
+    {
+     "w": "Et",
+     "t": 45.45
+    },
+    {
+     "w": "son",
+     "t": 45.69
+    },
+    {
+     "w": "logement",
+     "t": 45.83
+    },
+    {
+     "w": "avec.",
+     "t": 46.13
+    },
+    {
+     "w": "Sa",
+     "t": 46.67
+    },
+    {
+     "w": "générosité",
+     "t": 46.81
+    },
+    {
+     "w": "a",
+     "t": 47.47
+    },
+    {
+     "w": "fait",
+     "t": 47.75
+    },
+    {
+     "w": "une",
+     "t": 47.89
+    },
+    {
+     "w": "deuxième",
+     "t": 48.01
+    },
+    {
+     "w": "victime.",
+     "t": 48.37
+    }
+   ]
+  },
+  {
+   "id": "13-temoigner",
+   "who": "avocate",
+   "text": "Le jeune serveur a été réembauché. Aujourd'hui, il est venu témoigner. Pour elle.",
+   "start": 49.31,
+   "dur": 3.68,
+   "words": [
+    {
+     "w": "Le",
+     "t": 49.31
+    },
+    {
+     "w": "jeune",
+     "t": 49.45
+    },
+    {
+     "w": "serveur",
+     "t": 49.59
+    },
+    {
+     "w": "a",
+     "t": 50.05
+    },
+    {
+     "w": "été",
+     "t": 50.19
+    },
+    {
+     "w": "réembauché.",
+     "t": 50.33
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 50.99
+    },
+    {
+     "w": "il",
+     "t": 51.65
+    },
+    {
+     "w": "est",
+     "t": 51.73
+    },
+    {
+     "w": "venu",
+     "t": 51.81
+    },
+    {
+     "w": "témoigner.",
+     "t": 52.01
+    },
+    {
+     "w": "Pour",
+     "t": 52.37
+    },
+    {
+     "w": "elle.",
+     "t": 52.59
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
+   "start": 53.24,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 53.24
+    },
+    {
+     "w": "es",
+     "t": 53.38
+    },
+    {
+     "w": "le",
+     "t": 53.46
+    },
+    {
+     "w": "juré.",
+     "t": 53.56
+    },
+    {
+     "w": "Coupable…",
+     "t": 54.06
+    },
+    {
+     "w": "ou",
+     "t": 54.42
+    },
+    {
+     "w": "non",
+     "t": 54.82
+    },
+    {
+     "w": "coupable ?",
+     "t": 54.96
+    },
+    {
+     "w": "Écris",
+     "t": 55.6
+    },
+    {
+     "w": "ton",
+     "t": 55.82
+    },
+    {
+     "w": "verdict",
+     "t": 55.92
+    },
+    {
+     "w": "en",
+     "t": 56.14
+    },
+    {
+     "w": "commentaire.",
+     "t": 56.36
+    }
+   ]
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
+   "start": 57.25,
+   "dur": 5.856,
+   "words": [
+    {
+     "w": "Le",
+     "t": 57.25
+    },
+    {
+     "w": "verdict",
+     "t": 57.39
+    },
+    {
+     "w": "tombe",
+     "t": 57.67
+    },
+    {
+     "w": "dans",
+     "t": 58.23
+    },
+    {
+     "w": "la",
+     "t": 58.39
+    },
+    {
+     "w": "prochaine",
+     "t": 58.51
+    },
+    {
+     "w": "vidéo.",
+     "t": 58.79
+    },
+    {
+     "w": "Appuie",
+     "t": 59.33
+    },
+    {
+     "w": "sur",
+     "t": 59.59
+    },
+    {
+     "w": "le",
+     "t": 59.67
+    },
+    {
+     "w": "plus",
+     "t": 59.77
+    },
+    {
+     "w": "pour",
+     "t": 59.99
+    },
+    {
+     "w": "devenir",
+     "t": 60.23
+    },
+    {
+     "w": "juré",
+     "t": 60.51
+    },
+    {
+     "w": "officiel…",
+     "t": 60.93
+    },
+    {
+     "w": "sinon,",
+     "t": 61.65
+    },
+    {
+     "w": "tu",
+     "t": 61.89
+    },
+    {
+     "w": "ne",
+     "t": 62.31
+    },
+    {
+     "w": "sauras",
+     "t": 62.49
+    },
+    {
+     "w": "jamais.",
+     "t": 62.67
+    }
+   ]
+  }
+ ]
+}

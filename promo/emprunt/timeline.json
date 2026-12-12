@@ -1,0 +1,1224 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 70.05,
+ "lines": [
+  {
+   "id": "01-nom",
+   "who": "narrateur",
+   "text": "Une mère a fait vivre sa fille six ans sous le nom d'une enfant morte.",
+   "start": 0.25,
+   "dur": 3.4,
+   "words": [
+    {
+     "w": "Une",
+     "t": 0.25
+    },
+    {
+     "w": "mère",
+     "t": 0.39
+    },
+    {
+     "w": "a",
+     "t": 0.67
+    },
+    {
+     "w": "fait",
+     "t": 0.89
+    },
+    {
+     "w": "vivre",
+     "t": 0.99
+    },
+    {
+     "w": "sa",
+     "t": 1.15
+    },
+    {
+     "w": "fille",
+     "t": 1.39
+    },
+    {
+     "w": "six",
+     "t": 1.61
+    },
+    {
+     "w": "ans",
+     "t": 1.95
+    },
+    {
+     "w": "sous",
+     "t": 2.17
+    },
+    {
+     "w": "le",
+     "t": 2.43
+    },
+    {
+     "w": "nom",
+     "t": 2.53
+    },
+    {
+     "w": "d'une",
+     "t": 2.69
+    },
+    {
+     "w": "enfant",
+     "t": 2.85
+    },
+    {
+     "w": "morte.",
+     "t": 3.07
+    }
+   ]
+  },
+  {
+   "id": "02-tombe",
+   "who": "narrateur",
+   "text": "À l'école, la petite s'appelait Clémence Roussel. La vraie Clémence Roussel est enterrée à Vierzon. Elle avait trois semaines.",
+   "start": 3.9,
+   "dur": 5.123,
+   "words": [
+    {
+     "w": "À",
+     "t": 3.9
+    },
+    {
+     "w": "l'école,",
+     "t": 4.18
+    },
+    {
+     "w": "la",
+     "t": 4.46
+    },
+    {
+     "w": "petite",
+     "t": 4.6
+    },
+    {
+     "w": "s'appelait",
+     "t": 4.89
+    },
+    {
+     "w": "Clémence",
+     "t": 5.18
+    },
+    {
+     "w": "Roussel.",
+     "t": 5.54
+    },
+    {
+     "w": "La",
+     "t": 6.06
+    },
+    {
+     "w": "vraie",
+     "t": 6.2
+    },
+    {
+     "w": "Clémence",
+     "t": 6.48
+    },
+    {
+     "w": "Roussel",
+     "t": 6.72
+    },
+    {
+     "w": "est",
+     "t": 7.06
+    },
+    {
+     "w": "enterrée",
+     "t": 7.26
+    },
+    {
+     "w": "à",
+     "t": 7.56
+    },
+    {
+     "w": "Vierzon.",
+     "t": 7.64
+    },
+    {
+     "w": "Elle",
+     "t": 8.18
+    },
+    {
+     "w": "avait",
+     "t": 8.24
+    },
+    {
+     "w": "trois",
+     "t": 8.38
+    },
+    {
+     "w": "semaines.",
+     "t": 8.54
+    }
+   ]
+  },
+  {
+   "id": "03-helene",
+   "who": "narrateur",
+   "text": "Elle s'appelle Hélène. Quarante et un ans. Auxiliaire de puériculture depuis quatorze ans. Jugée pour soustraction d'enfant, elle risque cinq ans de prison.",
+   "start": 9.273,
+   "dur": 6.25,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 9.273
+    },
+    {
+     "w": "s'appelle",
+     "t": 9.473
+    },
+    {
+     "w": "Hélène.",
+     "t": 9.673
+    },
+    {
+     "w": "Quarante",
+     "t": 9.898
+    },
+    {
+     "w": "et",
+     "t": 10.123
+    },
+    {
+     "w": "un",
+     "t": 10.348
+    },
+    {
+     "w": "ans.",
+     "t": 10.573
+    },
+    {
+     "w": "Auxiliaire",
+     "t": 10.953
+    },
+    {
+     "w": "de",
+     "t": 11.093
+    },
+    {
+     "w": "puériculture",
+     "t": 11.233
+    },
+    {
+     "w": "depuis",
+     "t": 11.373
+    },
+    {
+     "w": "quatorze",
+     "t": 11.923
+    },
+    {
+     "w": "ans.",
+     "t": 12.473
+    },
+    {
+     "w": "Jugée",
+     "t": 12.803
+    },
+    {
+     "w": "pour",
+     "t": 13.133
+    },
+    {
+     "w": "soustraction",
+     "t": 13.253
+    },
+    {
+     "w": "d'enfant,",
+     "t": 13.763
+    },
+    {
+     "w": "elle",
+     "t": 14.273
+    },
+    {
+     "w": "risque",
+     "t": 14.353
+    },
+    {
+     "w": "cinq",
+     "t": 14.623
+    },
+    {
+     "w": "ans",
+     "t": 14.893
+    },
+    {
+     "w": "de",
+     "t": 15.013
+    },
+    {
+     "w": "prison.",
+     "t": 15.093
+    }
+   ]
+  },
+  {
+   "id": "04-organise",
+   "who": "procureur",
+   "text": "Un acte de naissance volé. Trois déménagements. Un téléphone jeté dans la Loire. Elle n'a pas paniqué : elle a tout organisé.",
+   "start": 15.773,
+   "dur": 5.12,
+   "words": [
+    {
+     "w": "Un",
+     "t": 15.773
+    },
+    {
+     "w": "acte",
+     "t": 15.913
+    },
+    {
+     "w": "de",
+     "t": 16.253
+    },
+    {
+     "w": "naissance",
+     "t": 16.293
+    },
+    {
+     "w": "volé.",
+     "t": 16.673
+    },
+    {
+     "w": "Trois",
+     "t": 17.053
+    },
+    {
+     "w": "déménagements.",
+     "t": 17.253
+    },
+    {
+     "w": "Un",
+     "t": 17.793
+    },
+    {
+     "w": "téléphone",
+     "t": 17.893
+    },
+    {
+     "w": "jeté",
+     "t": 18.193
+    },
+    {
+     "w": "dans",
+     "t": 18.573
+    },
+    {
+     "w": "la",
+     "t": 18.653
+    },
+    {
+     "w": "Loire.",
+     "t": 18.753
+    },
+    {
+     "w": "Elle",
+     "t": 19.153
+    },
+    {
+     "w": "n'a",
+     "t": 19.243
+    },
+    {
+     "w": "pas",
+     "t": 19.333
+    },
+    {
+     "w": "paniqué :",
+     "t": 19.433
+    },
+    {
+     "w": "elle",
+     "t": 19.953
+    },
+    {
+     "w": "a",
+     "t": 20.013
+    },
+    {
+     "w": "tout",
+     "t": 20.113
+    },
+    {
+     "w": "organisé.",
+     "t": 20.273
+    }
+   ]
+  },
+  {
+   "id": "05-bras",
+   "who": "avocate",
+   "text": "Organisé ? Oui. Sa fille avait trois ans et un bras cassé. Le père a dit aux urgences : elle est tombée du lit.",
+   "start": 21.143,
+   "dur": 4.46,
+   "words": [
+    {
+     "w": "Organisé ?",
+     "t": 21.143
+    },
+    {
+     "w": "Oui.",
+     "t": 21.723
+    },
+    {
+     "w": "Sa",
+     "t": 22.063
+    },
+    {
+     "w": "fille",
+     "t": 22.223
+    },
+    {
+     "w": "avait",
+     "t": 22.363
+    },
+    {
+     "w": "trois",
+     "t": 22.503
+    },
+    {
+     "w": "ans",
+     "t": 22.763
+    },
+    {
+     "w": "et",
+     "t": 22.923
+    },
+    {
+     "w": "un",
+     "t": 23.103
+    },
+    {
+     "w": "bras",
+     "t": 23.203
+    },
+    {
+     "w": "cassé.",
+     "t": 23.323
+    },
+    {
+     "w": "Le",
+     "t": 23.803
+    },
+    {
+     "w": "père",
+     "t": 23.863
+    },
+    {
+     "w": "a",
+     "t": 24.043
+    },
+    {
+     "w": "dit",
+     "t": 24.163
+    },
+    {
+     "w": "aux",
+     "t": 24.243
+    },
+    {
+     "w": "urgences :",
+     "t": 24.323
+    },
+    {
+     "w": "elle",
+     "t": 24.903
+    },
+    {
+     "w": "est",
+     "t": 24.963
+    },
+    {
+     "w": "tombée",
+     "t": 25.043
+    },
+    {
+     "w": "du",
+     "t": 25.263
+    },
+    {
+     "w": "lit.",
+     "t": 25.323
+    }
+   ]
+  },
+  {
+   "id": "06-ferrand",
+   "who": "procureur",
+   "text": "Et l'enquête l'a cru. Monsieur Ferrand n'a jamais été condamné. Il a dépensé quarante et un mille euros pour retrouver sa fille.",
+   "start": 25.853,
+   "dur": 5.121,
+   "words": [
+    {
+     "w": "Et",
+     "t": 25.853
+    },
+    {
+     "w": "l'enquête",
+     "t": 26.05
+    },
+    {
+     "w": "l'a",
+     "t": 26.256
+    },
+    {
+     "w": "cru.",
+     "t": 26.463
+    },
+    {
+     "w": "Monsieur",
+     "t": 26.733
+    },
+    {
+     "w": "Ferrand",
+     "t": 27.003
+    },
+    {
+     "w": "n'a",
+     "t": 27.213
+    },
+    {
+     "w": "jamais",
+     "t": 27.423
+    },
+    {
+     "w": "été",
+     "t": 27.623
+    },
+    {
+     "w": "condamné.",
+     "t": 27.883
+    },
+    {
+     "w": "Il",
+     "t": 28.463
+    },
+    {
+     "w": "a",
+     "t": 28.523
+    },
+    {
+     "w": "dépensé",
+     "t": 28.603
+    },
+    {
+     "w": "quarante",
+     "t": 28.811
+    },
+    {
+     "w": "et",
+     "t": 29.019
+    },
+    {
+     "w": "un",
+     "t": 29.227
+    },
+    {
+     "w": "mille",
+     "t": 29.435
+    },
+    {
+     "w": "euros",
+     "t": 29.643
+    },
+    {
+     "w": "pour",
+     "t": 29.863
+    },
+    {
+     "w": "retrouver",
+     "t": 30.083
+    },
+    {
+     "w": "sa",
+     "t": 30.363
+    },
+    {
+     "w": "fille.",
+     "t": 30.563
+    }
+   ]
+  },
+  {
+   "id": "07-plaintes",
+   "who": "avocate",
+   "text": "Deux plaintes, deux classements sans suite. Pourtant, la pédiatre avait écrit : fracture incompatible avec une chute.",
+   "start": 31.224,
+   "dur": 4.97,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 31.224
+    },
+    {
+     "w": "plaintes,",
+     "t": 31.404
+    },
+    {
+     "w": "deux",
+     "t": 31.924
+    },
+    {
+     "w": "classements",
+     "t": 32.124
+    },
+    {
+     "w": "sans",
+     "t": 32.444
+    },
+    {
+     "w": "suite.",
+     "t": 32.564
+    },
+    {
+     "w": "Pourtant,",
+     "t": 32.964
+    },
+    {
+     "w": "la",
+     "t": 33.344
+    },
+    {
+     "w": "pédiatre",
+     "t": 33.524
+    },
+    {
+     "w": "avait",
+     "t": 33.844
+    },
+    {
+     "w": "écrit :",
+     "t": 33.944
+    },
+    {
+     "w": "fracture",
+     "t": 34.457
+    },
+    {
+     "w": "incompatible",
+     "t": 34.971
+    },
+    {
+     "w": "avec",
+     "t": 35.484
+    },
+    {
+     "w": "une",
+     "t": 35.604
+    },
+    {
+     "w": "chute.",
+     "t": 35.764
+    }
+   ]
+  },
+  {
+   "id": "08-lettre",
+   "who": "procureur",
+   "text": "En septembre, madame Roussel a reçu une lettre de l'école : sa fille Clémence entrait en CM2. Sa fille est morte il y a dix ans.",
+   "start": 36.444,
+   "dur": 5.43,
+   "words": [
+    {
+     "w": "En",
+     "t": 36.444
+    },
+    {
+     "w": "septembre,",
+     "t": 36.544
+    },
+    {
+     "w": "madame",
+     "t": 37.104
+    },
+    {
+     "w": "Roussel",
+     "t": 37.264
+    },
+    {
+     "w": "a",
+     "t": 37.584
+    },
+    {
+     "w": "reçu",
+     "t": 37.664
+    },
+    {
+     "w": "une",
+     "t": 37.904
+    },
+    {
+     "w": "lettre",
+     "t": 37.984
+    },
+    {
+     "w": "de",
+     "t": 38.184
+    },
+    {
+     "w": "l'école :",
+     "t": 38.454
+    },
+    {
+     "w": "sa",
+     "t": 38.724
+    },
+    {
+     "w": "fille",
+     "t": 38.824
+    },
+    {
+     "w": "Clémence",
+     "t": 38.984
+    },
+    {
+     "w": "entrait",
+     "t": 39.424
+    },
+    {
+     "w": "en",
+     "t": 39.744
+    },
+    {
+     "w": "CM2.",
+     "t": 39.884
+    },
+    {
+     "w": "Sa",
+     "t": 40.504
+    },
+    {
+     "w": "fille",
+     "t": 40.584
+    },
+    {
+     "w": "est",
+     "t": 40.764
+    },
+    {
+     "w": "morte",
+     "t": 40.864
+    },
+    {
+     "w": "il",
+     "t": 41.084
+    },
+    {
+     "w": "y",
+     "t": 41.384
+    },
+    {
+     "w": "a",
+     "t": 41.444
+    },
+    {
+     "w": "dix",
+     "t": 41.504
+    },
+    {
+     "w": "ans.",
+     "t": 41.664
+    }
+   ]
+  },
+  {
+   "id": "09-erreur",
+   "who": "avocate",
+   "text": "Cette lettre, c'est la seule erreur en six ans. Six ans sans un plâtre, sans un bleu, sans une seule visite aux urgences.",
+   "start": 42.124,
+   "dur": 4.98,
+   "words": [
+    {
+     "w": "Cette",
+     "t": 42.124
+    },
+    {
+     "w": "lettre,",
+     "t": 42.284
+    },
+    {
+     "w": "c'est",
+     "t": 42.584
+    },
+    {
+     "w": "la",
+     "t": 42.884
+    },
+    {
+     "w": "seule",
+     "t": 42.944
+    },
+    {
+     "w": "erreur",
+     "t": 43.164
+    },
+    {
+     "w": "en",
+     "t": 43.424
+    },
+    {
+     "w": "six",
+     "t": 43.564
+    },
+    {
+     "w": "ans.",
+     "t": 43.704
+    },
+    {
+     "w": "Six",
+     "t": 43.944
+    },
+    {
+     "w": "ans",
+     "t": 44.184
+    },
+    {
+     "w": "sans",
+     "t": 44.324
+    },
+    {
+     "w": "un",
+     "t": 44.504
+    },
+    {
+     "w": "plâtre,",
+     "t": 44.664
+    },
+    {
+     "w": "sans",
+     "t": 45.104
+    },
+    {
+     "w": "un",
+     "t": 45.224
+    },
+    {
+     "w": "bleu,",
+     "t": 45.404
+    },
+    {
+     "w": "sans",
+     "t": 45.784
+    },
+    {
+     "w": "une",
+     "t": 45.904
+    },
+    {
+     "w": "seule",
+     "t": 46.124
+    },
+    {
+     "w": "visite",
+     "t": 46.284
+    },
+    {
+     "w": "aux",
+     "t": 46.544
+    },
+    {
+     "w": "urgences.",
+     "t": 46.604
+    }
+   ]
+  },
+  {
+   "id": "10-mort",
+   "who": "procureur",
+   "text": "Pendant six ans, elle a dit à sa fille que son père était mort. La petite a pleuré un homme vivant.",
+   "start": 47.354,
+   "dur": 4.24,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 47.354
+    },
+    {
+     "w": "six",
+     "t": 47.634
+    },
+    {
+     "w": "ans,",
+     "t": 47.814
+    },
+    {
+     "w": "elle",
+     "t": 48.194
+    },
+    {
+     "w": "a",
+     "t": 48.254
+    },
+    {
+     "w": "dit",
+     "t": 48.314
+    },
+    {
+     "w": "à",
+     "t": 48.454
+    },
+    {
+     "w": "sa",
+     "t": 48.534
+    },
+    {
+     "w": "fille",
+     "t": 48.654
+    },
+    {
+     "w": "que",
+     "t": 48.834
+    },
+    {
+     "w": "son",
+     "t": 48.994
+    },
+    {
+     "w": "père",
+     "t": 49.134
+    },
+    {
+     "w": "était",
+     "t": 49.314
+    },
+    {
+     "w": "mort.",
+     "t": 49.494
+    },
+    {
+     "w": "La",
+     "t": 49.954
+    },
+    {
+     "w": "petite",
+     "t": 50.014
+    },
+    {
+     "w": "a",
+     "t": 50.234
+    },
+    {
+     "w": "pleuré",
+     "t": 50.454
+    },
+    {
+     "w": "un",
+     "t": 50.754
+    },
+    {
+     "w": "homme",
+     "t": 50.874
+    },
+    {
+     "w": "vivant.",
+     "t": 51.094
+    }
+   ]
+  },
+  {
+   "id": "11-table",
+   "who": "avocate",
+   "text": "Cet homme vivant, la petite l'a revu en mars, dans le bureau du juge. Elle s'est cachée sous la table. Elle a dix ans.",
+   "start": 51.844,
+   "dur": 4.39,
+   "words": [
+    {
+     "w": "Cet",
+     "t": 51.844
+    },
+    {
+     "w": "homme",
+     "t": 52.044
+    },
+    {
+     "w": "vivant,",
+     "t": 52.164
+    },
+    {
+     "w": "la",
+     "t": 52.624
+    },
+    {
+     "w": "petite",
+     "t": 52.764
+    },
+    {
+     "w": "l'a",
+     "t": 52.934
+    },
+    {
+     "w": "revu",
+     "t": 53.104
+    },
+    {
+     "w": "en",
+     "t": 53.284
+    },
+    {
+     "w": "mars,",
+     "t": 53.364
+    },
+    {
+     "w": "dans",
+     "t": 53.584
+    },
+    {
+     "w": "le",
+     "t": 53.864
+    },
+    {
+     "w": "bureau",
+     "t": 53.944
+    },
+    {
+     "w": "du",
+     "t": 54.104
+    },
+    {
+     "w": "juge.",
+     "t": 54.244
+    },
+    {
+     "w": "Elle",
+     "t": 54.604
+    },
+    {
+     "w": "s'est",
+     "t": 54.724
+    },
+    {
+     "w": "cachée",
+     "t": 54.844
+    },
+    {
+     "w": "sous",
+     "t": 55.124
+    },
+    {
+     "w": "la",
+     "t": 55.224
+    },
+    {
+     "w": "table.",
+     "t": 55.304
+    },
+    {
+     "w": "Elle",
+     "t": 55.724
+    },
+    {
+     "w": "a",
+     "t": 55.764
+    },
+    {
+     "w": "dix",
+     "t": 55.864
+    },
+    {
+     "w": "ans.",
+     "t": 56.024
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un faux nom. Un père effacé. Une mère en deuil qui reçoit une lettre. Je requiers trois ans.",
+   "start": 56.484,
+   "dur": 3.96,
+   "words": [
+    {
+     "w": "Un",
+     "t": 56.484
+    },
+    {
+     "w": "faux",
+     "t": 56.624
+    },
+    {
+     "w": "nom.",
+     "t": 56.824
+    },
+    {
+     "w": "Un",
+     "t": 57.144
+    },
+    {
+     "w": "père",
+     "t": 57.224
+    },
+    {
+     "w": "effacé.",
+     "t": 57.424
+    },
+    {
+     "w": "Une",
+     "t": 57.964
+    },
+    {
+     "w": "mère",
+     "t": 58.084
+    },
+    {
+     "w": "en",
+     "t": 58.244
+    },
+    {
+     "w": "deuil",
+     "t": 58.344
+    },
+    {
+     "w": "qui",
+     "t": 58.584
+    },
+    {
+     "w": "reçoit",
+     "t": 58.684
+    },
+    {
+     "w": "une",
+     "t": 58.984
+    },
+    {
+     "w": "lettre.",
+     "t": 59.064
+    },
+    {
+     "w": "Je",
+     "t": 59.444
+    },
+    {
+     "w": "requiers",
+     "t": 59.684
+    },
+    {
+     "w": "trois",
+     "t": 59.924
+    },
+    {
+     "w": "ans.",
+     "t": 60.124
+    }
+   ]
+  },
+  {
+   "id": "13-bleu",
+   "who": "avocate",
+   "text": "Trois ans de prison. Pour six ans sans un seul bleu.",
+   "start": 60.694,
+   "dur": 2.5,
+   "words": [
+    {
+     "w": "Trois",
+     "t": 60.824
+    },
+    {
+     "w": "ans",
+     "t": 60.954
+    },
+    {
+     "w": "de",
+     "t": 61.094
+    },
+    {
+     "w": "prison.",
+     "t": 61.174
+    },
+    {
+     "w": "Pour",
+     "t": 61.434
+    },
+    {
+     "w": "six",
+     "t": 61.724
+    },
+    {
+     "w": "ans",
+     "t": 62.014
+    },
+    {
+     "w": "sans",
+     "t": 62.174
+    },
+    {
+     "w": "un",
+     "t": 62.474
+    },
+    {
+     "w": "seul",
+     "t": 62.714
+    },
+    {
+     "w": "bleu.",
+     "t": 62.834
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
+   "start": 63.444,
+   "dur": 3.408,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 63.444
+    },
+    {
+     "w": "es",
+     "t": 63.584
+    },
+    {
+     "w": "le",
+     "t": 63.664
+    },
+    {
+     "w": "juré.",
+     "t": 63.744
+    },
+    {
+     "w": "Coupable…",
+     "t": 64.164
+    },
+    {
+     "w": "ou",
+     "t": 64.504
+    },
+    {
+     "w": "non",
+     "t": 64.864
+    },
+    {
+     "w": "coupable ?",
+     "t": 65.084
+    },
+    {
+     "w": "Écris",
+     "t": 65.684
+    },
+    {
+     "w": "ton",
+     "t": 65.844
+    },
+    {
+     "w": "verdict",
+     "t": 65.924
+    },
+    {
+     "w": "en",
+     "t": 66.124
+    },
+    {
+     "w": "commentaire.",
+     "t": 66.324
+    }
+   ]
+  }
+ ]
+}

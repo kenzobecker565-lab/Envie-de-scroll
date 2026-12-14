@@ -1,0 +1,1160 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 71.03,
+ "lines": [
+  {
+   "id": "01-hiver",
+   "who": "narrateur",
+   "text": "Tout un hiver, une conductrice de bus a fait dormir une sans-abri dans son bus. Au dépôt. Chauffage allumé.",
+   "start": 0.25,
+   "dur": 5.15,
+   "words": [
+    {
+     "w": "Tout",
+     "t": 0.25
+    },
+    {
+     "w": "un",
+     "t": 0.37
+    },
+    {
+     "w": "hiver,",
+     "t": 0.55
+    },
+    {
+     "w": "une",
+     "t": 1.13
+    },
+    {
+     "w": "conductrice",
+     "t": 1.23
+    },
+    {
+     "w": "de",
+     "t": 1.67
+    },
+    {
+     "w": "bus",
+     "t": 1.79
+    },
+    {
+     "w": "a",
+     "t": 2.01
+    },
+    {
+     "w": "fait",
+     "t": 2.21
+    },
+    {
+     "w": "dormir",
+     "t": 2.29
+    },
+    {
+     "w": "une",
+     "t": 2.51
+    },
+    {
+     "w": "sans-abri",
+     "t": 2.86
+    },
+    {
+     "w": "dans",
+     "t": 3.21
+    },
+    {
+     "w": "son",
+     "t": 3.41
+    },
+    {
+     "w": "bus.",
+     "t": 3.57
+    },
+    {
+     "w": "Au",
+     "t": 4.03
+    },
+    {
+     "w": "dépôt.",
+     "t": 4.15
+    },
+    {
+     "w": "Chauffage",
+     "t": 4.59
+    },
+    {
+     "w": "allumé.",
+     "t": 4.93
+    }
+   ]
+  },
+  {
+   "id": "02-feuille",
+   "who": "narrateur",
+   "text": "Le soir, sur sa feuille de service, elle écrivait : bus vide. Au fond, sous une couverture, dormait une femme de soixante et onze ans.",
+   "start": 5.65,
+   "dur": 5.8,
+   "words": [
+    {
+     "w": "Le",
+     "t": 5.65
+    },
+    {
+     "w": "soir,",
+     "t": 5.73
+    },
+    {
+     "w": "sur",
+     "t": 6.25
+    },
+    {
+     "w": "sa",
+     "t": 6.33
+    },
+    {
+     "w": "feuille",
+     "t": 6.45
+    },
+    {
+     "w": "de",
+     "t": 6.59
+    },
+    {
+     "w": "service,",
+     "t": 6.65
+    },
+    {
+     "w": "elle",
+     "t": 7.17
+    },
+    {
+     "w": "écrivait :",
+     "t": 7.23
+    },
+    {
+     "w": "bus",
+     "t": 7.71
+    },
+    {
+     "w": "vide.",
+     "t": 8.19
+    },
+    {
+     "w": "Au",
+     "t": 8.61
+    },
+    {
+     "w": "fond,",
+     "t": 8.67
+    },
+    {
+     "w": "sous",
+     "t": 9.11
+    },
+    {
+     "w": "une",
+     "t": 9.17
+    },
+    {
+     "w": "couverture,",
+     "t": 9.31
+    },
+    {
+     "w": "dormait",
+     "t": 9.99
+    },
+    {
+     "w": "une",
+     "t": 10.19
+    },
+    {
+     "w": "femme",
+     "t": 10.31
+    },
+    {
+     "w": "de",
+     "t": 10.49
+    },
+    {
+     "w": "soixante",
+     "t": 10.605
+    },
+    {
+     "w": "et",
+     "t": 10.72
+    },
+    {
+     "w": "onze",
+     "t": 10.835
+    },
+    {
+     "w": "ans.",
+     "t": 10.95
+    }
+   ]
+  },
+  {
+   "id": "03-valerie",
+   "who": "narrateur",
+   "text": "Elle s'appelle Valérie. Quarante-sept ans. Conductrice depuis dix-neuf ans. Jugée pour vol de carburant, elle risque trois ans de prison.",
+   "start": 11.7,
+   "dur": 5.49,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.7
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.88
+    },
+    {
+     "w": "Valérie.",
+     "t": 12.06
+    },
+    {
+     "w": "Quarante-sept",
+     "t": 12.5
+    },
+    {
+     "w": "ans.",
+     "t": 12.94
+    },
+    {
+     "w": "Conductrice",
+     "t": 13.3
+    },
+    {
+     "w": "depuis",
+     "t": 13.7
+    },
+    {
+     "w": "dix-neuf",
+     "t": 13.99
+    },
+    {
+     "w": "ans.",
+     "t": 14.28
+    },
+    {
+     "w": "Jugée",
+     "t": 14.59
+    },
+    {
+     "w": "pour",
+     "t": 14.9
+    },
+    {
+     "w": "vol",
+     "t": 15.02
+    },
+    {
+     "w": "de",
+     "t": 15.18
+    },
+    {
+     "w": "carburant,",
+     "t": 15.26
+    },
+    {
+     "w": "elle",
+     "t": 15.94
+    },
+    {
+     "w": "risque",
+     "t": 16.0
+    },
+    {
+     "w": "trois",
+     "t": 16.27
+    },
+    {
+     "w": "ans",
+     "t": 16.54
+    },
+    {
+     "w": "de",
+     "t": 16.68
+    },
+    {
+     "w": "prison.",
+     "t": 16.74
+    }
+   ]
+  },
+  {
+   "id": "04-gasoil",
+   "who": "procureur",
+   "text": "Quatre-vingt-dix nuits, moteur allumé pour chauffer. Mille huit cents litres de gasoil. Payés par la ville.",
+   "start": 17.44,
+   "dur": 4.5,
+   "words": [
+    {
+     "w": "Quatre-vingt-dix",
+     "t": 17.52
+    },
+    {
+     "w": "nuits,",
+     "t": 17.64
+    },
+    {
+     "w": "moteur",
+     "t": 18.32
+    },
+    {
+     "w": "allumé",
+     "t": 18.68
+    },
+    {
+     "w": "pour",
+     "t": 19.0
+    },
+    {
+     "w": "chauffer.",
+     "t": 19.14
+    },
+    {
+     "w": "Mille",
+     "t": 19.35
+    },
+    {
+     "w": "huit",
+     "t": 19.56
+    },
+    {
+     "w": "cents",
+     "t": 19.77
+    },
+    {
+     "w": "litres",
+     "t": 19.98
+    },
+    {
+     "w": "de",
+     "t": 20.3
+    },
+    {
+     "w": "gasoil.",
+     "t": 20.52
+    },
+    {
+     "w": "Payés",
+     "t": 20.93
+    },
+    {
+     "w": "par",
+     "t": 21.34
+    },
+    {
+     "w": "la",
+     "t": 21.46
+    },
+    {
+     "w": "ville.",
+     "t": 21.58
+    }
+   ]
+  },
+  {
+   "id": "05-banc",
+   "who": "avocate",
+   "text": "Payés par la ville ? Cet hiver-là, il a fait moins six. Avant le bus, cette femme, Madame Perrin, dormait sur le banc de l'arrêt.",
+   "start": 22.19,
+   "dur": 5.26,
+   "words": [
+    {
+     "w": "Payés",
+     "t": 22.29
+    },
+    {
+     "w": "par",
+     "t": 22.41
+    },
+    {
+     "w": "la",
+     "t": 22.51
+    },
+    {
+     "w": "ville ?",
+     "t": 22.61
+    },
+    {
+     "w": "Cet",
+     "t": 22.93
+    },
+    {
+     "w": "hiver-là,",
+     "t": 23.28
+    },
+    {
+     "w": "il",
+     "t": 23.63
+    },
+    {
+     "w": "a",
+     "t": 23.71
+    },
+    {
+     "w": "fait",
+     "t": 23.79
+    },
+    {
+     "w": "moins",
+     "t": 23.91
+    },
+    {
+     "w": "six.",
+     "t": 24.03
+    },
+    {
+     "w": "Avant",
+     "t": 24.51
+    },
+    {
+     "w": "le",
+     "t": 24.65
+    },
+    {
+     "w": "bus,",
+     "t": 24.77
+    },
+    {
+     "w": "cette",
+     "t": 25.23
+    },
+    {
+     "w": "femme,",
+     "t": 25.33
+    },
+    {
+     "w": "Madame",
+     "t": 25.69
+    },
+    {
+     "w": "Perrin,",
+     "t": 25.95
+    },
+    {
+     "w": "dormait",
+     "t": 26.41
+    },
+    {
+     "w": "sur",
+     "t": 26.69
+    },
+    {
+     "w": "le",
+     "t": 26.79
+    },
+    {
+     "w": "banc",
+     "t": 26.89
+    },
+    {
+     "w": "de",
+     "t": 27.01
+    },
+    {
+     "w": "l'arrêt.",
+     "t": 27.249
+    }
+   ]
+  },
+  {
+   "id": "06-gardien",
+   "who": "procureur",
+   "text": "Et quand le gasoil a disparu, on a accusé le gardien de nuit. Monsieur Tessier. Trois semaines de mise à pied. Sans salaire.",
+   "start": 27.7,
+   "dur": 4.98,
+   "words": [
+    {
+     "w": "Et",
+     "t": 27.7
+    },
+    {
+     "w": "quand",
+     "t": 27.84
+    },
+    {
+     "w": "le",
+     "t": 27.96
+    },
+    {
+     "w": "gasoil",
+     "t": 28.06
+    },
+    {
+     "w": "a",
+     "t": 28.36
+    },
+    {
+     "w": "disparu,",
+     "t": 28.42
+    },
+    {
+     "w": "on",
+     "t": 29.04
+    },
+    {
+     "w": "a",
+     "t": 29.1
+    },
+    {
+     "w": "accusé",
+     "t": 29.2
+    },
+    {
+     "w": "le",
+     "t": 29.5
+    },
+    {
+     "w": "gardien",
+     "t": 29.58
+    },
+    {
+     "w": "de",
+     "t": 29.88
+    },
+    {
+     "w": "nuit.",
+     "t": 29.94
+    },
+    {
+     "w": "Monsieur",
+     "t": 30.24
+    },
+    {
+     "w": "Tessier.",
+     "t": 30.4
+    },
+    {
+     "w": "Trois",
+     "t": 30.92
+    },
+    {
+     "w": "semaines",
+     "t": 31.1
+    },
+    {
+     "w": "de",
+     "t": 31.3
+    },
+    {
+     "w": "mise",
+     "t": 31.48
+    },
+    {
+     "w": "à",
+     "t": 31.62
+    },
+    {
+     "w": "pied.",
+     "t": 31.72
+    },
+    {
+     "w": "Sans",
+     "t": 32.1
+    },
+    {
+     "w": "salaire.",
+     "t": 32.18
+    }
+   ]
+  },
+  {
+   "id": "07-aveu",
+   "who": "avocate",
+   "text": "Le jour où Valérie l'a appris, elle est allée tout avouer à son chef. Dès le lendemain matin.",
+   "start": 32.93,
+   "dur": 4.35,
+   "words": [
+    {
+     "w": "Le",
+     "t": 32.93
+    },
+    {
+     "w": "jour",
+     "t": 33.09
+    },
+    {
+     "w": "où",
+     "t": 33.27
+    },
+    {
+     "w": "Valérie",
+     "t": 33.43
+    },
+    {
+     "w": "l'a",
+     "t": 33.67
+    },
+    {
+     "w": "appris,",
+     "t": 33.91
+    },
+    {
+     "w": "elle",
+     "t": 34.47
+    },
+    {
+     "w": "est",
+     "t": 34.55
+    },
+    {
+     "w": "allée",
+     "t": 34.65
+    },
+    {
+     "w": "tout",
+     "t": 34.89
+    },
+    {
+     "w": "avouer",
+     "t": 35.05
+    },
+    {
+     "w": "à",
+     "t": 35.45
+    },
+    {
+     "w": "son",
+     "t": 35.53
+    },
+    {
+     "w": "chef.",
+     "t": 35.67
+    },
+    {
+     "w": "Dès",
+     "t": 35.87
+    },
+    {
+     "w": "le",
+     "t": 36.35
+    },
+    {
+     "w": "lendemain",
+     "t": 36.51
+    },
+    {
+     "w": "matin.",
+     "t": 36.85
+    }
+   ]
+  },
+  {
+   "id": "08-portes",
+   "who": "procureur",
+   "text": "Moteur allumé, portes fermées, toute la nuit. Une fuite d'échappement, et cette femme ne se réveillait pas.",
+   "start": 37.53,
+   "dur": 4.48,
+   "words": [
+    {
+     "w": "Moteur",
+     "t": 37.53
+    },
+    {
+     "w": "allumé,",
+     "t": 37.88
+    },
+    {
+     "w": "portes",
+     "t": 38.32
+    },
+    {
+     "w": "fermées,",
+     "t": 38.76
+    },
+    {
+     "w": "toute",
+     "t": 39.2
+    },
+    {
+     "w": "la",
+     "t": 39.26
+    },
+    {
+     "w": "nuit.",
+     "t": 39.44
+    },
+    {
+     "w": "Une",
+     "t": 39.74
+    },
+    {
+     "w": "fuite",
+     "t": 39.84
+    },
+    {
+     "w": "d'échappement,",
+     "t": 40.17
+    },
+    {
+     "w": "et",
+     "t": 40.5
+    },
+    {
+     "w": "cette",
+     "t": 40.74
+    },
+    {
+     "w": "femme",
+     "t": 40.9
+    },
+    {
+     "w": "ne",
+     "t": 41.1
+    },
+    {
+     "w": "se",
+     "t": 41.26
+    },
+    {
+     "w": "réveillait",
+     "t": 41.38
+    },
+    {
+     "w": "pas.",
+     "t": 41.72
+    }
+   ]
+  },
+  {
+   "id": "09-detecteur",
+   "who": "avocate",
+   "text": "Un détecteur de gaz, acheté avec son propre argent, était accroché au-dessus de la banquette. Il n'a jamais sonné.",
+   "start": 42.26,
+   "dur": 4.87,
+   "words": [
+    {
+     "w": "Un",
+     "t": 42.26
+    },
+    {
+     "w": "détecteur",
+     "t": 42.38
+    },
+    {
+     "w": "de",
+     "t": 42.78
+    },
+    {
+     "w": "gaz,",
+     "t": 42.84
+    },
+    {
+     "w": "acheté",
+     "t": 43.26
+    },
+    {
+     "w": "avec",
+     "t": 43.54
+    },
+    {
+     "w": "son",
+     "t": 43.68
+    },
+    {
+     "w": "propre",
+     "t": 43.84
+    },
+    {
+     "w": "argent,",
+     "t": 44.04
+    },
+    {
+     "w": "était",
+     "t": 44.56
+    },
+    {
+     "w": "accroché",
+     "t": 44.68
+    },
+    {
+     "w": "au-dessus",
+     "t": 45.09
+    },
+    {
+     "w": "de",
+     "t": 45.5
+    },
+    {
+     "w": "la",
+     "t": 45.62
+    },
+    {
+     "w": "banquette.",
+     "t": 45.7
+    },
+    {
+     "w": "Il",
+     "t": 46.2
+    },
+    {
+     "w": "n'a",
+     "t": 46.31
+    },
+    {
+     "w": "jamais",
+     "t": 46.42
+    },
+    {
+     "w": "sonné.",
+     "t": 46.6
+    }
+   ]
+  },
+  {
+   "id": "10-pasteur",
+   "who": "procureur",
+   "text": "Il y a un foyer rue Pasteur, à quatre kilomètres. Elle pouvait l'y conduire. Elle a préféré voler.",
+   "start": 47.38,
+   "dur": 4.35,
+   "words": [
+    {
+     "w": "Il",
+     "t": 47.38
+    },
+    {
+     "w": "y",
+     "t": 47.54
+    },
+    {
+     "w": "a",
+     "t": 47.62
+    },
+    {
+     "w": "un",
+     "t": 47.66
+    },
+    {
+     "w": "foyer",
+     "t": 47.74
+    },
+    {
+     "w": "rue",
+     "t": 48.1
+    },
+    {
+     "w": "Pasteur,",
+     "t": 48.28
+    },
+    {
+     "w": "à",
+     "t": 48.76
+    },
+    {
+     "w": "quatre",
+     "t": 49.1
+    },
+    {
+     "w": "kilomètres.",
+     "t": 49.44
+    },
+    {
+     "w": "Elle",
+     "t": 49.78
+    },
+    {
+     "w": "pouvait",
+     "t": 49.84
+    },
+    {
+     "w": "l'y",
+     "t": 50.03
+    },
+    {
+     "w": "conduire.",
+     "t": 50.22
+    },
+    {
+     "w": "Elle",
+     "t": 50.8
+    },
+    {
+     "w": "a",
+     "t": 50.86
+    },
+    {
+     "w": "préféré",
+     "t": 50.96
+    },
+    {
+     "w": "voler.",
+     "t": 51.26
+    }
+   ]
+  },
+  {
+   "id": "11-complet",
+   "who": "avocate",
+   "text": "Le foyer de la rue Pasteur ? Elles y sont allées ensemble, le premier soir. Complet. Tout l'hiver.",
+   "start": 51.98,
+   "dur": 3.96,
+   "words": [
+    {
+     "w": "Le",
+     "t": 51.98
+    },
+    {
+     "w": "foyer",
+     "t": 52.12
+    },
+    {
+     "w": "de",
+     "t": 52.38
+    },
+    {
+     "w": "la",
+     "t": 52.46
+    },
+    {
+     "w": "rue",
+     "t": 52.54
+    },
+    {
+     "w": "Pasteur ?",
+     "t": 52.62
+    },
+    {
+     "w": "Elles",
+     "t": 53.08
+    },
+    {
+     "w": "y",
+     "t": 53.26
+    },
+    {
+     "w": "sont",
+     "t": 53.32
+    },
+    {
+     "w": "allées",
+     "t": 53.42
+    },
+    {
+     "w": "ensemble,",
+     "t": 53.62
+    },
+    {
+     "w": "le",
+     "t": 54.16
+    },
+    {
+     "w": "premier",
+     "t": 54.24
+    },
+    {
+     "w": "soir.",
+     "t": 54.44
+    },
+    {
+     "w": "Complet.",
+     "t": 54.8
+    },
+    {
+     "w": "Tout",
+     "t": 55.3
+    },
+    {
+     "w": "l'hiver.",
+     "t": 55.645
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Mille huit cents litres. Un innocent puni à sa place. Je requiers huit mois avec sursis.",
+   "start": 56.19,
+   "dur": 4.02,
+   "words": [
+    {
+     "w": "Mille",
+     "t": 56.29
+    },
+    {
+     "w": "huit",
+     "t": 56.39
+    },
+    {
+     "w": "cents",
+     "t": 56.49
+    },
+    {
+     "w": "litres.",
+     "t": 56.59
+    },
+    {
+     "w": "Un",
+     "t": 57.13
+    },
+    {
+     "w": "innocent",
+     "t": 57.25
+    },
+    {
+     "w": "puni",
+     "t": 57.59
+    },
+    {
+     "w": "à",
+     "t": 57.99
+    },
+    {
+     "w": "sa",
+     "t": 58.07
+    },
+    {
+     "w": "place.",
+     "t": 58.15
+    },
+    {
+     "w": "Je",
+     "t": 58.65
+    },
+    {
+     "w": "requiers",
+     "t": 58.88
+    },
+    {
+     "w": "huit",
+     "t": 59.11
+    },
+    {
+     "w": "mois",
+     "t": 59.33
+    },
+    {
+     "w": "avec",
+     "t": 59.49
+    },
+    {
+     "w": "sursis.",
+     "t": 59.71
+    }
+   ]
+  },
+  {
+   "id": "13-froid",
+   "who": "avocate",
+   "text": "Huit mois avec sursis… pour une femme qui n'est pas morte de froid.",
+   "start": 60.46,
+   "dur": 3.72,
+   "words": [
+    {
+     "w": "Huit",
+     "t": 60.46
+    },
+    {
+     "w": "mois",
+     "t": 60.76
+    },
+    {
+     "w": "avec",
+     "t": 60.98
+    },
+    {
+     "w": "sursis…",
+     "t": 61.2
+    },
+    {
+     "w": "pour",
+     "t": 61.72
+    },
+    {
+     "w": "une",
+     "t": 62.22
+    },
+    {
+     "w": "femme",
+     "t": 62.38
+    },
+    {
+     "w": "qui",
+     "t": 62.66
+    },
+    {
+     "w": "n'est",
+     "t": 62.84
+    },
+    {
+     "w": "pas",
+     "t": 63.02
+    },
+    {
+     "w": "morte",
+     "t": 63.2
+    },
+    {
+     "w": "de",
+     "t": 63.48
+    },
+    {
+     "w": "froid.",
+     "t": 63.68
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
+   "start": 64.43,
+   "dur": 3.405,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 64.43
+    },
+    {
+     "w": "es",
+     "t": 64.57
+    },
+    {
+     "w": "le",
+     "t": 64.65
+    },
+    {
+     "w": "juré.",
+     "t": 64.73
+    },
+    {
+     "w": "Coupable…",
+     "t": 65.19
+    },
+    {
+     "w": "ou",
+     "t": 65.49
+    },
+    {
+     "w": "non",
+     "t": 65.85
+    },
+    {
+     "w": "coupable ?",
+     "t": 66.03
+    },
+    {
+     "w": "Écris",
+     "t": 66.61
+    },
+    {
+     "w": "ton",
+     "t": 66.79
+    },
+    {
+     "w": "verdict",
+     "t": 66.87
+    },
+    {
+     "w": "en",
+     "t": 67.07
+    },
+    {
+     "w": "commentaire.",
+     "t": 67.25
+    }
+   ]
+  }
+ ]
+}

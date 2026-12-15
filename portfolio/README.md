@@ -2,7 +2,7 @@
 
 Site de portfolio en français, construit à partir du prototype de contenu de décembre 2026 : accueil, qui suis-je, ce qui me motive, ma vision, mon ADN, parcours, quatre dossiers projets (Scroll-Up, KB Compagny, Étoile de Charleville 3×3, Flunch), l'IA, compétences et contact.
 
-L'idée : l'énergie d'une salle de marché, mais en couleurs. Le fil rouge est une **courbe dorée qui grimpe** au milieu d'une ville néon faite de chandeliers boursiers en 3D : plus on descend dans la page, plus elle monte.
+L'idée : l'énergie d'une salle de marché, mais en couleurs. Le fil rouge est une **traversée de New York en 3D** : on part au ras d'une avenue de Midtown, au coucher du soleil dans l'axe des rues, entre taxis, feux de circulation et écrans géants, puis on s'élève entre les tours jusqu'au-dessus des toits. Plus on descend dans la page, plus on avance et plus on monte.
 
 C'est un site **statique**, sans étape de compilation : du HTML, du CSS et du JavaScript, plus les visuels en WebP. La 3D utilise **Three.js r128** (chargé depuis cdnjs). Sans WebGL, ou si le système demande de réduire les animations, le site reste complet et lisible.
 
@@ -27,13 +27,14 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 | `index.html` | Structure de la page et textes fixes (accueil, qui suis-je, motivation, vision, ADN, IA, contact) |
 | `data.js` | Les données : coordonnées, parcours, compétences et les quatre dossiers projets (textes, chiffres, couleurs, visuels) |
 | `styles.css` | Le système visuel : nuit #07080D, citron #D7FF3A, rose #FF3D7F, or #FFC233, bleu #2B5BFF, cyan #2EE6FF, rouge #FF4B2B ; titres Anton, texte Inter, chiffres JetBrains Mono |
-| `app.js` | La ville 3D, l'ouverture, les animations pilotées par le défilement, le prisme, le parcours, la pile de dossiers, les dossiers plein écran et la visionneuse |
+| `city.js` | La ville 3D : quadrillage de Manhattan, immeubles avec fenêtres éclairées et retraits en gradins, tour Art déco illuminée, réservoirs d'eau sur les toits, circulation, lampadaires, écrans « Times Square » avec les chiffres du portfolio, et le trajet de la caméra |
+| `app.js` | Le pilotage de la ville selon le défilement, l'ouverture, les animations pilotées par le défilement, le prisme, le parcours, la pile de dossiers, les dossiers plein écran et la visionneuse |
 | `img/` | Les visuels en WebP (700 et 1400 px). `img/ambiance/skyline-*` vient du prototype |
 
 ## Ce qui est fait
 
 - **Ouverture de séance** : compteur de 000 à 100, barres qui montent, puis « Rien ne m'est dû. » qui claque. Une seule fois par visite ; « Passer » ou un clic l'écourte.
-- **Accueil** : ville néon en 3D, nom géant lettre par lettre, puis en défilant « Rien ne m'est dû. » et « Tout reste à construire. » plein écran.
+- **Accueil** : avenue new-yorkaise en 3D, nom géant lettre par lettre, puis en défilant « Rien ne m'est dû. » et « Tout reste à construire. » plein écran.
 - **Bandeaux de cotation** qui défilent entre les sections (plus vite quand on défile vite), avec de vrais faits du portfolio.
 - **Qui suis-je** : le texte s'allume mot à mot, « la compétition », « défi », « progresser » et « un coup d'avance » se surlignent.
 - **Ce qui me motive** : la ligne d'horizon du prototype, en zoom lent.

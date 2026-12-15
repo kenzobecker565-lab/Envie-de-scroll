@@ -1,0 +1,1292 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 75.35,
+ "lines": [
+  {
+   "id": "01-telephone",
+   "who": "narrateur",
+   "text": "Dans un collège, une conseillère d'éducation a fouillé le téléphone d'une élève de treize ans. Dedans : un rendez-vous, le soir même, avec un garçon de quinze ans. Sauf qu'il en avait trente-huit.",
+   "start": 0.25,
+   "dur": 6.86,
+   "words": [
+    {
+     "w": "Dans",
+     "t": 0.25
+    },
+    {
+     "w": "un",
+     "t": 0.37
+    },
+    {
+     "w": "collège,",
+     "t": 0.51
+    },
+    {
+     "w": "une",
+     "t": 0.95
+    },
+    {
+     "w": "conseillère",
+     "t": 1.03
+    },
+    {
+     "w": "d'éducation",
+     "t": 1.42
+    },
+    {
+     "w": "a",
+     "t": 1.81
+    },
+    {
+     "w": "fouillé",
+     "t": 1.93
+    },
+    {
+     "w": "le",
+     "t": 2.17
+    },
+    {
+     "w": "téléphone",
+     "t": 2.21
+    },
+    {
+     "w": "d'une",
+     "t": 2.45
+    },
+    {
+     "w": "élève",
+     "t": 2.69
+    },
+    {
+     "w": "de",
+     "t": 2.87
+    },
+    {
+     "w": "treize",
+     "t": 3.02
+    },
+    {
+     "w": "ans.",
+     "t": 3.17
+    },
+    {
+     "w": "Dedans :",
+     "t": 3.47
+    },
+    {
+     "w": "un",
+     "t": 3.91
+    },
+    {
+     "w": "rendez-vous,",
+     "t": 4.21
+    },
+    {
+     "w": "le",
+     "t": 4.51
+    },
+    {
+     "w": "soir",
+     "t": 4.55
+    },
+    {
+     "w": "même,",
+     "t": 4.71
+    },
+    {
+     "w": "avec",
+     "t": 5.07
+    },
+    {
+     "w": "un",
+     "t": 5.19
+    },
+    {
+     "w": "garçon",
+     "t": 5.31
+    },
+    {
+     "w": "de",
+     "t": 5.53
+    },
+    {
+     "w": "quinze",
+     "t": 5.65
+    },
+    {
+     "w": "ans.",
+     "t": 5.77
+    },
+    {
+     "w": "Sauf",
+     "t": 6.05
+    },
+    {
+     "w": "qu'il",
+     "t": 6.19
+    },
+    {
+     "w": "en",
+     "t": 6.33
+    },
+    {
+     "w": "avait",
+     "t": 6.37
+    },
+    {
+     "w": "trente-huit.",
+     "t": 6.748
+    }
+   ]
+  },
+  {
+   "id": "02-code",
+   "who": "narrateur",
+   "text": "Le code, elle l'avait vu par-dessus l'épaule de l'élève : un, quatre, zéro, deux. Elle a ouvert le téléphone sans rien demander à personne.",
+   "start": 7.36,
+   "dur": 5.11,
+   "words": [
+    {
+     "w": "Le",
+     "t": 7.36
+    },
+    {
+     "w": "code,",
+     "t": 7.46
+    },
+    {
+     "w": "elle",
+     "t": 7.88
+    },
+    {
+     "w": "l'avait",
+     "t": 8.03
+    },
+    {
+     "w": "vu",
+     "t": 8.18
+    },
+    {
+     "w": "par-dessus",
+     "t": 8.4
+    },
+    {
+     "w": "l'épaule",
+     "t": 8.62
+    },
+    {
+     "w": "de",
+     "t": 8.84
+    },
+    {
+     "w": "l'élève :",
+     "t": 9.123
+    },
+    {
+     "w": "un,",
+     "t": 9.407
+    },
+    {
+     "w": "quatre,",
+     "t": 9.69
+    },
+    {
+     "w": "zéro,",
+     "t": 9.973
+    },
+    {
+     "w": "deux.",
+     "t": 10.257
+    },
+    {
+     "w": "Elle",
+     "t": 10.54
+    },
+    {
+     "w": "a",
+     "t": 10.62
+    },
+    {
+     "w": "ouvert",
+     "t": 10.7
+    },
+    {
+     "w": "le",
+     "t": 10.8
+    },
+    {
+     "w": "téléphone",
+     "t": 10.92
+    },
+    {
+     "w": "sans",
+     "t": 11.24
+    },
+    {
+     "w": "rien",
+     "t": 11.52
+    },
+    {
+     "w": "demander",
+     "t": 11.72
+    },
+    {
+     "w": "à",
+     "t": 11.94
+    },
+    {
+     "w": "personne.",
+     "t": 12.02
+    }
+   ]
+  },
+  {
+   "id": "03-nadege",
+   "who": "narrateur",
+   "text": "Elle s'appelle Nadège. Quarante et un ans. Conseillère d'éducation depuis quinze ans. Jugée pour violation du secret des correspondances, elle risque un an de prison.",
+   "start": 12.72,
+   "dur": 5.838,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 12.72
+    },
+    {
+     "w": "s'appelle",
+     "t": 12.91
+    },
+    {
+     "w": "Nadège.",
+     "t": 13.1
+    },
+    {
+     "w": "Quarante",
+     "t": 13.29
+    },
+    {
+     "w": "et",
+     "t": 13.48
+    },
+    {
+     "w": "un",
+     "t": 13.67
+    },
+    {
+     "w": "ans.",
+     "t": 13.86
+    },
+    {
+     "w": "Conseillère",
+     "t": 14.2
+    },
+    {
+     "w": "d'éducation",
+     "t": 14.56
+    },
+    {
+     "w": "depuis",
+     "t": 14.92
+    },
+    {
+     "w": "quinze",
+     "t": 15.12
+    },
+    {
+     "w": "ans.",
+     "t": 15.32
+    },
+    {
+     "w": "Jugée",
+     "t": 15.59
+    },
+    {
+     "w": "pour",
+     "t": 15.86
+    },
+    {
+     "w": "violation",
+     "t": 15.98
+    },
+    {
+     "w": "du",
+     "t": 16.2
+    },
+    {
+     "w": "secret",
+     "t": 16.42
+    },
+    {
+     "w": "des",
+     "t": 16.62
+    },
+    {
+     "w": "correspondances,",
+     "t": 16.7
+    },
+    {
+     "w": "elle",
+     "t": 17.44
+    },
+    {
+     "w": "risque",
+     "t": 17.52
+    },
+    {
+     "w": "un",
+     "t": 17.7
+    },
+    {
+     "w": "an",
+     "t": 17.94
+    },
+    {
+     "w": "de",
+     "t": 18.04
+    },
+    {
+     "w": "prison.",
+     "t": 18.12
+    }
+   ]
+  },
+  {
+   "id": "04-messages",
+   "who": "procureur",
+   "text": "Deux cent douze messages. Elle a tout lu. Les amies, les secrets, les disputes. La vie privée d'une enfant de treize ans, ouverte par une adulte.",
+   "start": 18.808,
+   "dur": 6.48,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 18.958
+    },
+    {
+     "w": "cent",
+     "t": 19.108
+    },
+    {
+     "w": "douze",
+     "t": 19.258
+    },
+    {
+     "w": "messages.",
+     "t": 19.408
+    },
+    {
+     "w": "Elle",
+     "t": 20.208
+    },
+    {
+     "w": "a",
+     "t": 20.208
+    },
+    {
+     "w": "tout",
+     "t": 20.288
+    },
+    {
+     "w": "lu.",
+     "t": 20.488
+    },
+    {
+     "w": "Les",
+     "t": 20.808
+    },
+    {
+     "w": "amies,",
+     "t": 21.108
+    },
+    {
+     "w": "les",
+     "t": 21.408
+    },
+    {
+     "w": "secrets,",
+     "t": 21.468
+    },
+    {
+     "w": "les",
+     "t": 22.008
+    },
+    {
+     "w": "disputes.",
+     "t": 22.088
+    },
+    {
+     "w": "La",
+     "t": 22.668
+    },
+    {
+     "w": "vie",
+     "t": 22.768
+    },
+    {
+     "w": "privée",
+     "t": 22.888
+    },
+    {
+     "w": "d'une",
+     "t": 23.098
+    },
+    {
+     "w": "enfant",
+     "t": 23.308
+    },
+    {
+     "w": "de",
+     "t": 23.548
+    },
+    {
+     "w": "treize",
+     "t": 23.708
+    },
+    {
+     "w": "ans,",
+     "t": 23.868
+    },
+    {
+     "w": "ouverte",
+     "t": 24.228
+    },
+    {
+     "w": "par",
+     "t": 24.568
+    },
+    {
+     "w": "une",
+     "t": 24.708
+    },
+    {
+     "w": "adulte.",
+     "t": 24.808
+    }
+   ]
+  },
+  {
+   "id": "05-gare",
+   "who": "avocate",
+   "text": "Tout lu ? Elle cherchait une seule chose : l'heure et le lieu. Elle les a trouvés. Dix-huit heures, derrière la gare.",
+   "start": 25.538,
+   "dur": 4.448,
+   "words": [
+    {
+     "w": "Tout",
+     "t": 25.655
+    },
+    {
+     "w": "lu ?",
+     "t": 25.781
+    },
+    {
+     "w": "Elle",
+     "t": 25.908
+    },
+    {
+     "w": "cherchait",
+     "t": 25.968
+    },
+    {
+     "w": "une",
+     "t": 26.288
+    },
+    {
+     "w": "seule",
+     "t": 26.448
+    },
+    {
+     "w": "chose :",
+     "t": 26.588
+    },
+    {
+     "w": "l'heure",
+     "t": 26.958
+    },
+    {
+     "w": "et",
+     "t": 27.328
+    },
+    {
+     "w": "le",
+     "t": 27.528
+    },
+    {
+     "w": "lieu.",
+     "t": 27.628
+    },
+    {
+     "w": "Elle",
+     "t": 27.908
+    },
+    {
+     "w": "les",
+     "t": 27.988
+    },
+    {
+     "w": "a",
+     "t": 28.108
+    },
+    {
+     "w": "trouvés.",
+     "t": 28.348
+    },
+    {
+     "w": "Dix-huit",
+     "t": 28.588
+    },
+    {
+     "w": "heures,",
+     "t": 28.828
+    },
+    {
+     "w": "derrière",
+     "t": 29.068
+    },
+    {
+     "w": "la",
+     "t": 29.428
+    },
+    {
+     "w": "gare.",
+     "t": 29.648
+    }
+   ]
+  },
+  {
+   "id": "06-groupe",
+   "who": "procureur",
+   "text": "Et pour savoir qui était cet homme, elle a publié sa photo dans le groupe des parents. Quatre cents personnes.",
+   "start": 30.236,
+   "dur": 4.458,
+   "words": [
+    {
+     "w": "Et",
+     "t": 30.236
+    },
+    {
+     "w": "pour",
+     "t": 30.356
+    },
+    {
+     "w": "savoir",
+     "t": 30.456
+    },
+    {
+     "w": "qui",
+     "t": 30.676
+    },
+    {
+     "w": "était",
+     "t": 30.956
+    },
+    {
+     "w": "cet",
+     "t": 31.136
+    },
+    {
+     "w": "homme,",
+     "t": 31.356
+    },
+    {
+     "w": "elle",
+     "t": 31.776
+    },
+    {
+     "w": "a",
+     "t": 31.816
+    },
+    {
+     "w": "publié",
+     "t": 31.876
+    },
+    {
+     "w": "sa",
+     "t": 32.276
+    },
+    {
+     "w": "photo",
+     "t": 32.376
+    },
+    {
+     "w": "dans",
+     "t": 32.596
+    },
+    {
+     "w": "le",
+     "t": 32.796
+    },
+    {
+     "w": "groupe",
+     "t": 32.896
+    },
+    {
+     "w": "des",
+     "t": 33.076
+    },
+    {
+     "w": "parents.",
+     "t": 33.216
+    },
+    {
+     "w": "Quatre",
+     "t": 33.429
+    },
+    {
+     "w": "cents",
+     "t": 33.643
+    },
+    {
+     "w": "personnes.",
+     "t": 33.856
+    }
+   ]
+  },
+  {
+   "id": "07-arrete",
+   "who": "avocate",
+   "text": "La police l'a arrêté à dix-huit heures, derrière la gare. Dans son téléphone, il parlait à six autres filles.",
+   "start": 34.944,
+   "dur": 4.43,
+   "words": [
+    {
+     "w": "La",
+     "t": 34.944
+    },
+    {
+     "w": "police",
+     "t": 35.064
+    },
+    {
+     "w": "l'a",
+     "t": 35.274
+    },
+    {
+     "w": "arrêté",
+     "t": 35.484
+    },
+    {
+     "w": "à",
+     "t": 35.744
+    },
+    {
+     "w": "dix-huit",
+     "t": 35.884
+    },
+    {
+     "w": "heures,",
+     "t": 36.024
+    },
+    {
+     "w": "derrière",
+     "t": 36.324
+    },
+    {
+     "w": "la",
+     "t": 36.644
+    },
+    {
+     "w": "gare.",
+     "t": 36.864
+    },
+    {
+     "w": "Dans",
+     "t": 37.244
+    },
+    {
+     "w": "son",
+     "t": 37.304
+    },
+    {
+     "w": "téléphone,",
+     "t": 37.444
+    },
+    {
+     "w": "il",
+     "t": 38.044
+    },
+    {
+     "w": "parlait",
+     "t": 38.104
+    },
+    {
+     "w": "à",
+     "t": 38.404
+    },
+    {
+     "w": "six",
+     "t": 38.544
+    },
+    {
+     "w": "autres",
+     "t": 38.684
+    },
+    {
+     "w": "filles.",
+     "t": 38.884
+    }
+   ]
+  },
+  {
+   "id": "08-lambert",
+   "who": "procureur",
+   "text": "Sauf que la photo de son profil, il l'avait volée. C'était celle de Monsieur Lambert, un père de l'école. Lui n'avait rien fait.",
+   "start": 39.624,
+   "dur": 5.39,
+   "words": [
+    {
+     "w": "Sauf",
+     "t": 39.624
+    },
+    {
+     "w": "que",
+     "t": 39.864
+    },
+    {
+     "w": "la",
+     "t": 39.944
+    },
+    {
+     "w": "photo",
+     "t": 40.064
+    },
+    {
+     "w": "de",
+     "t": 40.224
+    },
+    {
+     "w": "son",
+     "t": 40.364
+    },
+    {
+     "w": "profil,",
+     "t": 40.484
+    },
+    {
+     "w": "il",
+     "t": 41.064
+    },
+    {
+     "w": "l'avait",
+     "t": 41.294
+    },
+    {
+     "w": "volée.",
+     "t": 41.524
+    },
+    {
+     "w": "C'était",
+     "t": 41.754
+    },
+    {
+     "w": "celle",
+     "t": 41.984
+    },
+    {
+     "w": "de",
+     "t": 42.164
+    },
+    {
+     "w": "Monsieur",
+     "t": 42.394
+    },
+    {
+     "w": "Lambert,",
+     "t": 42.624
+    },
+    {
+     "w": "un",
+     "t": 43.104
+    },
+    {
+     "w": "père",
+     "t": 43.184
+    },
+    {
+     "w": "de",
+     "t": 43.364
+    },
+    {
+     "w": "l'école.",
+     "t": 43.654
+    },
+    {
+     "w": "Lui",
+     "t": 43.944
+    },
+    {
+     "w": "n'avait",
+     "t": 44.194
+    },
+    {
+     "w": "rien",
+     "t": 44.444
+    },
+    {
+     "w": "fait.",
+     "t": 44.664
+    }
+   ]
+  },
+  {
+   "id": "09-supprime",
+   "who": "avocate",
+   "text": "Monsieur Lambert ? Elle a supprimé le message dix minutes plus tard, dès qu'elle a compris.",
+   "start": 45.264,
+   "dur": 3.32,
+   "words": [
+    {
+     "w": "Monsieur",
+     "t": 45.264
+    },
+    {
+     "w": "Lambert ?",
+     "t": 45.464
+    },
+    {
+     "w": "Elle",
+     "t": 45.944
+    },
+    {
+     "w": "a",
+     "t": 46.064
+    },
+    {
+     "w": "supprimé",
+     "t": 46.124
+    },
+    {
+     "w": "le",
+     "t": 46.484
+    },
+    {
+     "w": "message",
+     "t": 46.524
+    },
+    {
+     "w": "dix",
+     "t": 46.804
+    },
+    {
+     "w": "minutes",
+     "t": 47.084
+    },
+    {
+     "w": "plus",
+     "t": 47.204
+    },
+    {
+     "w": "tard,",
+     "t": 47.384
+    },
+    {
+     "w": "dès",
+     "t": 47.784
+    },
+    {
+     "w": "qu'elle",
+     "t": 47.954
+    },
+    {
+     "w": "a",
+     "t": 48.124
+    },
+    {
+     "w": "compris.",
+     "t": 48.184
+    }
+   ]
+  },
+  {
+   "id": "10-pneus",
+   "who": "procureur",
+   "text": "Dix minutes. Assez pour quarante captures d'écran. Trois semaines plus tard, on crevait encore les pneus de sa voiture.",
+   "start": 48.834,
+   "dur": 4.64,
+   "words": [
+    {
+     "w": "Dix",
+     "t": 48.834
+    },
+    {
+     "w": "minutes.",
+     "t": 49.054
+    },
+    {
+     "w": "Assez",
+     "t": 49.434
+    },
+    {
+     "w": "pour",
+     "t": 49.734
+    },
+    {
+     "w": "quarante",
+     "t": 49.874
+    },
+    {
+     "w": "captures",
+     "t": 50.214
+    },
+    {
+     "w": "d'écran.",
+     "t": 50.554
+    },
+    {
+     "w": "Trois",
+     "t": 50.894
+    },
+    {
+     "w": "semaines",
+     "t": 51.114
+    },
+    {
+     "w": "plus",
+     "t": 51.214
+    },
+    {
+     "w": "tard,",
+     "t": 51.374
+    },
+    {
+     "w": "on",
+     "t": 51.814
+    },
+    {
+     "w": "crevait",
+     "t": 51.894
+    },
+    {
+     "w": "encore",
+     "t": 52.274
+    },
+    {
+     "w": "les",
+     "t": 52.474
+    },
+    {
+     "w": "pneus",
+     "t": 52.694
+    },
+    {
+     "w": "de",
+     "t": 52.894
+    },
+    {
+     "w": "sa",
+     "t": 52.914
+    },
+    {
+     "w": "voiture.",
+     "t": 52.994
+    }
+   ]
+  },
+  {
+   "id": "11-soir",
+   "who": "avocate",
+   "text": "Et attendre la police ? Le rendez-vous, c'était le soir même. Une plainte, on l'aurait lue le lendemain.",
+   "start": 53.724,
+   "dur": 4.0,
+   "words": [
+    {
+     "w": "Et",
+     "t": 53.724
+    },
+    {
+     "w": "attendre",
+     "t": 53.844
+    },
+    {
+     "w": "la",
+     "t": 54.184
+    },
+    {
+     "w": "police ?",
+     "t": 54.264
+    },
+    {
+     "w": "Le",
+     "t": 54.724
+    },
+    {
+     "w": "rendez-vous,",
+     "t": 54.997
+    },
+    {
+     "w": "c'était",
+     "t": 55.271
+    },
+    {
+     "w": "le",
+     "t": 55.544
+    },
+    {
+     "w": "soir",
+     "t": 55.644
+    },
+    {
+     "w": "même.",
+     "t": 55.764
+    },
+    {
+     "w": "Une",
+     "t": 56.184
+    },
+    {
+     "w": "plainte,",
+     "t": 56.284
+    },
+    {
+     "w": "on",
+     "t": 56.804
+    },
+    {
+     "w": "l'aurait",
+     "t": 56.944
+    },
+    {
+     "w": "lue",
+     "t": 57.084
+    },
+    {
+     "w": "le",
+     "t": 57.224
+    },
+    {
+     "w": "lendemain.",
+     "t": 57.304
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Deux cent douze messages lus. Un père innocent harcelé. Je requiers six mois avec sursis.",
+   "start": 57.974,
+   "dur": 4.13,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 58.099
+    },
+    {
+     "w": "cent",
+     "t": 58.224
+    },
+    {
+     "w": "douze",
+     "t": 58.349
+    },
+    {
+     "w": "messages",
+     "t": 58.474
+    },
+    {
+     "w": "lus.",
+     "t": 58.734
+    },
+    {
+     "w": "Un",
+     "t": 59.274
+    },
+    {
+     "w": "père",
+     "t": 59.354
+    },
+    {
+     "w": "innocent",
+     "t": 59.554
+    },
+    {
+     "w": "harcelé.",
+     "t": 59.914
+    },
+    {
+     "w": "Je",
+     "t": 60.634
+    },
+    {
+     "w": "requiers",
+     "t": 60.847
+    },
+    {
+     "w": "six",
+     "t": 61.061
+    },
+    {
+     "w": "mois",
+     "t": 61.274
+    },
+    {
+     "w": "avec",
+     "t": 61.414
+    },
+    {
+     "w": "sursis.",
+     "t": 61.634
+    }
+   ]
+  },
+  {
+   "id": "13-gare",
+   "who": "avocate",
+   "text": "Six mois avec sursis… pour une fille de treize ans qui n'est jamais allée derrière cette gare.",
+   "start": 62.354,
+   "dur": 4.42,
+   "words": [
+    {
+     "w": "Six",
+     "t": 62.504
+    },
+    {
+     "w": "mois",
+     "t": 62.654
+    },
+    {
+     "w": "avec",
+     "t": 62.854
+    },
+    {
+     "w": "sursis…",
+     "t": 63.054
+    },
+    {
+     "w": "pour",
+     "t": 63.514
+    },
+    {
+     "w": "une",
+     "t": 63.894
+    },
+    {
+     "w": "fille",
+     "t": 64.034
+    },
+    {
+     "w": "de",
+     "t": 64.214
+    },
+    {
+     "w": "treize",
+     "t": 64.424
+    },
+    {
+     "w": "ans",
+     "t": 64.634
+    },
+    {
+     "w": "qui",
+     "t": 64.854
+    },
+    {
+     "w": "n'est",
+     "t": 65.044
+    },
+    {
+     "w": "jamais",
+     "t": 65.234
+    },
+    {
+     "w": "allée",
+     "t": 65.474
+    },
+    {
+     "w": "derrière",
+     "t": 65.834
+    },
+    {
+     "w": "cette",
+     "t": 66.014
+    },
+    {
+     "w": "gare.",
+     "t": 66.274
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 67.024,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 67.024
+    },
+    {
+     "w": "es",
+     "t": 67.164
+    },
+    {
+     "w": "le",
+     "t": 67.244
+    },
+    {
+     "w": "juré.",
+     "t": 67.324
+    },
+    {
+     "w": "Coupable…",
+     "t": 67.764
+    },
+    {
+     "w": "ou",
+     "t": 68.084
+    },
+    {
+     "w": "non",
+     "t": 68.444
+    },
+    {
+     "w": "coupable ?",
+     "t": 68.624
+    },
+    {
+     "w": "Écris",
+     "t": 69.244
+    },
+    {
+     "w": "ton",
+     "t": 69.424
+    },
+    {
+     "w": "verdict",
+     "t": 69.504
+    },
+    {
+     "w": "en",
+     "t": 69.724
+    },
+    {
+     "w": "commentaire,",
+     "t": 69.884
+    },
+    {
+     "w": "et",
+     "t": 70.384
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 70.734
+    },
+    {
+     "w": "le",
+     "t": 71.084
+    },
+    {
+     "w": "verdict",
+     "t": 71.124
+    },
+    {
+     "w": "tombe",
+     "t": 71.404
+    },
+    {
+     "w": "demain.",
+     "t": 71.804
+    }
+   ]
+  }
+ ]
+}

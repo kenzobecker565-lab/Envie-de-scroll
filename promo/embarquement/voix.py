@@ -1,5 +1,5 @@
 """
-Voix de « Le congélateur » : une réplique par fichier → timeline.json.
+Voix de « La carte d'embarquement » : une réplique par fichier → timeline.json.
 
 Voix ElevenLabs (Eleven v4), une réplique par fichier : media/lignes/<id>.wav
 (converties depuis media/elevenlabs/<id>.mp3).
@@ -34,12 +34,11 @@ TEMPO_NARRATEUR = 1.2  # la mise en place doit tenir en 14 s
 # Quelques prises sont lues trop lentement par ElevenLabs : on les resserre une à une
 # pour que la mise en place tienne et que le duel accélère vraiment.
 LINE_TEMPO = {
-    # Durées brutes ElevenLabs : 98,7 s. Tempo plafonné à 1,4 : on doit
-    # comprendre chaque mot.
-    "01-creche": 1.30, "02-cles": 1.35, "03-melanie": 1.30,
-    "04-enfermee": 1.35, "05-siege": 1.25, "06-alcootest": 1.35, "07-trois-heures": 1.35,
-    "08-video": 1.35, "09-police": 1.30, "10-attendre": 1.30, "11-partir": 1.30,
-    "12-requiers": 1.40, "13-voiture": 1.10, "14-jury": 1.30,
+    # Tempo plafonné à 1,4 : on doit comprendre chaque mot.
+    "01-aeroport": 1.30, "02-ecran": 1.40, "03-coralie": 1.40,
+    "04-billets": 1.35, "05-cuillere": 1.40, "06-enquete": 1.40, "07-juge": 1.35,
+    "08-vasseur": 1.40, "09-avion": 1.30, "10-police": 1.35, "11-minutes": 1.35,
+    "12-requiers": 1.40, "13-france": 1.15, "14-jury": 1.30,
 }
 DEFAULT_GAP = 0.25
 

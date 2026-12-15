@@ -157,7 +157,7 @@ function telephone(parent, x, y, s = 1) {
   bulle(g, -90, -90, 150, 'ÇA VA ?', false, 22)
   bulle(g, 90, -10, 120, 'OUI', true, 22)
   const rdv = bulle(g, -90, 80, 184, '18 H, GARE', false, 24)
-  svg('rect', { x: -96, y: 48, width: 196, height: 70, rx: 32, fill: 'none', stroke: '#e5484d', 'stroke-width': 6 }, rdv)
+  svg('rect', { x: -6, y: -38, width: 196, height: 76, rx: 34, fill: 'none', stroke: '#e5484d', 'stroke-width': 6 }, rdv)
   // Les mains de Nadège.
   svg('circle', { cx: -118, cy: 140, r: 42, fill: NA.skin, ...ink }, g)
   svg('circle', { cx: 118, cy: 150, r: 42, fill: NA.skin, ...ink }, g)
@@ -689,7 +689,7 @@ function poseCouloir(s, t) {
     look: [-0.05, 0.7], armR: [0.1, 0.5], armL: [0.12, 0.55],
     seed: 2.3, headTilt: 0.05, headNod: 0.06 + 0.02 * Math.sin(t * 1.4), breathe: 1.2,
   })
-  place(s.tel, NA_X - 10 + 3 * Math.sin(t * 1.3), BANC - 170 + 3 * Math.sin(t * 1.9), 0.85, -4 + 1.5 * Math.sin(t * 1.1))
+  place(s.tel, NA_X - 10 + 3 * Math.sin(t * 1.3), BANC - 120 + 3 * Math.sin(t * 1.9), 0.74, -4 + 1.5 * Math.sin(t * 1.1))
 }
 
 function seek(t) {
@@ -705,7 +705,7 @@ function seek(t) {
     cam(COULOIR, t, {
       zoom: lerp(1.9, 1.04, pull),
       cx: lerp(NA_X - 10, 540, pull),
-      cy: lerp(BANC - 150, 990, pull),
+      cy: lerp(BANC - 200, 990, pull),
       push: 0.006,
       hand: 1.5,
       rot: lerp(0.8, 0, pull),

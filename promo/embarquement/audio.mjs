@@ -1,19 +1,19 @@
 /**
  * ============================================================================
- *  Bande-son de « Le congélateur » : musique, bruitages, voix.
+ *  Bande-son de « La carte d'embarquement » : musique, bruitages, voix.
  * ============================================================================
  *  - Musique : la même ambiance de thriller judiciaire que les autres affaires
  *    (identité de la série).
- *  - Bruitages calés sur cues.js : la mère qui frappe à la vitre, le déclic
- *    de la serrure, le tintement du trousseau, le ronron du congélateur, la
- *    tonalité de l'appel au 17, les tampons, le marteau, les booms.
+ *  - Bruitages calés sur cues.js : le carillon d'annonce, les touches du
+ *    terminal, le bip d'erreur, l'alarme du portique, le réacteur lointain,
+ *    les tampons, le marteau, les booms.
  *  - Voix : voice/<id>.wav (ElevenLabs), placées d'après timeline.json ;
  *    une légère réverbération de salle sur les avocats.
  *  Sonie : −14 LUFS. Le bus `sfx` est normalisé à −24 LUFS et ducké à 0,45
  *  sous la voix : sans ça il dérive à chaque épisode et couvre les répliques.
- *  Les sons tenus (le congélateur) sont 8 dB sous les impacts.
+ *  Les sons tenus (la rumeur du terminal, le réacteur) sont 8 dB sous les impacts.
  *
- *   node congelateur/audio.mjs [sortie.wav]
+ *   node embarquement/audio.mjs [sortie.wav]
  */
 
 import fs from 'node:fs'
@@ -23,13 +23,13 @@ import { Biquad, SR, TAU, clamp, compress, expInterp, filterBus, limit, loudness
 import { makeCues } from './cues.js'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
-const BUILD = path.join(HERE, '..', 'build', 'congelateur')
+const BUILD = path.join(HERE, '..', 'build', 'embarquement')
 const C = makeCues(JSON.parse(fs.readFileSync(path.join(HERE, 'timeline.json'), 'utf8')))
 const { S, E, W } = C
 const DURATION = C.duration
 const SEC = (id) => C.sections.find((s) => s.id === id)
 // Le choc des deux chiffres : la musique se tait un temps.
-const IMPACT = W('13', 'jamais')
+const IMPACT = W('13', 'dormi')
 const N = Math.ceil(DURATION * SR)
 
 let seed = 0x7a11
@@ -266,47 +266,49 @@ function pen(t0, len = 0.26, gain = 0.06) {
 
 // ============================================================ les bruitages
 
-// Le moteur au ralenti : un grondement grave, tenu, très bas.
-function ronron(t0, len, gain = 0.02) {
-  const lp = new Biquad('lowpass', 140, 0.8)
-  place([[B.sfx, gain]], t0, len, (i, t) => {
-    const env = Math.min(1, t / 0.6) * Math.min(1, (len - t) / 0.6)
-    return (lp.process(noise()) * 1.6 + 0.5 * Math.sin(TAU * 38 * t) * (0.8 + 0.2 * Math.sin(TAU * 7 * t))) * env
-  }, 0)
-}
-
-// Des coups de poing sur la porte vitrée : sourds, courts, un peu de verre.
-function toc(t0, gain = 0.12) {
-  const lp = new Biquad('lowpass', 420, 0.9)
-  place([[B.sfx, gain], [B.verb, gain * 0.25]], t0, 0.22, (i, t) => {
-    const e = Math.exp(-t * 28)
-    return (lp.process(noise()) * 2.2 + 0.7 * Math.sin(TAU * 110 * t) + 0.15 * Math.sin(TAU * 2300 * t) * Math.exp(-t * 60)) * e
-  }, -0.4)
-}
-
-// Le déclic de la serrure : deux clics métalliques rapprochés.
-function serrure(t0, gain = 0.14) {
-  for (const [dt, f] of [[0, 3200], [0.09, 2600]]) {
-    place([[B.sfx, gain], [B.verb, gain * 0.2]], t0 + dt, 0.08, (i, t) => (Math.sin(TAU * f * t) * 0.6 + noise() * 0.5) * Math.exp(-t * 70), 0.2)
+// Le carillon d'annonce de l'aéroport : trois notes douces, descendantes.
+function carillon(t0, gain = 0.04) {
+  for (const [dt, f] of [[0, 1046.5], [0.32, 830.6], [0.64, 659.3]]) {
+    place([[B.sfx, gain], [B.verb, gain * 0.5]], t0 + dt, 0.9, (i, t) => (Math.sin(TAU * f * t) + 0.3 * Math.sin(TAU * 2 * f * t)) * Math.exp(-t * 4) * Math.min(1, t / 0.01), 0)
   }
 }
 
-// Le trousseau qui tinte : quelques notes métalliques brèves, désaccordées.
-function trousseauSon(t0, gain = 0.06) {
-  const r = [0, 0.05, 0.11, 0.16, 0.24, 0.31]
-  r.forEach((dt, k) => {
-    const f = 3800 + ((k * 977) % 1900)
-    place([[B.sfx, gain], [B.verb, gain * 0.4]], t0 + dt, 0.25, (i, t) => (Math.sin(TAU * f * t) + 0.5 * Math.sin(TAU * f * 1.51 * t)) * Math.exp(-t * 18), k % 2 ? 0.3 : -0.1)
-  })
+// Une touche de clavier d'ordinateur : un clic sec.
+function touche(t0, gain = 0.06, f = 1800) {
+  place([[B.sfx, gain]], t0, 0.05, (i, t) => (noise() * 0.7 + Math.sin(TAU * f * t) * 0.3) * Math.exp(-t * 120), 0.15)
 }
 
-// Le ronron du congélateur : un bourdonnement grave, tenu, très bas.
-function congelo(t0, len, gain = 0.012) {
-  const lp = new Biquad('lowpass', 260, 0.7)
+// Le bip d'erreur du terminal : deux notes graves.
+function erreur(t0, gain = 0.06) {
+  for (const dt of [0, 0.16]) place([[B.sfx, gain]], t0 + dt, 0.12, (i, t) => Math.sign(Math.sin(TAU * 440 * t)) * 0.5 * Math.min(1, (0.12 - t) / 0.02), 0)
+}
+
+// L'alarme du portique de sécurité : un bip aigu, répété.
+function portique(t0, n = 4, gain = 0.05) {
+  for (let k = 0; k < n; k++) place([[B.sfx, gain]], t0 + k * 0.2, 0.11, (i, t) => Math.sin(TAU * 2200 * t) * Math.min(1, (0.11 - t) / 0.02), 0)
+}
+
+// La rumeur du terminal : un brouhaha lointain, filtré, tenu très bas.
+function rumeur(t0, len, gain = 0.01) {
+  const bp = new Biquad('bandpass', 600, 0.6)
   place([[B.sfx, gain]], t0, len, (i, t) => {
-    const env = Math.min(1, t / 0.3) * Math.min(1, (len - t) / 0.4)
-    return (Math.sin(TAU * 100 * t) * 0.5 + Math.sin(TAU * 50 * t) * 0.4 + lp.process(noise()) * 0.8) * env
+    if (i % 64 === 0) bp.set('bandpass', 520 + 160 * Math.sin(TAU * 0.7 * t) + 90 * Math.sin(TAU * 1.9 * t), 0.6)
+    return bp.process(noise()) * 1.4 * Math.min(1, t / 0.5) * Math.min(1, (len - t) / 0.5)
+  }, -0.2)
+}
+
+// Un réacteur qui décolle, très loin : un souffle qui monte puis s'éteint.
+function reacteur(t0, len, gain = 0.012) {
+  const lp = new Biquad('lowpass', 400, 0.7)
+  place([[B.sfx, gain]], t0, len, (i, t) => {
+    if (i % 64 === 0) lp.set('lowpass', 300 + 1500 * Math.min(1, t / len), 0.7)
+    return lp.process(noise()) * 1.5 * Math.sin(Math.PI * Math.min(1, t / len))
   }, 0.2)
+}
+
+const hit = (t0, g = 0.36, f0 = 60, f1 = 30, d = 0.85) => {
+  stamp(t0, g)
+  boom(t0, g + 0.04, f0, f1, d)
 }
 
 function score() {
@@ -314,72 +316,55 @@ function score() {
     if (sec.cut === 'wipe') sweep(sec.t0 - 0.24, 0.5, { f0: 300, f1: 3500, gain: 0.18 })
     else flashHit(sec.t0)
   }
-  // 1 · L'entrée de la crèche : la mère frappe à la vitre, dans les respirations.
+  // 1 · La porte : la rumeur du terminal, le carillon d'annonce.
+  rumeur(0, SEC('ecran').t1, 0.008)
   boom(0.05, 0.3, 56, 29, 0.95)
-  for (const t of [0.9, 1.15, 2.2, 3.15, 3.35]) toc(t, 0.07)
-  pop(W('01', 'sentait') - 0.06, 0.08, 1200, 600)
-  pop(W('01', 'voiture') - 0.06, 0.1, 1400, 700)
-  boom(W('01', 'voiture') - 0.06, 0.32, 72, 35, 0.6)
-  stamp(W('01', 'refuse') - 0.05, 0.36)
-  boom(W('01', 'refuse') - 0.05, 0.4, 60, 30, 0.9)
-  // 2 · La preuve : la clé qui tourne, puis le trousseau dans le congélateur.
-  cloth(S('02') - 0.05, 0.4, 0.07)
-  serrure(W('02', 'ferme') + 0.5, 0.16)
-  boom(W('02', 'cle') - 0.05, 0.3, 70, 34, 0.6)
-  congelo(W('02', 'cles') - 0.2, E('02') - W('02', 'cles') + 0.4, 0.01)
-  trousseauSon(W('02', 'congelateur') - 0.15, 0.06)
-  stamp(W('02', 'congelateur') + 0.3, 0.4)
-  boom(W('02', 'congelateur') + 0.3, 0.42, 58, 29, 1.0)
-  pop(W('02', 'pots') - 0.1, 0.08, 1300, 650)
+  carillon(0.3, 0.035)
+  pop(W('01', 'adolescente') - 0.06, 0.08, 1200, 600)
+  boom(W('01', 'chuchote') - 0.06, 0.26, 72, 35, 0.6)
+  hit(W('01', 'labas') - 0.05, 0.36, 58, 29, 1.0)
+  // 2 · L'écran : les touches, le bip d'erreur, le refus.
+  const t0 = W('02', 'passeport') - 0.05
+  const t1 = W('02', 'valide') + 0.25
+  for (let k = 0; k < 10; k++) touche(t0 + ((t1 - t0) * k) / 10, 0.07, 1600 + (k % 3) * 200)
+  erreur(t1 + 0.05, 0.05)
+  boom(W('02', 'valide') + 0.3, 0.36, 64, 31, 0.8)
+  hit(W('02', 'parfaitement') - 0.06, 0.34)
+  reacteur(W('02', 'jamais') - 0.2, 2.2, 0.01)
   // 3 · La fiche.
-  for (const w of ['melanie', 'trente', 'auxiliaire', 'douze']) pop(W('03', w) - 0.1, 0.1, 1200, 600)
-  stamp(W('03', 'jugee') - 0.05, 0.42)
-  boom(W('03', 'jugee') - 0.05, 0.42, 64, 31, 0.9)
-  gavel(SEC('tribunal').t0 + 0.3)
-  gavel(SEC('tribunal').t0 + 0.62, 0.45)
-  // 4 · Le duel : chaque réplique porte son objet.
-  for (let k = 0; k < 6; k++) clockTick(S('04') + 0.2 + k * 0.5, 0.05, k % 2 === 0)
-  pop(W('04', 'enfermee') - 0.1, 0.09, 1100, 560)
-  for (const t of [W('04', 'hurle'), W('04', 'hurle') + 0.22]) toc(t, 0.06)
-  stamp(W('04', 'pour') - 0.06, 0.34)
-  boom(W('04', 'pour') - 0.06, 0.38, 62, 31, 0.8)
-  pop(W('05', 'huit') - 0.08, 0.09, 1300, 650)
-  stamp(W('05', 'siege') - 0.3, 0.36)
-  boom(W('05', 'siege') - 0.3, 0.4, 60, 30, 0.85)
-  bip(W('06', 'alcootest') + 0.2, 0.03)
-  for (let k = 0; k < 6; k++) tick(W('06', 'zero') - 0.05 + k * 0.12, 0.035, 2100 + k * 70)
-  boom(W('06', 'dessous') - 0.06, 0.3, 72, 35, 0.6)
-  stamp(W('06', 'droit') - 0.2, 0.34)
-  boom(W('06', 'droit') - 0.2, 0.38, 60, 30, 0.85)
-  sweep(S('07') + 0.1, 2.0, { f0: 1800, f1: 300, gain: 0.05, q: 1.2 })
-  boom(W('07', 'redescendre') - 0.06, 0.3, 70, 34, 0.6)
-  stamp(W('07', 'dix') - 0.06, 0.34)
-  boom(W('07', 'dix') - 0.06, 0.38, 60, 30, 0.85)
-  pop(W('08', 'filme') - 0.1, 0.09, 1400, 700)
-  for (let k = 0; k < 10; k++) tick(W('08', 'filme') + 0.2 + k * 0.16, 0.03, 1900 + k * 80)
-  stamp(W('08', 'patron') - 0.06, 0.38)
-  boom(W('08', 'patron') - 0.06, 0.42, 58, 29, 0.9)
-  tonalite(W('09', 'appele') - 0.1, 0.03)
-  boom(W('09', 'appele') - 0.06, 0.32, 70, 34, 0.6)
-  pop(W('09', 'premiere') - 0.06, 0.09, 1300, 650)
-  for (let k = 0; k < 4; k++) clockTick(S('10') + 0.3 + k * 0.6, 0.045, k % 2 === 0)
-  stamp(W('10', 'attendre') - 0.06, 0.34)
-  boom(W('10', 'attendre') - 0.06, 0.38, 60, 30, 0.85)
-  for (let k = 0; k < 8; k++) clockTick(W('11', 'trois') + k * 0.17, 0.04, k % 2 === 0)
-  trousseauSon(W('11', 'cles') - 0.1, 0.05)
-  stamp(W('11', 'cherchait') - 0.06, 0.4)
-  boom(W('11', 'cherchait') - 0.06, 0.42, 58, 29, 0.95)
+  for (const w of ['coralie', 'trente', 'agente', 'onze']) pop(W('03', w) - 0.1, 0.1, 1200, 600)
+  hit(W('03', 'jugee') - 0.05, 0.42, 64, 31, 0.9)
+  // 4 · Le duel.
+  for (let k = 0; k < 5; k++) pop(W('04', 'cinq') - 0.1 + k * 0.08, 0.05, 1300 + k * 60, 700)
+  pop(W('04', 'trois') - 0.06, 0.09, 1400, 700)
+  hit(W('04', 'famille') - 0.06, 0.34, 62, 31, 0.8)
+  portique(W('05', 'sonne') - 0.1, 4, 0.05)
+  pop(W('05', 'cuillere') - 0.06, 0.1, 1500, 800)
+  hit(W('05', 'cuillere') - 0.06, 0.36, 60, 30, 0.85)
+  pop(W('06', 'aucun') - 0.1, 0.09, 1200, 600)
+  pop(W('06', 'aucun', 1) - 0.1, 0.09, 1250, 620)
+  hit(W('06', 'voyage') - 0.06, 0.34, 62, 31, 0.8)
+  gavel(W('07', 'trois') - 0.05, 0.4)
+  hit(W('07', 'aujourdhui') - 0.06, 0.34, 60, 30, 0.85)
+  pop(W('08', 'quatre') - 0.1, 0.09, 1200, 600)
+  hit(W('08', 'sans') - 0.06, 0.38, 58, 29, 0.9)
+  gavel(W('09', 'juge') - 0.05, 0.35)
+  hit(W('09', 'retenu') - 0.06, 0.36, 60, 30, 0.85)
+  pop(W('10', 'frontieres') - 0.1, 0.09, 1200, 600)
+  hit(W('10', 'trente') - 0.06, 0.36, 62, 31, 0.8)
+  for (let k = 0; k < 4; k++) clockTick(W('11', 'quatre') + k * 0.2, 0.04, k % 2 === 0)
+  hit(W('11', 'policier') - 0.06, 0.36, 60, 30, 0.85)
+  reacteur(W('11', 'lavion') - 0.1, 1.6, 0.01)
   for (let k = 0; k < 2; k++) pop(S('12') + 0.1 + k * 0.5, 0.055, 1100, 560)
-  stamp(W('12', 'requiers') - 0.06, 0.4)
-  boom(W('12', 'requiers') - 0.06, 0.44, 56, 28, 1.0)
+  hit(W('12', 'requiers') - 0.06, 0.4, 56, 28, 1.0)
   pop(S('13') + 0.05, 0.16, 1500, 800)
-  boom(W('13', 'jamais') - 0.06, 0.55, 52, 26, 1.35)
-  // 5 · La sortie : le vote et l'abonnement, en une seule fois.
+  boom(W('13', 'dormi') - 0.06, 0.55, 52, 26, 1.35)
+  // 5 · La sortie : le vote, puis l'abonnement, dit par le narrateur.
   boom(W('14', 'jure') - 0.15, 0.4, 60, 30, 1.2)
   boom(W('14', 'coupable') - 0.1, 0.25, 90, 45, 0.5)
   boom(W('14', 'coupable', 1) - 0.1, 0.25, 90, 45, 0.5)
-  pop(W('14', 'ecris') - 0.15, 0.16, 1200, 600)
-  pop(W('14', 'commentaire'), 0.12, 1600, 900)
+  pop(W('14', 'abonne') - 0.15, 0.16, 1200, 600)
+  pop(W('14', 'tombe'), 0.12, 1600, 900)
 }
 
 // ===================================================================== voix

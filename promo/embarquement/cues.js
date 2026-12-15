@@ -1,5 +1,5 @@
 /**
- * Instants clés de « Le congélateur », calculés à partir de timeline.json
+ * Instants clés de « La carte d'embarquement », calculés à partir de timeline.json
  * (écrit par voix.py). Partagés par l'image (main.js) et le son (audio.mjs).
  */
 
@@ -31,15 +31,15 @@ export function makeCues(tl) {
   const cut = (id) => S(id) - 0.15
 
   // Les scènes. « cut » : transition d'entrée.
-  //   creche   — le tableau tenu : l'entrée de la crèche à 17 h, la mère, l'auxiliaire et le bébé.
-  //   congel   — la preuve : la porte fermée à clé, puis les clés dans le congélateur.
+  //   porte    — le tableau tenu : la porte d'embarquement, Coralie au comptoir.
+  //   ecran    — la preuve : l'écran « PASSEPORT NON VALIDE ».
   //   fiche    — FICHE · PRÉVENUE.
   //   tribunal — le duel (un encart par réplique).
   //   vote     — la sortie, fondue avec l'appel à l'abonnement.
   const debat = E('03') + 0.1
   const sections = [
-    { id: 'creche', t0: 0, t1: cut('02') },
-    { id: 'congel', t0: cut('02'), t1: cut('03'), cut: 'flash' },
+    { id: 'porte', t0: 0, t1: cut('02') },
+    { id: 'ecran', t0: cut('02'), t1: cut('03'), cut: 'flash' },
     { id: 'fiche', t0: cut('03'), t1: debat, cut: 'flash' },
     { id: 'tribunal', t0: debat, t1: cut('14'), cut: 'wipe' },
     { id: 'vote', t0: cut('14'), t1: tl.duration, cut: 'wipe' },

@@ -1,173 +1,183 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kenzo Becker — Portfolio</title>
-<meta name="claude:search" content="Portfolio personnel d’un étudiant en BUT GACO et entrepreneur, en français. Une spirale 3D de visuels à l’accueil, des projets qui défilent à l’horizontale en 3D, six études de cas avec carrousels 3D, une frise de parcours, une constellation de compétences, des ambitions et un contact. Style studio créatif : noir profond, blanc cassé et bleu électrique, très grands titres condensés et transitions animées.">
-<meta name="description" content="Kenzo Becker, étudiant en BUT GACO et entrepreneur. Mon ambition ne se limite pas à mon diplôme.">
-<meta name="theme-color" content="#09090B">
+<title>Kenzo Becker</title>
+<meta name="claude:search" content="Portfolio personnel coloré d’un étudiant en BUT GACO et entrepreneur. Une scène 3D d’objets flottants (téléphone, ballon, pièces, marteau de juge, feuille, graphique) ouvre six études de cas ; suivent une présentation en cases, un parcours chronologique filtrable, des compétences reliées aux projets et des ambitions. Fond jaune soleil, aplats bleus, corail et roses, typographie large et arrondie. Ressemble à un CV interactif ou à un site de portfolio créatif.">
+<meta name="description" content="Portfolio de Kenzo Becker, étudiant en BUT GACO et entrepreneur : Scroll-up, KB Compagny, Étoile 3×3, Affaire Classée ?, Lacoste RSE et Flunch.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a>
-<div class="progress" id="progress" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
-<div class="cursor" id="cursor" aria-hidden="true"><span id="cursor-label"></span></div>
-<div class="wipe" id="wipe" aria-hidden="true"></div>
+<a class="skip" href="#main">Aller au contenu</a>
 
 <header class="nav" id="nav">
-  <a class="mono" href="#accueil" aria-label="Kenzo Becker, retour en haut">KB</a>
-  <nav aria-label="Sections">
-    <ul>
-      <li><a href="#a-propos">À propos</a></li>
-      <li><a href="#parcours">Parcours</a></li>
-      <li><a href="#projets">Projets</a></li>
-      <li><a href="#competences">Compétences</a></li>
-      <li><a href="#ambitions">Ambitions</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+  <a class="logo" href="#top" aria-label="Kenzo Becker, retour en haut">KB</a>
+  <nav class="links" aria-label="Sections">
+    <a href="#moi">Moi</a>
+    <a href="#projets">Projets</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#competences">Compétences</a>
+    <a href="#ambitions">Ambitions</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
-<main id="contenu">
+<main id="main">
 <div id="home">
 
-  <!-- 01 Accueil : spirale 3D de visuels -->
-  <section class="hero" id="accueil" aria-labelledby="hero-name">
-    <canvas class="hero-gl" id="gl" aria-hidden="true"></canvas>
-    <div class="hero-fallback" id="hero-fallback" aria-hidden="true"></div>
-    <div class="hero-in" id="hero-in">
-      <p class="hero-kicker"><span class="dot"></span>Portfolio · Charleville-Mézières</p>
-      <h1 id="hero-name" class="hero-name">
-        <span class="line"><span class="split">Kenzo</span></span>
-        <span class="line"><span class="split">Becker</span></span>
-      </h1>
-      <p class="hero-claim">Mon ambition ne se limite pas à mon&nbsp;diplôme.</p>
-      <p class="hero-status"><span>Étudiant.</span> <span>Entrepreneur.</span> <span>Porteur de projets.</span></p>
-      <div class="hero-cta">
-        <a class="btn btn-blue magnet" href="#projets">Découvrir mes projets</a>
-        <a class="btn btn-line magnet" href="#a-propos">Explorer mon univers</a>
+  <!-- Accueil : texte + scène 3D -->
+  <section class="hero" id="top" aria-labelledby="name">
+    <div class="hero-in">
+      <div class="hero-text">
+        <p class="hello">Salut, moi c’est</p>
+        <h1 id="name"><span>Kenzo</span> <span>Becker</span></h1>
+        <p class="claim">Mon ambition ne se limite pas à mon diplôme.</p>
+        <ul class="roles">
+          <li class="r-blue">Étudiant</li>
+          <li class="r-coral">Entrepreneur</li>
+          <li class="r-ink">Porteur de projets</li>
+        </ul>
+        <p class="where">BUT GACO, 2e année · Charleville-Mézières</p>
+        <div class="cta">
+          <a class="btn dark" href="#projets">Voir mes projets <span aria-hidden="true">→</span></a>
+          <a class="btn line" href="#moi">Me découvrir</a>
+        </div>
+      </div>
+      <div class="scene" id="scene">
+        <canvas id="gl" aria-hidden="true"></canvas>
+        <div class="tags3d" id="tags3d"></div>
+        <div class="scene-fb" id="scene-fb" hidden></div>
+        <p class="scene-hint" aria-hidden="true">Chaque objet est un projet : clique pour l’ouvrir.</p>
       </div>
     </div>
-    <p class="hero-hint" aria-hidden="true">Survole la spirale · fais défiler</p>
-    <a class="hero-down" href="#a-propos" aria-label="Descendre vers la suite"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v15m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
   </section>
 
-  <!-- Rubans -->
-  <div class="ribbons" aria-hidden="true">
-    <div class="ribbon r1"><div class="ribbon-track" id="rib1"></div></div>
-    <div class="ribbon r2"><div class="ribbon-track" id="rib2"></div></div>
-  </div>
+  <div class="marquee" aria-hidden="true"><div class="mq" id="mq"></div></div>
 
-  <!-- 02 À propos -->
-  <section class="about band paper" id="a-propos" aria-labelledby="about-t">
-    <div class="wrap about-grid">
-      <div class="about-words">
-        <h2 id="about-t" class="kicker">À propos de moi</h2>
-        <div class="prism-wrap">
-          <div class="prism" id="prism">
-            <p class="face">Compétiteur</p>
-            <p class="face">Autonome</p>
-            <p class="face">Polyvalent</p>
+  <!-- Qui je suis -->
+  <section class="band moi" id="moi" aria-labelledby="moi-t">
+    <div class="wrap">
+      <h2 class="h2" id="moi-t">Qui je suis</h2>
+      <div class="bento">
+        <article class="cell c-intro rise" data-tilt>
+          <p class="big">Je m’appelle Kenzo Becker, j’ai 19 ans et je suis étudiant en deuxième année de BUT Gestion administrative et commerciale des organisations.</p>
+          <p>Trois motivations guident mon parcours : la recherche de l’indépendance financière, le goût du défi et l’envie de réussir. C’est d’abord cette volonté d’indépendance qui m’a poussé à me lancer dans l’entrepreneuriat en parallèle de mes études. J’y ai progressivement découvert le plaisir de construire mes propres projets, de prendre des responsabilités et d’apprendre de mes erreurs.</p>
+        </article>
+
+        <article class="cell c-words rise" data-tilt>
+          <h3>Trois mots pour me décrire</h3>
+          <div class="prism-box" aria-hidden="true">
+            <div class="prism" id="prism">
+              <p class="face">Compétiteur</p>
+              <p class="face">Autonome</p>
+              <p class="face">Polyvalent</p>
+            </div>
           </div>
-        </div>
-        <p class="word-text" id="word-text" aria-live="polite">Me fixer des objectifs, relever des défis et chercher constamment à progresser.</p>
-        <div class="word-pick" role="group" aria-label="Choisir une qualité" id="word-pick"></div>
-      </div>
-      <div class="about-text">
-        <p class="lead split-words">Je m’appelle Kenzo Becker, j’ai 19 ans et je suis étudiant en deuxième année de BUT Gestion administrative et commerciale des organisations.</p>
-        <p class="reveal">Trois motivations guident mon parcours : la recherche de l’indépendance financière, le goût du défi et l’envie de réussir. C’est d’abord cette volonté d’indépendance qui m’a poussé à me lancer dans l’entrepreneuriat en parallèle de mes études. J’y ai progressivement découvert le plaisir de construire mes propres projets, de prendre des responsabilités et d’apprendre de mes erreurs.</p>
-        <p class="reveal">De nature compétitive, j’aime me fixer de nouveaux objectifs et mesurer ma progression. Chaque projet est pour moi une occasion de développer de nouvelles compétences et de repousser mes limites.</p>
-        <p class="reveal">Curieux et autonome, je m’intéresse à la gestion, au marketing, à la communication, à l’entrepreneuriat et aux nouvelles technologies. Je veux construire un parcours qui me ressemble, dans lequel mes études sont un point de départ, et non une finalité.</p>
-        <h3 class="mini">Mes passions</h3>
-        <ul class="passions" id="passions"></ul>
+          <p class="word-text" id="word-text" aria-live="polite">Me fixer des objectifs, relever des défis et chercher constamment à progresser.</p>
+          <div class="pick" id="pick" role="group" aria-label="Choisir un mot"></div>
+        </article>
+
+        <article class="cell c-motiv rise" data-tilt>
+          <h3>Ce qui me fait avancer</h3>
+          <ul class="motiv">
+            <li>L’indépendance financière</li>
+            <li>Le goût du défi</li>
+            <li>L’envie de réussir</li>
+          </ul>
+          <p>De nature compétitive, j’aime me fixer de nouveaux objectifs et mesurer ma progression. Chaque projet est pour moi une occasion de développer de nouvelles compétences et de repousser mes limites.</p>
+        </article>
+
+        <article class="cell c-now rise" data-tilt>
+          <h3>En ce moment</h3>
+          <ul class="now">
+            <li><a href="#projet-scroll-up">Scroll-up</a><span>Bêta</span></li>
+            <li><a href="#projet-kb-compagny">KB Compagny</a><span>En activité</span></li>
+            <li><a href="#projet-affaire-classee">Affaire Classée ?</a><span>En cours</span></li>
+            <li><b>BUT GACO</b><span>2e année</span></li>
+          </ul>
+        </article>
+
+        <article class="cell c-pass rise" data-tilt>
+          <h3>Mes passions</h3>
+          <ul class="pass">
+            <li><svg viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(45 32 32)"><rect x="24" y="6" width="16" height="40" rx="3" fill="#FFD23F" stroke="#16141C" stroke-width="3"/><rect x="24" y="6" width="16" height="8" rx="3" fill="#FF8BB0" stroke="#16141C" stroke-width="3"/><path d="M24 46h16l-8 13z" fill="#F4D6A8" stroke="#16141C" stroke-width="3" stroke-linejoin="round"/><path d="M29.5 54.5h5l-2.5 4.5z" fill="#16141C"/></g></svg>Dessin</li>
+            <li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="25" fill="#FF8A2B" stroke="#16141C" stroke-width="3"/><path d="M7 32h50M32 7v50M14 14c9 9 9 27 0 36M50 14c-9 9-9 27 0 36" fill="none" stroke="#16141C" stroke-width="3"/></svg>Basket-ball</li>
+            <li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 6v8M32 6v8M42 6v8M22 50v8M32 50v8M42 50v8M6 22h8M6 32h8M6 42h8M50 22h8M50 32h8M50 42h8" stroke="#16141C" stroke-width="3" stroke-linecap="round"/><rect x="14" y="14" width="36" height="36" rx="6" fill="#2F45FF" stroke="#16141C" stroke-width="3"/><rect x="23" y="23" width="18" height="18" rx="3" fill="#FFD23F"/></svg>Nouvelles technologies</li>
+          </ul>
+        </article>
+
+        <article class="cell c-path rise" data-tilt>
+          <h3>Un parcours qui me ressemble</h3>
+          <p>Curieux et autonome, je m’intéresse à la gestion, au marketing, à la communication, à l’entrepreneuriat et aux nouvelles technologies. Je veux construire un parcours qui me ressemble, dans lequel mes études sont un point de départ, et non une finalité.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- 03 Parcours -->
-  <section class="band dark" id="parcours" aria-labelledby="parcours-t">
+  <!-- Projets -->
+  <section class="band projets" id="projets" aria-labelledby="proj-t">
     <div class="wrap">
-      <h2 id="parcours-t" class="title split-words">Un parcours en constante construction.</h2>
-      <p class="sub reveal">Chaque expérience contribue à construire le professionnel que je souhaite devenir. Clique sur une étape.</p>
-      <div class="scroll gantt-scroll">
-        <div class="gantt" id="gantt" role="group" aria-label="Frise du parcours, de 2025 à aujourd’hui"></div>
-      </div>
-      <div class="tl-detail" id="tl-detail" aria-live="polite"></div>
-      <p class="tl-next"><span class="arrow" aria-hidden="true">→</span> <span id="tl-next"></span></p>
+      <h2 class="h2" id="proj-t">Six projets, six univers</h2>
+      <p class="intro">Une application en bêta, une entreprise, un tournoi, une série TikTok, une étude RSE et un stage. Chaque étude de cas montre le contexte, mon rôle, les preuves et ce que j’en ai appris.</p>
+      <ul class="grid" id="grid"></ul>
     </div>
   </section>
 
-  <!-- 04 Projets : défilement horizontal en 3D -->
-  <section class="projets" id="projets" aria-labelledby="projets-t">
-    <div class="band dark projets-head">
-      <div class="wrap">
-        <h2 id="projets-t" class="title huge split-words">Six projets, six univers.</h2>
-        <p class="sub reveal">Une application en bêta, une entreprise, un tournoi, une série TikTok, une étude RSE et un stage. Chaque étude de cas montre le contexte, mon rôle, les preuves et ce que j’en ai appris.</p>
-        <ul class="proj-index reveal" id="proj-index"></ul>
-      </div>
-    </div>
-    <div class="hscroll" id="hscroll">
-      <div class="htrack" id="htrack"></div>
-    </div>
-  </section>
-
-  <!-- 05 Compétences -->
-  <section class="band paper" id="competences" aria-labelledby="comp-t">
+  <!-- Parcours -->
+  <section class="band parcours" id="parcours" aria-labelledby="tl-t">
     <div class="wrap">
-      <h2 id="comp-t" class="title split-words">Six domaines, reliés à de vrais projets.</h2>
-      <p class="sub reveal">Choisis un domaine : la constellation montre les projets où je l’ai mis en pratique.</p>
-      <div class="comp-grid">
-        <div class="constel-wrap" id="constel-wrap" aria-hidden="true"><div class="constel" id="constel"></div></div>
-        <div class="comp-list">
-          <div class="chips" role="group" aria-label="Filtrer par domaine" id="comp-filter"></div>
-          <ul class="comp-items" id="comp-items"></ul>
-        </div>
-      </div>
-      <div class="tools">
-        <div><h3 class="mini">Outils</h3><ul class="tags" id="tools"></ul></div>
-        <div><h3 class="mini">Savoir-être</h3><ul class="tags" id="soft"></ul></div>
+      <h2 class="h2" id="tl-t">Un parcours en constante construction</h2>
+      <p class="intro">Chaque expérience contribue à construire le professionnel que je souhaite devenir.</p>
+      <div class="chips" id="tl-chips" role="group" aria-label="Filtrer le parcours"></div>
+      <ol class="tl" id="tl"></ol>
+    </div>
+  </section>
+
+  <!-- Compétences -->
+  <section class="band comp" id="competences" aria-labelledby="comp-t">
+    <div class="wrap">
+      <h2 class="h2" id="comp-t">Six domaines, reliés à de vrais projets</h2>
+      <p class="intro">Chaque domaine renvoie aux projets dans lesquels je l’ai mis en pratique.</p>
+      <ul class="domains" id="domains"></ul>
+      <div class="kit">
+        <div><h3>Mes outils</h3><ul class="tags" id="tools"></ul></div>
+        <div><h3>Savoir-être</h3><ul class="tags" id="soft"></ul></div>
       </div>
     </div>
   </section>
 
-  <!-- 06 Ambitions -->
-  <section class="band dark ambitions" id="ambitions" aria-labelledby="amb-t">
+  <!-- Ambitions -->
+  <section class="band amb" id="ambitions" aria-labelledby="amb-t">
     <div class="wrap">
-      <h2 id="amb-t" class="title split-words">Construire mon avenir sans me limiter à un seul horizon.</h2>
-      <div class="amb-text">
-        <p class="reveal">Mon ambition professionnelle est d’évoluer dans le <strong>secteur bancaire</strong>, un domaine qui m’intéresse pour ses dimensions financières, commerciales et humaines. Je souhaite intégrer une organisation où je pourrai développer mes compétences, prendre progressivement davantage de responsabilités et évoluer au fil de mes expériences.</p>
-        <p class="reveal">En parallèle, je veux poursuivre mes <strong>projets entrepreneuriaux</strong>, notamment Scroll-up, avec l’ambition de développer une application à dimension internationale. Pour moi, l’entrepreneuriat et le monde salarié ne s’opposent pas : ce sont deux expériences complémentaires.</p>
+      <h2 class="h2" id="amb-t">Construire mon avenir sans me limiter à un seul horizon</h2>
+      <div class="amb-cols">
+        <p>Mon ambition professionnelle est d’évoluer dans le <strong>secteur bancaire</strong>, un domaine qui m’intéresse pour ses dimensions financières, commerciales et humaines. Je souhaite intégrer une organisation où je pourrai développer mes compétences, prendre progressivement davantage de responsabilités et évoluer au fil de mes expériences.</p>
+        <p>En parallèle, je veux poursuivre mes <strong>projets entrepreneuriaux</strong>, notamment Scroll-up, avec l’ambition de développer une application à dimension internationale. Pour moi, l’entrepreneuriat et le monde salarié ne s’opposent pas : ce sont deux expériences complémentaires.</p>
       </div>
-      <div class="climb-wrap">
-        <svg class="climb-line" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><path id="climb-path" d="M0 290 C 250 290, 300 200, 500 170 S 800 40, 1000 10" fill="none" stroke="#3557FF" stroke-width="3" stroke-linecap="round"/></svg>
-        <ol class="climb" id="climb"></ol>
-      </div>
-      <p class="legend-lanes"><span class="lane-dot bank"></span>Banque <span class="lane-dot ent"></span>Entrepreneuriat <span class="lane-dot both"></span>Les deux</p>
+      <ol class="stairs" id="stairs"></ol>
+      <blockquote class="quote"><p>Je ne sais pas encore jusqu’où j’irai. Mais je sais que je ne compte pas m’arrêter là.</p></blockquote>
     </div>
-    <blockquote class="finale" id="finale">
-      <p><span class="fl">Je ne sais pas encore jusqu’où j’irai.</span> <span class="fl blue">Mais je sais que je ne compte pas m’arrêter là.</span></p>
-    </blockquote>
   </section>
 
-  <!-- 07 Contact -->
-  <section class="band blue contact" id="contact" aria-labelledby="contact-t">
-    <div class="contact-orb" aria-hidden="true"><div class="orb-ring"></div><div class="orb-ring r2"></div><div class="orb-ring r3"></div><span>KB</span></div>
-    <div class="wrap">
-      <h2 id="contact-t" class="contact-t split-words">Et si nous écrivions la suite ensemble&nbsp;?</h2>
-      <p class="sub reveal">Une opportunité, un projet, une collaboration ou simplement un échange ? Je suis ouvert à la discussion.</p>
-      <ul class="contact-links" id="contact-links"></ul>
+  <!-- Contact -->
+  <section class="band contact" id="contact" aria-labelledby="ct-t">
+    <div class="wrap contact-in">
+      <div>
+        <h2 class="h2" id="ct-t">Et si nous écrivions la suite ensemble&nbsp;?</h2>
+        <p class="intro">Une opportunité, un projet, une collaboration ou simplement un échange ? Je suis ouvert à la discussion.</p>
+        <ul class="contact-links" id="contact-links"></ul>
+      </div>
+      <div class="cube-box" aria-hidden="true"><div class="cube" id="cube"></div></div>
     </div>
   </section>
 </div>
 
-<!-- Étude de cas (affichée par #projet-…) -->
+<!-- Étude de cas, affichée par l'adresse #projet-… -->
 <article id="case" class="case" hidden tabindex="-1"></article>
 </main>
 
@@ -178,17 +188,17 @@
   </div>
 </footer>
 
-<dialog class="lightbox" id="lightbox" aria-label="Visuel en grand">
-  <button class="lb-close" id="lb-close" aria-label="Fermer">✕</button>
-  <button class="lb-nav lb-prev" id="lb-prev" aria-label="Visuel précédent">←</button>
+<div class="veil" id="veil" aria-hidden="true"></div>
+
+<dialog class="lb" id="lb" aria-label="Visuel en grand">
+  <button class="lb-x" id="lb-x" type="button" aria-label="Fermer">✕</button>
+  <button class="lb-nav lb-p" id="lb-p" type="button" aria-label="Visuel précédent">←</button>
   <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
-  <button class="lb-nav lb-next" id="lb-next" aria-label="Visuel suivant">→</button>
+  <button class="lb-nav lb-n" id="lb-n" type="button" aria-label="Visuel suivant">→</button>
 </dialog>
 
 <script src="data.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

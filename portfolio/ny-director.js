@@ -137,7 +137,7 @@
       // écran portrait : le nom monumental remonte au-dessus du texte d'accueil
       var heroK = 1 - NY.smooth(1.2, 2.3, Tc == null ? 0 : Tc);
       var port = NY.clamp((1 - cam.aspect) / .5, 0, 1);
-      lt.set(o.l[0] + px * 2.2, o.l[1] - py * 1.2 - heroK * (5 + port * 25), o.l[2]);
+      lt.set(o.l[0] + px * 2.2, o.l[1] - py * 1.2 - heroK * (5 + port * 31), o.l[2]);
       var right = new THREE.Vector3().subVectors(lt, lp).cross(cam.up).normalize();
       lp.addScaledVector(right, px * .25); lp.y += -py * .12;
       cam.position.copy(lp); cam.lookAt(lt);

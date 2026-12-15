@@ -117,7 +117,7 @@
     api.ground = ground;
 
     /* ================= immeubles ================= */
-    var TONES = [[.30, .13, .08], [.36, .17, .10], [.42, .37, .30], [.36, .32, .27], [.22, .22, .24], [.28, .26, .29], [.06, .09, .13], [.08, .11, .15], [.48, .42, .33], [.16, .15, .15]];
+    var TONES = [[.13, .15, .24], [.17, .19, .29], [.32, .35, .42], [.27, .30, .37], [.20, .22, .27], [.24, .26, .32], [.05, .08, .15], [.07, .10, .18], [.40, .43, .50], [.14, .15, .19]]; // pierre bleu-gris, plus de brique rouge
     var Bx = [], reserved = [], roofs = [], tanks = [];
     var P = L.PODIUM;
     reserved.push([P.x0 - 4, P.x1 + 4, P.z0 - 2, P.z1 + 6]);
@@ -812,8 +812,8 @@
 
     /* ================= écrans lumineux le long de l'avenue ================= */
     var boards = [], tickers = [];
-    var SERIF = '"Playfair Display", "Didot", Georgia, serif', DISP = '"Archivo", "Arial Black", sans-serif', SANS = '"Inter", Helvetica, Arial, sans-serif', MONO = '"JetBrains Mono", Menlo, monospace';
-    var GOLD = '#D6B478', IVORY = '#F5F2EA', OBS = '#08090C', NAVY = '#101B30', EMER = '#00C896', MET = '#8E949C';
+    var SERIF = '"Archivo", "Arial Black", sans-serif', DISP = '"Anton", Impact, sans-serif', SANS = '"Archivo", Helvetica, Arial, sans-serif', MONO = '"JetBrains Mono", Menlo, monospace';
+    var GOLD = '#FFD23F', IVORY = '#FFFFFF', OBS = '#040A1F', NAVY = '#0A1A4A', EMER = '#4C7DFF', MET = '#8C98B8';
     var boardStreak = streakLayer(12, false), bsN = 0;
     function addBoard(side, z, y, w, h, draw, glow, ticker) {
       var cv = document.createElement('canvas');
@@ -863,33 +863,33 @@
     }
     addBoard(1, -142, 14, 16, 26, function (c, W, H) {
       c.fillStyle = OBS; c.fillRect(0, 0, W, H); frame(c, W, H, GOLD);
-      fit(c, 'RIEN', W / 2, H * .3, 'italic 800 #px ' + SERIF, H * .14, W * .8, IVORY);
-      fit(c, 'NE M’EST', W / 2, H * .45, 'italic 800 #px ' + SERIF, H * .1, W * .8, IVORY);
-      fit(c, 'DÛ.', W / 2, H * .62, '900 expanded #px ' + DISP, H * .2, W * .8, GOLD);
+      fit(c, 'RIEN', W / 2, H * .3, '400 #px ' + DISP, H * .14, W * .8, IVORY);
+      fit(c, 'NE M’EST', W / 2, H * .45, '400 #px ' + DISP, H * .1, W * .8, IVORY);
+      fit(c, 'DÛ.', W / 2, H * .62, '400 #px ' + DISP, H * .2, W * .8, GOLD);
       fit(c, 'KENZO BECKER · 2026', W / 2, H * .86, '500 #px ' + MONO, H * .03, W * .8, MET);
     }, GOLD);
     addBoard(-1, -178, 9, 64, 4.4, tickerDraw(OBS, IVORY, GOLD, [['30 000 € CA CUMULÉ', '▲'], ['500+ VENTES', '▲'], ['6 000 € MEILLEUR MOIS', '▲'], ['20 ENTREPRISES PROSPECTÉES', '●'], ['5 PARTENARIATS', '▲']]), GOLD, true);
     addBoard(-1, -262, 17, 26, 17, function (c, W, H) {
       c.fillStyle = NAVY; c.fillRect(0, 0, W, H);
       chart(c, W, H, EMER);
-      fit(c, '30 000 €', W * .06, H * .17, '900 expanded #px ' + DISP, H * .17, W * .6, IVORY, 'left');
+      fit(c, '30 000 €', W * .06, H * .17, '400 #px ' + DISP, H * .17, W * .6, IVORY, 'left');
       fit(c, 'CHIFFRE D’AFFAIRES CUMULÉ · KB COMPAGNY', W * .06, H * .3, '500 #px ' + MONO, H * .04, W * .86, GOLD, 'left');
     }, EMER);
     addBoard(1, -300, 30, 15, 20, function (c, W, H) {
       c.fillStyle = IVORY; c.fillRect(0, 0, W, H);
-      fit(c, '500+', W / 2, H * .42, '900 expanded #px ' + DISP, H * .34, W * .86, OBS);
+      fit(c, '500+', W / 2, H * .42, '400 #px ' + DISP, H * .34, W * .86, OBS);
       fit(c, 'VENTES RÉALISÉES', W / 2, H * .68, '600 #px ' + SANS, H * .055, W * .8, OBS);
-      fit(c, 'KB COMPAGNY', W / 2, H * .78, '500 #px ' + MONO, H * .04, W * .8, '#7a6440');
+      fit(c, 'KB COMPAGNY', W / 2, H * .78, '500 #px ' + MONO, H * .04, W * .8, '#2a4fb8');
     }, IVORY);
     addBoard(1, -398, 11, 22, 13, function (c, W, H) {
       c.fillStyle = OBS; c.fillRect(0, 0, W, H); frame(c, W, H, GOLD);
-      fit(c, 'Tout reste', W / 2, H * .38, 'italic 800 #px ' + SERIF, H * .22, W * .84, IVORY);
-      fit(c, 'à construire.', W / 2, H * .66, 'italic 800 #px ' + SERIF, H * .22, W * .84, GOLD);
+      fit(c, 'Tout reste', W / 2, H * .38, '400 #px ' + DISP, H * .22, W * .84, IVORY);
+      fit(c, 'à construire.', W / 2, H * .66, '400 #px ' + DISP, H * .22, W * .84, GOLD);
     }, GOLD);
     addBoard(-1, -420, 26, 60, 4, tickerDraw(NAVY, IVORY, EMER, [['SCROLL-UP', '5 · 15 · 30 MIN'], ['KB COMPAGNY', '500+ VENTES'], ['ÉTOILE 3×3', '5 PARTENARIATS'], ['FLUNCH', 'IA × RH'], ['BUT GACO', '2ᵉ ANNÉE']]), EMER, true);
     function drawBoards() { boards.forEach(function (b) { b.draw(b.cv.getContext('2d'), b.cv.width, b.cv.height); b.tex.needsUpdate = true; }); }
     drawBoards();
-    if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('900 100px "Archivo"'), document.fonts.load('italic 800 100px "Playfair Display"'), document.fonts.load('500 40px "JetBrains Mono"')]).then(drawBoards, function () {});
+    if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('400 100px "Anton"'), document.fonts.load('700 100px "Archivo"'), document.fonts.load('500 40px "JetBrains Mono"')]).then(drawBoards, function () {});
     api.redraw = drawBoards;
     api.update.push(function (dt, t) { if (!ctx.rm) tickers.forEach(function (b, i) { b.mesh.material.uniforms.uOff.value = (t * (.02 + i * .004)) % 1; }); });
 

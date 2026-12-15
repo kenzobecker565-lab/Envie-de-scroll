@@ -2,7 +2,7 @@
 
 Site de portfolio en français, construit à partir du prototype de contenu de décembre 2026 : accueil, qui suis-je, ce qui me motive, ma vision, mon ADN, parcours, quatre dossiers projets (Scroll-Up, KB Compagny, Étoile de Charleville 3×3, Flunch), l'IA, compétences et contact.
 
-Le concept : **« L'ascension »**. Entre maison de luxe, Wall Street et keynote, le portfolio est un seul voyage en 3D dans New York, piloté par le défilement : une avenue de Manhattan au coucher du soleil, l'entrée dans un gratte-ciel par ses portes vitrées, un hall en marbre noir et laiton, puis l'envol le long de la tour jusqu'au sommet.
+Le concept : **« L'ascension »**. Entre maison de luxe, Wall Street et keynote, le portfolio est un seul voyage en 3D dans New York, piloté par le défilement : une avenue de Manhattan à l'heure bleue, l'entrée dans un gratte-ciel par ses portes vitrées, un hall en marbre noir et acier, puis l'envol le long de la tour jusqu'au sommet.
 
 **Phase 1 (cette version)** : l'ouverture « Bienvenue à Wall Street », la rue, l'entrée dans la tour, le hall et la nouvelle identité. Les sections suivantes (ADN, parcours, projets, IA, compétences, contact) gardent leur mise en page actuelle, recolorée, au-dessus d'une vue aérienne de la tour ; elles seront refaites environnement par environnement.
 
@@ -28,10 +28,10 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 | --- | --- |
 | `index.html` | Structure de la page et textes fixes (ouverture, accueil, rue, hall, ADN, IA, contact, vue rapide) |
 | `data.js` | Les données : coordonnées, parcours, compétences et les quatre dossiers projets (textes, chiffres, couleurs, visuels) |
-| `styles.css` | Le système visuel : noir obsidienne #08090C, bleu nuit #101B30, or champagne #D6B478, ivoire #F5F2EA, émeraude #00C896, gris métallique #8E949C ; titres Archivo Expanded Black, italiques Playfair Display, texte Inter, chiffres JetBrains Mono |
+| `styles.css` | Le système visuel « bleu électrique » : nuit #040A1F, bleu profond #0A1A4A, bleu électrique #1E4FFF / #4C7DFF, blanc #F4F6FB, jaune #FFD23F, gris bleuté #8C98B8 ; titres en Anton (pleins et en contour), textes en Archivo étendue, étiquettes en JetBrains Mono |
 | `ny-core.js` | Moteur de rendu : Three.js, rendu HDR, bloom, profondeur de champ, étalonnage, grain, brouillard, et trois niveaux de qualité qui s'adaptent seuls à la fluidité |
 | `ny-city.js` | La ville : quadrillage de Manhattan, façades vitrées qui reflètent le ciel, bureaux éclairés, chaussée mouillée avec reflets, circulation, feux, lampadaires, vapeur, poussière, panneaux |
-| `ny-tower.js` | La tour KB : socle en granit avec le nom en lettres d'or, marquise en laiton, portes vitrées automatiques, hall (marbre noir, noyer, laiton, monogramme KB, écrans des chiffres clés), et la tour à gradins jusqu'à sa flèche |
+| `ny-tower.js` | La tour KB : socle en granit avec le nom lumineux, marquise en acier, portes vitrées automatiques, hall (marbre noir, laque bleu nuit, acier, monogramme KB, écrans des chiffres clés), et la tour à gradins jusqu'à sa flèche |
 | `ny-director.js` | La mise en scène : trajet de la caméra selon le défilement, cinématique d'ouverture, ouverture des portes, passage jour → nuit, exposition dans le hall |
 | `sound.js` | L'ambiance sonore, coupée par défaut : cloche d'ouverture, ville, portes, hall. Tout est synthétisé dans le navigateur (aucun fichier audio, aucun droit à gérer) |
 | `app.js` | Le pilotage : défilement, ouverture, compteurs, vue rapide, son, animations des sections, dossiers plein écran et visionneuse |
@@ -39,9 +39,9 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 
 ## Ce qui est fait
 
-- **Ouverture « Bienvenue à Wall Street »** (environ 6 s) : écran noir, horloge 08:59:57 → 09:00:00, cloche, courbes dorées, puis la caméra fonce dans l'avenue jusqu'au nom. Une fois par visite ; « Passer l'introduction », un clic, Échap, la molette ou un glissé l'écourtent.
-- **La rue** : avenue au coucher du soleil, nom KENZO BECKER en lettres d'or sur le socle de la tour, « Rien ne m'est dû. » puis « Tout reste à construire. », et l'arrivée devant les portes vitrées qui s'ouvrent.
-- **Le hall** : marbre noir, laiton, noyer, monogramme KB doré, signature ; présentation, motivation, chiffres clés (30 000 €, 500+, 6 000 €, 20, 5) sur des écrans en laiton et dans des panneaux, vision 2036.
+- **Ouverture « Bienvenue à Wall Street »** (environ 6 s) : écran noir, horloge 08:59:57 → 09:00:00, cloche, courbes bleues et jaunes, puis la caméra fonce dans l'avenue jusqu'au nom. Une fois par visite ; « Passer l'introduction », un clic, Échap, la molette ou un glissé l'écourtent.
+- **La rue** : avenue à l'heure bleue, nom KENZO BECKER en lettres lumineuses sur le socle de la tour, « Rien ne m'est dû. » puis « Tout reste à construire. », et l'arrivée devant les portes vitrées qui s'ouvrent.
+- **Le hall** : marbre noir, acier brossé, lumières froides, monogramme KB lumineux, signature ; présentation, motivation, chiffres clés (30 000 €, 500+, 6 000 €, 20, 5) sur des écrans cerclés d'acier et dans des panneaux, vision 2036.
 - **Puis l'envol** autour de la tour pendant les sections suivantes.
 - **Vue rapide** (bouton en haut et sur l'accueil) : l'essentiel en une fenêtre pour un recruteur pressé — résumé, stage recherché, chiffres, accès direct aux quatre dossiers, compétences, contact.
 - **Son** : bouton discret dans la barre, coupé par défaut.

@@ -96,7 +96,7 @@
     var tier = forced ? { low: 0, mid: 1, high: 2 }[forced] : (opt.small ? 1 : 2);
     if (!gl2 && tier > 1) tier = 1;
     renderer.setPixelRatio(1);
-    renderer.setClearColor(0x05060a, 1);
+    renderer.setClearColor(0x030818, 1);
     renderer.sortObjects = true;
 
     var scene = new THREE.Scene();
@@ -107,9 +107,9 @@
       uTop: { value: new THREE.Color() }, uMid: { value: new THREE.Color() }, uHor: { value: new THREE.Color() },
       uSun: { value: new THREE.Color() }, uSunDir: { value: new THREE.Vector3(.12, .045, -1).normalize() }, uGlow: { value: new THREE.Color() }
     };
-    // palettes du coucher de soleil vers la nuit (linéaires)
-    var DUSK = { top: NY.lin('#0b1636'), mid: NY.lin('#5a4a7c'), hor: NY.lin('#ff9a5a'), sun: NY.lin('#ffd9a8'), glow: NY.lin('#3a1e18') };
-    var NIGHT = { top: NY.lin('#03050c'), mid: NY.lin('#0b1428'), hor: NY.lin('#1c2238'), sun: NY.lin('#6a7aa8'), glow: NY.lin('#7a4a2a') };
+    // palettes de l'heure bleue vers la nuit (linéaires)
+    var DUSK = { top: NY.lin('#040c2e'), mid: NY.lin('#16307a'), hor: NY.lin('#5f86e6'), sun: NY.lin('#fff0b8'), glow: NY.lin('#0e1d55') };
+    var NIGHT = { top: NY.lin('#020616'), mid: NY.lin('#061236'), hor: NY.lin('#10265e'), sun: NY.lin('#5a7ad8'), glow: NY.lin('#1a3a9a') };
     function setNight(n) {
       U.uNight.value = n;
       U.uTop.value.copy(DUSK.top).lerp(NIGHT.top, n);
@@ -194,8 +194,8 @@
         ' col = pow(col, vec3(1.0 / 2.2));',
         ' float l = dot(col, vec3(0.2126, 0.7152, 0.0722));',
         ' col = mix(vec3(l), col, uSat);',
-        ' col += vec3(-0.012, 0.0, 0.028) * (1.0 - l) * (1.0 - l);',
-        ' col *= mix(vec3(1.0), vec3(1.05, 1.0, 0.92), smoothstep(0.45, 1.0, l) * (0.5 + uWarm));',
+        ' col += vec3(-0.02, 0.0, 0.05) * (1.0 - l) * (1.0 - l);',
+        ' col *= mix(vec3(1.0), vec3(0.97, 1.0, 1.06), smoothstep(0.45, 1.0, l) * (0.5 + uWarm));',
         ' col *= 1.0 - uVig * smoothstep(0.12, 0.62, r2 * 1.6);',
         ' float g = hh(uv * uRes + fract(uT * 7.13) * 431.0) - 0.5; col += g * uGrain * (0.6 + 0.4 * (1.0 - l));',
         ' col += (hh(uv * uRes * 1.37) - 0.5) / 255.0;',

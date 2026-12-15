@@ -4,30 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kenzo Becker</title>
-<meta name="claude:search" content="Portfolio ultra animé d’un étudiant entrepreneur, dans l’énergie d’une salle de marché mais en couleurs : ouverture façon cloche de bourse avec compteur, traversée 3D de New York au coucher du soleil, le soleil dans l’axe de l’avenue, gratte-ciel aux fenêtres allumées, circulation et écrans géants façon Times Square, puis envol au-dessus de la ville, typographie géante condensée qui claque, bandeaux de cotations défilants, compteurs qui roulent, parcours en courbe de croissance horizontale, dossiers projets qui s’ouvrent en plein écran, tableau d’affichage à palettes. Fond nuit, vert citron, rose vif, or, bleu électrique.">
+<meta name="claude:search" content="Portfolio cinéma « L’ascension » d’un étudiant entrepreneur de 19 ans, entre maison de luxe et finance new-yorkaise : ouverture Wall Street avec cloche de séance et courbes dorées, traversée 3D de Manhattan au coucher du soleil (circulation, feux, vapeur, chaussée mouillée), nom en lettres d’or sur un socle de granit, entrée dans un gratte-ciel par des portes vitrées et hall en marbre noir et laiton avec monogramme KB doré et écrans de chiffres clés, puis envol autour de la tour. Noir obsidienne, bleu nuit, or champagne, ivoire, émeraude ; typographie Bodoni monumentale.">
 <meta name="description" content="Kenzo Becker, 19 ans, étudiant en BUT GACO et entrepreneur : Scroll-Up, KB Compagny, Étoile de Charleville 3×3, Flunch. Rien ne m’est dû. Tout reste à construire.">
+<meta name="theme-color" content="#08090C">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<!-- Ouverture -->
-<div class="bell" id="bell" aria-hidden="true">
-  <div class="bell-grid"></div>
-  <p class="bell-top"><span>Ouverture de séance</span><span id="bell-clock">09:00:00</span></p>
-  <p class="bell-n"><span id="bell-n">000</span></p>
-  <div class="bell-bars" id="bell-bars"></div>
-  <p class="bell-word" id="bell-word">Rien ne m’est dû.</p>
-  <button class="bell-skip" type="button" tabindex="-1">Passer</button>
+<!-- Ouverture : Bienvenue à Wall Street -->
+<div class="ws" id="ws" aria-hidden="true">
+  <div class="ws-grid"></div>
+  <p class="ws-top"><span>Wall Street · New York</span><span class="ws-live"><i></i><b id="ws-state">Pré-ouverture</b></span></p>
+  <p class="ws-clock" id="ws-clock">08:59:57</p>
+  <svg class="ws-chart" id="ws-chart" viewBox="0 0 1000 300" preserveAspectRatio="none"><defs><linearGradient id="wsg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#D6B478" stop-opacity=".35"/><stop offset="1" stop-color="#D6B478" stop-opacity="0"/></linearGradient></defs><path class="ws-area" id="ws-area"/><path class="ws-l1" id="ws-l1"/><path class="ws-l2" id="ws-l2"/></svg>
+  <p class="ws-word" id="ws-word"><span>Bienvenue</span> <em>à Wall Street</em></p>
+  <div class="ws-tick" id="ws-tick"></div>
+  <button class="ws-skip" id="ws-skip" type="button">Passer l’introduction</button>
 </div>
 
 <canvas id="gl" aria-hidden="true"></canvas>
 <div class="scrim" id="scrim" aria-hidden="true"></div>
-<div class="gl-fb" aria-hidden="true"></div>
+<div class="gl-fb" aria-hidden="true"><img src="img/ambiance/skyline-1800.webp" srcset="img/ambiance/skyline-900.webp 900w, img/ambiance/skyline-1800.webp 1800w" sizes="100vw" alt="" width="1800" height="1013" decoding="async"></div>
 <div class="grain" aria-hidden="true"></div>
 <div class="wipe" id="wipe" aria-hidden="true"></div>
 <div class="cur" id="cur" aria-hidden="true"><i></i><span id="cur-t"></span></div>
@@ -36,10 +38,11 @@
 
 <header class="nav" id="nav">
   <a class="brand" href="#top" aria-label="Kenzo Becker, retour en haut">
-    <span class="brand-mark">KB</span><span class="brand-name">Kenzo Becker</span>
+    <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3E3BE"/><stop offset=".45" stop-color="#D6B478"/><stop offset=".7" stop-color="#9C7A43"/><stop offset="1" stop-color="#E9D2A2"/></linearGradient></defs><rect x="1" y="1" width="46" height="46" rx="2" fill="none" stroke="url(#kbg)" stroke-width="1.4"/><text x="24" y="32" text-anchor="middle" fill="url(#kbg)" font-family="Bodoni Moda, Didot, Georgia, serif" font-size="21" font-weight="600" letter-spacing="1">KB</text></svg>
+    <span class="brand-name">Kenzo Becker</span>
   </a>
   <nav class="nav-links" id="nav-links" aria-label="Sections">
-    <a href="#apropos">À propos</a>
+    <a href="#apropos">Le hall</a>
     <a href="#adn">Mon ADN</a>
     <a href="#parcours">Parcours</a>
     <a href="#projets">Projets</a>
@@ -47,103 +50,123 @@
     <a href="#competences">Compétences</a>
     <a href="#contact">Contact</a>
   </nav>
-  <div class="nav-meter" aria-hidden="true">
-    <svg viewBox="0 0 80 24" preserveAspectRatio="none"><polyline id="meter-line" points="0,22"/></svg>
-    <span id="meter-v">0 %</span>
+  <div class="nav-tools">
+    <button class="qv-btn" id="qv-open" type="button" aria-haspopup="dialog"><span>Vue rapide</span></button>
+    <button class="snd" id="snd" type="button" aria-pressed="false" title="Activer le son"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i><span class="sr">Son</span></button>
   </div>
   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span class="sr">Menu</span></button>
 </header>
 
 <main id="main">
 
-<!-- ACCUEIL -->
-<section class="hero" id="top" aria-label="Accueil">
-  <div class="hero-pin">
-    <div class="hero-meta">
-      <span>Portfolio / 2026</span>
-      <span class="live"><i></i>En séance</span>
-    </div>
-    <h1 class="hero-name" id="hero-name"><span class="hl">Kenzo</span><span class="hl hl-2">Becker<b>.</b></span></h1>
+<!-- ACCUEIL : avenue de Manhattan -->
+<section class="hero" id="top" data-t="0" aria-label="Accueil">
+  <div class="hero-in">
+    <p class="hero-meta"><span class="live"><i></i>Séance ouverte · 09:00:00</span><span>Portfolio 2026</span></p>
+    <h1 class="hero-name" id="hero-name"><span>Kenzo</span> <span>Becker</span></h1>
+    <p class="hero-role">19 ans · Étudiant en BUT GACO · Entrepreneur</p>
     <p class="hero-claim"><span class="c1">Rien ne m’est dû.</span> <span class="c2">Tout reste à construire.</span></p>
-    <div class="hero-cta">
-      <a class="btn btn-lime mag" href="#projets"><span>Découvrir mes projets</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <span class="hero-hint" aria-hidden="true">Défilez <i></i></span>
+    <div class="hero-cta" id="hero-cta">
+      <a class="btn btn-gold mag" href="#projets"><span>Découvrir mes projets</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="btn btn-ghost mag" type="button" data-qv><span>Vue rapide</span></button>
     </div>
-
-    <div class="acts" aria-hidden="true">
-      <p class="act act-1"><span>Rien</span><span>ne m’est</span><span class="pk">dû.</span></p>
-      <p class="act act-2"><span>Tout reste</span><span class="lm">à construire.</span></p>
-    </div>
+    <ul class="hero-kpis" aria-label="Résultats clés">
+      <li><b>30 000 €</b><span>CA cumulé</span></li>
+      <li><b>500+</b><span>ventes</span></li>
+      <li><b>6 000 €</b><span>meilleur mois</span></li>
+      <li><b>5</b><span>partenariats</span></li>
+    </ul>
+    <span class="hero-hint" aria-hidden="true">Défilez pour entrer <i></i></span>
   </div>
 </section>
 
-<div class="tape tape-a" aria-hidden="true"><div class="tape-in" data-tape="a"></div></div>
-<div class="tape tape-b" aria-hidden="true"><div class="tape-in" data-tape="b"></div></div>
+<!-- LA RUE -->
+<section class="street" aria-label="Manifeste">
+  <div class="st-blk st-1" data-t="1">
+    <p class="st-k r">01 · L’avenue</p>
+    <p class="st-h r"><span>Rien</span> <span>ne m’est</span> <em>dû.</em></p>
+  </div>
+  <div class="st-blk st-2" data-t="2">
+    <p class="st-k r">02 · L’ascension</p>
+    <p class="st-h r"><span>Tout reste</span> <em>à construire.</em></p>
+  </div>
+  <div class="st-blk st-3" data-t="3.1">
+    <p class="st-k r">03 · Le hall</p>
+    <p class="st-in r">Entrer.</p>
+  </div>
+</section>
 
-<!-- QUI SUIS-JE -->
-<section class="sec who" id="apropos" aria-labelledby="who-h">
-  <div class="who-pin">
-    <div class="wrap">
-      <p class="kick r"><span class="tag tag-pink">Qui suis-je ?</span></p>
+<!-- LE HALL : qui suis-je -->
+<section class="lobby" id="apropos" aria-labelledby="who-h">
+  <div class="lb-blk lb-who" data-t="3.6">
+    <div class="panel r">
+      <p class="kick"><span class="tag tag-gold">Qui suis-je ?</span></p>
       <h2 id="who-h" class="sr">Qui suis-je ?</h2>
-      <div class="who-age r" aria-hidden="true"><span class="who-n" data-count="19">19</span><span class="who-u">ans</span></div>
-      <p class="who-big" id="who-big">J’ai 19 ans et, depuis aussi longtemps que je m’en souvienne, j’ai toujours aimé <mark class="m-pink">la compétition.</mark> Le goût du <mark class="m-lime">défi,</mark> l’envie de <mark class="m-gold">progresser</mark> et cette volonté d’avoir <mark class="m-blue">un coup d’avance</mark> ont progressivement façonné ma manière de travailler.</p>
+      <p class="who-big">J’ai 19 ans et, depuis aussi longtemps que je m’en souvienne, j’ai toujours aimé <em>la compétition.</em> Le goût du <em>défi,</em> l’envie de <em>progresser</em> et cette volonté d’avoir <em>un coup d’avance</em> ont progressivement façonné ma manière de travailler.</p>
     </div>
   </div>
 
-  <div class="wrap who-cards">
-    <article class="wc r">
-      <p class="wc-k">Aujourd’hui</p>
-      <p>Aujourd’hui étudiant en deuxième année de BUT GACO à Charleville-Mézières, j’ai choisi de poursuivre mon apprentissage au-delà des salles de cours.</p>
-    </article>
-    <article class="wc r">
-      <p class="wc-k">Sur le terrain</p>
-      <p>Créer ma micro-entreprise, développer une application, participer à l’organisation d’événements ou encore explorer les possibilités de l’intelligence artificielle sont autant de moyens de confronter mes idées à la réalité.</p>
-    </article>
-    <article class="wc wc-hot r">
-      <p class="wc-k">Ma conviction</p>
-      <p>Je suis convaincu qu’un diplôme constitue une base et que la différence se construit également dans ce que l’on décide d’entreprendre de sa propre initiative.</p>
-    </article>
-  </div>
-</section>
-
-<!-- CE QUI ME MOTIVE -->
-<section class="drive" aria-labelledby="drive-h">
-  <div class="drive-pin">
-    <div class="drive-img" aria-hidden="true">
-      <img src="img/ambiance/skyline-1800.webp" srcset="img/ambiance/skyline-900.webp 900w, img/ambiance/skyline-1800.webp 1800w" sizes="100vw" alt="" width="1800" height="1013" loading="lazy" decoding="async">
+  <div class="lb-blk lb-cards" data-t="4.15">
+    <div class="panel panel-r">
+      <article class="wc r">
+        <p class="wc-k">Aujourd’hui</p>
+        <p>Aujourd’hui étudiant en deuxième année de BUT GACO à Charleville-Mézières, j’ai choisi de poursuivre mon apprentissage au-delà des salles de cours.</p>
+      </article>
+      <article class="wc r">
+        <p class="wc-k">Sur le terrain</p>
+        <p>Créer ma micro-entreprise, développer une application, participer à l’organisation d’événements ou encore explorer les possibilités de l’intelligence artificielle sont autant de moyens de confronter mes idées à la réalité.</p>
+      </article>
+      <article class="wc wc-hot r">
+        <p class="wc-k">Ma conviction</p>
+        <p>Je suis convaincu qu’un diplôme constitue une base et que la différence se construit également dans ce que l’on décide d’entreprendre de sa propre initiative.</p>
+      </article>
     </div>
-    <div class="drive-tint" aria-hidden="true"></div>
-    <div class="wrap drive-in">
+  </div>
+
+  <div class="lb-blk lb-kpi" data-t="4.75">
+    <div class="panel">
+      <p class="kick r"><span class="tag tag-gold">En chiffres</span></p>
+      <h2 class="kpi-h r">Des résultats, <em>pas des promesses.</em></h2>
+      <ul class="kpis">
+        <li class="r"><b data-count="30000" data-suf=" €">30 000 €</b><span>de chiffre d’affaires cumulé</span><small>KB Compagny</small></li>
+        <li class="r"><b data-count="500" data-suf="+">500+</b><span>ventes réalisées</span><small>KB Compagny</small></li>
+        <li class="r"><b data-count="6000" data-suf=" €">6 000 €</b><span>sur mon meilleur mois</span><small>KB Compagny</small></li>
+        <li class="r"><b data-count="20" data-suf="">20</b><span>entreprises prospectées</span><small>Étoile de Charleville 3×3</small></li>
+        <li class="r"><b data-count="5" data-suf="">5</b><span>partenariats obtenus</span><small>Étoile de Charleville 3×3</small></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="lb-blk lb-drive" data-t="5.3">
+    <div class="panel">
       <p class="kick r"><span class="tag tag-gold">Ce qui me motive</span></p>
       <h2 id="drive-h" class="drive-h r">À mes yeux, la réussite financière représente avant tout <em>une forme de liberté.</em></h2>
       <p class="drive-p r">Celle de choisir mon avenir, de donner vie à mes projets, de vivre les expériences dont je rêve et de les partager avec les personnes qui comptent pour moi.</p>
       <p class="drive-p drive-strong r">C’est cette perspective qui nourrit mon ambition au quotidien.</p>
     </div>
   </div>
-</section>
 
-<!-- VISION -->
-<section class="sec vision" aria-labelledby="vision-h">
-  <div class="wrap vision-in">
-    <div class="vision-l">
-      <p class="kick r"><span class="tag tag-blue">Ma vision de l’avenir</span></p>
-      <h2 id="vision-h" class="vision-h r">Dans dix ans.</h2>
-      <div class="odo r" id="odo" aria-label="De 2026 à 2036"><span class="odo-d" data-from="2" data-to="2"></span><span class="odo-d" data-from="0" data-to="0"></span><span class="odo-d" data-from="2" data-to="3"></span><span class="odo-d" data-from="6" data-to="6"></span></div>
-    </div>
-    <div class="vision-r">
-      <p class="r">Dans dix ans, je m’imagine <strong>à la tête de ma propre entreprise</strong>, peut-être Scroll-Up, le projet qui me tient aujourd’hui le plus à cœur. Je me projette également dans <strong>une carrière évolutive au sein du secteur bancaire</strong>, tout en continuant à développer mes propres initiatives.</p>
-      <p class="vision-q r">Quel que soit le chemin emprunté, je souhaite conserver cette envie d’apprendre, d’entreprendre et de me dépasser.</p>
+  <div class="lb-blk lb-vision" data-t="5.62">
+    <div class="panel vision-in">
+      <div class="vision-l">
+        <p class="kick r"><span class="tag tag-ghost">Ma vision de l’avenir</span></p>
+        <h2 id="vision-h" class="vision-h r">Dans dix ans.</h2>
+        <div class="odo r" id="odo" aria-label="De 2026 à 2036"><span class="odo-d" data-from="2" data-to="2"></span><span class="odo-d" data-from="0" data-to="0"></span><span class="odo-d" data-from="2" data-to="3"></span><span class="odo-d" data-from="6" data-to="6"></span></div>
+      </div>
+      <div class="vision-r">
+        <p class="r">Dans dix ans, je m’imagine <strong>à la tête de ma propre entreprise</strong>, peut-être Scroll-Up, le projet qui me tient aujourd’hui le plus à cœur. Je me projette également dans <strong>une carrière évolutive au sein du secteur bancaire</strong>, tout en continuant à développer mes propres initiatives.</p>
+        <p class="vision-q r">Quel que soit le chemin emprunté, je souhaite conserver cette envie d’apprendre, d’entreprendre et de me dépasser.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ADN -->
-<section class="sec adn" id="adn" aria-labelledby="adn-h">
+<section class="sec adn" id="adn" data-t="6.4" aria-labelledby="adn-h">
   <div class="adn-bg" aria-hidden="true"><span>Compétiteur</span><span>Déterminé</span><span>Ambitieux</span></div>
   <div class="wrap adn-in">
     <div class="adn-copy">
-      <p class="kick r"><span class="tag tag-lime">Mon ADN</span></p>
+      <p class="kick r"><span class="tag tag-gold">Mon ADN</span></p>
       <h2 id="adn-h" class="adn-h r"><span>Compétiteur.</span> <span>Déterminé.</span> <span>Ambitieux.</span></h2>
       <p class="adn-p r">J’aime me mesurer à des défis qui m’obligent à élever mon niveau.</p>
     </div>
@@ -164,9 +187,9 @@
 </section>
 
 <!-- PARCOURS -->
-<section class="road" id="parcours" aria-labelledby="road-h">
+<section class="road" id="parcours" data-t="7.3" aria-labelledby="road-h">
   <div class="wrap road-head">
-    <p class="kick r"><span class="tag tag-lime">Parcours</span></p>
+    <p class="kick r"><span class="tag tag-gold">Parcours</span></p>
     <h2 id="road-h" class="road-h r">Une courbe qui monte.</h2>
     <p class="road-intro r">Au stand de confiserie, j’ai appris à conseiller un client en face à face. Avec ma micro-entreprise, j’ai dû faire la même chose à distance, parfois en quelques messages. Aujourd’hui, je veux découvrir comment un conseiller bancaire accompagne ses clients dans la durée.</p>
     <p class="road-cv" id="road-cv"></p>
@@ -174,7 +197,7 @@
   <div class="road-pin" id="road-pin">
     <div class="road-sticky">
       <div class="road-track" id="road-track">
-        <svg class="road-curve" id="road-curve" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#2EE6FF"/><stop offset=".5" stop-color="#D7FF3A"/><stop offset="1" stop-color="#FFC233"/></linearGradient><linearGradient id="ra" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#D7FF3A" stop-opacity=".28"/><stop offset="1" stop-color="#D7FF3A" stop-opacity="0"/></linearGradient></defs><path id="road-area" class="road-area"/><path id="road-line" class="road-line"/></svg>
+        <svg class="road-curve" id="road-curve" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#8E949C"/><stop offset=".55" stop-color="#D6B478"/><stop offset="1" stop-color="#F3E3BE"/></linearGradient><linearGradient id="ra" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#D6B478" stop-opacity=".22"/><stop offset="1" stop-color="#D6B478" stop-opacity="0"/></linearGradient></defs><path id="road-area" class="road-area"/><path id="road-line" class="road-line"/></svg>
         <ol class="road-list" id="road-list"></ol>
       </div>
       <div class="road-axis" aria-hidden="true"><span>2025</span><i><b id="road-prog"></b></i><span>2027</span></div>
@@ -185,7 +208,7 @@
 <div class="tape tape-c" aria-hidden="true"><div class="tape-in" data-tape="c"></div></div>
 
 <!-- PROJETS -->
-<section class="sec deals" id="projets" aria-labelledby="deals-h">
+<section class="sec deals" id="projets" data-t="8.3" aria-labelledby="deals-h">
   <div class="wrap deals-head">
     <p class="kick r"><span class="tag tag-gold">Projets</span></p>
     <h2 id="deals-h" class="deals-h r">Quatre dossiers. <span>Ouvrez-les.</span></h2>
@@ -195,9 +218,9 @@
 </section>
 
 <!-- IA -->
-<section class="sec ia" id="ia" aria-labelledby="ia-h">
+<section class="sec ia" id="ia" data-t="9.1" aria-labelledby="ia-h">
   <div class="wrap">
-    <p class="kick r"><span class="tag tag-blue">Deux ans de pratique en autodidacte</span></p>
+    <p class="kick r"><span class="tag tag-ghost">Deux ans de pratique en autodidacte</span></p>
     <h2 id="ia-h" class="ia-h r">L’intelligence <span>artificielle.</span></h2>
     <div class="ia-grid">
       <div class="term r" aria-hidden="true">
@@ -241,7 +264,7 @@
     </div>
 
     <div class="ia-future r">
-      <p class="kick"><span class="tag tag-pink">Dans ma future carrière</span></p>
+      <p class="kick"><span class="tag tag-gold">Dans ma future carrière</span></p>
       <h3 class="ia-fh">Éclairer mes décisions.</h3>
       <p>Je veux utiliser l’IA pour visualiser une idée avant d’y investir du temps, automatiser les tâches répétitives et comparer plusieurs options. Avant de prendre une décision, je veux pouvoir expliquer les hypothèses que j’ai retenues et les limites de mon analyse.</p>
     </div>
@@ -249,9 +272,9 @@
 </section>
 
 <!-- COMPÉTENCES -->
-<section class="sec skills" id="competences" aria-labelledby="skills-h">
+<section class="sec skills" id="competences" data-t="9.9" aria-labelledby="skills-h">
   <div class="wrap">
-    <p class="kick r"><span class="tag tag-lime">Compétences</span></p>
+    <p class="kick r"><span class="tag tag-gold">Compétences</span></p>
     <h2 id="skills-h" class="skills-h r">Du conseil <span>à la gestion.</span></h2>
     <div class="sk-grid" id="sk-grid"></div>
   </div>
@@ -260,9 +283,9 @@
 <div class="tape tape-d" aria-hidden="true"><div class="tape-in" data-tape="d"></div></div>
 
 <!-- CONTACT -->
-<section class="sec contact" id="contact" aria-labelledby="contact-h">
+<section class="sec contact" id="contact" data-t="10.9" aria-labelledby="contact-h">
   <div class="wrap">
-    <p class="kick r"><span class="tag tag-pink">Ardennes</span></p>
+    <p class="kick r"><span class="tag tag-gold">Ardennes</span></p>
     <h2 id="contact-h" class="contact-h r"><span>Parlons</span> <span>de la suite.</span></h2>
     <p class="contact-p r">Je recherche un <strong>stage de huit semaines</strong> pour découvrir le métier de <strong>conseiller en banque et assurances</strong>.</p>
 
@@ -297,9 +320,19 @@
   <button class="lb-x" type="button" id="lb-x" aria-label="Fermer la visionneuse">×</button>
 </dialog>
 
+<!-- Vue rapide -->
+<dialog class="qv" id="qv" aria-labelledby="qv-h">
+  <div class="qv-in" id="qv-in"></div>
+  <button class="qv-x" id="qv-x" type="button" aria-label="Fermer la vue rapide">×</button>
+</dialog>
+
 <script src="data.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="city.js"></script>
+<script src="ny-core.js"></script>
+<script src="ny-city.js"></script>
+<script src="ny-tower.js"></script>
+<script src="ny-director.js"></script>
+<script src="sound.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

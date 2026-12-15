@@ -52,48 +52,69 @@
     if (io && !RM) io.observe(el); else { el.classList.add('in'); if (fn) fn(); }
   }
 
-  /* ================= Ouverture ================= */
-  var bell = $('#bell');
+  /* ================= Ouverture : Bienvenue à Wall Street ================= */
+  var ws = $('#ws'), introOn = false, introT0 = 0;
   function ready() { document.body.classList.add('ready'); }
-  function runBell() {
+  function chartPath(seed, n, lo, hi) {
+    var sd = seed, y = hi, pts = [];
+    for (var i = 0; i <= n; i++) { sd = (sd * 9301 + 49297) % 233280; y = clamp(y - (hi - lo) / n * 1.15 + (sd / 233280 - .5) * 34, lo, 290); pts.push([i / n * 1000, y]); }
+    return pts;
+  }
+  (function () {
+    if (!ws) return;
+    var a = chartPath(11, 60, 40, 270), b = chartPath(5, 60, 90, 285);
+    var d1 = 'M' + a.map(function (q) { return q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join(' L');
+    var d2 = 'M' + b.map(function (q) { return q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join(' L');
+    $('#ws-l1').setAttribute('d', d1); $('#ws-l2').setAttribute('d', d2);
+    $('#ws-area').setAttribute('d', d1 + ' L1000 300 L0 300 Z');
+    var items = [['KB COMPAGNY', '30 000 €'], ['VENTES', '500+'], ['MEILLEUR MOIS', '6 000 €'], ['ÉTOILE 3×3', '5 PARTENARIATS'], ['SCROLL-UP', '5 · 15 · 30 MIN'], ['BUT GACO', '2ᵉ ANNÉE']];
+    var one = items.map(function (it) { return '<span>' + esc(it[0]) + ' <b>▲ ' + esc(it[1]) + '</b></span>'; }).join('');
+    $('#ws-tick').innerHTML = '<div>' + one + one + one + '</div>';
+  })();
+  function endIntro(skip) {
+    if (!introOn) return;
+    introOn = false;
+    if (G && skip) G.intro(false);
+    ws.classList.add('out');
+    setTimeout(function () { ws.classList.add('done'); }, 900);
+    ready();
+  }
+  function runIntro() {
     var seen = false;
-    try { seen = sessionStorage.getItem('kb-bell') === '1'; sessionStorage.setItem('kb-bell', '1'); } catch (e) {}
-    if (RM || seen || !bell) { if (bell) bell.classList.add('done'); requestAnimationFrame(ready); return; }
-    var bars = $('#bell-bars'), n = $('#bell-n'), clock = $('#bell-clock'), word = $('#bell-word');
-    var nb = W < 640 ? 26 : 48, hs = [], v = .15;
-    for (var i = 0; i < nb; i++) {
-      v = clamp(v + (Math.random() - .38) * .14, .05, 1);
-      var b = document.createElement('i'); if (Math.random() < .22) b.className = 'dn';
-      bars.appendChild(b); hs.push(v * (.35 + .65 * i / nb));
+    try { seen = sessionStorage.getItem('kb-ws') === '1'; sessionStorage.setItem('kb-ws', '1'); } catch (e) {}
+    if (RM || seen || !ws || /[?&]nointro=1/.test(location.search)) { if (ws) ws.classList.add('done'); requestAnimationFrame(ready); return; }
+    introOn = true; introT0 = performance.now();
+    ws.classList.add('on');
+    if (G) G.intro(true);
+    $('#ws-skip').addEventListener('click', function (e) { e.stopPropagation(); endIntro(true); });
+    ws.addEventListener('click', function () { endIntro(true); });
+    window.addEventListener('keydown', function k(e) { if (e.key === 'Escape' || e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowDown' || e.key === 'PageDown') { endIntro(true); window.removeEventListener('keydown', k); } });
+    window.addEventListener('wheel', function w() { endIntro(true); window.removeEventListener('wheel', w); }, { passive: true });
+    window.addEventListener('touchmove', function tm() { endIntro(true); window.removeEventListener('touchmove', tm); }, { passive: true });
+  }
+  var wsClock = $('#ws-clock'), wsState = $('#ws-state'), wsLast = -1, wsWhoosh = false;
+  function stepIntro(now) {
+    if (!introOn) return;
+    var k = (now - introT0) / 1000;
+    if (G && G.introT != null) k = G.introT;
+    // 08:59:57 → 09:00:00, puis la cloche
+    var sec = Math.min(3, Math.floor(k / .4));
+    if (sec !== wsLast) {
+      wsLast = sec;
+      wsClock.textContent = sec < 3 ? '08:59:5' + (7 + sec) : '09:00:00';
+      if (sec === 3) { ws.classList.add('open'); wsState.textContent = 'Séance ouverte'; if (window.KBSound) KBSound.bell(); }
     }
-    var bi = $$('i', bars), t0 = performance.now(), dur = 1500, finished = false;
-    function finish() {
-      if (finished) return; finished = true;
-      bell.animate([{ clipPath: 'inset(0 0 0 0)' }, { clipPath: 'inset(0 0 100% 0)' }], { duration: 750, easing: 'cubic-bezier(.76,0,.24,1)', fill: 'forwards' })
-        .onfinish = function () { bell.classList.add('done'); };
-      setTimeout(ready, 250);
-    }
-    $('.bell-skip', bell).addEventListener('click', finish);
-    bell.addEventListener('click', finish);
-    (function tick(now) {
-      if (finished) return;
-      var t = clamp((now - t0) / dur, 0, 1), e = ease(t);
-      n.textContent = String(Math.round(e * 100)).padStart(3, '0');
-      var secs = Math.floor(e * 30);
-      clock.textContent = '09:00:' + String(secs).padStart(2, '0');
-      bi.forEach(function (b, k) { b.style.transform = 'scaleY(' + clamp(e * 1.4 - k / nb * .4, 0, 1) * hs[k] + ')'; });
-      if (t < 1) requestAnimationFrame(tick);
-      else {
-        word.animate([{ opacity: 0, transform: 'scale(1.6) rotate(-4deg)' }, { opacity: 1, transform: 'scale(1) rotate(-4deg)' }], { duration: 380, easing: 'cubic-bezier(.2,1.4,.4,1)', fill: 'forwards' });
-        n.animate([{ opacity: 1 }, { opacity: .12 }], { duration: 300, fill: 'forwards' });
-        setTimeout(finish, 820);
-      }
-    })(t0);
+    ws.style.setProperty('--k', k.toFixed(3));
+    if (k > 2.2) ws.classList.add('reveal');
+    if (k > 2.5 && !wsWhoosh) { wsWhoosh = true; if (window.KBSound) KBSound.whoosh(2.8, true); }
+    if (k > 4.8) ready();
+    if (!G && k > 3.2) endIntro(false);
+    if (G && (k > 5.7 || G.introT == null)) endIntro(false);
+    if (now - introT0 > 9000) endIntro(false); // appareil lent : la cinématique ne s'éternise jamais
   }
 
   /* ================= Accueil ================= */
-  $$('.hero-name .hl').forEach(function (hl) { splitChars(hl); });
-  var heroPin = $('.hero-pin'), hero = $('#top');
+  var hero = $('#top');
 
   /* ================= Bandeaux ================= */
   var TAPES = {
@@ -110,29 +131,18 @@
   });
   function measureTapes() { tapes.forEach(function (t) { t.w = t.el.scrollWidth / 4; }); }
 
-  /* ================= Qui suis-je : mots qui s’allument ================= */
-  var whoBig = $('#who-big'), whoWords = [], whoMarks = [];
-  (function () {
-    (function walk(node) {
-      Array.prototype.slice.call(node.childNodes).forEach(function (n) {
-        if (n.nodeType === 3) {
-          var frag = document.createDocumentFragment();
-          n.textContent.split(/(\s+)/).forEach(function (part) {
-            if (!part) return;
-            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
-            var s = document.createElement('span'); s.className = 'w'; s.textContent = part; frag.appendChild(s);
-          });
-          node.replaceChild(frag, n);
-        } else if (n.nodeType === 1) walk(n);
-      });
-    })(whoBig);
-    whoWords = $$('.w', whoBig);
-    whoMarks = $$('mark', whoBig).map(function (m) { var ws = $$('.w', m); return { el: m, last: whoWords.indexOf(ws[ws.length - 1]) }; });
-  })();
-  var whoPin = $('.who-pin');
-
-  /* ================= Motivation ================= */
-  var drive = $('.drive'), drivePin = $('.drive-pin');
+  /* ================= Chiffres clés : compteurs ================= */
+  $$('[data-count]').forEach(function (b) {
+    var n = +b.getAttribute('data-count'), pre = b.getAttribute('data-pre') || '', suf = b.getAttribute('data-suf') || '';
+    var fmtN = function (v) { return pre + Math.round(v).toLocaleString('fr-FR').replace(/ /g, ' ') + suf; };
+    b.textContent = fmtN(RM ? n : 0);
+    watch(b, function () {
+      if (RM) { b.textContent = fmtN(n); return; }
+      b.textContent = fmtN(n); fitW(b, 18);
+      var t0 = performance.now();
+      (function tick(now) { var t = clamp((now - t0) / 1600, 0, 1); b.textContent = fmtN(n * ease(t)); if (t < 1) requestAnimationFrame(tick); })(t0);
+    });
+  });
 
   /* ================= Odomètre 2026 → 2036 ================= */
   $$('.odo-d').forEach(function (d) {
@@ -383,8 +393,6 @@
     doc.style.overflow = o ? 'hidden' : '';
   });
   links.forEach(function (a) { a.addEventListener('click', function () { if (navLinks.classList.contains('open')) burger.click(); }); });
-  var meterPts = (function () { var p = [], v = 20, s = 3; for (var i = 0; i <= 40; i++) { s = (s * 9301 + 49297) % 233280; v = clamp(v + (s / 233280 - .32) * 4.4, 1, 22); p.push(v); } return p; })();
-  var meterLine = $('#meter-line'), meterV = $('#meter-v');
   function stepNav(p) {
     var y = sy;
     nav.classList.toggle('solid', y > H * .5);
@@ -393,10 +401,6 @@
     var cur = -1;
     secs.forEach(function (s, i) { if (s && s.getBoundingClientRect().top < H * .45) cur = i; });
     links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
-    var n = Math.max(1, Math.round(p * 40)), pts = [];
-    for (var i = 0; i <= n; i++) pts.push((i * 2) + ',' + (24 - meterPts[i]).toFixed(1));
-    meterLine.setAttribute('points', pts.join(' '));
-    meterV.textContent = Math.round(p * 100) + ' %';
   }
 
   /* ================= Curseur et aimant ================= */
@@ -634,6 +638,7 @@
     var t = e.target.closest && e.target.closest('[data-deal]');
     if (!t) return;
     e.preventDefault(); e.stopPropagation();
+    if (qv && qv.open) qv.close(); // depuis la vue rapide
     var id = t.getAttribute('data-deal');
     if (dealOpen) {
       if (dealOpen.id === id) return;
@@ -688,16 +693,56 @@
     if (e.key === 'ArrowRight') $('#lb-next').click();
   });
 
-  /* ================= Scène 3D : New York (city.js) ================= */
+  /* ================= Scène 3D : New York (ny-*.js) ================= */
   var G = null;
   function initGL() {
     var c = $('#gl');
-    if (!window.THREE || !window.KBCity || !c) return null;
-    try { return window.KBCity(c, { small: W < 760, rm: RM }); } catch (e) { if (window.console) console.warn(e); return null; }
+    if (!window.THREE || !window.NY || !NY.start || !c) return null;
+    try { return NY.start(c, { small: W < 760, rm: RM }); } catch (e) { if (window.console) console.warn(e); return null; }
+  }
+
+  /* ================= Vue rapide ================= */
+  var qv = $('#qv'), qvIn = $('#qv-in');
+  function contactLinks(cls) {
+    var c = S.contact || {}, out = '';
+    if (c.cv) out += '<a class="btn btn-gold ' + cls + '" href="' + esc(c.cv) + '" download><span>Télécharger mon CV</span></a>';
+    if (c.email) out += '<a class="btn btn-ghost ' + cls + '" href="mailto:' + esc(c.email) + '"><span>Envoyer un mail</span></a>';
+    if (c.linkedin) out += '<a class="btn btn-ghost ' + cls + '" href="' + esc(c.linkedin) + '" target="_blank" rel="noopener"><span>LinkedIn</span></a>';
+    if (c.phone) out += '<a class="btn btn-ghost ' + cls + '" href="tel:' + esc(c.phone.replace(/\s+/g, '')) + '"><span>' + esc(c.phone) + '</span></a>';
+    return out;
+  }
+  if (qv && qvIn) {
+    qvIn.innerHTML =
+      '<p class="qv-k">Vue rapide</p><h2 id="qv-h" class="qv-h">Kenzo Becker</h2>' +
+      '<p class="qv-sum">19 ans · Étudiant en deuxième année de BUT GACO · Entrepreneur. Je recherche un <strong>stage de huit semaines en banque et assurances</strong>, du <strong>19 avril au 12 juin 2027</strong>.</p>' +
+      '<ul class="qv-kpis"><li><b>30 000 €</b><span>CA cumulé · KB Compagny</span></li><li><b>500+</b><span>ventes réalisées</span></li><li><b>6 000 €</b><span>meilleur mois</span></li><li><b>20 → 5</b><span>entreprises prospectées, partenariats</span></li></ul>' +
+      '<h3 class="qv-t">Les dossiers</h3><div class="qv-deals">' + S.deals.map(function (d) {
+        return '<button type="button" class="qv-deal" data-deal="' + esc(d.id) + '" style="--c:' + d.color + ';--k:' + d.ink + '"><b>' + esc(d.name) + '</b><span>' + esc(d.key.v) + ' · ' + esc(d.key.l) + '</span></button>';
+      }).join('') + '</div>' +
+      '<h3 class="qv-t">Compétences</h3><ul class="qv-sk">' + S.skills.map(function (k) { return '<li><b>' + esc(k.name) + '</b><span>' + esc(k.proof) + '</span></li>'; }).join('') + '</ul>' +
+      '<h3 class="qv-t">Contact</h3><p class="qv-facts">Rimogne · Permis B · Mobile dans les Ardennes</p>' +
+      '<div class="qv-cta">' + (contactLinks('') || '') + '<a class="btn btn-ghost" href="#contact" data-qv-close><span>Aller au contact</span></a></div>';
+    // les boutons .qv-deal passent par le gestionnaire [data-deal] global
+    $$('[data-qv-close]', qvIn).forEach(function (a) { a.addEventListener('click', function () { qv.close(); }); });
+    $('#qv-x').addEventListener('click', function () { qv.close(); });
+    qv.addEventListener('click', function (e) { if (e.target === qv) qv.close(); });
+    $$('[data-qv], #qv-open').forEach(function (b) { b.addEventListener('click', function () { if (introOn) endIntro(true); if (qv.showModal) qv.showModal(); else qv.setAttribute('open', ''); }); });
+  }
+  (function () { var c = $('#hero-cta'), cv = (S.contact || {}).cv; if (c && cv) c.insertAdjacentHTML('beforeend', '<a class="btn btn-ghost mag" href="' + esc(cv) + '" download><span>Mon CV</span></a>'); })();
+
+  /* ================= Son ================= */
+  var snd = $('#snd');
+  if (snd) {
+    if (!window.KBSound || !KBSound.ok) snd.hidden = true;
+    snd.addEventListener('click', function () {
+      var on = KBSound.set(!KBSound.on);
+      snd.setAttribute('aria-pressed', String(on)); snd.title = on ? 'Couper le son' : 'Activer le son';
+      snd.classList.toggle('on', on);
+    });
   }
 
   /* ================= Textes qui tiennent dans leur cadre ================= */
-  var FIT = '.hero-name, .act, .drive-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .bell-word';
+  var FIT = '.hero-name, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h';
   function fitW(el, min) {
     el.style.fontSize = '';
     if (!el.clientWidth) return;
@@ -712,11 +757,29 @@
   function fitAll(root) {
     $$(FIT, root || document).forEach(function (el) { fitW(el); });
     if (!root || root === document) {
-      fitH(heroPin, $('.hero-name', heroPin), 44);
       $$('.dc-l').forEach(function (l) { fitH(l, $('.dc-name', l), 30); fitH(l, $('.dc-hook', l), 14); fitH(l, $('.dc-key b', l), 22); });
     } else {
       var hh = $('.dl-hero', root); if (hh) fitH(hh, $('.dl-name', hh), 40);
     }
+  }
+
+  /* ================= Défilement → position de la caméra ================= */
+  var marks = [];
+  function measureMarks() {
+    marks = $$('[data-t]').map(function (el) {
+      var r = el.getBoundingClientRect(), top = r.top + sy;
+      var a = el.id === 'top' ? top + H * .5 : top + r.height * .5;
+      return { y: a, t: +el.getAttribute('data-t') };
+    }).sort(function (a, b) { return a.y - b.y; });
+  }
+  function scrollT() {
+    if (!marks.length) return 0;
+    var y = sy + H * .5;
+    if (y <= marks[0].y) return marks[0].t;
+    for (var i = 1; i < marks.length; i++) {
+      if (y <= marks[i].y) { var a = marks[i - 1], b = marks[i]; return a.t + (b.t - a.t) * (y - a.y) / Math.max(1, b.y - a.y); }
+    }
+    return marks[marks.length - 1].t;
   }
 
   /* ================= Boucle ================= */
@@ -725,20 +788,17 @@
     W = window.innerWidth; H = window.innerHeight;
     docH = Math.max(1, document.documentElement.scrollHeight - H);
     fitAll(document); if (dealOpen) fitAll(dealScroll);
-    measureTapes(); layoutRoad();
+    measureTapes(); layoutRoad(); measureMarks();
     if (G) G.resize(W, H);
   }
-  var glOn = true, lastTravel = -1, scrimV = 0, scrim = $('#scrim');
+  var glFirst = true, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0;
   function loop(now) {
     requestAnimationFrame(loop);
     sy = window.scrollY || window.pageYOffset || 0;
     vel = lerp(vel, sy - lastSy, .25); lastSy = sy;
     var p = clamp(sy / docH, 0, 1);
-
-    // accueil
-    var hr = hero.getBoundingClientRect();
-    var hp = clamp(-hr.top / Math.max(1, hr.height - H), 0, 1);
-    if (!RM) heroPin.style.setProperty('--hp', hp.toFixed(4));
+    var T = scrollT();
+    stepIntro(now);
 
     // bandeaux
     if (!RM) tapes.forEach(function (t) {
@@ -746,20 +806,6 @@
       if (t.w) { if (t.x < -t.w) t.x += t.w; if (t.x > 0) t.x -= t.w; }
       t.el.style.transform = 'translate3d(' + t.x.toFixed(1) + 'px,0,0)';
     });
-
-    // qui suis-je
-    if (!RM && whoPin) {
-      var wr = whoPin.getBoundingClientRect();
-      var wp = clamp((-wr.top + H * .35) / Math.max(1, wr.height - H * .6), 0, 1);
-      var lit = Math.floor(wp * (whoWords.length + 2));
-      for (var i = 0; i < whoWords.length; i++) whoWords[i].classList.toggle('lit', i < lit);
-      whoMarks.forEach(function (m) { m.el.classList.toggle('lit', m.last < lit); });
-    }
-    // motivation
-    if (!RM && drive) {
-      var dr = drive.getBoundingClientRect();
-      drivePin.style.setProperty('--dp', clamp(-dr.top / Math.max(1, dr.height - H), 0, 1).toFixed(4));
-    }
     // ADN
     stepPrism();
     if (adn) prismVisible = (function () { var b = stage.getBoundingClientRect(); return b.top < H * .8 && b.bottom > H * .2; })();
@@ -774,18 +820,24 @@
     // curseur
     if (FINE && !RM) { cx = lerp(cx, mouse.x, .22); cy = lerp(cy, mouse.y, .22); cur.style.transform = 'translate3d(' + cx.toFixed(1) + 'px,' + cy.toFixed(1) + 'px,0)'; }
 
-    // voile au-dessus de la ville : léger à l’accueil, plus dense sous les textes
-    var st = hp < 1 ? clamp((hp - .82) * 5, 0, 1) * .7 : .7;
+    // voile : absent dans la rue et le hall (les textes ont leur propre verre), présent ensuite
+    var vt = G ? G.T : T;
+    var st = clamp((vt - 5.75) * 4, 0, 1) * .66;
     var pr = $('#projets').getBoundingClientRect(), ct = $('#contact').getBoundingClientRect();
-    if (hp >= 1 && pr.top < H * .5 && pr.bottom > H * .5) st = .42;
-    if (ct.top < H * .55) st = .5;
-    scrimV = lerp(scrimV, st, RM ? 1 : .07);
+    if (vt > 5.8 && pr.top < H * .5 && pr.bottom > H * .5) st = .42;
+    if (ct.top < H * .55) st = .46;
+    scrimV = lerp(scrimV, st, RM ? 1 : .08);
     scrim.style.opacity = scrimV.toFixed(3);
+    doc.classList.toggle('in-lobby', vt > 3.25 && vt < 5.8);
 
-    // 3D : New York, on avance dans l’avenue puis on s’élève au-dessus de la ville
+    // 3D : la rue, l'entrée, le hall, puis l'ascension
     if (G && !dealOpen && !document.hidden) {
-      var travel = clamp(.012 + hp * .075 + p * .913, 0, 1);
-      if (!RM || Math.abs(travel - lastTravel) > .002 || glOn) { G.frame(now, travel, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glOn = false; lastTravel = travel; }
+      if (!RM || Math.abs(T - lastT) > .002 || glFirst || G.introT != null) { G.frame(now, T, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glFirst = false; lastT = T; }
+      if (window.KBSound && KBSound.on) {
+        KBSound.scene(G.T, G.tower.inside(G.ctx.cam.position) ? 1 : 0, now);
+        var door = G.T > 2.85 && G.T < 3.4 ? 1 : 0; if (door && !lastDoor) KBSound.door(); lastDoor = door;
+        var cut = G.T > 5.8 ? 1 : 0; if (cut !== wasCut) KBSound.whoosh(1.3, cut === 1); wasCut = cut;
+      }
     }
   }
 
@@ -797,7 +849,8 @@
   window.addEventListener('load', measure);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
   if (mq.addEventListener) mq.addEventListener('change', function () { location.reload(); });
-  runBell();
+  runIntro();
   requestAnimationFrame(loop);
   if (/^#dossier-/.test(location.hash)) setTimeout(route, 300);
+  window.__kb = { T: function () { return G ? G.T : scrollT(); }, G: function () { return G; } };
 })();

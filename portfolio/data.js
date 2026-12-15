@@ -1,265 +1,173 @@
 /* Toutes les données du portfolio, au même endroit.
-   Source : CONTENU_SITE.md (version validée du 15 décembre 2026).
-   Les chiffres marqués « déclaré » sont à vérifier avant la mise en ligne. */
+   Source : le prototype de contenu fourni par Kenzo (décembre 2026).
+   Les textes fixes de l'accueil, de « Qui suis-je », de l'IA et du contact sont dans index.html. */
 
 window.SITE = {
-  /* Coordonnées : laisse vide ce qui n'est pas prêt. Un lien vide n'est pas affiché. */
+  /* Coordonnées : laisse vide ce qui n'est pas prêt. Un champ vide n'est pas affiché. */
   contact: {
+    email: '',      // ex. 'prenom.nom@exemple.fr'
+    phone: '',      // ex. '07 00 00 00 00'
     linkedin: '',   // ex. 'https://www.linkedin.com/in/ton-profil'
-    email: '',      // ex. 'contact@exemple.fr'
-    cv: '',         // ex. 'docs/cv-kenzo-becker.pdf'
-    cvVideo: ''     // ex. 'https://…'
+    cv: ''          // ex. 'docs/cv-kenzo-becker.pdf'
   },
 
-  values: [
-    { word: 'Compétiteur', text: 'Me fixer des objectifs, relever des défis et chercher constamment à progresser.' },
-    { word: 'Autonome', text: 'Prendre des initiatives, apprendre par moi-même et transformer mes idées en actions.' },
-    { word: 'Polyvalent', text: 'Explorer différents univers et développer des compétences complémentaires.' }
+  /* Parcours, du plus ancien au plus récent. lvl : hauteur du point sur la courbe (0 à 1). */
+  timeline: [
+    { date: '2025', title: 'Baccalauréat général', place: 'Lycée François Bazin · Mention assez bien',
+      text: 'Sciences économiques et sociales, histoire-géographie, géopolitique et sciences politiques.', kind: 'Formation', lvl: .12 },
+    { date: 'Juillet 2025', title: 'Vendeur polyvalent en confiserie', place: 'Stand de confiserie',
+      text: 'Accueil, conseil, vente, encaissement et gestion du stand.', kind: 'Expérience', lvl: .24 },
+    { date: '2025 – 2028 · En cours', title: 'BUT GACO · 2ᵉ année', place: 'IUT de Reims-Châlons-Charleville, site de Charleville-Mézières',
+      text: 'Gestion administrative et commerciale des organisations, parcours MRPE.', kind: 'Formation', lvl: .36 },
+    { date: 'Janvier – février 2026', title: 'Assistant RH et gestion chez Flunch', place: 'Stage en restauration · Charleville-Mézières',
+      text: 'Préparation des plannings, suivi des ventes et accueil des clients.', kind: 'Stage', lvl: .5, deal: 'flunch' },
+    { date: 'Depuis mars 2026', title: 'Fondateur de KB Compagny', place: 'Micro-entreprise',
+      text: 'Achat-revente de vêtements et d’accessoires. Plus de 500 ventes réalisées.', kind: 'Entreprise', lvl: .66, deal: 'kb-compagny' },
+    { date: 'Depuis septembre 2026', title: 'Fondateur de Scroll-Up', place: 'Projet entrepreneurial',
+      text: 'Étude de marché, conception du modèle économique et lancement d’une première version de l’application.', kind: 'Entreprise', lvl: .8, deal: 'scroll-up' },
+    { date: '2026 – 2027', title: 'Chef de projet · Étoile de Charleville', place: 'Projet BUT GACO',
+      text: 'Coordination d’une équipe de quatre étudiants pour préparer un tournoi de basket 3×3.', kind: 'Projet', lvl: .92, deal: 'etoile' }
   ],
-
-  passions: ['Dessin', 'Basket-ball', 'Nouvelles technologies'],
-
-  /* Parcours. start/end en mois depuis janvier 2025 (0 = janv. 2025). end: null = aujourd'hui. */
-  timeline: {
-    from: 0, to: 28,
-    tracks: [
-      { id: 'formation', label: 'Formation' },
-      { id: 'entreprise', label: 'Entrepreneuriat' },
-      { id: 'projets', label: 'Projets et expériences' }
-    ],
-    items: [
-      { track: 'formation', start: 5, end: 6, date: '2025', title: 'Baccalauréat général', status: 'Obtenu',
-        text: 'Lycée François Bazin. Spécialités SES et HGGSP, mention assez bien.' },
-      { track: 'formation', start: 8, end: null, date: 'Septembre 2025 – aujourd’hui', title: 'BUT GACO', status: 'En cours · 2e année',
-        text: 'IUT Reims–Châlons–Charleville, site de Charleville-Mézières, parcours MRPE. Une formation pluridisciplinaire : gestion, marketing, droit, RH, communication et management de projet.' },
-      { track: 'entreprise', start: 12, end: null, date: 'Depuis janvier 2026', title: 'Scroll-up', status: 'Bêta', project: 'scroll-up',
-        text: 'Concept d’application qui transforme l’envie de scroller en moment créatif. Actuellement en bêta.' },
-      { track: 'projets', start: 12, end: 14, date: 'Janvier – février 2026', title: 'Stage Flunch', status: 'Terminé', project: 'flunch',
-        text: 'Charleville-Mézières. Ressources humaines et analyse financière.' },
-      { track: 'entreprise', start: 14, end: null, date: 'Depuis mars 2026', title: 'KB Compagny', status: 'En activité', project: 'kb-compagny',
-        text: 'Création et gestion d’une micro-entreprise d’achat-revente.' },
-      { track: 'projets', start: 20, end: 23, date: 'Automne 2026', title: 'Étoile 3×3', status: 'Reporté', project: 'etoile',
-        text: 'Initiateur et co-organisateur, projet universitaire collectif.' },
-      { track: 'projets', start: 22, end: 23, date: 'Novembre 2026', title: 'Lacoste RSE', status: 'Projet universitaire', project: 'lacoste',
-        text: 'Projet universitaire en groupe de 5 étudiants.' },
-      { track: 'entreprise', start: 22, end: null, date: 'Depuis novembre 2026', title: 'Affaire Classée ?', status: 'En cours', project: 'affaire-classee',
-        text: 'Projet personnel : des procès fictifs en vidéo sur TikTok.' }
-    ],
-    next: 'Prochain objectif : intégrer le secteur bancaire.'
-  },
 
   skills: [
-    { id: 'gestion', name: 'Gestion et finance', items: 'CA, marges, rentabilité, budget, suivi des performances', projects: ['kb-compagny', 'flunch', 'scroll-up'] },
-    { id: 'marketing', name: 'Marketing et stratégie commerciale', items: 'Étude de marché, segmentation, ciblage, positionnement, concurrence, négociation, acquisition', projects: ['scroll-up', 'kb-compagny', 'affaire-classee'] },
-    { id: 'projet', name: 'Management et gestion de projet', items: 'Planification, coordination, partenaires, équipe, risques et décision', projects: ['etoile', 'lacoste', 'scroll-up'] },
-    { id: 'ia', name: 'IA et automatisation', items: 'IA générative, prompts, automatisation, assistance au développement, optimisation de production', projects: ['scroll-up', 'affaire-classee', 'flunch'] },
-    { id: 'com', name: 'Communication et création digitale', items: 'Direction artistique, identité, motion design, storytelling, supports, stratégie éditoriale', projects: ['etoile', 'lacoste', 'affaire-classee', 'scroll-up'] },
-    { id: 'entrepreneuriat', name: 'Entrepreneuriat et innovation', items: 'Concept, opportunités, modèle économique, développement d’activité', projects: ['kb-compagny', 'scroll-up', 'affaire-classee'] }
-  ],
-  tools: ['Excel', 'Word', 'PowerPoint', 'Canva', 'ChatGPT', 'Claude'],
-  softSkills: ['Esprit de compétition', 'Autonomie', 'Polyvalence', 'Force de proposition', 'Éloquence', 'Rigueur', 'Adaptabilité', 'Leadership'],
-
-  ambitions: [
-    /* lane : 'bank' (banque), 'ent' (entrepreneuriat) ou 'both' (les deux) */
-    { when: 'Court terme', steps: [['Réussir mon BUT', 'both'], ['Découvrir la banque', 'bank'], ['Préparer la commercialisation de Scroll-up', 'ent'], ['Poursuivre mes activités', 'ent']] },
-    { when: 'Moyen terme', steps: [['Approfondir mes compétences', 'both'], ['Prendre davantage de responsabilités', 'both'], ['Développer mes projets', 'ent']] },
-    { when: 'Long terme', steps: [['Évoluer dans la banque', 'bank'], ['Atteindre une indépendance financière durable', 'both'], ['Développer Scroll-up à l’international', 'ent']] }
+    { name: 'Relation client', text: 'Accueillir un client au comptoir, comprendre une demande par message, négocier un prix et assurer le suivi d’un litige.', proof: 'KB Compagny', color: 'pink' },
+    { name: 'Analyse financière', text: 'Construire un tableau de bord sur Excel, suivre les ventes et les marges, puis décider quels articles racheter.', proof: 'Flunch · KB Compagny', color: 'gold' },
+    { name: 'Gestion de projet', text: 'Coordonner une équipe, présenter une proposition à un partenaire et prospecter des entreprises pour soutenir un projet collectif.', proof: 'Étoile de Charleville', color: 'blue' },
+    { name: 'Création et automatisation', text: 'Concevoir des supports avec Word, PowerPoint et Canva, structurer des données et utiliser l’IA pour préparer une première version exploitable.', proof: 'Mes usages de l’IA', color: 'lime' }
   ],
 
-  /* Les six études de cas, dans l'ordre d'affichage. */
-  projects: [
+  /* Les quatre dossiers. Chaque bloc a un type (t) que app.js sait dessiner. */
+  deals: [
     {
-      id: 'scroll-up', name: 'Scroll-up', tagline: 'Moins scroller. Plus créer.',
-      theme: { bg: '#5B2EE0', ink: '#FFF8EC', accent: '#FFD23F', soft: '#F3EEFF' },
-      role: 'Fondateur', meta: ['Janvier 2026', 'Version bêta', 'Application mobile', 'Cible 15–35 ans'],
-      cover: 'scroll_up/05-scroll-up-du-scroll-a-la-creation',
-      teaser: 'Une application qui transforme l’envie de scroller en un moment consacré à ses passions.',
-      figures: [
-        { value: '5 · 15 · 30', unit: 'min', label: 'Des sessions courtes, choisies selon le temps disponible' },
-        { value: '6', unit: 'univers', label: 'Dessin, piano, écriture, logique et énigmes, sport, français' },
-        { value: 'Bêta', unit: '', label: 'Le produit est en test : il n’est pas encore commercialisé' }
+      id: 'scroll-up', name: 'Scroll-Up', dot: '.', color: '#D7FF3A', ink: '#0B0C10', accent: '#FF3D7F',
+      kicker: 'Projet entrepreneurial', when: 'Depuis septembre 2026',
+      hook: 'Et si l’envie de scroller servait à créer ?',
+      key: { v: '5 · 15 · 30', l: 'minutes pour créer au lieu de scroller' },
+      cover: ['scroll_up/05-scroll-up-du-scroll-a-la-creation', 1122, 1402, 'Visuel « Je transforme le scroll en création » avec Minuton et un téléphone'],
+      intro: [
+        'On ouvre son téléphone pour cinq minutes. Quand on le repose, on a parfois oublié ce qu’on était venu chercher. J’ai créé Scroll-Up pour qu’à la fin de ces cinq minutes, on puisse regarder un dessin, relire un texte ou rejouer une mélodie qu’on vient d’apprendre.'
       ],
-      sections: [
-        { h: 'Contexte', p: ['Face à la consommation passive de contenu sur les réseaux sociaux, j’ai imaginé une application qui propose une alternative constructive au défilement excessif. Elle transforme l’envie de scroller en un moment consacré à ses passions, plutôt que de simplement bloquer ou culpabiliser.'] },
-        { h: 'Le concept', p: ['Des sessions de 5, 15 ou 30 minutes dans six univers : dessin, piano, écriture, logique et énigmes, sport, français. Minuton, la mascotte, accompagne la progression.'] },
-        { h: 'Mes réalisations', list: ['Création du concept', 'Réflexion sur le modèle économique', 'Étude de marché, ciblage et positionnement', 'Analyse concurrentielle', 'Logo et mascotte', 'UX/UI', 'Développement assisté par IA', 'Tarification et prévisions', 'Préparation de la communication'] },
-        { h: 'Mon enjeu actuel', p: ['Après avoir consacré une grande partie de mon travail à la conception et au développement, j’aborde la commercialisation. Concevoir un produit est une chose ; réussir à le faire connaître, convaincre ses futurs utilisateurs et construire un modèle économique viable en est une autre. Je travaille sur l’acquisition, le positionnement commercial et la préparation du lancement.'] },
-        { h: 'Ambition', p: ['Faire de Scroll-up une application de référence à l’échelle internationale. Duolingo m’inspire par sa capacité à rendre l’apprentissage accessible et ludique : c’est l’envergure que je vise à terme. C’est un objectif, pas une comparaison de résultats.'] },
-        { h: 'Bilan', p: ['Ce projet me permet de mettre en pratique mes connaissances et d’explorer de manière autonome le développement d’application, l’expérience utilisateur et l’identité de marque. Il traduit ma volonté de transformer une idée en projet concret.'] }
-      ],
-      skills: ['Entrepreneuriat', 'Gestion de projet', 'Marketing stratégique', 'IA', 'UX/UI', 'Analyse concurrentielle', 'Stratégie commerciale', 'Identité visuelle', 'Gestion financière'],
-      galleryNote: 'Maquettes et supports de présentation : certains écrans sont des propositions de design, pas des fonctionnalités déjà disponibles dans la bêta. Les tarifs affichés sont des hypothèses. Les quatre diapositives de présentation ont été réalisées en binôme dans le cadre du BUT GACO.',
-      gallery: [
-        ['scroll_up/05-scroll-up-du-scroll-a-la-creation', 1122, 1402, 'Visuel « Je transforme le scroll en création » avec Minuton et un téléphone'],
-        ['scroll_up/01-dessin-piano-ecriture-trois-ecrans-scroll-up', 1536, 1024, 'Trois écrans de l’app : dessin, piano, écriture'],
-        ['scroll_up/03-mascotte-minuton-au-chronometre-dore', 1254, 1254, 'Minuton, la mascotte au chronomètre doré'],
-        ['scroll_up/02-logo-scroll-up-ruban-ascendant-et-icone', 1536, 1024, 'Logo Scroll-up : ruban ascendant et icône'],
-        ['scroll_up/07-scroll-up-sport-seance-et-apprentissage', 1536, 1024, 'Écrans sport : choix de séance et apprentissage'],
-        ['scroll_up/08-scroll-up-trois-ecrans-pour-resoudre', 1536, 1024, 'Écrans logique et énigmes'],
-        ['scroll_up/06-scroll-up-essayage-de-tenues-minuton', 1536, 1024, 'Proposition : essayage de tenues pour Minuton'],
-        ['scroll_up/04-minuton-tinvite-a-tester-scroll-up', 1122, 1402, 'Post « Tu veux tester Scroll-up ? »'],
-        ['scroll_up/09-scroll-up-01', 1920, 1080, 'Présentation en binôme (BUT GACO) : « J’ai envie de créer »'],
-        ['scroll_up/10-scroll-up-04', 1920, 1080, 'Présentation en binôme (BUT GACO) : Scroll-up s’ouvre à la place de TikTok'],
-        ['scroll_up/11-scroll-up-08', 1920, 1080, 'Présentation en binôme (BUT GACO) : hypothèse de modèle freemium'],
-        ['scroll_up/12-scroll-up-11', 1920, 1080, 'Présentation en binôme (BUT GACO) : 1 minute créée = 1 minuton']
+      role: ['Fondateur', 'Stratégie produit et conception du parcours utilisateur.'],
+      blocks: [
+        { t: 'lead', k: 'La conception', h: 'Une idée à la mesure du temps disponible.',
+          p: ['Je me suis d’abord intéressé aux adolescents qui aimeraient pratiquer une activité, mais qui ont du mal à s’y mettre. Dans mes maquettes, un seul écran suffit pour choisir une durée et un centre d’intérêt. Pour les indécis, « Surprends-moi » propose directement une activité.'] },
+        { t: 'sessions', caption: 'Exemples de séances imaginées pour Scroll-Up', items: [
+          { min: 5, name: 'Dessin', text: 'Choisir une tasse sur son bureau et en tracer les contours sans lever le crayon.' },
+          { min: 15, name: 'Écriture', text: 'Écrire un dialogue entre deux amis qui se retrouvent après dix ans de silence.' },
+          { min: 30, name: 'Piano', text: 'Apprendre une courte mélodie par fragments, puis les assembler pour jouer le morceau.' }
+        ] },
+        { t: 'points', k: 'Ma démarche de fondateur', h: 'Donner envie de revenir.',
+          intro: 'Comment donner envie de rouvrir une application conçue pour limiter le temps passé à scroller ?',
+          items: [
+            { h: 'Récompenser le temps de pratique', p: 'J’ai choisi de lier la progression à l’activité réalisée. Une minute de pratique rapporte un « minuton », que l’on peut utiliser pour personnaliser la mascotte. La galerie permet aussi de retrouver ses créations et de voir ses progrès au fil des séances.' },
+            { h: 'Construire un modèle économique', p: 'Dans mon étude de marché, j’ai comparé Scroll-Up à des outils qui limitent l’accès aux réseaux sociaux. Pour rendre le premier essai accessible aux jeunes, j’ai étudié un modèle freemium avec une offre Plus à 3,99 € par mois. La question à tester est de savoir quelles fonctionnalités justifieraient cet abonnement aux yeux des utilisateurs réguliers.' },
+            { h: 'Mesurer ce qui compte', p: 'Pour évaluer le projet, je suivrais en priorité la part des utilisateurs qui terminent leur première séance, puis celle de ceux qui en réalisent une deuxième dans la semaine. Ces deux indicateurs permettraient de distinguer la curiosité du premier jour d’une habitude qui s’installe.' }
+          ] },
+        { t: 'gallery', caption: 'Maquettes, mascotte et supports de présentation', items: [
+          ['scroll_up/01-dessin-piano-ecriture-trois-ecrans-scroll-up', 1536, 1024, 'Trois écrans de l’app : dessin, piano, écriture'],
+          ['scroll_up/03-mascotte-minuton-au-chronometre-dore', 1254, 1254, 'Minuton, la mascotte au chronomètre doré'],
+          ['scroll_up/02-logo-scroll-up-ruban-ascendant-et-icone', 1536, 1024, 'Logo Scroll-Up : ruban ascendant et icône'],
+          ['scroll_up/07-scroll-up-sport-seance-et-apprentissage', 1536, 1024, 'Écrans sport : choix de séance et apprentissage'],
+          ['scroll_up/08-scroll-up-trois-ecrans-pour-resoudre', 1536, 1024, 'Écrans logique et énigmes'],
+          ['scroll_up/06-scroll-up-essayage-de-tenues-minuton', 1536, 1024, 'Proposition : essayage de tenues pour Minuton'],
+          ['scroll_up/04-minuton-tinvite-a-tester-scroll-up', 1122, 1402, 'Post « Tu veux tester Scroll-Up ? »'],
+          ['scroll_up/12-scroll-up-11', 1920, 1080, 'Diapositive de présentation : 1 minute créée = 1 minuton'],
+          ['scroll_up/11-scroll-up-08', 1920, 1080, 'Diapositive de présentation : hypothèse de modèle freemium']
+        ] }
       ]
     },
     {
-      id: 'kb-compagny', name: 'KB Compagny', tagline: 'Entreprendre pour devenir indépendant.',
-      theme: { bg: '#2A2420', ink: '#F4EEE6', accent: '#C9A27E', soft: '#EFE8DF' },
-      role: 'Fondateur et gérant', meta: ['Depuis mars 2026', 'Micro-entreprise', 'Achat-revente'],
-      cover: 'kb_compagny/02-pantalon-rouge-raye-porte-coupe-droite',
-      teaser: 'Une micro-entreprise d’achat-revente en mode et accessoires, gérée de la recherche du produit à l’expédition.',
-      figures: [
-        { value: '30 000', unit: '€', label: 'De chiffre d’affaires cumulé (déclaré)' },
-        { value: '500+', unit: 'ventes', label: 'Ventes cumulées (déclaré)' },
-        { value: '≈ 1 000', unit: '€ / mois', label: 'De bénéfice mensuel moyen (déclaré). Ce n’est pas le chiffre d’affaires.' }
+      id: 'kb-compagny', name: 'KB Compagny', dot: '.', color: '#FFC233', ink: '#120D02', accent: '#18E08A',
+      kicker: 'Fondateur et gérant', when: 'Mars 2026',
+      hook: 'Tout a commencé dans mon placard.',
+      key: { v: '30 000 €', l: 'de chiffre d’affaires cumulé' },
+      cover: ['kb_compagny/02-pantalon-rouge-raye-porte-coupe-droite', 1122, 1402, 'Pantalon rouge rayé porté, coupe droite'],
+      intro: [
+        'Pour financer mes premiers achats, j’ai vendu des affaires qui m’appartenaient. Je suis parti sans apport et j’ai créé ma micro-entreprise d’achat-revente de vêtements et d’accessoires pendant mes études.',
+        'Je voulais gagner en indépendance et apprendre sur le terrain. Ce qui m’attirait dans l’entrepreneuriat, c’était de pouvoir suivre chaque décision jusqu’à son résultat, du choix d’un article à sa vente.'
       ],
-      figuresNote: 'Chiffres déclarés, depuis la création en mars 2026.',
-      sections: [
-        { h: 'Contexte', p: ['J’ai créé KB Compagny pour développer mon indépendance financière pendant mes études, en privilégiant l’entrepreneuriat à un emploi étudiant traditionnel.'] },
-        { h: 'Le modèle', p: ['De l’achat-revente, principalement en mode et accessoires. Je travaille avec des fournisseurs accessibles via différentes plateformes et je gère tout le processus, de la recherche des produits à leur vente au client final.'] },
-        { h: 'Mes missions', list: ['Sourcing, sélection et achats', 'Gestion des stocks', 'Fixation des prix et des marges', 'Création des visuels et des annonces', 'Commercialisation et négociation', 'Relation client et expédition', 'Suivi et obligations administratives'] },
-        { h: 'Mon enjeu actuel', p: ['Continuer à identifier des produits pertinents et adaptés aux besoins des clients, grâce à une veille commerciale, une analyse des tendances et une adaptation régulière de l’offre.'] },
-        { h: 'Bilan', p: ['KB Compagny m’a permis de passer de la théorie à la pratique, de gérer des ressources financières et d’assumer les conséquences de mes décisions. J’ai appris que la réussite commerciale dépend autant de l’identification d’opportunités que de l’adaptation aux évolutions du marché.'] }
-      ],
-      skills: ['Gestion financière', 'Sourcing', 'Négociation', 'Analyse du marché', 'Relation client', 'Rentabilité', 'Autonomie', 'Gestion administrative'],
-      galleryNote: 'Visuels d’annonces créés avec l’aide de l’IA : un travail de création commerciale, pas des photos documentaires.',
-      gallery: [
-        ['kb_compagny/02-pantalon-rouge-raye-porte-coupe-droite', 1122, 1402, 'Pantalon rouge rayé porté, coupe droite'],
-        ['kb_compagny/03-pantalon-rouge-raye-pose-a-plat', 1122, 1402, 'Pantalon rouge rayé posé à plat'],
-        ['kb_compagny/01-pantalon-noir-taille-haute-coupe-extra-large', 1122, 1402, 'Pantalon noir taille haute, coupe extra-large'],
-        ['kb_compagny/04-pantalon-tailleur-taupe-en-vue-a-plat', 1122, 1402, 'Pantalon tailleur taupe, vue à plat'],
-        ['kb_compagny/05-pantalon-taupe-ample-sur-mocassins', 1122, 1402, 'Pantalon taupe ample porté sur mocassins']
+      role: ['Fondateur et gérant', 'Micro-entreprise d’achat-revente de vêtements et d’accessoires.'],
+      blocks: [
+        { t: 'stats', items: [
+          { n: 30000, suf: ' €', l: 'de chiffre d’affaires cumulé' },
+          { n: 500, suf: '+', l: 'ventes réalisées' },
+          { n: 6000, suf: ' €', l: 'meilleur mois de chiffre d’affaires' },
+          { txt: '500 à 1\u00a0000\u00a0€', l: 'bénéfice mensuel estimé' }
+        ], note: 'Le chiffre d’affaires n’est pas le bénéfice : le bénéfice est ce qui reste une fois les achats et les frais payés.' },
+        { t: 'gallery', caption: 'Visuels d’annonces créés avec l’aide de l’IA', items: [
+          ['kb_compagny/02-pantalon-rouge-raye-porte-coupe-droite', 1122, 1402, 'Pantalon rouge rayé porté, coupe droite'],
+          ['kb_compagny/03-pantalon-rouge-raye-pose-a-plat', 1122, 1402, 'Pantalon rouge rayé posé à plat'],
+          ['kb_compagny/01-pantalon-noir-taille-haute-coupe-extra-large', 1122, 1402, 'Pantalon noir taille haute, coupe extra-large'],
+          ['kb_compagny/04-pantalon-tailleur-taupe-en-vue-a-plat', 1122, 1402, 'Pantalon tailleur taupe, vue à plat'],
+          ['kb_compagny/05-pantalon-taupe-ample-sur-mocassins', 1122, 1402, 'Pantalon taupe ample porté sur mocassins']
+        ] },
+        { t: 'quote', k: 'Mon apprentissage', q: 'Pour réussir, il faut déjà savoir perdre.' },
+        { t: 'points', items: [
+          { h: 'Continuer après un blocage', p: 'Quand des articles restaient invendus ou qu’une plateforme bloquait mon compte, j’ai plusieurs fois pensé à arrêter. Il a fallu défendre mes dossiers auprès des plateformes, mieux comprendre leurs règles et revoir mes choix de produits. Aujourd’hui, je regarde autant le temps qu’un article met à se vendre que la marge qu’il peut dégager.' },
+          { h: 'Engager plus de 1 000 € sur une saison', p: 'Pour l’été, j’ai commandé plus de 150 articles en une seule fois. Cette opération a généré 2 500 € de chiffre d’affaires. En engageant une telle somme avant la première vente, j’ai compris très concrètement ce que représente un stock. Tant qu’un article reste sur l’étagère, une partie de mon argent reste immobilisée.' },
+          { h: 'Adapter mes annonces aux acheteurs', p: 'Je m’appuie sur l’IA pour suivre les tendances, préparer mes visuels de vente et rédiger mes annonces. Pour un pantalon, par exemple, je cherche à montrer la coupe dès la première photo. Le texte précise ensuite les mesures et les détails que l’image seule ne permet pas de juger.' }
+          ] },
+        { t: 'win', k: 'Ma première victoire', big: '6 000 €', h: 'Mon meilleur mois, c’est 6 000 € de chiffre d’affaires.',
+          p: ['Ce dont je suis le plus fier, c’est d’avoir pu payer une partie de mon permis grâce à mes ventes.', 'Aujourd’hui, cette activité complète mes revenus d’étudiant et m’aide à financer mes autres projets.'] }
       ]
     },
     {
-      id: 'etoile', name: 'Étoile 3×3', tagline: 'De l’initiative à l’organisation.',
-      theme: { bg: '#1238D8', ink: '#FFFFFF', accent: '#FFD400', soft: '#E8EEFF' },
-      role: 'Initiateur et co-organisateur', meta: ['Projet universitaire BUT GACO', '4 étudiants', '5 partenaires', 'Événement reporté'],
-      cover: 'etoile/02-affiche-3x3-etoile',
-      teaser: 'Un tournoi de basket 3×3 monté avec l’Étoile de Charleville-Mézières, de l’idée à la préparation opérationnelle.',
-      figures: [
-        { value: '4', unit: 'étudiants', label: 'Dans l’équipe d’organisation' },
-        { value: '5', unit: 'partenaires', label: 'Mobilisés autour du tournoi' },
-        { value: 'Reporté', unit: '', label: 'Faute d’inscriptions suffisantes à la date initiale' }
-      ],
-      sections: [
-        { h: 'Contexte', p: ['J’ai pris l’initiative de proposer un tournoi de basket 3×3 en collaboration avec l’Étoile de Charleville-Mézières. Avec trois autres étudiants, j’ai participé à la construction du projet, de sa conception à la préparation opérationnelle.'] },
-        { h: 'Objectifs', list: ['Créer un événement attractif', 'Fédérer le club, les étudiants et le public local', 'Mobiliser des partenaires', 'Déployer une communication multicanale'] },
-        { h: 'Partenaires mobilisés', list: ['Flunch', 'Leroy Merlin', 'Jardiland', 'Étoile de Charleville', 'Grav’Ard’N (gravure sur bois, trophées et médailles)'] },
-        { h: 'Mes contributions', p: ['Conception du projet, coordination, recherche de sponsors, échanges avec le club, stratégie de communication et direction artistique inspirée de la NBA. Supports : affiches, posts, carrousels, stories, écrans de l’IUT, panneaux municipaux et inscriptions par QR code.'] },
-        { h: 'Difficulté et décision', p: ['Le calendrier des compétitions de basket limitait la disponibilité du public visé. Malgré les partenaires mobilisés et la communication, les inscriptions étaient insuffisantes : nous avons choisi de reporter l’événement.'] },
-        { h: 'Bilan', p: ['Une idée ne suffit pas. Il faut analyser son environnement, comprendre les contraintes du public et anticiper les risques. Le report nous permet de tirer des enseignements sur le choix de la date, les inscriptions et le recrutement des participants.'] }
-      ],
-      skills: ['Leadership', 'Management de projet', 'Négociation', 'Communication multicanale', 'Travail en équipe', 'Gestion des risques', 'Décision collective'],
-      galleryNote: 'Archives de la campagne initiale : la date du 13 décembre n’est plus d’actualité et les inscriptions ne sont pas ouvertes.',
-      gallery: [
-        ['etoile/02-affiche-3x3-etoile', 1055, 1491, 'Affiche du tournoi 3×3, panier et ballon'],
-        ['etoile/04-tournoi-3x3-a-charleville-mezieres', 941, 1672, 'Story du tournoi 3×3 à Charleville-Mézières'],
-        ['etoile/03-letoile-organise-son-tournoi-33-1', 1122, 1402, 'Post « L’Étoile organise son tournoi 3×3 »'],
-        ['etoile/05-tournoi-de-basket-33-infos-cles', 1121, 1403, 'Carrousel : les infos clés du tournoi'],
-        ['etoile/06-tournoi-de-basket-33-des-ardennes', 941, 1672, 'Story du tournoi 3×3 des Ardennes'],
-        ['etoile/01-affiche-du-tournoi-de-basket-33', 1672, 941, 'Visuel paysage pour les écrans']
+      id: 'etoile', name: 'Étoile 3×3', dot: '', color: '#2B5BFF', ink: '#FFFFFF', accent: '#FFD400',
+      kicker: 'Basketball · BUT GACO', when: '2026 – 2027',
+      hook: 'Un tournoi pensé pour durer.',
+      key: { v: '20 → 5', l: 'entreprises prospectées, partenariats obtenus' },
+      cover: ['etoile/02-affiche-3x3-etoile', 1055, 1491, 'Affiche du tournoi 3×3, panier et ballon'],
+      intro: [],
+      role: ['Chef de projet', 'Équipe de 4 étudiants · Charleville-Mézières'],
+      blocks: [
+        { t: 'lead', k: 'La rencontre avec le club', h: 'Porter l’idée de toute une équipe.',
+          p: ['Quand j’ai pris la tête de notre équipe de quatre étudiants, je me suis posé une question. Que restera-t-il de notre projet après notre départ de l’IUT ?',
+              'J’ai pris contact avec l’Étoile de Charleville-Mézières et organisé les rendez-vous pour présenter notre idée au club. Je voulais créer un rendez-vous de basket que d’autres pourraient reprendre et faire grandir.',
+              'J’ai coordonné la préparation autour de deux priorités. Il fallait trouver des partenaires et donner envie aux joueurs de former une équipe. J’ai présenté le projet à des partenaires potentiels.'] },
+        { t: 'stats', items: [
+          { n: 4, suf: '', l: 'étudiants dans l’équipe' },
+          { n: 20, suf: '', l: 'entreprises prospectées' },
+          { n: 5, suf: '', l: 'partenariats obtenus' }
+        ] },
+        { t: 'lead', k: 'Direction artistique et communication', h: 'Donner envie de jouer.',
+          p: ['Dans le couloir de l’IUT, je n’avais que quelques secondes pour attirer le regard. J’ai repris la forme d’un billet de match pour les écrans et placé le format 3×3 au premier plan. Sur Instagram, j’ai construit le message en trois temps : annoncer le tournoi, présenter les modalités et expliquer l’inscription.'] },
+        { t: 'gallery', caption: 'Écrans de l’IUT, carrousel et stories Instagram : extraits de la campagne de préparation du tournoi', items: [
+          ['etoile/01-affiche-du-tournoi-de-basket-33', 1672, 941, 'Visuel en forme de billet de match pour les écrans de l’IUT'],
+          ['etoile/03-letoile-organise-son-tournoi-33-1', 1122, 1402, 'Carrousel Instagram : annoncer le tournoi'],
+          ['etoile/05-tournoi-de-basket-33-infos-cles', 1121, 1403, 'Carrousel Instagram : les infos à retenir'],
+          ['etoile/04-tournoi-3x3-a-charleville-mezieres', 941, 1672, 'Story Instagram du tournoi 3×3'],
+          ['etoile/02-affiche-3x3-etoile', 1055, 1491, 'Affiche du tournoi 3×3'],
+          ['etoile/06-tournoi-de-basket-33-des-ardennes', 941, 1672, 'Story du tournoi 3×3 des Ardennes']
+        ] },
+        { t: 'big', k: 'La suite avec l’Étoile', big: 'V2', h: 'Le club est partant pour une V2.' }
       ]
     },
     {
-      id: 'affaire-classee', name: 'Affaire Classée ?', tagline: 'Divertir autrement. Faire réfléchir.',
-      theme: { bg: '#121826', ink: '#F5F0E8', accent: '#E3262E', soft: '#F6E9E9' },
-      role: 'Créateur et responsable éditorial', meta: ['Novembre 2026', 'TikTok', 'Projet personnel'],
-      cover: 'affaire_classee/03-la-cantiniere-face-au-jugement-1',
-      teaser: 'Des procès fictifs sur TikTok : les faits, l’accusation, la défense, puis c’est au public de juger.',
-      figures: [
-        { value: '2 900', unit: 'abonnés', label: 'En trois semaines (déclaré)' },
-        { value: '879 056', unit: 'vues', label: 'Sur 27 vidéos mesurées, relevé du 2 décembre 2026' },
-        { value: '29 %', unit: '', label: 'De l’objectif de 10 000 abonnés' }
-      ],
-      progress: { now: 2900, goal: 10000, label: 'Objectif : 10 000 abonnés pour envisager la monétisation, sous réserve des critères de la plateforme.' },
-      sections: [
-        { h: 'Contexte', p: ['Expérimenter les mécanismes de la viralité tout en proposant un contenu à dimension intellectuelle et participative. Je veux encourager les spectateurs à réfléchir, pas seulement à consommer.'] },
-        { h: 'Le format', p: ['Des procès fictifs inspirés de problématiques de société : présentation des faits, reconstitution, fiche du prévenu, arguments de l’accusation et de la défense, puis invitation à voter. En vidéos courtes en motion design et en carrousels.'] },
-        { h: 'Mes réalisations', list: ['Concept et stratégie éditoriale', 'Identité visuelle', 'Storytelling', 'Création audiovisuelle assistée par IA', 'Automatisation de la production', 'Analyse des performances', 'Expérimentation de formats'] },
-        { h: 'Ce que disent les chiffres', p: ['Au 2 décembre 2026 : 879 056 vues et 83 900 mentions J’aime sur 27 vidéos mesurées, pour 31 vidéos publiées et 2 600 abonnés. Deux vidéos concentraient 72,3 % des vues mesurées : comprendre pourquoi une formule fonctionne, puis l’améliorer, c’est tout l’enjeu.', 'Plus d’un million de vues cumulées a été annoncé depuis (déclaré).'] },
-        { h: 'Mon enjeu', p: ['Maintenir l’attention et renouveler le concept pour éviter la répétition.'] },
-        { h: 'Ambition', p: ['Atteindre 10 000 abonnés pour envisager la monétisation, et développer le concept et son identité éditoriale. Affaire Classée est aussi un laboratoire marketing : ses enseignements serviront à l’acquisition de Scroll-up.'] }
-      ],
-      bars: { title: 'Concentration des vues mesurées', rows: [ ['Les 2 vidéos les plus vues', 72.3], ['Les 25 autres vidéos mesurées', 27.7] ], note: 'Relevé du 2 décembre 2026, 27 vidéos mesurées.' },
-      skills: ['Stratégie éditoriale', 'Marketing digital', 'Storytelling', 'Motion design', 'IA', 'Automatisation', 'Analyse de données', 'Acquisition et fidélisation'],
-      galleryNote: 'Procès fictifs. Les planches de logos sont des pistes graphiques, pas forcément la version finale.',
-      gallery: [
-        ['affaire_classee/03-la-cantiniere-face-au-jugement-1', 941, 1672, 'Couverture « Tu la condamnerais ? À toi de juger »'],
-        ['affaire_classee/01-aide-ou-infraction', 941, 1672, 'Carrousel « Aide ou infraction ? »'],
-        ['affaire_classee/07-registre-falsifie-3-800-pour-9-enfants', 941, 1672, 'Carrousel « 3 800 € pour 9 enfants : registre falsifié »'],
-        ['affaire_classee/04-laffaire-commence-ici-dossier-classe', 941, 1672, 'Carrousel « L’affaire commence ici »'],
-        ['affaire_classee/02-carrousel-judiciaire-affaire-classee', 1536, 1024, 'Vue d’ensemble d’un carrousel judiciaire en 8 slides'],
-        ['affaire_classee/05-neuf-concepts-de-logos-autour-du-verdict', 1254, 1254, 'Neuf pistes de logo autour du verdict'],
-        ['affaire_classee/06-planche-de-logos-affaires-classees-2', 1536, 1024, 'Planche de recherches de logos']
-      ]
-    },
-    {
-      id: 'lacoste', name: 'Lacoste RSE', tagline: 'Vers une élégance durable, et prouvée.',
-      theme: { bg: '#0F4A33', ink: '#F4EFE4', accent: '#E9D9B5', soft: '#EFEADF' },
-      role: 'Projet universitaire en groupe', meta: ['BUT GACO, 2e année', 'Novembre 2026', 'Groupe de 5', 'Dossier de 29 pages'],
-      cover: 'lacoste/01-01-couverture',
-      teaser: 'Une étude RSE indépendante : comment Lacoste peut-elle prouver ses engagements sans tomber dans le greenwashing ?',
-      disclaimer: 'Projet universitaire indépendant et non officiel, réalisé à partir des publications de Lacoste. Aucun mandat de la marque. Les actions et indicateurs sont des propositions d’étudiants, pas des résultats de la marque.',
-      figures: [
-        { value: '14', unit: 'actions', label: 'Proposées et hiérarchisées par le groupe' },
-        { value: '6', unit: 'mois', label: 'De plan de communication, pour 4 catégories de parties prenantes' },
-        { value: '29', unit: 'pages', label: 'De dossier collectif' }
-      ],
-      sections: [
-        { h: 'La problématique', p: ['Comment Lacoste peut-elle prouver ses engagements RSE et les communiquer sans tomber dans le greenwashing ?'] },
-        { h: 'Travaux collectifs', list: ['Présentation et diagnostic de l’entreprise', 'Analyse des engagements sociaux, sociétaux, économiques et environnementaux', 'Comparaison des résultats annoncés aux objectifs', 'Cartographie des parties prenantes selon leur pouvoir et leur intérêt', '14 actions proposées et hiérarchisées', 'Plan de communication de six mois pour quatre catégories de parties prenantes', 'Budget, rétroplanning, indicateurs et tableau de bord', 'Analyse du cycle de vie d’un pull en laine'] },
-        { h: 'Supports conçus en groupe', p: ['Charte fournisseur, fiche de suivi, rapport d’étape, page « Nos preuves », newsletter interne, affiche d’atelier, infographie, campagne de vitrine, carrousel « Derrière le croco », étiquette produit, kit manager.'] },
-        { h: 'Enseignement', p: ['Distinguer les objectifs, les résultats annoncés et les preuves. Construire une communication responsable, adaptée à chacun de ses destinataires.'] }
-      ],
-      skills: ['Analyse stratégique', 'RSE', 'Esprit critique', 'Communication institutionnelle', 'Planification', 'Gestion budgétaire', 'Pilotage de la performance', 'Travail collectif'],
-      galleryNote: 'Supports proposés dans le cadre d’un travail universitaire : non officiels. Les portraits sont des visuels de conception, pas des photos documentaires.',
-      gallery: [
-        ['lacoste/01-01-couverture', 1080, 1350, 'Carrousel « Derrière le croco » : D’où vient ton polo ?'],
-        ['lacoste/02-02-tracabilite', 1080, 1350, 'Carrousel : la traçabilité des usines'],
-        ['lacoste/03-03-audits-sociaux', 1080, 1350, 'Carrousel : ce qu’il reste à faire sur les audits sociaux'],
-        ['lacoste/04-04-actions', 1080, 1350, 'Carrousel : les actions proposées'],
-        ['lacoste/05-apercu-carrousel-lacoste', 1620, 1350, 'Aperçu du carrousel complet'],
-        ['lacoste/17-reparation-de-polos-et-seconde-main', 1536, 1024, 'Visuel de conception : réparation de polos et seconde main'],
-        ['lacoste/16-portrait-dune-couturiere-en-atelierecassistant-rogers', 1254, 1254, 'Visuel de conception : portrait d’une couturière en atelier'],
-        ['lacoste/06-extrait-dossier-rse-page-07', 745, 1053, 'Extrait du dossier, page 7'],
-        ['lacoste/07-extrait-dossier-rse-page-13', 745, 1053, 'Extrait du dossier, page 13 : pouvoir et influence des parties prenantes'],
-        ['lacoste/08-extrait-dossier-rse-page-15', 745, 1053, 'Extrait du dossier, page 15'],
-        ['lacoste/09-extrait-dossier-rse-page-17', 745, 1053, 'Extrait du dossier, page 17 : le plan pour chaque partie prenante'],
-        ['lacoste/10-extrait-dossier-rse-page-18', 745, 1053, 'Extrait du dossier, page 18'],
-        ['lacoste/11-extrait-dossier-rse-page-19', 745, 1053, 'Extrait du dossier, page 19'],
-        ['lacoste/12-extrait-dossier-rse-page-20', 745, 1053, 'Extrait du dossier, page 20'],
-        ['lacoste/13-extrait-dossier-rse-page-21', 745, 1053, 'Extrait du dossier, page 21 : rétroplanning'],
-        ['lacoste/14-extrait-dossier-rse-page-23', 745, 1053, 'Extrait du dossier, page 23 : les outils de pilotage'],
-        ['lacoste/15-extrait-dossier-rse-page-26', 745, 1053, 'Extrait du dossier, page 26']
-      ]
-    },
-    {
-      id: 'flunch', name: 'Flunch', tagline: 'Observer. Analyser. Innover.',
-      theme: { bg: '#D7141A', ink: '#FFFFFF', accent: '#111111', soft: '#FDECEC' },
-      role: 'Stagiaire', meta: ['Janvier – février 2026', 'Charleville-Mézières', 'RH et gestion financière'],
+      id: 'flunch', name: 'Flunch', dot: '.', color: '#FF4B2B', ink: '#FFFFFF', accent: '#FFD9A0',
+      kicker: 'Stage', when: 'Janvier – février 2026',
+      hook: 'Dans les coulisses d’un service à Charleville-Mézières.',
+      key: { v: 'IA × RH', l: 'un prototype de planning pour la responsable RH' },
       cover: null,
-      teaser: 'Un stage entre ressources humaines et analyse financière, et une initiative pour automatiser les plannings.',
-      figures: [
-        { value: '2', unit: 'mois', label: 'De stage, janvier et février 2026' },
-        { value: '≈ 3', unit: 'h / semaine', label: 'Gain estimé de l’automatisation des plannings : une estimation, la solution n’a pas été déployée' }
+      intro: [
+        'J’ai choisi Flunch pour comprendre comment on fait tourner un restaurant au quotidien. Comment prévoir les effectifs du midi, accueillir les clients et suivre les ventes pendant le même service ?',
+        'J’ai accompagné la responsable RH dans la préparation des plannings et de la paie. En salle et en caisse, j’ai accueilli les clients, assuré les encaissements et suivi les ventes par rapport aux objectifs.'
       ],
-      sections: [
-        { h: 'Contexte', p: ['Découvrir le fonctionnement interne d’une entreprise et mettre en pratique mes connaissances en gestion.'] },
-        { h: 'Mes missions', list: ['Participation à la gestion des plannings du personnel', 'Analyse du chiffre d’affaires, des marges et des bénéfices', 'Étude des performances économiques', 'Découverte de l’organisation du restaurant'] },
-        { h: 'Mon initiative', p: ['J’ai travaillé sur une solution d’automatisation des plannings RH, pour simplifier leur gestion et limiter les interventions manuelles. Le gain potentiel est estimé à 3 heures par semaine ; la solution n’a pas été déployée.'] },
-        { h: 'Bilan', p: ['J’ai confronté mes connaissances au fonctionnement réel d’une entreprise. L’analyse des indicateurs financiers a renforcé ma compréhension du pilotage économique ; les missions RH m’ont sensibilisé à l’organisation du travail. L’automatisation traduit ma volonté d’identifier des axes d’amélioration et de prendre des initiatives.'] }
-      ],
-      process: {
-        title: 'L’idée d’automatisation, en schéma',
-        note: 'Illustration du principe, sans données réelles de salariés ni du restaurant.',
-        before: ['Recueillir les disponibilités', 'Construire le planning à la main', 'Corriger chaque changement', 'Diffuser le planning'],
-        after: ['Disponibilités saisies une fois', 'Proposition de planning générée', 'Ajustements validés par le responsable', 'Diffusion automatique']
-      },
-      skills: ['Analyse financière', 'Rentabilité', 'Ressources humaines', 'Excel', 'Automatisation', 'IA', 'Rigueur', 'Force de proposition'],
-      gallery: []
+      role: ['Assistant RH et gestion', 'Stage en restauration · Charleville-Mézières'],
+      blocks: [
+        { t: 'planning', caption: 'Illustration · Équipe et affectations fictives' },
+        { t: 'points', k: 'Mon initiative', h: 'Préparer le planning avec l’IA.',
+          intro: 'La responsable RH consacrait beaucoup de temps à établir les plannings à la main. J’ai voulu voir si je pouvais lui fournir une première version sur laquelle travailler.',
+          items: [
+            { h: 'Structurer les informations', p: 'J’ai construit une base de données réunissant les compétences de chaque salarié, les besoins quotidiens du restaurant et les règles à prendre en compte pour organiser le temps de travail.' },
+            { h: 'Générer une première trame', p: 'J’ai recherché un outil d’IA adapté à ces contraintes, puis je lui ai demandé de proposer une répartition des postes sur la semaine.' },
+            { h: 'Garder la main sur les décisions', p: 'J’ai obtenu une proposition que la responsable RH pouvait vérifier et ajuster. Le projet est resté au stade du prototype.' }
+          ] },
+        { t: 'lead', k: 'Gestion financière', h: 'Comment lire les ventes ?',
+          p: ['J’ai suivi le chiffre d’affaires, le bénéfice, les marges par produit et les taxes. J’ai aussi étudié le montant moyen dépensé par plateau. Deux services peuvent réaliser le même chiffre d’affaires avec des fréquentations très différentes. Pour comprendre les ventes, il faut aussi regarder ce que dépense chaque client.'] },
+        { t: 'lead', k: 'Travail en équipe', h: 'Trouver ma place.',
+          p: ['Mon premier défi a été de prendre mes repères dans une équipe qui avait déjà ses habitudes. En passant du bureau à la salle, j’ai compris ce qu’une ligne de planning représente pour les collègues qui assurent le service.',
+              'Je suis fier des liens que j’ai créés avec mes collègues et de l’aisance que j’ai gagnée au contact des clients. Pour assurer la même qualité de service chaque jour, chacun doit pouvoir compter sur les autres.'] }
+      ]
     }
   ]
 };

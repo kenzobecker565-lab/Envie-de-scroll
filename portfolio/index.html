@@ -4,189 +4,296 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kenzo Becker</title>
-<meta name="claude:search" content="Portfolio immersif d’un étudiant en BUT GACO et entrepreneur : en défilant, on voyage dans un univers spatial en 3D ; chaque projet est une planète aux couleurs du projet, et un clic plonge dans la planète pour ouvrir l’étude de cas. Nébuleuses violettes et magenta, étoile lumineuse à l’accueil, cristaux, constellation du parcours, galaxie des compétences. Typographie géante, panneaux en verre dépoli. Ressemble à un site primé de développeur créatif ou à un voyage interactif dans l’espace.">
-<meta name="description" content="Portfolio de Kenzo Becker, étudiant en BUT GACO et entrepreneur : Scroll-up, KB Compagny, Étoile 3×3, Affaire Classée ?, Lacoste RSE et Flunch.">
+<meta name="claude:search" content="Portfolio ultra animé d’un étudiant entrepreneur, dans l’énergie d’une salle de marché mais en couleurs : ouverture façon cloche de bourse avec compteur, ville néon en 3D faite de chandeliers boursiers et d’une courbe dorée qui grimpe, typographie géante condensée qui claque, bandeaux de cotations défilants, compteurs qui roulent, parcours en courbe de croissance horizontale, dossiers projets qui s’ouvrent en plein écran, tableau d’affichage à palettes. Fond nuit, vert citron, rose vif, or, bleu électrique.">
+<meta name="description" content="Kenzo Becker, 19 ans, étudiant en BUT GACO et entrepreneur : Scroll-Up, KB Compagny, Étoile de Charleville 3×3, Flunch. Rien ne m’est dû. Tout reste à construire.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@500;700&display=swap">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="loader" id="loader" aria-hidden="true">
-  <div class="ld-in">
-    <p class="ld-name">Kenzo Becker</p>
-    <p class="ld-count"><span id="ld-n">0</span><small>%</small></p>
-    <div class="ld-bar"><i id="ld-bar"></i></div>
-    <p class="ld-txt">Préparation de la plongée</p>
-  </div>
+
+<!-- Ouverture -->
+<div class="bell" id="bell" aria-hidden="true">
+  <div class="bell-grid"></div>
+  <p class="bell-top"><span>Ouverture de séance</span><span id="bell-clock">09:00:00</span></p>
+  <p class="bell-n"><span id="bell-n">000</span></p>
+  <div class="bell-bars" id="bell-bars"></div>
+  <p class="bell-word" id="bell-word">Rien ne m’est dû.</p>
+  <button class="bell-skip" type="button" tabindex="-1">Passer</button>
 </div>
 
-<canvas id="space" aria-hidden="true"></canvas>
-<div class="space-fb" aria-hidden="true"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="gl-fb" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
-<div class="veil" id="veil" aria-hidden="true"></div>
-<div class="cursor" id="cursor" aria-hidden="true"><span id="cursor-t"></span></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"><i></i><span id="cur-t"></span></div>
 
-<a class="skip" href="#main">Aller au contenu</a>
-<header class="nav">
-  <a class="logo" href="#top" aria-label="Kenzo Becker, retour au départ"><span>KB</span></a>
-  <nav class="links" aria-label="Sections">
-    <a href="#moi">Moi</a>
-    <a href="#projets">Projets</a>
+<a class="skip" href="#apropos">Aller au contenu</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Kenzo Becker, retour en haut">
+    <span class="brand-mark">KB</span><span class="brand-name">Kenzo Becker</span>
+  </a>
+  <nav class="nav-links" id="nav-links" aria-label="Sections">
+    <a href="#apropos">À propos</a>
+    <a href="#adn">Mon ADN</a>
     <a href="#parcours">Parcours</a>
+    <a href="#projets">Projets</a>
+    <a href="#ia">IA</a>
     <a href="#competences">Compétences</a>
-    <a href="#ambitions">Ambitions</a>
     <a href="#contact">Contact</a>
   </nav>
+  <div class="nav-meter" aria-hidden="true">
+    <svg viewBox="0 0 80 24" preserveAspectRatio="none"><polyline id="meter-line" points="0,22"/></svg>
+    <span id="meter-v">0 %</span>
+  </div>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span class="sr">Menu</span></button>
 </header>
 
-<nav class="depth" id="depth" aria-hidden="true">
-  <ol id="depth-list"></ol>
-  <i class="depth-mark" id="depth-mark"></i>
-</nav>
-
 <main id="main">
-<div id="home">
 
-  <!-- Départ -->
-  <section class="hero" id="top" aria-labelledby="name">
-    <div class="wrap hero-in">
-      <p class="kicker"><span class="pulse" aria-hidden="true"></span>Portfolio · BUT GACO · Charleville-Mézières</p>
-      <h1 class="hero-name" id="name"><span class="ln"><span>Kenzo</span></span><span class="ln ln2"><span>Becker</span></span></h1>
-      <div class="hero-foot">
-        <p class="claim">Mon ambition ne se limite pas à mon diplôme.</p>
-        <ul class="roles" aria-label="Mes rôles">
-          <li>Étudiant</li>
-          <li>Entrepreneur</li>
-          <li>Porteur de projets</li>
+<!-- ACCUEIL -->
+<section class="hero" id="top" aria-label="Accueil">
+  <div class="hero-pin">
+    <div class="hero-meta">
+      <span>Portfolio / 2026</span>
+      <span class="live"><i></i>En séance</span>
+    </div>
+    <h1 class="hero-name" id="hero-name"><span class="hl">Kenzo</span><span class="hl hl-2">Becker<b>.</b></span></h1>
+    <p class="hero-claim"><span class="c1">Rien ne m’est dû.</span> <span class="c2">Tout reste à construire.</span></p>
+    <div class="hero-cta">
+      <a class="btn btn-lime mag" href="#projets"><span>Découvrir mes projets</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <span class="hero-hint" aria-hidden="true">Défilez <i></i></span>
+    </div>
+
+    <div class="acts" aria-hidden="true">
+      <p class="act act-1"><span>Rien</span><span>ne m’est</span><span class="pk">dû.</span></p>
+      <p class="act act-2"><span>Tout reste</span><span class="lm">à construire.</span></p>
+    </div>
+  </div>
+</section>
+
+<div class="tape tape-a" aria-hidden="true"><div class="tape-in" data-tape="a"></div></div>
+<div class="tape tape-b" aria-hidden="true"><div class="tape-in" data-tape="b"></div></div>
+
+<!-- QUI SUIS-JE -->
+<section class="sec who" id="apropos" aria-labelledby="who-h">
+  <div class="who-pin">
+    <div class="wrap">
+      <p class="kick r"><span class="tag tag-pink">Qui suis-je ?</span></p>
+      <h2 id="who-h" class="sr">Qui suis-je ?</h2>
+      <div class="who-age r" aria-hidden="true"><span class="who-n" data-count="19">19</span><span class="who-u">ans</span></div>
+      <p class="who-big" id="who-big">J’ai 19 ans et, depuis aussi longtemps que je m’en souvienne, j’ai toujours aimé <mark class="m-pink">la compétition.</mark> Le goût du <mark class="m-lime">défi,</mark> l’envie de <mark class="m-gold">progresser</mark> et cette volonté d’avoir <mark class="m-blue">un coup d’avance</mark> ont progressivement façonné ma manière de travailler.</p>
+    </div>
+  </div>
+
+  <div class="wrap who-cards">
+    <article class="wc r">
+      <p class="wc-k">Aujourd’hui</p>
+      <p>Aujourd’hui étudiant en deuxième année de BUT GACO à Charleville-Mézières, j’ai choisi de poursuivre mon apprentissage au-delà des salles de cours.</p>
+    </article>
+    <article class="wc r">
+      <p class="wc-k">Sur le terrain</p>
+      <p>Créer ma micro-entreprise, développer une application, participer à l’organisation d’événements ou encore explorer les possibilités de l’intelligence artificielle sont autant de moyens de confronter mes idées à la réalité.</p>
+    </article>
+    <article class="wc wc-hot r">
+      <p class="wc-k">Ma conviction</p>
+      <p>Je suis convaincu qu’un diplôme constitue une base et que la différence se construit également dans ce que l’on décide d’entreprendre de sa propre initiative.</p>
+    </article>
+  </div>
+</section>
+
+<!-- CE QUI ME MOTIVE -->
+<section class="drive" aria-labelledby="drive-h">
+  <div class="drive-pin">
+    <div class="drive-img" aria-hidden="true">
+      <img src="img/ambiance/skyline-1800.webp" srcset="img/ambiance/skyline-900.webp 900w, img/ambiance/skyline-1800.webp 1800w" sizes="100vw" alt="" width="1800" height="1013" loading="lazy" decoding="async">
+    </div>
+    <div class="drive-tint" aria-hidden="true"></div>
+    <div class="wrap drive-in">
+      <p class="kick r"><span class="tag tag-gold">Ce qui me motive</span></p>
+      <h2 id="drive-h" class="drive-h r">À mes yeux, la réussite financière représente avant tout <em>une forme de liberté.</em></h2>
+      <p class="drive-p r">Celle de choisir mon avenir, de donner vie à mes projets, de vivre les expériences dont je rêve et de les partager avec les personnes qui comptent pour moi.</p>
+      <p class="drive-p drive-strong r">C’est cette perspective qui nourrit mon ambition au quotidien.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="sec vision" aria-labelledby="vision-h">
+  <div class="wrap vision-in">
+    <div class="vision-l">
+      <p class="kick r"><span class="tag tag-blue">Ma vision de l’avenir</span></p>
+      <h2 id="vision-h" class="vision-h r">Dans dix ans.</h2>
+      <div class="odo r" id="odo" aria-label="De 2026 à 2036"><span class="odo-d" data-from="2" data-to="2"></span><span class="odo-d" data-from="0" data-to="0"></span><span class="odo-d" data-from="2" data-to="3"></span><span class="odo-d" data-from="6" data-to="6"></span></div>
+    </div>
+    <div class="vision-r">
+      <p class="r">Dans dix ans, je m’imagine <strong>à la tête de ma propre entreprise</strong>, peut-être Scroll-Up, le projet qui me tient aujourd’hui le plus à cœur. Je me projette également dans <strong>une carrière évolutive au sein du secteur bancaire</strong>, tout en continuant à développer mes propres initiatives.</p>
+      <p class="vision-q r">Quel que soit le chemin emprunté, je souhaite conserver cette envie d’apprendre, d’entreprendre et de me dépasser.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ADN -->
+<section class="sec adn" id="adn" aria-labelledby="adn-h">
+  <div class="adn-bg" aria-hidden="true"><span>Compétiteur</span><span>Déterminé</span><span>Ambitieux</span></div>
+  <div class="wrap adn-in">
+    <div class="adn-copy">
+      <p class="kick r"><span class="tag tag-lime">Mon ADN</span></p>
+      <h2 id="adn-h" class="adn-h r"><span>Compétiteur.</span> <span>Déterminé.</span> <span>Ambitieux.</span></h2>
+      <p class="adn-p r">J’aime me mesurer à des défis qui m’obligent à élever mon niveau.</p>
+    </div>
+    <div class="prism-stage r" id="prism-stage">
+      <div class="prism" id="prism" aria-hidden="true">
+        <div class="pf pf-1"><b>Compétiteur</b><i>Le goût du défi</i></div>
+        <div class="pf pf-2"><b>Déterminé</b><i>Continuer après un blocage</i></div>
+        <div class="pf pf-3"><b>Ambitieux</b><i>Toujours un coup d’avance</i></div>
+      </div>
+      <p class="prism-hint">Faites glisser pour tourner</p>
+      <div class="prism-keys">
+        <button type="button" data-face="0">Compétiteur</button>
+        <button type="button" data-face="1">Déterminé</button>
+        <button type="button" data-face="2">Ambitieux</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARCOURS -->
+<section class="road" id="parcours" aria-labelledby="road-h">
+  <div class="wrap road-head">
+    <p class="kick r"><span class="tag tag-lime">Parcours</span></p>
+    <h2 id="road-h" class="road-h r">Une courbe qui monte.</h2>
+    <p class="road-intro r">Au stand de confiserie, j’ai appris à conseiller un client en face à face. Avec ma micro-entreprise, j’ai dû faire la même chose à distance, parfois en quelques messages. Aujourd’hui, je veux découvrir comment un conseiller bancaire accompagne ses clients dans la durée.</p>
+    <p class="road-cv" id="road-cv"></p>
+  </div>
+  <div class="road-pin" id="road-pin">
+    <div class="road-sticky">
+      <div class="road-track" id="road-track">
+        <svg class="road-curve" id="road-curve" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#2EE6FF"/><stop offset=".5" stop-color="#D7FF3A"/><stop offset="1" stop-color="#FFC233"/></linearGradient><linearGradient id="ra" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#D7FF3A" stop-opacity=".28"/><stop offset="1" stop-color="#D7FF3A" stop-opacity="0"/></linearGradient></defs><path id="road-area" class="road-area"/><path id="road-line" class="road-line"/></svg>
+        <ol class="road-list" id="road-list"></ol>
+      </div>
+      <div class="road-axis" aria-hidden="true"><span>2025</span><i><b id="road-prog"></b></i><span>2027</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="tape tape-c" aria-hidden="true"><div class="tape-in" data-tape="c"></div></div>
+
+<!-- PROJETS -->
+<section class="sec deals" id="projets" aria-labelledby="deals-h">
+  <div class="wrap deals-head">
+    <p class="kick r"><span class="tag tag-gold">Projets</span></p>
+    <h2 id="deals-h" class="deals-h r">Quatre dossiers. <span>Ouvrez-les.</span></h2>
+  </div>
+  <div class="stack" id="stack"></div>
+  <noscript><p class="wrap">Activez JavaScript pour ouvrir les dossiers projets.</p></noscript>
+</section>
+
+<!-- IA -->
+<section class="sec ia" id="ia" aria-labelledby="ia-h">
+  <div class="wrap">
+    <p class="kick r"><span class="tag tag-blue">Deux ans de pratique en autodidacte</span></p>
+    <h2 id="ia-h" class="ia-h r">L’intelligence <span>artificielle.</span></h2>
+    <div class="ia-grid">
+      <div class="term r" aria-hidden="true">
+        <div class="term-bar"><i></i><i></i><i></i><span>kenzo — essais</span></div>
+        <pre class="term-body" id="term"></pre>
+      </div>
+      <div class="ia-copy">
+        <p class="r">Quand j’ai commencé à utiliser l’IA, je voulais donner une forme à mes idées. Avec Scroll-Up, je me suis lancé un défi plus ambitieux. <strong>Jusqu’où pouvais-je aller en créant une application entière avec son aide ?</strong></p>
+        <ul class="tools r" aria-label="Outils">
+          <li>ChatGPT</li><li>Claude</li><li>Claude Code</li><li>ElevenLabs</li>
         </ul>
       </div>
     </div>
-    <a class="dive" href="#moi"><span>Plonger dans mon univers</span><i aria-hidden="true"></i></a>
-  </section>
 
-  <!-- Moi -->
-  <section class="sec moi" id="moi" aria-labelledby="moi-t">
-    <div class="wrap">
-      <div class="moi-main">
-        <p class="eyebrow r">Qui je suis</p>
-        <h2 class="h2 r" id="moi-t">Mes études sont un point de départ, pas une finalité.</h2>
-        <p class="lead r">Je m’appelle Kenzo Becker, j’ai 19 ans et je suis étudiant en deuxième année de BUT Gestion administrative et commerciale des organisations.</p>
-        <p class="r">Trois motivations guident mon parcours : la recherche de l’indépendance financière, le goût du défi et l’envie de réussir. C’est d’abord cette volonté d’indépendance qui m’a poussé à me lancer dans l’entrepreneuriat en parallèle de mes études. J’y ai découvert le plaisir de construire mes propres projets, de prendre des responsabilités et d’apprendre de mes erreurs.</p>
-        <div class="values r" role="group" aria-labelledby="values-h">
-          <p class="values-h" id="values-h">Trois mots pour me décrire</p>
-          <div class="values-btns" id="values"></div>
-          <p class="values-t" id="values-t" aria-live="polite"></p>
-        </div>
-      </div>
-      <div class="moi-cards">
-        <article class="glass r">
-          <h3>En ce moment</h3>
-          <ul class="now">
-            <li><a href="#p-scroll-up">Scroll-up</a><span>Bêta</span></li>
-            <li><a href="#p-kb-compagny">KB Compagny</a><span>En activité</span></li>
-            <li><a href="#p-affaire-classee">Affaire Classée ?</a><span>En cours</span></li>
-            <li><b>BUT GACO</b><span>2e année</span></li>
-          </ul>
-        </article>
-        <article class="glass r" style="--d:1">
-          <h3>Ce qui me fait avancer</h3>
-          <ul class="motiv">
-            <li>L’indépendance financière</li>
-            <li>Le goût du défi</li>
-            <li>L’envie de réussir</li>
-          </ul>
-          <p>De nature compétitive, j’aime me fixer de nouveaux objectifs et mesurer ma progression.</p>
-        </article>
-        <article class="glass r" style="--d:2">
-          <h3>Mes passions</h3>
-          <ul class="pass">
-            <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l3-9L21 5l6 6-12 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M18 8l6 6M6 26l5-2" stroke="currentColor" stroke-width="2"/></svg>Dessin</li>
-            <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 16h24M16 4v24M8 7c5 5 5 13 0 18M24 7c-5 5-5 13 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>Basket-ball</li>
-            <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><rect x="13" y="13" width="6" height="6" fill="currentColor"/><path d="M12 3v5M20 3v5M12 24v5M20 24v5M3 12h5M3 20h5M24 12h5M24 20h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Nouvelles technologies</li>
-          </ul>
-        </article>
+    <div class="ia-learn">
+      <p class="kick r"><span class="tag tag-ghost">Ma façon d’apprendre</span></p>
+      <h3 class="ia-h3 r"><span>Essayer,</span> <span>corriger,</span> <span>aller plus loin.</span></h3>
+      <div class="ia-two">
+        <p class="r">Je me forme en pratiquant. Quand je découvre un nouvel outil sur les réseaux sociaux, je cherche ce qu’il pourrait apporter à l’un de mes projets. Je fais un premier essai, j’identifie ce qui manque et je recommence.</p>
+        <p class="r">Au fil de ces essais, j’ai appris à créer des supports de communication, à monter des vidéos, à mettre en page des documents professionnels et à animer des présentations.</p>
       </div>
     </div>
-  </section>
 
-  <!-- Projets : une planète par projet -->
-  <section class="projets" id="projets" aria-labelledby="proj-t">
-    <div class="sec proj-head" id="proj-head">
-      <div class="wrap">
-        <p class="eyebrow r">Mes projets</p>
-        <h2 class="h2 big r" id="proj-t">Six projets,<br>six planètes.</h2>
-        <p class="lead r">Une application en bêta, une entreprise, un tournoi, une série TikTok, une étude RSE et un stage. Approche-toi d’une planète pour découvrir le projet, puis plonge dedans pour l’étude de cas complète.</p>
-        <ul class="sys r" id="sys" aria-label="Aller directement à un projet"></ul>
-      </div>
+    <p class="kick r ia-k3"><span class="tag tag-ghost">Trois applications concrètes</span></p>
+    <div class="uses">
+      <article class="use use-lime r tilt">
+        <p class="use-k">Scroll-Up</p>
+        <h3>Développer Scroll-Up</h3>
+        <p>J’ai réalisé l’ensemble de l’application avec l’aide de l’IA. Pour passer de l’idée aux premiers écrans, j’ai travaillé sur une question concrète. Comment permettre à quelqu’un qui a cinq minutes devant lui de commencer à dessiner en quelques gestes ?</p>
+      </article>
+      <article class="use use-gold r tilt">
+        <p class="use-k">KB Compagny</p>
+        <h3>Présenter un article</h3>
+        <p>Pour KB Compagny, j’utilise l’IA pour suivre les tendances, préparer les visuels de vente et rédiger les annonces. Je cherche à répondre dès la première photo aux questions que se pose l’acheteur sur la coupe du vêtement.</p>
+      </article>
+      <article class="use use-red r tilt">
+        <p class="use-k">Flunch</p>
+        <h3>Préparer un planning</h3>
+        <p>Chez Flunch, j’ai traduit les besoins du restaurant en consignes pour l’IA. Le prototype proposait une répartition des postes que la responsable RH pouvait ajuster.</p>
+      </article>
     </div>
-    <div id="stations"></div>
-  </section>
 
-  <!-- Parcours -->
-  <section class="sec parcours" id="parcours" aria-labelledby="tl-t">
-    <div class="wrap">
-      <p class="eyebrow r">Mon parcours</p>
-      <h2 class="h2 r" id="tl-t">Un parcours en constante construction.</h2>
-      <p class="lead r">Chaque expérience contribue à construire le professionnel que je souhaite devenir.</p>
-      <div class="chips r" id="tl-chips" role="group" aria-label="Filtrer le parcours"></div>
-      <ol class="tl" id="tl"></ol>
+    <div class="ia-future r">
+      <p class="kick"><span class="tag tag-pink">Dans ma future carrière</span></p>
+      <h3 class="ia-fh">Éclairer mes décisions.</h3>
+      <p>Je veux utiliser l’IA pour visualiser une idée avant d’y investir du temps, automatiser les tâches répétitives et comparer plusieurs options. Avant de prendre une décision, je veux pouvoir expliquer les hypothèses que j’ai retenues et les limites de mon analyse.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Compétences -->
-  <section class="sec comp" id="competences" aria-labelledby="comp-t">
-    <div class="wrap">
-      <p class="eyebrow r">Mes compétences</p>
-      <h2 class="h2 r" id="comp-t">Six domaines, reliés à de vrais projets.</h2>
-      <ul class="domains" id="domains"></ul>
-      <div class="kit">
-        <div class="glass r"><h3>Mes outils</h3><ul class="tags" id="tools"></ul></div>
-        <div class="glass r" style="--d:1"><h3>Savoir-être</h3><ul class="tags" id="soft"></ul></div>
-      </div>
+<!-- COMPÉTENCES -->
+<section class="sec skills" id="competences" aria-labelledby="skills-h">
+  <div class="wrap">
+    <p class="kick r"><span class="tag tag-lime">Compétences</span></p>
+    <h2 id="skills-h" class="skills-h r">Du conseil <span>à la gestion.</span></h2>
+    <div class="sk-grid" id="sk-grid"></div>
+  </div>
+</section>
+
+<div class="tape tape-d" aria-hidden="true"><div class="tape-in" data-tape="d"></div></div>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <p class="kick r"><span class="tag tag-pink">Ardennes</span></p>
+    <h2 id="contact-h" class="contact-h r"><span>Parlons</span> <span>de la suite.</span></h2>
+    <p class="contact-p r">Je recherche un <strong>stage de huit semaines</strong> pour découvrir le métier de <strong>conseiller en banque et assurances</strong>.</p>
+
+    <div class="board r" aria-label="Du 19 avril au 12 juin 2027">
+      <div class="board-row"><span class="board-l">Départ</span><span class="flap" data-text="19 AVRIL"></span></div>
+      <div class="board-row"><span class="board-l">Arrivée</span><span class="flap" data-text="12 JUIN"></span></div>
+      <div class="board-row"><span class="board-l">Année</span><span class="flap" data-text="2027"></span><span class="board-st">Embarquement</span></div>
     </div>
-  </section>
 
-  <!-- Ambitions -->
-  <section class="sec amb" id="ambitions" aria-labelledby="amb-t">
-    <div class="wrap">
-      <p class="eyebrow r">Mes ambitions</p>
-      <h2 class="h2 r" id="amb-t">Construire mon avenir sans me limiter à un seul horizon.</h2>
-      <div class="amb-cols">
-        <p class="r">Mon ambition professionnelle est d’évoluer dans le <strong>secteur bancaire</strong>, un domaine qui m’intéresse pour ses dimensions financières, commerciales et humaines. Je souhaite intégrer une organisation où je pourrai développer mes compétences, prendre progressivement davantage de responsabilités et évoluer au fil de mes expériences.</p>
-        <p class="r" style="--d:1">En parallèle, je veux poursuivre mes <strong>projets entrepreneuriaux</strong>, notamment Scroll-up, avec l’ambition de développer une application à dimension internationale. Pour moi, l’entrepreneuriat et le monde salarié ne s’opposent pas : ce sont deux expériences complémentaires.</p>
-      </div>
-      <ol class="stairs" id="stairs"></ol>
-      <blockquote class="quote r"><p>Je ne sais pas encore jusqu’où j’irai. Mais je sais que je ne compte pas m’arrêter là.</p></blockquote>
-    </div>
-  </section>
+    <ul class="facts r">
+      <li>Rimogne</li><li>Permis B</li><li>Mobile dans les Ardennes</li>
+    </ul>
+    <div class="contact-cta r" id="contact-cta"></div>
+    <a class="up mag" href="#top"><span>Retour en haut</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  </div>
+  <footer class="foot wrap"><span>Kenzo Becker · Portfolio 2026</span><span>Rien ne m’est dû. Tout reste à construire.</span></footer>
+</section>
 
-  <!-- Contact -->
-  <section class="sec contact" id="contact" aria-labelledby="ct-t">
-    <div class="wrap contact-in">
-      <p class="eyebrow r">Contact</p>
-      <h2 class="h2 big r" id="ct-t">Et si nous écrivions la suite ensemble&nbsp;?</h2>
-      <p class="lead r">Une opportunité, un projet, une collaboration ou simplement un échange ? Je suis ouvert à la discussion.</p>
-      <ul class="contact-links r" id="contact-links"></ul>
-      <a class="surface r" href="#top"><span aria-hidden="true">↑</span> Remonter à la surface</a>
-    </div>
-    <footer class="foot">
-      <p><strong>Kenzo Becker</strong> · Étudiant en BUT GACO et entrepreneur</p>
-      <p>Les chiffres présentés sont déclarés, sauf mention d’un relevé daté.</p>
-    </footer>
-  </section>
-</div>
-
-<!-- Étude de cas, affichée par l'adresse #projet-… -->
-<article id="case" class="case" hidden tabindex="-1"></article>
 </main>
 
-<dialog class="lb" id="lb" aria-label="Visuel en grand">
-  <button class="lb-x" id="lb-x" type="button" aria-label="Fermer">✕</button>
-  <button class="lb-nav lb-p" id="lb-p" type="button" aria-label="Visuel précédent">←</button>
+<!-- Dossier projet -->
+<div class="deal" id="deal" role="dialog" aria-modal="true" aria-labelledby="deal-title" hidden>
+  <div class="deal-scroll" id="deal-scroll"></div>
+  <button class="deal-x mag" id="deal-x" type="button"><span>Fermer</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="deal-bar" aria-hidden="true"><i id="deal-prog"></i></div>
+</div>
+
+<dialog class="lb" id="lb" aria-label="Visionneuse">
   <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
-  <button class="lb-nav lb-n" id="lb-n" type="button" aria-label="Visuel suivant">→</button>
+  <button class="lb-b lb-prev" type="button" id="lb-prev" aria-label="Image précédente">‹</button>
+  <button class="lb-b lb-next" type="button" id="lb-next" aria-label="Image suivante">›</button>
+  <button class="lb-x" type="button" id="lb-x" aria-label="Fermer la visionneuse">×</button>
 </dialog>
 
 <script src="data.js"></script>

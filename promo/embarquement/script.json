@@ -1,0 +1,80 @@
+{
+  "_doc": "La carte d'embarquement : une agente déclare faux le passeport d'une adolescente qui dit qu'on va la marier.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-aeroport",
+      "who": "narrateur",
+      "text": "À l'aéroport, une adolescente de seize ans a chuchoté à l'agente d'embarquement : « Là-bas, ils vont me marier. »"
+    },
+    {
+      "id": "02-ecran",
+      "who": "narrateur",
+      "text": "Alors l'agente a tapé sur son écran : « passeport non valide ». Il était parfaitement valide. La famille n'a jamais pris l'avion."
+    },
+    {
+      "id": "03-coralie",
+      "who": "narrateur",
+      "text": "Elle s'appelle Coralie. Trente-huit ans. Agente d'embarquement depuis onze ans. Jugée pour faux et usage de faux, elle risque trois ans de prison."
+    },
+    {
+      "id": "04-billets",
+      "who": "procureur",
+      "text": "Un passeport valide, déclaré faux. Cinq billets perdus : trois mille deux cents euros. Une famille bloquée à l'aéroport toute la nuit."
+    },
+    {
+      "id": "05-cuillere",
+      "who": "avocate",
+      "text": "Toute la nuit ? Au contrôle de sécurité, le portique avait sonné. Sous ses vêtements, la jeune fille avait caché une cuillère. C'est ce qu'on apprend aux filles en danger."
+    },
+    {
+      "id": "06-enquete",
+      "who": "procureur",
+      "text": "L'enquête a duré quatre mois. Aucun mariage prévu. Aucun fiancé. Le voyage, c'était pour voir la grand-mère, malade."
+    },
+    {
+      "id": "07-juge",
+      "who": "avocate",
+      "text": "Aucun mariage ? La jeune fille a dit le contraire, trois fois, devant le juge des enfants. Aujourd'hui, elle vit en foyer, à sa demande."
+    },
+    {
+      "id": "08-vasseur",
+      "who": "procureur",
+      "text": "Et son père, Monsieur Vasseur, n'a plus revu sa fille depuis. Quatre mois. Pas un appel. Sans aucune condamnation."
+    },
+    {
+      "id": "09-avion",
+      "who": "avocate",
+      "text": "Le foyer, ce n'est pas elle qui l'a décidé. C'est un juge. Elle, elle a seulement retenu un avion."
+    },
+    {
+      "id": "10-police",
+      "who": "procureur",
+      "text": "Elle n'avait qu'à appeler la police. La police aux frontières est à trente mètres de la porte d'embarquement."
+    },
+    {
+      "id": "11-minutes",
+      "who": "avocate",
+      "text": "Trente mètres ? L'embarquement fermait dans quatre minutes. Le policier est arrivé en douze. L'avion serait parti."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Un faux document. Une famille brisée sur une seule phrase. Je requiers un an avec sursis."
+    },
+    {
+      "id": "13-france",
+      "who": "avocate",
+      "text": "Un an avec sursis… pour une fille de seize ans qui a dormi en France ce soir-là."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

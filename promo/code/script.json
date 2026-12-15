@@ -1,0 +1,80 @@
+{
+  "_doc": "Le code : une conseillère d'éducation fouille le téléphone d'une élève de 13 ans et découvre un rendez-vous avec un homme de 38 ans.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-telephone",
+      "who": "narrateur",
+      "text": "Dans un collège, une conseillère d'éducation a fouillé le téléphone d'une élève de treize ans. Dedans : un rendez-vous, le soir même, avec un garçon de quinze ans. Sauf qu'il en avait trente-huit."
+    },
+    {
+      "id": "02-code",
+      "who": "narrateur",
+      "text": "Le code, elle l'avait vu par-dessus l'épaule de l'élève : un, quatre, zéro, deux. Elle a ouvert le téléphone sans rien demander à personne."
+    },
+    {
+      "id": "03-nadege",
+      "who": "narrateur",
+      "text": "Elle s'appelle Nadège. Quarante et un ans. Conseillère d'éducation depuis quinze ans. Jugée pour violation du secret des correspondances, elle risque un an de prison."
+    },
+    {
+      "id": "04-messages",
+      "who": "procureur",
+      "text": "Deux cent douze messages. Elle a tout lu. Les amies, les secrets, les disputes. La vie privée d'une enfant de treize ans, ouverte par une adulte."
+    },
+    {
+      "id": "05-gare",
+      "who": "avocate",
+      "text": "Tout lu ? Elle cherchait une seule chose : l'heure et le lieu. Elle les a trouvés. Dix-huit heures, derrière la gare."
+    },
+    {
+      "id": "06-groupe",
+      "who": "procureur",
+      "text": "Et pour savoir qui était cet homme, elle a publié sa photo dans le groupe des parents. Quatre cents personnes."
+    },
+    {
+      "id": "07-arrete",
+      "who": "avocate",
+      "text": "La police l'a arrêté à dix-huit heures, derrière la gare. Dans son téléphone, il parlait à six autres filles."
+    },
+    {
+      "id": "08-lambert",
+      "who": "procureur",
+      "text": "Sauf que la photo de son profil, il l'avait volée. C'était celle de Monsieur Lambert, un père de l'école. Lui n'avait rien fait."
+    },
+    {
+      "id": "09-supprime",
+      "who": "avocate",
+      "text": "Monsieur Lambert ? Elle a supprimé le message dix minutes plus tard, dès qu'elle a compris."
+    },
+    {
+      "id": "10-pneus",
+      "who": "procureur",
+      "text": "Dix minutes. Assez pour quarante captures d'écran. Trois semaines plus tard, on crevait encore les pneus de sa voiture."
+    },
+    {
+      "id": "11-soir",
+      "who": "avocate",
+      "text": "Et attendre la police ? Le rendez-vous, c'était le soir même. Une plainte, on l'aurait lue le lendemain."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Deux cent douze messages lus. Un père innocent harcelé. Je requiers six mois avec sursis."
+    },
+    {
+      "id": "13-gare",
+      "who": "avocate",
+      "text": "Six mois avec sursis… pour une fille de treize ans qui n'est jamais allée derrière cette gare."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

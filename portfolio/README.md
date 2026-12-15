@@ -28,7 +28,7 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 | --- | --- |
 | `index.html` | Structure de la page et textes fixes (ouverture, accueil, rue, hall, ADN, IA, contact, vue rapide) |
 | `data.js` | Les données : coordonnées, parcours, compétences et les quatre dossiers projets (textes, chiffres, couleurs, visuels) |
-| `styles.css` | Le système visuel : noir obsidienne #08090C, bleu nuit #101B30, or champagne #D6B478, ivoire #F5F2EA, émeraude #00C896, gris métallique #8E949C ; titres Bodoni Moda, texte Inter, chiffres JetBrains Mono |
+| `styles.css` | Le système visuel : noir obsidienne #08090C, bleu nuit #101B30, or champagne #D6B478, ivoire #F5F2EA, émeraude #00C896, gris métallique #8E949C ; titres Archivo Expanded Black, italiques Playfair Display, texte Inter, chiffres JetBrains Mono |
 | `ny-core.js` | Moteur de rendu : Three.js, rendu HDR, bloom, profondeur de champ, étalonnage, grain, brouillard, et trois niveaux de qualité qui s'adaptent seuls à la fluidité |
 | `ny-city.js` | La ville : quadrillage de Manhattan, façades vitrées qui reflètent le ciel, bureaux éclairés, chaussée mouillée avec reflets, circulation, feux, lampadaires, vapeur, poussière, panneaux |
 | `ny-tower.js` | La tour KB : socle en granit avec le nom en lettres d'or, marquise en laiton, portes vitrées automatiques, hall (marbre noir, noyer, laiton, monogramme KB, écrans des chiffres clés), et la tour à gradins jusqu'à sa flèche |

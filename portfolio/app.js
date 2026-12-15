@@ -742,7 +742,7 @@
   }
 
   /* ================= Textes qui tiennent dans leur cadre ================= */
-  var FIT = '.hero-name, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h';
+  var FIT = '.hero-name, .adn-h > span, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h';
   function fitW(el, min) {
     el.style.fontSize = '';
     if (!el.clientWidth) return;

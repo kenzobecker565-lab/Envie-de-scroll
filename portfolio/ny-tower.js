@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var NY = window.NY = window.NY || {};
-  var SERIF = '"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif', SANS = '"Inter", Helvetica, Arial, sans-serif', MONO = '"JetBrains Mono", Menlo, monospace';
+  var SERIF = '"Playfair Display", "Didot", Georgia, serif', DISP = '"Archivo", "Arial Black", sans-serif', SANS = '"Inter", Helvetica, Arial, sans-serif', MONO = '"JetBrains Mono", Menlo, monospace';
 
   NY.tower = function (ctx, city) {
     var THREE = ctx.THREE, scene = ctx.scene, U = ctx.U, L = NY.L, C = NY.COMMON;
@@ -78,7 +78,7 @@
       function draw() {
         var c = cv.getContext('2d'); c.clearRect(0, 0, w, h);
         var lh = h / lines.length, size = lh * (gap || .74);
-        function setF(sz) { c.font = font.replace('#', sz); if (c.letterSpacing !== undefined) c.letterSpacing = (sz * .12) + 'px'; }
+        function setF(sz) { c.font = font.replace('#', sz); if (c.letterSpacing !== undefined) c.letterSpacing = (sz * (/Archivo/.test(font) ? .03 : .12)) + 'px'; }
         setF(size);
         var tw = 0; lines.forEach(function (l) { tw = Math.max(tw, c.measureText(l).width); });
         if (tw > w * .96) { size *= w * .96 / tw; setF(size); }
@@ -92,7 +92,7 @@
     var GOLDMAT = [
       'vec3 goldEnv(vec3 R){ float y = R.y; vec3 e = mix(vec3(0.05, 0.035, 0.02), vec3(1.0, 0.78, 0.48) * 1.6, smoothstep(-0.2, 0.5, y)); e += vec3(1.6, 1.25, 0.8) * pow(max(1.0 - abs(y - 0.18) * 7.0, 0.0), 3.0); return e; }'
     ].join('\n');
-    var nameL = letters(['KENZO', 'BECKER'], 1536, 1024, '600 #px ' + SERIF, .8);
+    var nameL = letters(['KENZO', 'BECKER'], 1536, 1024, '900 expanded #px ' + DISP, .8);
     var nameW = 33, nameH = nameW * 1024 / 1536;
     var nameMat = new THREE.ShaderMaterial({
       uniforms: NY.uni(U, { map: { value: nameL.tex }, uOn: S.name, uPx: { value: new THREE.Vector2(1 / 1536, 1 / 1024) }, uSweep: S.sweep }),
@@ -178,7 +178,7 @@
     }));
     spire.position.set(tcx, 454 + 35, tcz); scene.add(spire);
     // monogramme KB lumineux sur les quatre faces de la lanterne
-    var mono = letters('KB', 512, 512, '600 #px ' + SERIF);
+    var mono = letters('KB', 512, 512, '900 expanded #px ' + DISP);
     var monoMat = new THREE.ShaderMaterial({
       uniforms: NY.uni(U, { map: { value: mono.tex } }), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
       vertexShader: 'varying vec2 vUv; varying vec3 vW; void main(){ vUv = uv; vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
@@ -363,7 +363,7 @@
     for (var pk = 0; pk < 30; pk++) { var px = ex - 9 + (pk % 3) * 9, pz = Z1 - 9 - Math.floor(pk / 3) * 3.2; pGlow.P.set([px, 9.1, pz], pk * 3); pGlow.Cc.set([1.6, 1.15, .7, .5], pk * 4); }
 
     /* --- monogramme KB en relief doré sur le mur du fond --- */
-    var monoL = letters('KB', 1024, 1024, '600 #px ' + SERIF);
+    var monoL = letters('KB', 1024, 1024, '900 expanded #px ' + DISP);
     var monoW = 11;
     var mMat = new THREE.ShaderMaterial({
       uniforms: NY.uni(U, { map: { value: monoL.tex }, uPx: { value: new THREE.Vector2(1 / 1024, 1 / 1024) }, uSweep: S.sweep, uM: { value: 1 } }),
@@ -384,7 +384,7 @@
     monoMesh.position.set(ex, 8.6, Z0 + .08); monoMesh.renderOrder = 2; lobby.add(monoMesh);
     mats.push(mMat);
     // signature sous le monogramme
-    var sig = letters('RIEN NE M’EST DÛ · TOUT RESTE À CONSTRUIRE', 2048, 96, '500 #px ' + SERIF);
+    var sig = letters('RIEN NE M’EST DÛ · TOUT RESTE À CONSTRUIRE', 2048, 96, '700 #px ' + SERIF);
     var sigMat = new THREE.ShaderMaterial({
       uniforms: NY.uni(U, { map: { value: sig.tex } }), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
@@ -426,8 +426,8 @@
       if (c.letterSpacing !== undefined) c.letterSpacing = '0px';
       var e = 1 - Math.pow(1 - NY.clamp(t, 0, 1), 3);
       var val = k.n != null ? k.pre + Math.round(k.n * e).toLocaleString('fr-FR').replace(/ /g, ' ') + k.suf : k.txt;
-      var size = 190; c.font = '500 ' + size + 'px ' + SERIF;
-      while (c.measureText(val).width > Wc - 128 && size > 60) { size -= 6; c.font = '500 ' + size + 'px ' + SERIF; }
+      var size = 190; c.font = '900 expanded ' + size + 'px ' + DISP;
+      while (c.measureText(val).width > Wc - 128 && size > 60) { size -= 6; c.font = '900 expanded ' + size + 'px ' + DISP; }
       c.fillStyle = '#F5F2EA'; c.fillText(val, 60, 330);
       c.fillStyle = '#00C896'; c.beginPath(); c.moveTo(Wc - 110, 140); c.lineTo(Wc - 80, 98); c.lineTo(Wc - 50, 140); c.closePath(); c.fill();
       c.fillStyle = 'rgba(245,242,234,.86)'; c.font = '500 40px ' + SANS;
@@ -445,7 +445,7 @@
     var kpiT0 = null;
     function drawAllKpi(t) { kpiBoards.forEach(function (b, i) { drawKpi(b, t - i * .12); }); }
     drawAllKpi(0);
-    if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('500 100px "Bodoni Moda"'), document.fonts.load('500 40px "Inter"'), document.fonts.load('500 26px "JetBrains Mono"')]).then(function () { nameL.draw(); mono.draw(); monoL.draw(); sig.draw(); drawAllKpi(kpiT0 == null ? 0 : 1); }, function () {});
+    if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('900 100px "Archivo"'), document.fonts.load('700 100px "Playfair Display"'), document.fonts.load('500 40px "Inter"'), document.fonts.load('500 26px "JetBrains Mono"')]).then(function () { nameL.draw(); mono.draw(); monoL.draw(); sig.draw(); drawAllKpi(kpiT0 == null ? 0 : 1); }, function () {});
 
     /* --- verrière d'entrée, montants de laiton, portes coulissantes --- */
     var glassMat = new THREE.ShaderMaterial({

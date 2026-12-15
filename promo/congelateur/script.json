@@ -1,0 +1,92 @@
+{
+  "_doc": "« Le congélateur » (affaire fictive). Une auxiliaire de crèche a refusé de rendre un bébé de huit mois à sa mère, qui sentait l'alcool et repartait en voiture : elle a fermé la porte à clé et caché les clés de voiture dans le congélateur, entre les petits pots. Le procureur a une victime nommée : Mme Royer, alcootest à 0,3 g (sous la limite), qui a perdu son travail après la vidéo filmée par un parent.",
+  "voices": {
+    "narrateur": {
+      "name": "Nicolas - Narrator",
+      "voice_id": "aQROLel5sQbj1vuIVi6B",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "Paul K — Deep French Narrator",
+      "voice_id": "5l4ttmr4SKNgi0HnOelT",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "Ilan - Amical et professionnel",
+      "voice_id": "ozVFcYMzEYF561D1IKA0",
+      "file": "media/avocate.wav"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-creche",
+      "who": "narrateur",
+      "text": "Dans une crèche, une mère est venue chercher son bébé. Elle sentait l'alcool, et elle repartait en voiture. L'auxiliaire a refusé de lui rendre l'enfant."
+    },
+    {
+      "id": "02-cles",
+      "who": "narrateur",
+      "text": "Elle a fermé la porte de la crèche à clé. Et les clés de voiture de la mère, elle les a cachées dans le congélateur, entre les petits pots."
+    },
+    {
+      "id": "03-melanie",
+      "who": "narrateur",
+      "text": "Elle s'appelle Mélanie. Trente-quatre ans. Auxiliaire de crèche depuis douze ans. Jugée pour séquestration, elle risque cinq ans de prison."
+    },
+    {
+      "id": "04-enfermee",
+      "who": "procureur",
+      "text": "Trois heures enfermée. Une mère qui hurle derrière une porte vitrée, devant les autres parents. Pour récupérer son propre enfant."
+    },
+    {
+      "id": "05-siege",
+      "who": "avocate",
+      "text": "Son propre enfant ? Il avait huit mois. Et dans la voiture, il n'y avait même pas de siège bébé."
+    },
+    {
+      "id": "06-alcootest",
+      "who": "procureur",
+      "text": "La police est arrivée. Alcootest : zéro virgule trois gramme. En dessous de la limite. Cette mère avait le droit de conduire."
+    },
+    {
+      "id": "07-trois-heures",
+      "who": "avocate",
+      "text": "Zéro virgule trois… trois heures plus tard. Le temps de redescendre. À dix-sept heures, quand elle est arrivée, personne ne l'a mesuré."
+    },
+    {
+      "id": "08-video",
+      "who": "procureur",
+      "text": "Cette mère, Madame Royer, a perdu son travail. Un parent a filmé la scène, la vidéo a tourné, et son patron l'a vue."
+    },
+    {
+      "id": "09-police",
+      "who": "avocate",
+      "text": "Cette vidéo, ce n'est pas Mélanie qui l'a filmée. Elle, elle a appelé la police dès la première minute."
+    },
+    {
+      "id": "10-attendre",
+      "who": "procureur",
+      "text": "Justement. La police était prévenue. Elle n'avait qu'à attendre, sans enfermer personne."
+    },
+    {
+      "id": "11-partir",
+      "who": "avocate",
+      "text": "Attendre ? La police a mis trois heures à venir. Et pendant tout ce temps, la mère cherchait ses clés pour partir."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Trois heures enfermée. Un alcootest sous la limite. Un travail perdu. Je requiers un an avec sursis."
+    },
+    {
+      "id": "13-voiture",
+      "who": "avocate",
+      "text": "Un an avec sursis… pour un bébé de huit mois qui n'est jamais monté dans cette voiture."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire."
+    }
+  ]
+}

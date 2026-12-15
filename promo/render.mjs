@@ -69,6 +69,7 @@ const ADS = {
   emprunt: { page: 'promo/emprunt/index.html', audio: './emprunt/audio.mjs', build: 'build/emprunt', out: 'emprunt.mp4' },
   fievre: { page: 'promo/fievre/index.html', audio: './fievre/audio.mjs', build: 'build/fievre', out: 'fievre.mp4' },
   depot: { page: 'promo/depot/index.html', audio: './depot/audio.mjs', build: 'build/depot', out: 'depot.mp4' },
+  congelateur: { page: 'promo/congelateur/index.html', audio: './congelateur/audio.mjs', build: 'build/congelateur', out: 'congelateur.mp4' },
   'verdict-cantiniere': { page: 'promo/verdict-cantiniere/index.html', audio: './verdict-cantiniere/audio.mjs', build: 'build/verdict-cantiniere', out: 'verdict-cantiniere.mp4' },
   'verdict-sophie': { page: 'promo/verdict-sophie/index.html', audio: './verdict-sophie/audio.mjs', build: 'build/verdict-sophie', out: 'verdict-sophie.mp4' },
   gardienne: { page: 'promo/gardienne/index.html', audio: './gardienne/audio.mjs', build: 'build/gardienne', out: 'gardienne.mp4' },

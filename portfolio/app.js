@@ -433,14 +433,33 @@
       var list = S.skills.filter(function (k) { return (k.g || 0) === gi; });
       return '<div class="lb-blk sk-blk sk-' + (gi % 2 ? 'l' : 'r') + '" data-t="' + ts[gi] + '"><article class="panel skp">' +
         '<p class="gal-n r">' + String(gi + 1).padStart(2, '0') + ' · ' + esc(g.k) + '</p><h3 class="skp-h r">' + esc(g.h) + '</h3>' +
+        '<p class="skp-hint" aria-hidden="true"><span class="h-fine">Survolez, puis cliquez pour retourner une carte</span><span class="h-touch">Touchez une carte pour la retourner</span></p>' +
         '<ul class="skp-l skh" aria-label="' + esc(g.h) + '">' + list.map(function (k, j) {
           var no = String(++num).padStart(2, '0'), ix = '<span>' + no + '</span><em>' + SUIT[gi % 3] + '</em>';
-          return '<li class="r skc" style="--cc:' + CC[(num - 1) % CC.length] + ';--k:' + (j - (list.length - 1) / 2) + '">' +
-            '<i class="skc-ix" aria-hidden="true">' + ix + '</i><i class="skc-ix skc-ix2" aria-hidden="true">' + ix + '</i>' +
-            '<span class="skc-mono" aria-hidden="true">' + mono(k.name) + '</span>' +
-            '<b>' + esc(k.name) + '</b><p>' + esc(k.text) + '</p><span class="skc-pf">' + esc(k.proof) + '</span></li>';
+          return '<li class="r skc" style="--cc:' + CC[(num - 1) % CC.length] + ';--k:' + (j - (list.length - 1) / 2) + '"><div class="skc-in">' +
+            '<div class="skc-f"><i class="skc-ix" aria-hidden="true">' + ix + '</i><i class="skc-ix skc-ix2" aria-hidden="true">' + ix + '</i>' +
+            '<i class="skc-turn" aria-hidden="true">↻</i><span class="skc-mono" aria-hidden="true">' + mono(k.name) + '</span>' +
+            '<b>' + esc(k.name) + '</b><span class="skc-pf">' + esc(k.proof) + '</span><i class="skc-foil" aria-hidden="true"></i></div>' +
+            '<div class="skc-b"><span class="skc-bk" aria-hidden="true">' + SUIT[gi % 3] + ' ' + no + ' · Ce que j’ai fait</span>' +
+            '<span class="skc-bn" aria-hidden="true">' + esc(k.name) + '</span><p>' + esc(k.text) + '</p><i class="skc-wm" aria-hidden="true">' + SUIT[gi % 3] + '</i></div>' +
+            '</div><button class="skc-btn" type="button" aria-pressed="false" aria-label="Retourner la carte ' + esc(k.name) + '"></button></li>';
         }).join('') + '</ul></article></div>';
     }).join('');
+    // retourner une carte (clic, toucher, clavier) ; reflet holographique et inclinaison sous la souris
+    $$('.skc', box).forEach(function (c) {
+      var btn = $('.skc-btn', c);
+      btn.addEventListener('click', function () {
+        var on = !c.classList.contains('flip');
+        c.classList.toggle('flip', on); c.classList.add('seen'); btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (!FINE || RM) return;
+      c.addEventListener('pointermove', function (e) {
+        var b = c.getBoundingClientRect(), x = (e.clientX - b.left) / b.width, y = (e.clientY - b.top) / b.height;
+        c.style.setProperty('--ry', ((x - .5) * 22).toFixed(1) + 'deg'); c.style.setProperty('--rx', ((.5 - y) * 18).toFixed(1) + 'deg');
+        c.style.setProperty('--fx', (x * 100).toFixed(1) + '%'); c.style.setProperty('--fy', (y * 100).toFixed(1) + '%');
+      });
+      c.addEventListener('pointerleave', function () { c.style.setProperty('--ry', '0deg'); c.style.setProperty('--rx', '0deg'); });
+    });
   })();
 
   /* ================= Contact ================= */

@@ -46,7 +46,7 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 
 ## Ce qui est fait
 
-- **Compétences en cartes à jouer** : chaque poste du bureau tient une main de trois cartes en éventail (numéro et signe dans les coins, monogramme géant, preuve en pied) qui sont distribuées au défilement et se lèvent au survol ; elles s'empilent sur mobile.
+- **Compétences en cartes de collection holographiques** : chaque poste du bureau tient une main de trois cartes en éventail. Face : monogramme géant, numéro et signe, nom et preuve, reflet irisé qui suit la souris. Au clic, au toucher ou au clavier, la carte se retourne en 3D et son dos détaille ce qui a été fait. La main s'écarte autour de la carte survolée ; sur mobile, les cartes s'empilent.
 - **Ouverture « Bienvenue à Wall Street »** (environ 6 s) : écran noir, horloge 08:59:57 → 09:00:00, cloche, courbes bleues et jaunes, puis la caméra fonce dans l'avenue jusqu'au nom. Une fois par visite ; « Passer l'introduction », un clic, Échap, la molette ou un glissé l'écourtent.
 - **La rue** : avenue à l'heure bleue, nom KENZO BECKER en lettres lumineuses sur le socle de la tour, « Rien ne m'est dû. » puis « Tout reste à construire. », et l'arrivée devant les portes vitrées qui s'ouvrent.
 - **Le hall** : marbre noir, acier brossé, lumières froides, monogramme KB lumineux, signature ; présentation, motivation, chiffres clés (30 000 €, 500+, 6 000 €, 20, 5) sur des écrans cerclés d'acier et dans des panneaux, vision 2036.

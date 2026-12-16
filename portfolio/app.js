@@ -82,7 +82,8 @@
   function runIntro() {
     var seen = false;
     try { seen = sessionStorage.getItem('kb-ws') === '1'; sessionStorage.setItem('kb-ws', '1'); } catch (e) {}
-    if (RM || seen || !ws || /[?&]nointro=1/.test(location.search)) { if (ws) ws.classList.add('done'); requestAnimationFrame(ready); return; }
+    // lien direct vers une section ou un dossier : on va droit au contenu
+    if (RM || seen || !ws || /[?&]nointro=1/.test(location.search) || /^#[\w-]+$/.test(location.hash)) { if (ws) ws.classList.add('done'); requestAnimationFrame(ready); return; }
     introOn = true; introT0 = performance.now();
     ws.classList.add('on');
     if (G) G.intro(true);
@@ -788,7 +789,7 @@
     measureTapes(); measureMarks();
     if (G) G.resize(W, H);
   }
-  var glFirst = true, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0, wasMv = false;
+  var glFirst = true, glReady = false, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0, wasMv = false;
   function loop(now) {
     requestAnimationFrame(loop);
     sy = window.scrollY || window.pageYOffset || 0;
@@ -819,8 +820,12 @@
     stepLift(vt);
 
     // 3D : la rue, l'entrée, le hall, puis l'ascension
-    if (G && !dealOpen && !document.hidden) {
-      if (!RM || Math.abs(T - lastT) > .002 || glFirst || G.introT != null) { G.frame(now, T, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glFirst = false; lastT = T; }
+    // dossier ouvert : la 3D est en pause, mais sa préparation continue derrière
+    if (G && (!dealOpen || !G.ready()) && !document.hidden) {
+      // animations réduites : on ne redessine qu'au défilement, sauf pendant la préparation et juste après
+      var rdy = G.ready();
+      if (!RM || !rdy || !glReady || Math.abs(T - lastT) > .002 || glFirst || G.introT != null) { G.frame(now, T, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glFirst = false; lastT = T; }
+      glReady = rdy;
       if (window.KBSound && KBSound.on) {
         KBSound.scene(G.T, (G.seg === 1 || (G.seg === 3 && G.T > 12.8) || (G.seg === 4 && G.T < 15.05) || G.tower.inside(G.ctx.cam.position)) ? 1 : 0, now);
         var door = (G.T > 2.85 && G.T < 3.4) || (G.T > 10.36 && G.T < 10.46) || (G.T > 12.72 && G.T < 12.84) || (G.T > 14.9 && G.T < 15.04) ? 1 : 0; if (door && !lastDoor) KBSound.door(); lastDoor = door;

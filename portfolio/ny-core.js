@@ -224,13 +224,16 @@
     var ft = 16, acc = 0, nAcc = 0, lastEval = 0, listeners = [];
     function monitor(now, dt) {
       if (locked || !(dt > 0) || dt > 250) return;
+      // la première mesure ne commence qu'une fois la scène lancée (pas pendant les téléchargements)
+      if (!lastEval) { lastEval = now + 1200; return; }
+      if (now < lastEval) return;
       acc += dt; nAcc++;
       if (now - lastEval < 1800 || nAcc < 20) return;
       ft = acc / nAcc; acc = 0; nAcc = 0; lastEval = now;
       var changed = false;
       if (ft > 34 && dyn > .6) { dyn = Math.max(.6, dyn - .14); changed = true; }
       else if (ft > 34 && tier > 0) { tier--; dyn = .85; changed = true; U.uDetail.value = tier > 0 ? 1 : .0; listeners.forEach(function (f) { f(tier); }); }
-      else if (ft < 15 && dyn < 1) { dyn = Math.min(1, dyn + .08); changed = true; }
+      else if (ft < 19 && dyn < 1) { dyn = Math.min(1, dyn + .08); changed = true; } // 60 Hz : 16,7 ms, la netteté revient
       if (changed) applySize();
     }
 
@@ -270,6 +273,8 @@
 
     return {
       THREE: THREE, renderer: renderer, scene: scene, cam: cam, U: U, gl2: gl2,
+      // petite cible au format du rendu principal : sert au préchauffage des matériaux
+      warmTarget: function () { var r = makeMain(); r.setSize(8, 8); return r; },
       get tier() { return tier; }, get ft() { return ft; }, get dyn() { return dyn; },
       onTier: function (f) { listeners.push(f); },
       setNight: setNight, resize: resize, render: render, monitor: monitor,

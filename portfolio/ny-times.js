@@ -141,7 +141,7 @@
         T.tex.needsUpdate = true;
       }
       draw();
-      if (d.cover) { var im = new Image(); im.onload = function () { img = im; draw(); }; im.src = 'img/' + d.cover[0] + '-1400.webp'; }
+      if (d.cover) { var im = new Image(); im.onload = function () { img = im; draw(); }; im.src = 'img/' + d.cover[0] + (ctx.tier < 2 ? '-700.webp' : '-1400.webp'); }
       if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('400 100px "Anton"'), document.fonts.load('700 40px "Archivo"'), document.fonts.load('700 26px "JetBrains Mono"')]).then(draw, function () {});
       var mat = screenMat(T.tex, 250, 310, 1.55);
       var m = new THREE.Mesh(new THREE.PlaneGeometry(W, H), mat);

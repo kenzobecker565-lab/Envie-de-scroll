@@ -62,7 +62,8 @@ main { display: block; overflow-x: clip; }
 .sec { position: relative; z-index: 2; padding: clamp(96px, 14vw, 180px) 0; }
 
 /* ---------- fond 3D ---------- */
-#gl { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; display: block; }
+#gl { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; display: block; opacity: 0; transition: opacity .9s ease; }
+#gl.on { opacity: 1; }
 .scrim { position: fixed; inset: 0; z-index: 1; pointer-events: none; opacity: 0; background: linear-gradient(90deg, rgba(6, 7, 14, .92), rgba(6, 7, 14, .72) 55%, rgba(6, 7, 14, .58)); }
 .no-gl .scrim { display: none; }
 .sec p, .road p { text-shadow: 0 1px 18px rgba(0, 0, 0, .45); }

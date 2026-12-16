@@ -56,6 +56,7 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 - **Le toit** : la ville entière, le monogramme KB qui s'allume en or, « Rien ne m'est dû. Tout reste à construire. », puis le stage recherché (19 avril → 12 juin 2027) et les contacts.
 - **Vue rapide** (bouton en haut et sur l'accueil) : l'essentiel en une fenêtre pour un recruteur pressé — résumé, stage recherché, chiffres, accès direct aux quatre dossiers, compétences, contact.
 - **Son** : bouton discret dans la barre, coupé par défaut.
+- **Chargement progressif** : la page s'affiche tout de suite ; pendant l'ouverture, chaque matériau 3D est préparé par petites tranches (compilation, puis un dessin d'essai invisible), et la ville apparaît en fondu quand le GPU a fini. Les décors suivants (galerie, labo, bureau, toit) se préparent en arrière-plan, donc rien ne se fige en arrivant dessus. Un lien direct vers une section ou un dossier saute l'ouverture.
 - **Qualité automatique** : la résolution et les effets baissent si l'appareil peine. Paramètre `?q=low`, `?q=mid` ou `?q=high` pour forcer un niveau.
 - Sans WebGL : décor photo de la ligne d'horizon. Animations réduites : pas d'ouverture, pas de mouvement continu, caméra sans inertie.
 - Dossiers projets plein écran (`#dossier-scroll-up`, `#dossier-kb-compagny`, `#dossier-etoile`, `#dossier-flunch`), clavier (Échap, focus gardé), textes alternatifs, aucun défilement horizontal parasite (vérifié de 320 à 1920 px).

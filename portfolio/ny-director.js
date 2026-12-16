@@ -129,14 +129,20 @@
     var ctx = NY.core(canvas, opt);
     if (!ctx) return null;
     var THREE = ctx.THREE, cam = ctx.cam, U = ctx.U;
+    var R = ctx.renderer, gl = R.getContext();
+    // pas de lecture synchrone de l'état des shaders : le navigateur les compile en tâche de fond
+    R.debug.checkShaderErrors = /[?&]debug=1/.test(location.search);
     var city = NY.city(ctx);
     var tower = NY.tower(ctx, city);
-    var gal = NY.gallery ? NY.gallery(ctx) : null;
-    var times = NY.times ? NY.times(ctx) : null;
     var sky = NY.sky ? NY.sky(ctx, tower) : null;
-    if (times) times.setVisible(true);
-    // la galerie vit sur son propre calque : la caméra ne voit qu'elle quand on y est
-    if (gal) { gal.setVisible(true); [gal.group, gal.mirror].forEach(function (g) { g.traverse(function (o) { o.layers.set(1); }); }); }
+    var gal = null, times = null;
+    function buildGal() {
+      if (gal || !NY.gallery) return;
+      gal = NY.gallery(ctx); gal.setVisible(true);
+      // la galerie vit sur son propre calque : la caméra ne voit qu'elle quand on y est
+      [gal.group, gal.mirror].forEach(function (g) { g.traverse(function (o) { o.layers.set(1); }); });
+    }
+    function buildTimes() { if (times || !NY.times) return; times = NY.times(ctx); times.setVisible(true); }
     var updates = city.update.concat(tower.update);
     var S = tower.S;
     ctx.onTier(function (t) { city.setDetail(t); });
@@ -162,12 +168,128 @@
     G.resize = function (w, h) { ctx.resize(w, h); };
     G.snap = function () { Tc = null; };
 
+    /* --- préchauffage : rien ne fige la page au chargement ---
+       Le navigateur ne fait une partie du travail des shaders qu'au premier dessin.
+       On prépare donc chaque matériau par petites tranches, pendant l'ouverture :
+       1. Times Square puis la galerie sont construits, une image chacun ;
+       2. chaque matériau du décor de départ est compilé, puis dessiné une fois dans une
+          minuscule image invisible au même format que le rendu ;
+       3. une première image complète (toile encore transparente), puis une barrière GPU
+          dit, sans rien bloquer, quand tout est prêt : la 3D apparaît en fondu ;
+       4. galerie, labo, bureau et toit se préparent ensuite en arrière-plan. */
+    var PCS = gl.getExtension('KHR_parallel_shader_compile');
+    var gl2 = !!ctx.gl2 && typeof gl.fenceSync === 'function';
+    var W = { live: false, prime: false, q: null, t0: 0, frames: 0, fence: null, rt: null };
+    var doneMat = typeof WeakSet !== 'undefined' ? new WeakSet() : null;
+    // tous les objets dessinables ; « neuf » = premier objet d'un matériau (à compiler)
+    function meshesOf(roots) {
+      var out = [], fresh = [];
+      roots.forEach(function (root) {
+        root.traverse(function (o) {
+          if (!o.material) return;
+          out.push(o);
+          var m = [].concat(o.material)[0];
+          if (doneMat) { if (doneMat.has(m)) return; doneMat.add(m); }
+          fresh.push(o);
+        });
+      });
+      return { all: out, fresh: fresh };
+    }
+    // compilation : une tranche par matériau (sans compilation parallèle, chaque attente reste courte)
+    function compileJob(o) {
+      return function () {
+        var n0 = R.info.programs.length;
+        R.compile(o, cam);
+        if (!PCS) { var ps = R.info.programs; for (var i = n0; i < ps.length; i++) gl.getProgramParameter(ps[i].program, gl.LINK_STATUS); }
+        return true;
+      };
+    }
+    function linked() {
+      if (!PCS) return true;
+      var ps = R.info.programs;
+      for (var i = 0; i < ps.length; i++) if (!gl.getProgramParameter(ps[i].program, PCS.COMPLETION_STATUS_KHR)) return false;
+      return true;
+    }
+    // dessin d'essai : quelques matériaux à la fois, dans une image de 8 × 8 pixels
+    function drawJob(list) {
+      return function () {
+        if (!linked() && performance.now() - W.t0 < 6000) return false;
+        if (!W.rt) W.rt = ctx.warmTarget();
+        var vis = [], cull = [], lm = cam.layers.mask;
+        list.forEach(function (o) {
+          for (var a = o; a; a = a.parent) if (!a.visible) { a.visible = true; vis.push(a); }
+          o.layers.enable(7); cull.push(o.frustumCulled); o.frustumCulled = false;
+        });
+        cam.layers.set(7);
+        var prev = R.getRenderTarget();
+        R.setRenderTarget(W.rt); R.render(ctx.scene, cam); R.setRenderTarget(prev);
+        cam.layers.mask = lm;
+        list.forEach(function (o, i) { o.layers.disable(7); o.frustumCulled = cull[i]; });
+        vis.forEach(function (a) { a.visible = false; });
+        return true;
+      };
+    }
+    function prepare(roots, out) {
+      var ms = meshesOf(roots);
+      ms.fresh.forEach(function (o) { out.push(compileJob(o)); });
+      for (var i = 0; i < ms.all.length; i += 8) out.push(drawJob(ms.all.slice(i, i + 8)));
+    }
+    function planWarm(sg) {
+      var later = [], first = [];
+      var q = [function () { buildTimes(); return true; }, function () { buildGal(); return true; }];
+      q.push(function () {
+        ctx.scene.children.forEach(function (o) {
+          var late = sg === 0 && (o.name === 'lab' || o.name === 'office' || o.name === 'deck' || (gal && (o === gal.group || o === gal.mirror)));
+          (late ? later : first).push(o);
+        });
+        var jobs = []; prepare(first, jobs);
+        // une image complète invisible (post-traitement compris), puis la barrière
+        jobs.push(function () { W.prime = true; return true; });
+        jobs.push(function () {
+          if (W.prime) return false;
+          if (gl2) { W.fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0); gl.flush(); }
+          return true;
+        });
+        jobs.push(function () {
+          W.frames++;
+          var ok = gl2 && W.fence ? gl.getSyncParameter(W.fence, gl.SYNC_STATUS) === gl.SIGNALED : W.frames > 3;
+          if (!ok && performance.now() - W.t0 < 7000) return false;
+          if (W.fence) { gl.deleteSync(W.fence); W.fence = null; }
+          W.live = true; R.domElement.classList.add('on');
+          prepare(later, W.q);
+          return true;
+        });
+        W.q.splice.apply(W.q, [1, 0].concat(jobs));
+        return true;
+      });
+      W.q = q; W.t0 = performance.now();
+    }
+    function warmStep(budget) {
+      var end = performance.now() + budget;
+      while (W.q.length) {
+        if (!W.q[0]()) break;
+        W.q.shift();
+        if (performance.now() > end) break;
+      }
+    }
+    G.ready = function () { return W.live; };
+
     function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
     G.frame = function (now, T, mx, my) {
+      if (!W.q) planWarm(seg(T));
+      if (!W.live && !W.prime) {
+        // pendant la préparation : l'ouverture avance jusqu'au lever de rideau, sans rendu
+        var dw = Math.min(.1, Math.max(0, (now - (last || now)) / 1000)); last = now;
+        if (intro != null) intro = Math.min(intro + dw, 2.15);
+        warmStep(8);
+        if (!W.prime) return;
+      }
+      var priming = W.prime; W.prime = false;
+      if (W.live && W.q.length) warmStep(3);
       var dt = Math.min(.1, Math.max(0, (now - (last || now)) / 1000)); last = now;
       var t = (now - t0) / 1000;
       U.uTime.value = t;
-      ctx.monitor(now, dt * 1000);
+      if (!priming) ctx.monitor(now, dt * 1000);
       if (Tc == null || opt.rm) Tc = T;
       else Tc += (T - Tc) * (1 - Math.exp(-dt * 5.5));
       // fondu au changement de décor

@@ -390,7 +390,7 @@
     monoMesh.position.set(ex, 8.6, Z0 + .08); monoMesh.renderOrder = 2; lobby.add(monoMesh);
     mats.push(mMat);
     // signature sous le monogramme
-    var sig = letters('RIEN NE M’EST DÛ · TOUT RESTE À CONSTRUIRE', 2048, 96, '700 #px ' + SERIF);
+    var sig = letters('KENZO BECKER · PORTFOLIO 2026', 2048, 96, '700 #px ' + SERIF);
     var sigMat = new THREE.ShaderMaterial({
       uniforms: NY.uni(U, { map: { value: sig.tex } }), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',

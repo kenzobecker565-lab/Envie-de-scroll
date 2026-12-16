@@ -174,7 +174,7 @@
 
   /* ================= Bandeaux ================= */
   var TAPES = {
-    a: [['Compétiteur', '▲'], ['Déterminé', '▲'], ['Ambitieux', '▲'], ['Rien ne m’est dû', '●'], ['Tout reste à construire', '▲']],
+    a: [['Compétiteur', '▲'], ['Déterminé', '▲'], ['Ambitieux', '▲']],
     b: [['KB Compagny', '500+ ventes'], ['Scroll-Up', '5 · 15 · 30 min'], ['Étoile 3×3', '5 partenariats'], ['Flunch', 'IA × RH'], ['BUT GACO', '2ᵉ année']],
     c: [['Scroll-Up', 'depuis sept. 2026'], ['KB Compagny', 'depuis mars 2026'], ['Étoile 3×3', '2026 – 2027'], ['Flunch', 'janv. – févr. 2026']],
     d: [['Stage banque et assurances', '8 semaines'], ['19 avril → 12 juin 2027', '▲'], ['Rimogne', 'Permis B'], ['Mobile dans les Ardennes', '●']]
@@ -223,7 +223,6 @@
     var items = S.timeline.slice(0, 7).map(function (it) {
       return { date: it.date, kind: it.kind, title: it.title, place: it.place, text: it.text, deal: it.deal };
     });
-    items.push({ date: '2027', kind: 'Objectif', title: 'Prochaine étape : la banque.', place: 'Banque et assurances', text: 'Un stage de huit semaines, du 19 avril au 12 juin 2027, pour découvrir le métier de conseiller.', end: 1 });
     box.innerHTML = items.map(function (it, i) {
       return '<div class="lb-blk fl-blk fl-' + (i % 2 ? 'l' : 'r') + (it.end ? ' fl-end' : '') + '" data-t="' + LIFT_T[i] + '">' +
         '<article class="panel fl">' +
@@ -580,6 +579,51 @@
     doc.style.overflow = o ? 'hidden' : '';
   });
   links.forEach(function (a) { a.addEventListener('click', function () { if (navLinks.classList.contains('open')) burger.click(); }); });
+  /* sommaire : rail des chapitres (ordinateur), barre précédent / suivant (mobile), touches 1 à 7.
+     Un saut de chapitre passe par un bref fondu de couleur : la caméra se pose directement sur la bonne scène. */
+  var rail = $$('#rail a'), mbN = $('#mb-n'), mbT = $('#mb-t'), chNames = ['Accueil'].concat(rail.map(function (a) { return a.querySelector('span').textContent; })), navCur = -2;
+  function chapterY(i) {
+    if (i < 0) return 0;
+    var s = secs[i], m = s && s.querySelector('[data-t]'); if (!s) return 0;
+    var el = m || s, r = el.getBoundingClientRect();
+    return Math.max(0, r.top + sy + (m ? r.height / 2 - H / 2 : -(parseFloat(getComputedStyle(doc).scrollPaddingTop) || 0)));
+  }
+  function goTo(i) {
+    i = clamp(i, -1, secs.length - 1);
+    var id = i < 0 ? 'top' : secIds[i];
+    var jump = function () {
+      window.scrollTo(0, chapterY(i));
+      if (G && G.snap) try { G.snap(); } catch (e) {}
+      try { history.replaceState(null, '', '#' + id); } catch (e) {}
+      var f = i < 0 ? $('#hero-name') : secs[i];
+      if (f) { if (!f.hasAttribute('tabindex')) f.setAttribute('tabindex', '-1'); try { f.focus({ preventScroll: true }); } catch (e) {} }
+    };
+    if (RM || !wipe.animate || Math.abs(chapterY(i) - sy) < H * 1.5) { jump(); return; }
+    wipe.style.setProperty('--wc', 'rgb(' + getComputedStyle(doc).getPropertyValue('--a').trim().split(/\s+/).join(',') + ')');
+    wipe.getAnimations().forEach(function (an) { an.cancel(); });
+    wipe.style.clipPath = 'none';
+    wipe.animate([{ opacity: 0 }, { opacity: .92 }], { duration: 170, easing: 'ease-in', fill: 'forwards' }).onfinish = function () {
+      jump();
+      requestAnimationFrame(function () {
+        wipe.animate([{ opacity: .92 }, { opacity: 0 }], { duration: 420, easing: 'ease-out', fill: 'forwards' }).onfinish = function () { wipe.getAnimations().forEach(function (an) { an.cancel(); }); wipe.style.clipPath = ''; };
+      });
+    };
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    var id = a.getAttribute('href').slice(1), k = id === 'top' ? -1 : secIds.indexOf(id);
+    if (k < -1 || (k === -1 && id !== 'top')) return;
+    e.preventDefault(); goTo(k);
+  });
+  $('#mb-p').addEventListener('click', function () { goTo((navCur < -1 ? -1 : navCur) - 1); });
+  $('#mb-nx').addEventListener('click', function () { goTo((navCur < -1 ? -1 : navCur) + 1); });
+  $('#mb-c').addEventListener('click', function () { burger.click(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey || dealOpen || (qv && qv.open) || (lb && lb.open) || (ws && ws.classList.contains('on') && !ws.classList.contains('done'))) return;
+    if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+    if (/^[0-7]$/.test(e.key)) { e.preventDefault(); goTo(+e.key - 1); }
+  });
   function stepNav(p) {
     var y = sy;
     nav.classList.toggle('solid', y > H * .5);
@@ -587,7 +631,12 @@
     if (vel < -2) nav.classList.remove('hide');
     var cur = -1;
     secs.forEach(function (s, i) { if (s && s.getBoundingClientRect().top < H * .45) cur = i; });
+    if (cur === navCur) return;
+    navCur = cur;
     links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+    rail.forEach(function (a, i) { a.classList.toggle('on', i === cur); a.classList.toggle('past', i < cur); if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    mbN.textContent = String(cur + 1).padStart(2, '0'); mbT.textContent = chNames[cur + 1];
+    $('#mb-p').disabled = cur < 0; $('#mb-nx').disabled = cur >= secs.length - 1;
   }
 
   /* ================= Curseur et aimant ================= */

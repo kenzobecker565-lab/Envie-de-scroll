@@ -874,9 +874,9 @@
     }
     addBoard(1, -142, 14, 16, 26, function (c, W, H) {
       c.fillStyle = OBS; c.fillRect(0, 0, W, H); frame(c, W, H, GOLD);
-      fit(c, 'RIEN', W / 2, H * .3, '400 #px ' + DISP, H * .14, W * .8, IVORY);
-      fit(c, 'NE M’EST', W / 2, H * .45, '400 #px ' + DISP, H * .1, W * .8, IVORY);
-      fit(c, 'DÛ.', W / 2, H * .62, '400 #px ' + DISP, H * .2, W * .8, GOLD);
+      fit(c, 'ÉTOILE', W / 2, H * .3, '400 #px ' + DISP, H * .14, W * .8, IVORY);
+      fit(c, 'DE CHARLEVILLE', W / 2, H * .45, '400 #px ' + DISP, H * .08, W * .8, IVORY);
+      fit(c, '3×3', W / 2, H * .62, '400 #px ' + DISP, H * .2, W * .8, GOLD);
       fit(c, 'KENZO BECKER · 2026', W / 2, H * .86, '500 #px ' + MONO, H * .03, W * .8, MET);
     }, GOLD);
     addBoard(-1, -178, 9, 64, 4.4, tickerDraw(OBS, IVORY, GOLD, [['30 000 € CA CUMULÉ', '▲'], ['500+ VENTES', '▲'], ['6 000 € MEILLEUR MOIS', '▲'], ['20 ENTREPRISES PROSPECTÉES', '●'], ['5 PARTENARIATS', '▲']]), GOLD, true);
@@ -894,8 +894,8 @@
     }, IVORY);
     addBoard(1, -398, 11, 22, 13, function (c, W, H) {
       c.fillStyle = OBS; c.fillRect(0, 0, W, H); frame(c, W, H, GOLD);
-      fit(c, 'Tout reste', W / 2, H * .38, '400 #px ' + DISP, H * .22, W * .84, IVORY);
-      fit(c, 'à construire.', W / 2, H * .66, '400 #px ' + DISP, H * .22, W * .84, GOLD);
+      fit(c, 'Stage 2027', W / 2, H * .38, '400 #px ' + DISP, H * .22, W * .84, IVORY);
+      fit(c, 'banque · assurances', W / 2, H * .66, '400 #px ' + DISP, H * .14, W * .84, GOLD);
     }, GOLD);
     addBoard(-1, -420, 26, 60, 4, tickerDraw(NAVY, IVORY, EMER, [['SCROLL-UP', '5 · 15 · 30 MIN'], ['KB COMPAGNY', '500+ VENTES'], ['ÉTOILE 3×3', '5 PARTENARIATS'], ['FLUNCH', 'IA × RH'], ['BUT GACO', '2ᵉ ANNÉE']]), EMER, true);
     function drawBoards() { boards.forEach(function (b) { b.draw(b.cv.getContext('2d'), b.cv.width, b.cv.height); b.tex.needsUpdate = true; }); }

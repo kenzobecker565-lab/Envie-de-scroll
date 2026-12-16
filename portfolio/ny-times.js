@@ -181,8 +181,8 @@
 
     /* ---------- écrans d'ambiance : uniquement de vrais faits ---------- */
     var fills = [
-      { bg: '#1E4FFF', fg: '#FFFFFF', big: 'RIEN NE M’EST DÛ.', small: 'KENZO BECKER' },
-      { bg: '#FFD23F', fg: '#08081C', big: 'TOUT RESTE À CONSTRUIRE.', small: 'PORTFOLIO 2026' },
+      { bg: '#1E4FFF', fg: '#FFFFFF', big: 'STAGE 2027', small: 'BANQUE · ASSURANCES' },
+      { bg: '#FFD23F', fg: '#08081C', big: 'BUT GACO', small: 'CHARLEVILLE-MÉZIÈRES' },
       { bg: '#08081C', fg: '#FFD23F', big: 'KB', small: '30 000 € · 500+ VENTES · 6 000 €' },
       { bg: '#FF3D8E', fg: '#FFFFFF', big: '2036', small: 'DANS DIX ANS' }
     ];

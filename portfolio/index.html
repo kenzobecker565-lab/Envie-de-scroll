@@ -56,13 +56,13 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
     <span class="brand-name">Kenzo Becker</span>
   </a>
   <nav class="nav-links" id="nav-links" aria-label="Sections">
-    <a href="#apropos">Le hall</a>
-    <a href="#adn">Mon ADN</a>
+    <a href="#apropos">À propos</a>
+    <a href="#adn">ADN</a>
     <a href="#projets">Projets</a>
     <a href="#parcours">Parcours</a>
     <a href="#ia">IA</a>
     <a href="#competences">Compétences</a>
-    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-cta">Contact</a>
   </nav>
   <div class="nav-tools">
     <button class="qv-btn" id="qv-open" type="button" aria-haspopup="dialog"><span>Vue rapide</span></button>
@@ -70,6 +70,20 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
   </div>
   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span class="sr">Menu</span></button>
 </header>
+<nav class="rail" id="rail" aria-label="Chapitres (raccourcis clavier : touches 1 à 7)">
+  <a href="#apropos"><span>À propos</span><b>01</b><i aria-hidden="true"></i></a>
+  <a href="#adn"><span>ADN</span><b>02</b><i aria-hidden="true"></i></a>
+  <a href="#projets"><span>Projets</span><b>03</b><i aria-hidden="true"></i></a>
+  <a href="#parcours"><span>Parcours</span><b>04</b><i aria-hidden="true"></i></a>
+  <a href="#ia"><span>IA</span><b>05</b><i aria-hidden="true"></i></a>
+  <a href="#competences"><span>Compétences</span><b>06</b><i aria-hidden="true"></i></a>
+  <a href="#contact"><span>Contact</span><b>07</b><i aria-hidden="true"></i></a>
+</nav>
+<div class="mbar" id="mbar">
+  <button class="mb-p" id="mb-p" type="button" aria-label="Chapitre précédent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="mb-c" id="mb-c" type="button" aria-label="Ouvrir le sommaire"><b id="mb-n">00</b><span id="mb-t">Accueil</span><i aria-hidden="true"></i></button>
+  <button class="mb-n" id="mb-nx" type="button" aria-label="Chapitre suivant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
 
 <main id="main">
 
@@ -95,20 +109,9 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 </section>
 
 <!-- LA RUE -->
-<section class="street" aria-label="Manifeste">
-  <div class="st-blk st-1" data-t="1">
-    <p class="st-k r">01 · L’avenue</p>
-    <p class="st-h r"><span>Rien</span> <span>ne m’est</span> <em>dû.</em></p>
-  </div>
-  <div class="st-blk st-2" data-t="2">
-    <p class="st-k r">02 · L’ascension</p>
-    <p class="st-h r"><span>Tout reste</span> <em>à construire.</em></p>
-  </div>
-  <div class="st-blk st-3" data-t="3.1">
-    <p class="st-k r">03 · Le hall</p>
-    <p class="st-in r">Entrer.</p>
-  </div>
-</section>
+<div class="street" aria-hidden="true">
+  <div class="st-blk st-gap" data-t="2.5"></div>
+</div>
 
 <!-- LE HALL : qui suis-je -->
 <section class="lobby" id="apropos" aria-labelledby="who-h">
@@ -117,23 +120,7 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
       <p class="kick"><span class="tag tag-gold">Qui suis-je ?</span></p>
       <h2 id="who-h" class="sr">Qui suis-je ?</h2>
       <p class="who-big">J’ai 19 ans et, depuis aussi longtemps que je m’en souvienne, j’ai toujours aimé <em>la compétition.</em> Le goût du <em>défi,</em> l’envie de <em>progresser</em> et cette volonté d’avoir <em>un coup d’avance</em> ont progressivement façonné ma manière de travailler.</p>
-    </div>
-  </div>
-
-  <div class="lb-blk lb-cards" data-t="4.15">
-    <div class="panel panel-r">
-      <article class="wc r">
-        <p class="wc-k">Aujourd’hui</p>
-        <p>Aujourd’hui étudiant en deuxième année de BUT GACO à Charleville-Mézières, j’ai choisi de poursuivre mon apprentissage au-delà des salles de cours.</p>
-      </article>
-      <article class="wc r">
-        <p class="wc-k">Sur le terrain</p>
-        <p>Créer ma micro-entreprise, développer une application, participer à l’organisation d’événements ou encore explorer les possibilités de l’intelligence artificielle sont autant de moyens de confronter mes idées à la réalité.</p>
-      </article>
-      <article class="wc wc-hot r">
-        <p class="wc-k">Ma conviction</p>
-        <p>Je suis convaincu qu’un diplôme constitue une base et que la différence se construit également dans ce que l’on décide d’entreprendre de sa propre initiative.</p>
-      </article>
+      <p class="who-c r">Je suis convaincu qu’un diplôme constitue une base et que la différence se construit également dans ce que l’on décide d’entreprendre de sa propre initiative.</p>
     </div>
   </div>
 
@@ -151,15 +138,6 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
     </div>
   </div>
 
-  <div class="lb-blk lb-drive" data-t="5.3">
-    <div class="panel">
-      <p class="kick r"><span class="tag tag-gold">Ce qui me motive</span></p>
-      <h2 id="drive-h" class="drive-h r">À mes yeux, la réussite financière représente avant tout <em>une forme de liberté.</em></h2>
-      <p class="drive-p r">Celle de choisir mon avenir, de donner vie à mes projets, de vivre les expériences dont je rêve et de les partager avec les personnes qui comptent pour moi.</p>
-      <p class="drive-p drive-strong r">C’est cette perspective qui nourrit mon ambition au quotidien.</p>
-    </div>
-  </div>
-
   <div class="lb-blk lb-vision" data-t="5.62">
     <div class="panel vision-in">
       <div class="vision-l">
@@ -169,7 +147,6 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
       </div>
       <div class="vision-r">
         <p class="r">Dans dix ans, je m’imagine <strong>à la tête de ma propre entreprise</strong>, peut-être Scroll-Up, le projet qui me tient aujourd’hui le plus à cœur. Je me projette également dans <strong>une carrière évolutive au sein du secteur bancaire</strong>, tout en continuant à développer mes propres initiatives.</p>
-        <p class="vision-q r">Quel que soit le chemin emprunté, je souhaite conserver cette envie d’apprendre, d’entreprendre et de me dépasser.</p>
       </div>
     </div>
   </div>
@@ -177,19 +154,13 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 
 <!-- ADN : la galerie sous la tour -->
 <section class="lobby gal" id="adn" aria-labelledby="adn-h">
-  <div class="lb-blk gal-intro" data-t="6.15">
-    <div class="panel">
-      <p class="kick r"><span class="tag tag-gold">Mon ADN</span></p>
-      <h2 id="adn-h" class="adn-h r"><span>Compétiteur.</span> <span>Déterminé.</span> <span>Ambitieux.</span></h2>
-      <p class="adn-p r">J’aime me mesurer à des défis qui m’obligent à élever mon niveau.</p>
-    </div>
-  </div>
+  <h2 id="adn-h" class="sr">Mon ADN : compétiteur, déterminé, ambitieux</h2>
   <div class="lb-blk gal-k" data-t="6.55">
     <div class="panel gal-p">
-      <p class="gal-n r">01 · Le roi</p>
+      <p class="gal-n r">Mon ADN · 01 · Le roi</p>
       <h3 class="gal-h r">Compétiteur.</h3>
       <p class="gal-s r">Le goût du défi.</p>
-      <p class="gal-t r">Depuis aussi longtemps que je m’en souvienne, j’ai toujours aimé la compétition. À la tête d’une équipe de quatre étudiants, j’ai porté notre projet auprès de l’Étoile de Charleville : 20 entreprises prospectées, 5 partenariats obtenus.</p>
+      <p class="gal-t r">À la tête d’une équipe de quatre étudiants, j’ai porté notre projet auprès de l’Étoile de Charleville.</p>
       <p class="gal-proof r"><span>Preuve</span>Étoile de Charleville 3×3</p>
     </div>
   </div>
@@ -207,7 +178,7 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
       <p class="gal-n r">03 · L’escalier</p>
       <h3 class="gal-h r">Ambitieux.</h3>
       <p class="gal-s r">Toujours un coup d’avance.</p>
-      <p class="gal-t r">Avec Scroll-Up, je me suis lancé un défi : jusqu’où aller en créant une application entière avec l’IA ? Dans dix ans, je m’imagine à la tête de ma propre entreprise.</p>
+      <p class="gal-t r">Avec Scroll-Up, je me suis lancé un défi : jusqu’où aller en créant une application entière avec l’IA ?</p>
       <p class="gal-proof r"><span>Preuve</span>Scroll-Up</p>
     </div>
   </div>
@@ -219,7 +190,7 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
     <div class="panel">
       <p class="kick r"><span class="tag tag-gold">Projets · Times Square</span></p>
       <h2 id="deals-h" class="deals-h r">Quatre dossiers. <span>Ouvrez-les.</span></h2>
-      <p class="adn-p r">Un immeuble par projet, un écran par dossier. Avancez dans l’avenue ou ouvrez-les directement.</p>
+      <p class="adn-p r">Ouvrez un dossier ou avancez dans l’avenue.</p>
       <div class="ts-jump r" id="ts-jump"></div>
     </div>
   </div>
@@ -227,7 +198,6 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
   <noscript><p class="wrap">Activez JavaScript pour ouvrir les dossiers projets.</p></noscript>
 </section>
 
-<div class="tape tape-c" aria-hidden="true"><div class="tape-in" data-tape="c"></div></div>
 
 <!-- PARCOURS : l'ascenseur panoramique -->
 <section class="lobby lift" id="parcours" aria-labelledby="road-h">
@@ -235,7 +205,6 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
     <div class="panel">
       <p class="gal-n r">Parcours · L’ascenseur</p>
       <h2 id="road-h" class="lift-h r">Une courbe <span>qui monte.</span></h2>
-      <p class="gal-t r">Au stand de confiserie, j’ai appris à conseiller un client en face à face. Avec ma micro-entreprise, j’ai dû faire la même chose à distance, parfois en quelques messages. Aujourd’hui, je veux découvrir comment un conseiller bancaire accompagne ses clients dans la durée.</p>
       <p class="road-cv" id="road-cv"></p>
     </div>
   </div>
@@ -248,7 +217,7 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
     <div class="panel">
       <p class="gal-n r">Laboratoire créatif · 56ᵉ étage</p>
       <h2 id="ia-h" class="lab-h r">L’intelligence <span>artificielle.</span></h2>
-      <p class="gal-t r">Deux ans de pratique en autodidacte. Avec Scroll-Up, je me suis lancé un défi : <strong>jusqu’où pouvais-je aller en créant une application entière avec son aide ?</strong></p>
+      <p class="gal-t r">Deux ans de pratique en autodidacte.</p>
       <ul class="tools r" aria-label="Outils">
         <li>ChatGPT</li><li>Claude</li><li>Claude Code</li><li>ElevenLabs</li>
       </ul>
@@ -264,31 +233,19 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
     <div class="panel">
       <p class="gal-n r">Dans ma future carrière</p>
       <h3 class="lab-h3 r">Éclairer <span>mes décisions.</span></h3>
-      <p class="gal-t r">Je veux utiliser l’IA pour visualiser une idée avant d’y investir du temps, automatiser les tâches répétitives et comparer plusieurs options. Avant de prendre une décision, je veux pouvoir expliquer les hypothèses que j’ai retenues et les limites de mon analyse.</p>
+      <p class="gal-t r">Je veux utiliser l’IA pour visualiser une idée avant d’y investir du temps, automatiser les tâches répétitives et comparer plusieurs options.</p>
     </div>
   </div>
 </section>
 
 <!-- COMPÉTENCES : le bureau de direction -->
 <section class="lobby office" id="competences" aria-labelledby="skills-h">
-  <div class="lb-blk off-intro" data-t="14.05">
-    <div class="panel">
-      <p class="gal-n r">Compétences · Le bureau de direction</p>
-      <h2 id="skills-h" class="off-h r">Du conseil <span>à la gestion.</span></h2>
-      <p class="gal-t r">Neuf compétences, chacune reliée à ce que j’ai réellement fait.</p>
-    </div>
-  </div>
+  <h2 id="skills-h" class="sr">Compétences</h2>
   <div id="off-groups"></div>
 </section>
 
 <!-- CONTACT : le sommet -->
 <section class="lobby roof" id="contact" aria-labelledby="contact-h">
-  <div class="lb-blk roof-a" data-t="15.34">
-    <p class="roof-k r">Le sommet de Manhattan</p>
-  </div>
-  <div class="lb-blk roof-sig" data-t="15.74">
-    <p class="sig r" aria-label="Rien ne m’est dû. Tout reste à construire."><span>Rien ne m’est dû.</span> <span>Tout reste à construire.</span></p>
-  </div>
   <div class="lb-blk roof-c" data-t="15.95">
     <div class="panel">
       <p class="gal-n r">Ardennes · Stage 2027</p>
@@ -306,7 +263,7 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
       <a class="up mag" href="#top"><span>Retour en haut</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
     </div>
   </div>
-  <footer class="foot wrap"><span>Kenzo Becker · Portfolio 2026</span><span>Rien ne m’est dû. Tout reste à construire.</span></footer>
+  <footer class="foot wrap"><span>Kenzo Becker · Portfolio 2026</span><span>Charleville-Mézières · Ardennes</span></footer>
 </section>
 
 </main>

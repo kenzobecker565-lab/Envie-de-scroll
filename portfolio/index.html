@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenzo Becker</title>
+<meta name="claude:search" content="Portfolio cinéma « L’ascension » d’un étudiant entrepreneur de 19 ans, entre maison de luxe et finance new-yorkaise : écran de chargement en tableau des départs à volets (nom lettre par lettre, chapitres « à l’heure »), portes de rame qui s’ouvrent, accueil en couverture de magazine, traversée 3D de Manhattan au coucher du soleil (circulation, feux, vapeur, chaussée mouillée), nom en lettres d’or sur un socle de granit, entrée dans un gratte-ciel par des portes vitrées et hall en marbre noir et laiton avec monogramme KB doré et écrans de chiffres clés, puis envol autour de la tour. Noir obsidienne, bleu nuit, bleu nuit, bleu électrique, blanc et jaune ; titres monumentaux en Anton (KENZO plein, BECKER en contour), textes en Archivo étendue.">
+<meta name="description" content="Kenzo Becker, 19 ans, étudiant en BUT GACO et entrepreneur : Scroll-Up, KB Compagny, Étoile de Charleville 3×3, Flunch. Rien ne m’est dû. Tout reste à construire.">
+<meta name="theme-color" content="#050B24">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,400..900&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>(function(){var d=document.documentElement,s=false;d.classList.add('js');try{s=sessionStorage.getItem('kb-ws')==='1'}catch(e){}
+if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.classList.add('nogate');})()</script>
+</head>
+<body>
+
+<!-- Ouverture : « Sous presse », le numéro s'imprime pendant le chargement -->
+<div class="ws gate" id="ws" role="dialog" aria-modal="true" aria-labelledby="wg-h">
+  <div class="ws-gate pr" id="ws-gate">
+    <p class="pr-top"><span class="pr-logo" aria-hidden="true">KB</span><span>Le portfolio</span><span class="pr-ed">N° 01 · Édition 2026</span></p>
+    <div class="pr-sheet">
+      <i class="pr-crop pr-c1" aria-hidden="true"></i><i class="pr-crop pr-c2" aria-hidden="true"></i><i class="pr-crop pr-c3" aria-hidden="true"></i><i class="pr-crop pr-c4" aria-hidden="true"></i>
+      <i class="pr-tg pr-t1" aria-hidden="true"></i><i class="pr-tg pr-t2" aria-hidden="true"></i>
+      <p class="pr-kick" aria-hidden="true"><span>Portfolio</span><span>N° 01</span></p>
+      <p class="pr-name" id="wg-h" aria-label="Kenzo Becker"><span class="pr-pl pl-c" aria-hidden="true"><span>Kenzo</span><span>Becker</span></span><span class="pr-pl pl-m" aria-hidden="true"><span>Kenzo</span><span>Becker</span></span><span class="pr-pl pl-y" aria-hidden="true"><span>Kenzo</span><span>Becker</span></span><span class="pr-pl pl-k" aria-hidden="true"><span>Kenzo</span><span>Becker</span></span></p>
+      <p class="pr-sub">Étudiant en BUT GACO <b>·</b> Entrepreneur</p>
+      <div class="pr-bars" aria-hidden="true"><i style="--sw:#050B24"></i><i style="--sw:#0E1F5C"></i><i style="--sw:#1E4FFF"></i><i style="--sw:#2F6BFF"></i><i style="--sw:#4A82FF"></i><i style="--sw:#9FD0FF"></i><i style="--sw:#C9D4F0"></i><i style="--sw:#FFE29A"></i><i style="--sw:#F2C14E"></i><i style="--sw:#C8932A"></i></div>
+      <p class="pr-stamp" aria-hidden="true">Bon à tirer</p>
+    </div>
+    <div class="pr-foot">
+      <div class="wg-load" aria-hidden="true"><div class="wg-bar"><i id="wg-p"></i></div><p class="wg-st"><span id="wg-t">Calage</span><b id="wg-n">0 %</b></p></div>
+      <button class="pr-go" id="wg-go" type="button"><span>Ouvrir le numéro</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="wg-hint">Faites défiler pour avancer</p>
+    </div>
+  </div>
+  <button class="ws-skip" id="ws-skip" type="button">Passer l’introduction</button>
+</div>
+
+<div class="prog" id="prog" aria-hidden="true"><i id="prog-i"></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+<div class="gl-fb" aria-hidden="true"><img loading="lazy" src="img/ambiance/skyline-1800.webp" srcset="img/ambiance/skyline-900.webp 900w, img/ambiance/skyline-1800.webp 1800w" sizes="100vw" alt="" width="1800" height="1013" decoding="async"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"><i></i><span id="cur-t"></span></div>
+
+<a class="skip" href="#apropos">Aller au contenu</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Kenzo Becker, retour en haut">
+    <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" style="stop-color: color-mix(in oklab, #FFFFFF 55%, rgb(var(--a)))"/><stop offset="1" style="stop-color: rgb(var(--a))"/></linearGradient></defs><rect x="1" y="1" width="46" height="46" rx="2" fill="none" stroke="url(#kbg)" stroke-width="1.4"/><text x="24" y="32" text-anchor="middle" fill="url(#kbg)" font-family="Anton, Impact, sans-serif" font-size="24" font-weight="400" letter-spacing=".5">KB</text></svg>
+    <span class="brand-name">Kenzo Becker</span>
+  </a>
+  <nav class="nav-links" id="nav-links" aria-label="Sections">
+    <a href="#apropos">À propos</a>
+    <a href="#adn">ADN</a>
+    <a href="#projets">Projets</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#ia">IA</a>
+    <a href="#competences">Compétences</a>
+    <a href="#contact" class="nav-cta">À suivre</a>
+  </nav>
+  <div class="nav-tools">
+    <button class="qv-btn" id="qv-open" type="button" aria-haspopup="dialog"><span>Vue rapide</span></button>
+  </div>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span class="sr">Menu</span></button>
+</header>
+<nav class="rail" id="rail" aria-label="Chapitres (raccourcis clavier : touches 1 à 7)">
+  <a href="#apropos"><span>À propos</span><b>01</b><i aria-hidden="true"></i></a>
+  <a href="#adn"><span>ADN</span><b>02</b><i aria-hidden="true"></i></a>
+  <a href="#projets"><span>Projets</span><b>03</b><i aria-hidden="true"></i></a>
+  <a href="#parcours"><span>Parcours</span><b>04</b><i aria-hidden="true"></i></a>
+  <a href="#ia"><span>IA</span><b>05</b><i aria-hidden="true"></i></a>
+  <a href="#competences"><span>Compétences</span><b>06</b><i aria-hidden="true"></i></a>
+  <a href="#contact"><span>À suivre</span><b>07</b><i aria-hidden="true"></i></a>
+</nav>
+<div class="mbar" id="mbar">
+  <button class="mb-p" id="mb-p" type="button" aria-label="Chapitre précédent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="mb-c" id="mb-c" type="button" aria-label="Ouvrir le sommaire"><b id="mb-n">00</b><span id="mb-t">Accueil</span><small id="mb-s" aria-hidden="true"></small><i aria-hidden="true"></i></button>
+  <button class="mb-n" id="mb-nx" type="button" aria-label="Chapitre suivant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+
+<main id="main">
+
+<!-- ACCUEIL : la couverture du magazine, posée sur l'avenue -->
+<section class="hero" id="top" data-t="0" aria-label="Accueil">
+  <div class="cv">
+    <p class="cv-mast"><span>Portfolio</span><span class="cv-ed">Édition 2026</span><span>Défilez ↓</span></p>
+    <div class="cv-l">
+      <div class="cv-nm"><h1 class="cv-name" id="hero-name"><span>Kenzo</span> <span>Becker</span></h1><p class="cv-stk" aria-hidden="true"><b>19</b>ans</p></div>
+      <p class="cv-role">Étudiant en BUT GACO <b>·</b> Entrepreneur</p>
+      <p class="cv-claim">Tout reste à construire.</p>
+      <div class="hero-cta" id="hero-cta">
+        <a class="btn btn-gold mag" href="#projets"><span>Découvrir mes projets</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <button class="btn btn-ghost mag" type="button" data-qv><span>Vue rapide</span></button>
+      </div>
+    </div>
+    <nav class="cv-sum" aria-label="Au sommaire">
+      <p class="cv-sum-k">Au sommaire</p>
+      <a href="#apropos" style="--sc:#3B76FF"><b>01</b><span>Qui suis-je<small>19 ans, déjà entrepreneur</small></span></a>
+      <a href="#projets" style="--sc:#F2C14E"><b>03</b><span>Mes projets<small>KB Compagny · Scroll-Up · Étoile 3×3</small></span></a>
+      <a href="#parcours" style="--sc:#FF4B2B"><b>04</b><span>Mon parcours<small>7 stations en métro</small></span></a>
+      <a href="#ia" style="--sc:#8FB4FF"><b>05</b><span>Le labo IA<small>2 ans en autodidacte</small></span></a>
+    </nav>
+  </div>
+</section>
+
+<!-- LA RUE -->
+<div class="street" aria-hidden="true">
+  <div class="st-blk st-gap" data-t="2.5"></div>
+</div>
+
+<!-- LE HALL : qui suis-je -->
+<section class="lobby" id="apropos" aria-labelledby="who-h">
+  <div class="lb-blk lb-who ed-wrap" data-t="3.6">
+    <article class="ed ed-who r" aria-labelledby="who-h">
+      <p class="ed-mast"><span>À propos</span><span>Qui suis-je ?</span><span>Chap. 01</span></p>
+      <h2 id="who-h" class="ed-big"><span>19 ans.</span> <span class="ed-o">Déjà</span> <span>entrepreneur.</span></h2>
+      <p class="ed-stk" aria-hidden="true"><span>BUT GACO</span><b>2ᵉ année</b></p>
+      <ul class="ed-lines">
+        <li><b>Moteur</b><span>La compétition</span></li>
+        <li><b>Réflexe</b><span>Un coup d’avance</span></li>
+        <li><b>Cap</b><span>Progresser</span></li>
+      </ul>
+      <p class="ed-q">Le diplôme est une base. La différence, je la construis.</p>
+    </article>
+  </div>
+
+  <div class="lb-blk lb-kpi" data-t="4.75">
+    <div class="panel">
+      <p class="ed-mast r"><span>À propos</span><span>En chiffres</span><span>Chap. 01</span></p>
+      <h2 class="kpi-h r">Ce que j’ai <em>déjà réalisé.</em></h2>
+      <ul class="kpis">
+        <li class="r"><b data-count="30000" data-suf=" €">30 000 €</b><span>de chiffre d’affaires cumulé</span><small>KB Compagny</small></li>
+        <li class="r"><b data-count="500" data-suf="+">500+</b><span>ventes réalisées</span><small>KB Compagny</small></li>
+        <li class="r"><b data-count="6000" data-suf=" €">6 000 €</b><span>sur mon meilleur mois</span><small>KB Compagny</small></li>
+        <li class="r"><b data-count="20" data-suf="">20</b><span>entreprises prospectées</span><small>Étoile de Charleville 3×3</small></li>
+        <li class="r"><b data-count="5" data-suf="">5</b><span>partenariats obtenus</span><small>Étoile de Charleville 3×3</small></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="lb-blk lb-vision" data-t="5.62">
+    <div class="panel vision-in">
+      <p class="ed-mast r"><span>À propos</span><span>Ma vision</span><span>Chap. 01</span></p>
+      <div class="vision-l">
+        <h2 id="vision-h" class="vision-h r">Dans dix ans.</h2>
+        <div class="odo r" id="odo" aria-label="De 2026 à 2036"><span class="odo-d" data-from="2" data-to="2"></span><span class="odo-d" data-from="0" data-to="0"></span><span class="odo-d" data-from="2" data-to="3"></span><span class="odo-d" data-from="6" data-to="6"></span></div>
+      </div>
+      <div class="vision-r">
+        <ul class="ed-lines ed-col r">
+          <li><b>Cap</b><span>Ma propre entreprise</span></li>
+          <li><b>Carrière</b><span>Évoluer dans la finance</span></li>
+          <li><b>Projet phare</b><span>Scroll-Up</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADN : la galerie sous la tour -->
+<section class="lobby gal" id="adn" aria-labelledby="adn-h">
+  <div class="lb-blk ed-blk" data-t="7.0">
+    <i class="snap-pt" aria-hidden="true"></i><i class="snap-pt" aria-hidden="true"></i><i class="snap-pt" aria-hidden="true"></i>
+    <article class="ed ed-adn r" id="ed-adn" aria-labelledby="adn-h">
+      <p class="ed-mast"><span>Mon ADN</span><span id="ed-n">Trait 01 / 03</span><span>Chap. 02</span></p>
+      <h2 id="adn-h" class="sr">Mon ADN : compétiteur, déterminé, ambitieux</h2>
+      <div class="ed-w on"><b>Compétiteur.</b><span class="ed-tag">Chef de projet basket 3×3</span><small>Étoile de Charleville 3×3</small></div>
+      <div class="ed-w"><b>Déterminé.</b><span class="ed-tag">Compte bloqué ? J’ai continué.</span><small>KB Compagny</small></div>
+      <div class="ed-w"><b>Ambitieux.</b><span class="ed-tag">Une appli entière, créée avec l’IA.</span><small>Scroll-Up</small></div>
+    </article>
+  </div>
+</section>
+
+<!-- PROJETS : Times Square -->
+<section class="lobby ts" id="projets" aria-labelledby="deals-h">
+  <div class="lb-blk ts-intro" data-t="8.15">
+    <div class="panel">
+      <p class="ed-mast r"><span>Projets</span><span>Times Square</span><span>Chap. 03</span></p>
+      <h2 id="deals-h" class="deals-h r">Ce que je <span>construis.</span></h2>
+      <div class="ts-jump r" id="ts-jump"></div>
+    </div>
+  </div>
+  <div id="ts-panels"></div>
+  <noscript><p class="wrap">Activez JavaScript pour ouvrir les dossiers projets.</p></noscript>
+</section>
+
+
+<!-- PARCOURS : la ligne KB, un métro sous la ville (une station par étape) -->
+<section class="lobby lift" id="parcours" aria-labelledby="road-h">
+  <div class="lb-blk lift-intro" data-t="10.32">
+    <div class="panel">
+      <p class="ed-mast r"><span>Parcours</span><span>Ligne KB · 7 stations</span><span>Chap. 04</span></p>
+      <h2 id="road-h" class="lift-h r">Du bac <span>à fondateur.</span></h2>
+      <p class="road-cv" id="road-cv"></p>
+    </div>
+  </div>
+  <div id="lift-floors"></div>
+</section>
+
+<!-- IA : le laboratoire créatif -->
+<section class="lobby lab" id="ia" aria-labelledby="ia-h">
+  <div class="lb-blk lab-intro" data-t="13.04">
+    <div class="panel ia-cv">
+      <p class="ed-mast r"><span>IA</span><span>Le labo · 56ᵉ étage</span><span>Chap. 05</span></p>
+      <h2 id="ia-h" class="ia-ti"><span>Une idée.</span> <span class="ia-o">Un prompt.</span> <span class="ia-y">Un résultat.</span></h2>
+      <div class="ia-bar" aria-hidden="true"><span class="ia-bk">Demande</span><span class="ia-tx"><span id="ia-typed">Code une appli.</span><i class="ia-car"></i></span><b class="ia-go">↵</b></div>
+      <p class="ed-stk ia-stk" aria-hidden="true"><b>2 ans</b><span>en autodidacte</span></p>
+      <p class="sr">Deux ans de pratique de l’IA, en autodidacte.</p>
+      <ul class="ia-keys" aria-label="Mes outils d’IA">
+        <li style="--kc:#9FD0FF">ChatGPT</li><li style="--kc:#E9B949">Claude</li><li style="--kc:#F2C14E">Claude Code</li><li style="--kc:#4A82FF">ElevenLabs</li>
+      </ul>
+    </div>
+  </div>
+  <div class="lb-blk lab-film" data-t="13.3">
+    <div class="panel ia-fil" id="ia-fil">
+      <p class="ed-mast"><span>Demande</span><span>→ résultat</span><span>07 réalisations</span></p>
+      <h3 class="sr">Sept réalisations avec l’IA, de la demande au résultat</h3>
+      <div class="ia-stage">
+        <div class="ia-ask"><p class="ia-n" id="ia-n">01 / 07 · La demande</p><p class="ia-q" id="ia-q" aria-live="polite"></p><p class="ia-tag" id="ia-tag"></p></div>
+        <div class="ia-pile" id="ia-pile"></div>
+      </div>
+      <div class="ia-ctl"><button class="ia-play" id="ia-play" type="button" aria-label="Mettre en pause"><i></i></button><ol class="ia-tabs" id="ia-tabs"></ol></div>
+      <p class="ia-way" aria-hidden="true"><span>Ma méthode</span> Essayer · Corriger · Aller plus loin</p>
+    </div>
+  </div>
+  <div class="lb-blk lab-next" data-t="13.62">
+    <div class="panel ia-nx">
+      <p class="ed-mast r"><span>IA</span><span>Demain, en entreprise</span><span>Chap. 05</span></p>
+      <h3 class="ia-ti3">Éclairer <span>mes décisions.</span></h3>
+      <p class="ia-nk">Mes prochaines demandes</p>
+      <ul class="ia-sug">
+        <li style="--kc:#9FD0FF"><i>01</i><b>Visualiser</b><span>avant d’investir</span><kbd aria-hidden="true">↵</kbd></li>
+        <li style="--kc:#4A82FF"><i>02</i><b>Automatiser</b><span>le répétitif</span><kbd aria-hidden="true">↵</kbd></li>
+        <li style="--kc:#F2C14E"><i>03</i><b>Comparer</b><span>les options</span><kbd aria-hidden="true">↵</kbd></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- COMPÉTENCES : le bureau de direction -->
+<section class="lobby office" id="competences" aria-labelledby="skills-h">
+  <h2 id="skills-h" class="sr">Compétences</h2>
+  <div id="off-groups"></div>
+</section>
+
+<!-- FIN DU NUMÉRO : à suivre -->
+<section class="lobby roof fin" id="contact" aria-labelledby="contact-h">
+  <div class="lb-blk roof-c" data-t="15.95">
+    <div class="panel fin-p">
+      <p class="ed-mast r"><span>Fin du numéro</span><span>À suivre</span><span>Chap. 07</span></p>
+      <h2 id="contact-h" class="fin-h r"><span>Ce n’est</span> <span>qu’un</span> <span>début.</span></h2>
+      <p class="ed-stk" aria-hidden="true"><span>N° 02</span><b>En cours</b></p>
+      <p class="fin-k">Au prochain numéro</p>
+      <ol class="fin-l">
+        <li style="--c:#4A82FF"><i>01</i><b>Scroll-Up</b><span>Mon projet phare, de l’étude de marché à la première version.</span><em>En cours</em></li>
+        <li style="--c:#4A82FF"><i>02</i><b>Étoile 3×3</b><span>Le tournoi de basket que mon équipe prépare avec le club.</span><em>En préparation</em></li>
+        <li style="--c:#F2C14E"><i>03</i><b>KB Compagny</b><span>L’achat-revente lancé sans apport, à côté des études.</span><em>En cours</em></li>
+        <li style="--c:#9FD0FF"><i>04</i><b>BUT GACO</b><span>Deuxième année, à Charleville-Mézières.</span><em>2025 → 2028</em></li>
+      </ol>
+    </div>
+  </div>
+  <div class="fin-end">
+    <p class="fin-sig" id="fin-sig" aria-label="Kenzo Becker"><span aria-hidden="true">Kenzo</span><span aria-hidden="true">Becker</span></p>
+    <div class="fin-row">
+      <p class="fin-tag"><b>La suite s’écrit maintenant.</b><span>Fin du N° 01 · Portfolio 2026</span></p>
+      <div class="contact-cta" id="contact-cta"></div>
+      <a class="up mag" href="#top"><span>Relire depuis la couverture</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </div>
+  </div>
+  <footer class="foot wrap"><span>Kenzo Becker · Portfolio 2026</span><span>Charleville-Mézières · Ardennes</span></footer>
+</section>
+
+</main>
+
+<div class="lift-hud metro-hud" id="lift-hud" aria-hidden="true"><span class="lh-k">Ligne KB<em id="lh-v">0 km/h</em></span><b id="lh-n">KB</b><span class="mh-st"><small id="mh-k">Départ</small><strong id="mh-name">Ligne KB</strong></span><span class="mh-line" id="mh-line"><i id="lh-p"></i></span></div>
+
+<!-- Dossier projet -->
+<div class="deal" id="deal" role="dialog" aria-modal="true" aria-labelledby="deal-title" hidden>
+  <div class="deal-scroll" id="deal-scroll"></div>
+  <button class="deal-x mag" id="deal-x" type="button"><span>Fermer</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="deal-bar" aria-hidden="true"><i id="deal-prog"></i></div>
+</div>
+
+<dialog class="lb" id="lb" aria-label="Visionneuse">
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="lb-b lb-prev" type="button" id="lb-prev" aria-label="Image précédente">‹</button>
+  <button class="lb-b lb-next" type="button" id="lb-next" aria-label="Image suivante">›</button>
+  <button class="lb-x" type="button" id="lb-x" aria-label="Fermer la visionneuse">×</button>
+</dialog>
+
+<!-- Vue rapide -->
+<dialog class="qv" id="qv" aria-labelledby="qv-h">
+  <div class="qv-in" id="qv-in"></div>
+  <button class="qv-x" id="qv-x" type="button" aria-label="Fermer la vue rapide">×</button>
+</dialog>
+
+<script src="data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="ny-core.js"></script>
+<script src="ny-city.js"></script>
+<script src="ny-tower.js"></script>
+<script src="ny-gallery.js"></script>
+<script src="ny-times.js"></script>
+<script src="ny-sky.js"></script>
+<script src="ny-metro.js"></script>
+<script src="ny-director.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

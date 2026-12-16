@@ -306,12 +306,13 @@
       U.uTime.value = t;
       if (!priming) ctx.monitor(now, dt * 1000);
       if (Tc == null || opt.rm) Tc = T;
-      else Tc += (T - Tc) * (1 - Math.exp(-dt * 5.5));
+      // pendant une diapo la caméra serre le glissé (qui est déjà adouci) : le décor arrive avec le panneau
+      else Tc += (T - Tc) * (1 - Math.exp(-dt * (G.glide ? 12 : 5.5)));
       // fondu au changement de décor
       var fade = 1, bars = 0;
       for (var ci = 0; ci < CUTS.length; ci++) {
         var d = Math.abs(Tc - CUTS[ci]);
-        if (d < .3) fade = Math.min(fade, Math.pow(NY.smooth(0, .3, d), .8));
+        if (d < .26) fade = Math.min(fade, Math.pow(NY.smooth(0, .26, d), .8));
       }
       // terminus du métro → labo : fondu bref
       if (NY.METRO) { var dm = Math.abs(Tc - NY.METRO.MT); if (dm < .1) fade = Math.min(fade, Math.pow(NY.smooth(0, .1, dm), .8)); }

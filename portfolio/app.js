@@ -546,6 +546,33 @@
      métro : la plaque de station tombe et s'imprime · labo : balayage holographique
      bureau : les compétences s'ouvrent en éventail · ailleurs : la carte se lève vers nous.
      Elles rejouent à chaque passage ; un reflet balaie la carte, qui s'incline sous la souris. */
+  var fxItems = [], fxHold = false;
+  // entrée : la carte se pose · sortie : elle s'efface du côté où elle quitte l'écran (vers le haut si on descend)
+  function fxSet(el, on, up) {
+    var c = el.classList;
+    if (on) { if (!c.contains('fx-in')) { c.add('fx-in'); c.remove('fx-out'); } }
+    else if (c.contains('fx-in')) { c.remove('fx-in'); c.add('fx-out'); c.toggle('fx-o-dn', !up); }
+  }
+  // fin de diapo : chaque carte reprend l'état que lui donne l'écran ; celles qui sont loin retrouvent leur
+  // entrée d'origine (porte, donne, plaque…), celle qu'on vient de quitter garde sa sortie pour un retour en arrière
+  function fxSync() {
+    fxItems.forEach(function (it) {
+      var r = it.blk.getBoundingClientRect(), vis = Math.min(r.bottom, H) - Math.max(r.top, 0);
+      if (vis > 0 && vis / Math.max(1, r.height) >= .18) fxSet(it.el, true);
+      else if (vis <= 0) {
+        fxSet(it.el, false, r.top < 0);
+        if (r.bottom < -H * .5 || r.top > H * 1.5) it.el.classList.remove('fx-out', 'fx-o-dn');
+      }
+    });
+  }
+  function fxAt(y) {
+    var c = y + H / 2;
+    for (var i = 0; i < fxItems.length; i++) {
+      var it = fxItems[i], r = it.blk.getBoundingClientRect(), t = r.top + sy;
+      if (t <= c && c <= t + r.height) return it.el;
+    }
+    return null;
+  }
   (function cardFx() {
     if (!('IntersectionObserver' in window)) return;
     function kind(blk) {
@@ -581,13 +608,16 @@
       })(el);
       return i;
     }
+    // au doigt et à la barre de défilement, l'observateur décide ; pendant une diapo, c'est elle (voir « Diapos »)
     var fxIO = new IntersectionObserver(function (es) {
+      if (fxHold) return;
       es.forEach(function (e) {
         var el = e.target._fxp || e.target;
-        if (e.isIntersecting && e.intersectionRatio >= .18) { if (!el.classList.contains('fx-in')) { el.classList.add('fx-in'); el.classList.toggle('fx-out', false); } }
-        else if (!e.isIntersecting && el.classList.contains('fx-in')) { el.classList.toggle('fx-in', false); el.classList.add('fx-out'); }
+        if (e.isIntersecting && e.intersectionRatio >= .18) fxSet(el, true);
+        else if (!e.isIntersecting) fxSet(el, false, e.boundingClientRect.top < 0);
       });
     }, { threshold: [0, .18, .4] });
+    function track(blk, el) { blk._fxp = el; fxItems.push({ blk: blk, el: el }); fxIO.observe(blk); }
     $$('.lobby .lb-blk').forEach(function (blk) {
       var pn = blk.querySelector('.panel, .trl'); if (!pn || pn._fx) return;
       pn._fx = 1;
@@ -604,7 +634,7 @@
       kids.forEach(function (c, i) { c.classList.toggle('r', false); c.classList.add('fx-c'); c.style.setProperty('--j', i); });
       if (RM) { pn.classList.add('fx-in'); return; }
       // on observe le bloc, pas la carte : la carte, encore déplacée ou masquée, ne serait jamais « visible »
-      blk._fxp = pn; fxIO.observe(blk);
+      track(blk, pn);
       if (FINE) {
         pn.addEventListener('pointermove', function (e) {
           var b = pn.getBoundingClientRect(), x = (e.clientX - b.left) / b.width - .5, y = (e.clientY - b.top) / b.height - .5;
@@ -616,8 +646,11 @@
       }
     });
     // les grandes phrases du sommet arrivent aussi mot à mot
-    $$('.roof-k').forEach(function (el) { words(el, 0); el.classList.add('fx-words'); if (RM) el.classList.add('fx-in'); else fxIO.observe(el); });
-    $$('.sig').forEach(function (el) { el.classList.add('fx-lines'); if (RM) el.classList.add('fx-in'); else fxIO.observe(el); });
+    $$('.roof-k').forEach(function (el) { words(el, 0); el.classList.add('fx-words'); if (RM) el.classList.add('fx-in'); else track(el, el); });
+    $$('.sig').forEach(function (el) { el.classList.add('fx-lines'); if (RM) el.classList.add('fx-in'); else track(el, el); });
+    // les affiches éditoriales (Qui suis-je, Mon ADN) et la couverture s'effacent elles aussi dans le sens de la marche
+    if (!RM) $$('.lobby .ed').forEach(function (a) { var blk = a.closest('.lb-blk'); if (blk) track(blk, a); });
+    var cv = $('.cv'); if (cv && hero && !RM) { cv.classList.add('fx-in'); track(hero, cv); }
   })();
 
   /* ================= Révélations à observer ================= */
@@ -728,7 +761,9 @@
      (ou précédent) au centre de l'écran ; le voyage 3D se joue pendant le glissé. Un panneau plus haut
      que l'écran se lit d'abord en défilement normal jusqu'à son bord. Au doigt : défilement libre.
      La barre de défilement, les touches Début / Fin et les chiffres 0 à 7 restent disponibles. */
-  var stops = [], slide = null, lastWheel = 0, slideEnd = 0, slideQ = 0;
+  var stops = [], slide = null, lastWheel = 0, slideEnd = 0, slideQ = 0, navD = 0;
+  // sens de la marche, lu par les entrées (une carte jamais vue arrive du haut quand on remonte)
+  function navDir(d) { if (d === navD) return; navD = d; doc.classList.toggle('nav-up', d < 0); doc.classList.toggle('nav-dn', d > 0); }
   function measureStops() {
     var list = [{ y: 0, top: 0, bot: H }];
     $$('.st-blk, .lb-blk:not(.ed-blk), .snap-pt').forEach(function (el) {
@@ -764,17 +799,24 @@
     else { for (i = stops.length - 1; i >= 0; i--) if (stops[i].y < sy - 6) { t = stops[i]; break; } }
     if (!t) return;
     var d = Math.abs(t.y - sy) / H;
-    slide = { from: sy, to: t.y, t0: performance.now(), dur: 640 + Math.min(1, Math.max(0, d - 1)) * 420, dir: dir, set: sy };
+    slide = { from: sy, to: t.y, t0: performance.now(), dur: 640 + Math.min(1, Math.max(0, d - 1)) * 420, dir: dir, set: sy, out: fxAt(sy), inn: fxAt(t.y), fired: false };
+    // la carte quittée part tout de suite, dans le sens de la marche ; la suivante se pose pendant le glissé
+    navDir(dir);
+    fxHold = true;
+    if (slide.out && slide.out !== slide.inn) fxSet(slide.out, false, dir > 0);
   }
+  function slideDone() { slide = null; fxHold = false; fxSync(); }
   function stepSlide(now) {
     if (!slide) return;
     var y0 = window.scrollY || window.pageYOffset || 0;
     // la barre de défilement ou un saut de chapitre a repris la main : on s'efface
-    if (Math.abs(y0 - slide.set) > 3) { slide = null; slideQ = 0; return; }
+    if (Math.abs(y0 - slide.set) > 3) { slideQ = 0; slideDone(); return; }
     var k = clamp((now - slide.t0) / slide.dur, 0, 1), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
     slide.set = Math.round(slide.from + (slide.to - slide.from) * e);
     window.scrollTo(0, slide.set);
-    if (k >= 1) { slide = null; slideEnd = now; if (slideQ) { var q = slideQ; slideQ = 0; slideTo(q); } }
+    // la carte d'arrivée démarre au tiers du glissé : elle finit de se poser juste après l'arrêt
+    if (!slide.fired && k >= .35) { slide.fired = true; if (slide.inn) fxSet(slide.inn, true); }
+    if (k >= 1) { slideDone(); slideEnd = now; if (slideQ) { var q = slideQ; slideQ = 0; slideTo(q); } }
   }
   window.addEventListener('wheel', function (e) {
     if (slideOff(false) || e.ctrlKey || !e.deltaY || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
@@ -1191,7 +1233,7 @@
     requestAnimationFrame(loop);
     stepSlide(now);
     sy = window.scrollY || window.pageYOffset || 0;
-    if (sy !== lastSy) scrollAt = now;
+    if (sy !== lastSy) { scrollAt = now; if (!slide && Math.abs(sy - lastSy) > 1) navDir(sy > lastSy ? 1 : -1); }
     vel = lerp(vel, sy - lastSy, .25); lastSy = sy;
     var p = clamp(sy / docH, 0, 1);
     var T = scrollT();
@@ -1227,7 +1269,7 @@
       // animations réduites : on ne redessine qu'au défilement, sauf pendant la préparation et juste après
       var rdy = G.ready();
       // la préparation 3D restante attend un temps mort (ni défilement, ni ouverture, ni dossier)
-      G.busy = introOn || now - scrollAt < 350; G.boost = gateOn;
+      G.busy = introOn || now - scrollAt < 350; G.boost = gateOn; G.glide = !!slide;
       if (!RM || !rdy || !glReady || Math.abs(T - lastT) > .002 || glFirst || G.introT != null) { G.frame(now, T, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glFirst = false; lastT = T; }
       glReady = rdy;
       if (window.KBSound && KBSound.on) {

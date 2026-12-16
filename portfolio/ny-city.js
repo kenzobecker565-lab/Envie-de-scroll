@@ -814,7 +814,7 @@
     /* ================= écrans lumineux le long de l'avenue ================= */
     var boards = [], tickers = [];
     var SERIF = '"Archivo", "Arial Black", sans-serif', DISP = '"Anton", Impact, sans-serif', SANS = '"Archivo", Helvetica, Arial, sans-serif', MONO = '"JetBrains Mono", Menlo, monospace';
-    var GOLD = '#FFD23F', IVORY = '#FFFFFF', OBS = '#040A1F', NAVY = '#0A1A4A', EMER = '#4C7DFF', MET = '#8C98B8';
+    var GOLD = '#FFD23F', IVORY = '#FFFFFF', OBS = '#08081C', NAVY = '#1B1550', EMER = '#4F6BFF', MET = '#A9A3C9';
     var boardStreak = streakLayer(12, false), bsN = 0;
     function addBoard(side, z, y, w, h, draw, glow, ticker) {
       var cv = document.createElement('canvas');
@@ -880,7 +880,7 @@
       c.fillStyle = IVORY; c.fillRect(0, 0, W, H);
       fit(c, '500+', W / 2, H * .42, '400 #px ' + DISP, H * .34, W * .86, OBS);
       fit(c, 'VENTES RÉALISÉES', W / 2, H * .68, '600 #px ' + SANS, H * .055, W * .8, OBS);
-      fit(c, 'KB COMPAGNY', W / 2, H * .78, '500 #px ' + MONO, H * .04, W * .8, '#2a4fb8');
+      fit(c, 'KB COMPAGNY', W / 2, H * .78, '500 #px ' + MONO, H * .04, W * .8, '#6A55E0');
     }, IVORY);
     addBoard(1, -398, 11, 22, 13, function (c, W, H) {
       c.fillStyle = OBS; c.fillRect(0, 0, W, H); frame(c, W, H, GOLD);

@@ -258,6 +258,24 @@
     lhP.style.transform = 'scaleX(' + clamp((fl - 12) / 44, 0, 1).toFixed(3) + ')';
   }
 
+  /* ================= Chromatique : la couleur du chapitre teinte toute l'interface ================= */
+  var chOut = { a: [0, 0, 0], b: [0, 0, 0] }, chKey = '', chProg = -1;
+  function stepChroma(vt) {
+    if (!window.NY || !NY.chroma) return;
+    NY.chroma(vt || 0, chOut);
+    var a = chOut.a.map(Math.round), b = chOut.b.map(Math.round), k = a.join(' ') + '|' + b.join(' ');
+    if (k !== chKey) {
+      chKey = k;
+      var rs = doc.style;
+      rs.setProperty('--a', a.join(' ')); rs.setProperty('--b', b.join(' '));
+      // texte posé sur la couleur : sombre si elle est claire, blanc sinon
+      var lum = (.2126 * a[0] + .7152 * a[1] + .0722 * a[2]) / 255;
+      rs.setProperty('--on', lum > .5 ? '#08081C' : '#FFFFFF');
+    }
+    var pr = Math.round(clamp((vt || 0) / 15.95, 0, 1) * 1000) / 1000;
+    if (pr !== chProg) { chProg = pr; doc.style.setProperty('--prog', pr); }
+  }
+
   /* ================= Projets : pile de dossiers ================= */
   var stack = $('#stack'), cards = [];
   var ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
@@ -956,6 +974,7 @@
     scrim.style.opacity = scrimV.toFixed(3);
     doc.classList.toggle('in-lobby', vt > 3.25);
     stepLift(vt);
+    stepChroma(vt);
 
     // 3D : la rue, l'entrée, le hall, puis l'ascension
     // dossier ouvert : la 3D est en pause, mais sa préparation continue derrière

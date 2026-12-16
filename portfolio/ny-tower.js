@@ -117,7 +117,7 @@
     var halo = new THREE.Mesh(new THREE.PlaneGeometry(nameW * 2.2, nameH * 1.9), new THREE.ShaderMaterial({
       uniforms: NY.uni(U, { uOn: S.name }), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-      fragmentShader: 'uniform float uOn; varying vec2 vUv; void main(){ vec2 q = (vUv - 0.5) * vec2(1.6, 2.4); float a = exp(-dot(q, q) * 2.6) * 0.28 * smoothstep(0.0, 1.0, uOn); gl_FragColor = vec4(vec3(0.34, 0.66, 1.0) * a, 1.0); }'
+      fragmentShader: 'uniform float uOn; uniform vec3 uAcc; varying vec2 vUv; void main(){ vec2 q = (vUv - 0.5) * vec2(1.6, 2.4); float a = exp(-dot(q, q) * 2.6) * 0.28 * smoothstep(0.0, 1.0, uOn); vec3 t = uAcc * min(0.6 / max(dot(uAcc, vec3(0.2126, 0.7152, 0.0722)), 1e-3), 6.0); gl_FragColor = vec4(mix(vec3(0.34, 0.66, 1.0), t, 0.7) * a, 1.0); }'
     }));
     halo.position.set(0, 27, FRONT + .25); halo.renderOrder = 2; scene.add(halo);
 
@@ -162,9 +162,9 @@
         ' float px = max(fwidth(u) / cw, fwidth(v) / fh);\n' +
         ' vec3 avg = mix(reflCity(R) * 0.6 + vec3(0.45, 0.75, 1.0) * 0.12 * zone, finC, 0.22);\n' +
         ' col = mix(col, avg, smoothstep(0.25, 0.6, px));\n' +
-        ' if (vP > 0.5) { float lat = step(0.55, fract(u / 3.0)) * step(0.3, fract(v / 3.0)); col = mix(col, vec3(0.42, 0.76, 1.0) * (0.35 + 0.9 * uNight) * uLat, lat * 0.8); }\n' +
-        ' if (vP > 1.5) col = vec3(0.48, 0.78, 1.0) * (0.45 + 0.9 * uNight) * (0.75 + 0.25 * step(0.5, fract(v / 2.0))) * mix(1.0, uLat, 0.6);\n' +
-        ' col += vec3(0.4, 0.7, 1.0) * 0.9 * exp(-(v - ' + P.h + '.0) / 10.0) * step(' + P.h + '.0, v) * (0.4 + uNight) * (0.15 + 0.85 * smoothstep(8.0, 60.0, dist));\n' +
+        ' if (vP > 0.5) { float lat = step(0.55, fract(u / 3.0)) * step(0.3, fract(v / 3.0)); col = mix(col, mix(vec3(0.42, 0.76, 1.0), accN(uAcc, 0.7), 0.75) * (0.35 + 0.9 * uNight) * uLat, lat * 0.8); }\n' +
+        ' if (vP > 1.5) col = mix(vec3(0.48, 0.78, 1.0), accN(uAcc, 0.72), 0.75) * (0.45 + 0.9 * uNight) * (0.75 + 0.25 * step(0.5, fract(v / 2.0))) * mix(1.0, uLat, 0.6);\n' +
+        ' col += mix(vec3(0.4, 0.7, 1.0), accN(uAcc2, 0.66), 0.7) * 0.9 * exp(-(v - ' + P.h + '.0) / 10.0) * step(' + P.h + '.0, v) * (0.4 + uNight) * (0.15 + 0.85 * smoothstep(8.0, 60.0, dist));\n' +
         ' gl_FragColor = vec4(applyFog(col, vW), 1.0);\n' +
         '}'
     });
@@ -179,7 +179,7 @@
     var spire = new THREE.Mesh(new THREE.CylinderGeometry(.35, 2.2, 70, 8), new THREE.ShaderMaterial({
       uniforms: U,
       vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-      fragmentShader: C + '\nvarying vec3 vW; void main(){ gl_FragColor = vec4(applyFog(vec3(0.5, 0.8, 1.0) * (0.5 + 1.0 * uNight) * (0.7 + 0.3 * step(0.5, fract(vW.y / 4.0))), vW), 1.0); }'
+      fragmentShader: C + '\nvarying vec3 vW; void main(){ gl_FragColor = vec4(applyFog(mix(vec3(0.5, 0.8, 1.0), accN(uAcc, 0.75), 0.7) * (0.5 + 1.0 * uNight) * (0.7 + 0.3 * step(0.5, fract(vW.y / 4.0))), vW), 1.0); }'
     }));
     spire.position.set(tcx, 454 + 35, tcz); scene.add(spire);
     // monogramme KB lumineux sur les quatre faces de la lanterne
@@ -187,7 +187,7 @@
     var monoMat = new THREE.ShaderMaterial({
       uniforms: NY.uni(U, { map: { value: mono.tex } }), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
       vertexShader: 'varying vec2 vUv; varying vec3 vW; void main(){ vUv = uv; vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-      fragmentShader: C + '\nuniform sampler2D map; varying vec2 vUv; varying vec3 vW; void main(){ float a = texture2D(map, vUv).a; gl_FragColor = vec4(vec3(0.5, 0.8, 1.0) * a * (1.2 + 2.2 * uNight) * (1.0 - fogAmt(vW) * 0.7), 1.0); }'
+      fragmentShader: C + '\nuniform sampler2D map; varying vec2 vUv; varying vec3 vW; void main(){ float a = texture2D(map, vUv).a; gl_FragColor = vec4(mix(vec3(0.5, 0.8, 1.0), accN(uAcc, 0.75), 0.6) * a * (1.2 + 2.2 * uNight) * (1.0 - fogAmt(vW) * 0.7), 1.0); }'
     });
     [[0, 0, 24 / 2 + .3], [Math.PI, 0, -24 / 2 - .3], [Math.PI / 2, 34 / 2 + .3, 0], [-Math.PI / 2, -34 / 2 - .3, 0]].forEach(function (f) {
       var m = new THREE.Mesh(new THREE.PlaneGeometry(16, 16), monoMat);
@@ -236,7 +236,7 @@
       '    acc += lc * att * max(dot(n, l), 0.0);',
       '    vec3 h = normalize(l + V); spec += lc * att * pow(max(dot(n, h), 0.0), shin) * (shin + 8.0) / 25.0;',
       '  }',
-      '  vec3 cove = vec3(0.42, 0.7, 1.0) * (0.55 * smoothstep(' + (LH - 7) + '.0, ' + LH + '.0, p.y) + 0.25 * max(n.y, 0.0) + 0.2);',
+      '  vec3 cove = mix(vec3(0.42, 0.7, 1.0), accN(uAcc, 0.66), 0.8) * (0.55 * smoothstep(' + (LH - 7) + '.0, ' + LH + '.0, p.y) + 0.25 * max(n.y, 0.0) + 0.2);',
       '  acc += cove * (0.45 + 0.35 * max(-n.y, 0.0));',
       '  vec3 sp = vec3(' + ex + '.0, 14.0, ' + (Z0 + 7) + '.0); vec3 ls = sp - p; float ds = length(ls); ls /= ds;',
       '  float cone = smoothstep(0.82, 0.95, dot(-ls, normalize(vec3(0.0, -0.7, -0.75))));',
@@ -301,7 +301,7 @@
       ' vec3 p = vW; vec2 g = fract(vec2(p.x / 4.0, p.z / 4.0)); float rib = 1.0 - step(0.06, g.x) * step(g.x, 0.94) * step(0.06, g.y) * step(g.y, 0.94);\n' +
       ' vec3 alb = mix(vec3(0.022, 0.026, 0.03), vec3(0.04, 0.06, 0.08), rib);\n' +
       ' float edge = min(min(p.x - ' + X0 + '.0, ' + X1 + '.0 - p.x), min(p.z - ' + Z0 + '.0, ' + Z1 + '.0 - p.z));\n' +
-      ' vec3 c = lobbyLight(p, n, Vd, alb, 0.6, 0.0) + vec3(0.42, 0.7, 1.0) * 2.4 * (1.0 - smoothstep(0.0, 1.2, edge));\n' +
+      ' vec3 c = lobbyLight(p, n, Vd, alb, 0.6, 0.0) + mix(vec3(0.42, 0.7, 1.0), accN(uAcc, 0.66), 0.85) * 2.4 * (1.0 - smoothstep(0.0, 1.2, edge));\n' +
       ' vec2 dl = fract(vec2(p.x / 4.0, p.z / 4.0)) - 0.5; c += vec3(3.0, 4.6, 6.0) * (1.0 - smoothstep(0.05, 0.08, length(dl)));\n' +
       ' gl_FragColor = vec4(c, 1.0);', null, { flip: true });
     add(new THREE.PlaneGeometry(W, D), ceil, ex, LH, (Z0 + Z1) / 2, 0).rotation.x = Math.PI / 2;
@@ -346,7 +346,7 @@
     var deskZ = Z0 + 14;
     var onyx = lmat(
       ' vec3 p = vW; vec3 c;\n' +
-      ' if (n.z > 0.5) { float v = fbm(vec2(p.x * 0.7, p.y * 2.2)) ; float vein = fbm(vec2(p.x * 2.0 + v * 4.0, p.y * 5.0)); c = vec3(0.26, 0.58, 1.0) * pow(max(v, 0.0), 1.6) * (0.4 + 1.2 * vein) * 1.1; c *= 0.55 + 0.45 * smoothstep(0.0, 0.3, p.y); }\n' +
+      ' if (n.z > 0.5) { float v = fbm(vec2(p.x * 0.7, p.y * 2.2)) ; float vein = fbm(vec2(p.x * 2.0 + v * 4.0, p.y * 5.0)); c = mix(vec3(0.26, 0.58, 1.0), accN(uAcc2, 0.55), 0.7) * pow(max(v, 0.0), 1.6) * (0.4 + 1.2 * vein) * 1.1; c *= 0.55 + 0.45 * smoothstep(0.0, 0.3, p.y); }\n' +
       ' else if (n.y > 0.5) { vec3 alb = marble(p.xz * 2.0, 1.0); c = lobbyLight(p, n, Vd, alb, 0.1, 0.0) + lobbyEnv(reflect(Vd, n)) * 0.1; }\n' +
       ' else { vec3 alb = vec3(0.35, 0.63, 0.86); c = lobbyLight(p, n, Vd, alb, 0.25, 1.0) + alb * lobbyEnv(reflect(Vd, n)) * 0.6; }\n' +
       ' gl_FragColor = vec4(c, 1.0);');

@@ -218,7 +218,7 @@
       liftG.add(new THREE.Mesh(NY.merge(parts), imat(Rs, BODY_.steel)));
       // filets lumineux le long des rails
       var glowM = new THREE.ShaderMaterial({ uniforms: U, vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-        fragmentShader: C + '\nvarying vec3 vW; void main(){ float k = 0.7 + 0.3 * sin(vW.y * 0.25 - uTime * 2.0); gl_FragColor = vec4(applyFog(vec3(0.35, 0.6, 1.8) * k * (0.6 + 0.8 * uNight), vW), 1.0); }' });
+        fragmentShader: C + '\nvarying vec3 vW; void main(){ float k = 0.7 + 0.3 * sin(vW.y * 0.25 - uTime * 2.0); gl_FragColor = vec4(applyFog(accN(uAcc, 0.6) * k * (0.6 + 0.8 * uNight), vW), 1.0); }' });
       [-1, 1].forEach(function (sd) { mesh(box(.05, H, .05), glowM, sd * (LF.w / 2 + .3), LF.base + H / 2, zr + .13, liftG); });
       // palier sur le toit du socle
       var Rp = room([[[0, 55, -486], [4, 4.4, 5]]], [0, 0, 0, 0], [0, 0, 0]);
@@ -270,7 +270,7 @@
       var c = ind.c; c.fillStyle = '#02050D'; c.fillRect(0, 0, 512, 160);
       c.fillStyle = '#FFD23F'; c.font = '400 118px ' + DISP; c.textAlign = 'right'; c.textBaseline = 'middle';
       c.fillText(String(fl), 300, 84);
-      c.font = '700 24px ' + MONO; c.textAlign = 'left'; c.fillStyle = '#4C7DFF'; c.fillText('ÉTAGE', 330, 58);
+      c.font = '700 24px ' + MONO; c.textAlign = 'left'; c.fillStyle = '#FF6A4D'; c.fillText('ÉTAGE', 330, 58);
       c.fillStyle = mv ? '#FFD23F' : 'rgba(255,210,63,.3)'; c.beginPath(); c.moveTo(340, 128); c.lineTo(370, 88); c.lineTo(400, 128); c.closePath(); c.fill();
       ind.tex.needsUpdate = true;
     }
@@ -297,16 +297,16 @@
       g.setIndex(idx);
       var uY = { value: 0 }, uSpd = { value: 0 };
       var m = new THREE.Mesh(g, new THREE.ShaderMaterial({
-        uniforms: { uY: uY, uSpd: uSpd }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+        uniforms: { uY: uY, uSpd: uSpd, uAcc: U.uAcc, uAcc2: U.uAcc2 }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
         vertexShader: 'attribute vec4 aS; uniform float uY, uSpd; varying vec2 vQ; varying float vA, vW;\n' +
           'void main(){ float R = 40.0; float yy = mod(aS.z - uY * 1.0, R) - R * 0.5;\n' +
           ' float len = 0.25 + uSpd * 7.0; float wd = mod(aS.w, 10.0); vW = step(9.0, aS.w);\n' +
           ' vec3 p = vec3(aS.x + position.x * wd, 1.6 + yy + position.y * len, aS.y);\n' +
           ' vQ = position.xy; vA = uSpd * (1.0 - smoothstep(R * 0.28, R * 0.5, abs(yy)));\n' +
           ' gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0); }',
-        fragmentShader: 'varying vec2 vQ; varying float vA, vW;\n' +
+        fragmentShader: 'uniform vec3 uAcc, uAcc2; varying vec2 vQ; varying float vA, vW;\n' +
           'void main(){ float a = (1.0 - abs(vQ.x) * 2.0) * (1.0 - smoothstep(0.3, 0.5, abs(vQ.y))) * (0.25 + 0.75 * (0.5 - vQ.y));\n' +
-          ' vec3 c = mix(vec3(0.45, 0.65, 1.6), vec3(1.6, 1.1, 0.4), vW);\n' +
+          ' vec3 c = mix(uAcc, uAcc2, vW); c *= min(1.0 / max(dot(c, vec3(0.2126, 0.7152, 0.0722)), 1e-3), 6.0);\n' +
           ' gl_FragColor = vec4(c * clamp(a, 0.0, 1.0) * vA * 1.5, 1.0); }'
       }));
       m.frustumCulled = false; m.renderOrder = 6; m.visible = false; cab.add(m);
@@ -357,14 +357,14 @@
     function prodScreen(d, i) {
       var T = canvasTex(1024, 576), c = T.c;
       function draw(im) {
-        c.fillStyle = d.bg || '#040A1F'; c.fillRect(0, 0, 1024, 576);
+        c.fillStyle = d.bg || '#08081C'; c.fillRect(0, 0, 1024, 576);
         if (d.plan) planCanvas(c, 40, 40, 944, 420);
         else if (im) { if (d.fit) { c.fillStyle = d.bg; c.fillRect(0, 0, 1024, 490); cover(c, im, 0, 0, 1024, 490, 1); } else cover(c, im, 0, 0, 1024, 490); }
-        c.fillStyle = '#040A1F'; c.fillRect(0, 490, 1024, 86);
+        c.fillStyle = '#08081C'; c.fillRect(0, 490, 1024, 86);
         c.fillStyle = '#FFD23F'; c.fillRect(0, 490, 10, 86);
         c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillStyle = '#FFFFFF';
         fitFont(c, d.k.toUpperCase(), '400 #px ' + DISP, 40, 620); c.fillText(d.k.toUpperCase(), 32, 534);
-        c.fillStyle = '#4C7DFF'; c.textAlign = 'right'; fitFont(c, d.p.toUpperCase(), '700 #px ' + MONO, 20, 340); c.fillText(d.p.toUpperCase(), 1000, 534);
+        c.fillStyle = '#2ED3E6'; c.textAlign = 'right'; fitFont(c, d.p.toUpperCase(), '700 #px ' + MONO, 20, 340); c.fillText(d.p.toUpperCase(), 1000, 534);
         T.tex.needsUpdate = true;
       }
       draw(null); if (d.img) loadImg(d.img, draw);
@@ -427,9 +427,9 @@
     // mur d'écrans financiers : uniquement mes vrais chiffres
     var KP = [
       { t: 'KB COMPAGNY · CHIFFRE D’AFFAIRES CUMULÉ', v: '30 000 €', s: 'Le chiffre d’affaires n’est pas le bénéfice', c: '#FFD23F' },
-      { t: 'KB COMPAGNY · UNE SAISON', flow: ['1 000 €', '150', '2 500 €'], fl: ['INVESTIS', 'ARTICLES', 'DE CA'], c: '#4C7DFF' },
+      { t: 'KB COMPAGNY · UNE SAISON', flow: ['1 000 €', '150', '2 500 €'], fl: ['INVESTIS', 'ARTICLES', 'DE CA'], c: '#FF6A4D' },
       { t: 'KB COMPAGNY · MEILLEUR MOIS', v: '6 000 €', s: 'Plus de 500 ventes réalisées', c: '#FFD23F' },
-      { t: 'ÉTOILE DE CHARLEVILLE 3×3', flow: ['20', '5'], fl: ['ENTREPRISES PROSPECTÉES', 'PARTENARIATS'], c: '#4C7DFF' }
+      { t: 'ÉTOILE DE CHARLEVILLE 3×3', flow: ['20', '5'], fl: ['ENTREPRISES PROSPECTÉES', 'PARTENARIATS'], c: '#FF6A4D' }
     ];
     function kpiScreen(d) {
       var T = canvasTex(1024, 600), c = T.c;
@@ -437,8 +437,8 @@
       c.strokeStyle = 'rgba(76,125,255,.14)'; c.lineWidth = 1;
       for (var x = 0; x < 1024; x += 64) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 600); c.stroke(); }
       for (var y = 0; y < 600; y += 60) { c.beginPath(); c.moveTo(0, y); c.lineTo(1024, y); c.stroke(); }
-      c.fillStyle = '#4C7DFF'; c.fillRect(0, 0, 1024, 6);
-      c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillStyle = '#8FA8E0'; fitFont(c, d.t, '700 #px ' + MONO, 30, 940); c.fillText(d.t, 42, 60);
+      c.fillStyle = '#FFB23D'; c.fillRect(0, 0, 1024, 6);
+      c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillStyle = '#D8C3A4'; fitFont(c, d.t, '700 #px ' + MONO, 30, 940); c.fillText(d.t, 42, 60);
       if (d.v) {
         c.fillStyle = d.c; fitFont(c, d.v, '400 #px ' + DISP, 250, 940); c.fillText(d.v, 38, 290);
         c.fillStyle = '#FFFFFF'; fitFont(c, d.s.toUpperCase(), '700 #px ' + MONO, 26, 940); c.fillText(d.s.toUpperCase(), 42, 500);
@@ -447,7 +447,7 @@
         d.flow.forEach(function (v, i) {
           var x0 = 42 + w * i;
           c.fillStyle = i === n - 1 ? '#FFD23F' : '#FFFFFF'; c.textAlign = 'left'; fitFont(c, v, '400 #px ' + DISP, 170, w - 70); c.fillText(v, x0, 280);
-          c.fillStyle = '#8FA8E0'; fitFont(c, d.fl[i], '700 #px ' + MONO, 24, w - 40); c.fillText(d.fl[i], x0 + 4, 420);
+          c.fillStyle = '#D8C3A4'; fitFont(c, d.fl[i], '700 #px ' + MONO, 24, w - 40); c.fillText(d.fl[i], x0 + 4, 420);
           if (i < n - 1) { c.fillStyle = d.c; c.beginPath(); var ax = x0 + w - 50; c.moveTo(ax, 260); c.lineTo(ax + 30, 280); c.lineTo(ax, 300); c.closePath(); c.fill(); }
         });
       }
@@ -544,7 +544,7 @@
       api.lift.y = y; api.lift.moving = moving; api.lift.floor = SKY.floor(y);
       cab.position.y = y;
       // vitesse réelle (m/s) : nourrit les traînées de lumière
-      var vNow = dt > 0 ? (y - (api.lift._py == null ? y : api.lift._py)) / dt : 0; api.lift._py = y;
+      var vNow = dt > 0 ? (y - (api.lift._py == null ? y : api.lift._py)) / dt : 0; api.lift._py = y; if (Math.abs(vNow) > 250) { vNow = 0; api.lift.vel = 0; }
       api.lift.vel = (api.lift.vel || 0) + (vNow - (api.lift.vel || 0)) * (1 - Math.exp(-dt * 10));
       var rs = sg === 3 ? NY.clamp(Math.abs(api.lift.vel) / 28, 0, 1) : 0;
       rush.uSpd.value = rs; rush.uY.value = y; rush.m.visible = rs > .01;

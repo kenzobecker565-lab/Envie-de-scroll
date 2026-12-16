@@ -42,7 +42,7 @@
       'vec3 studio(vec3 R){',
       '  vec3 e = mix(vec3(0.006, 0.01, 0.024), vec3(0.03, 0.05, 0.12), smoothstep(-0.5, 0.6, R.y));',
       '  e += vec3(2.2, 2.4, 2.7) * pow(max(R.y, 0.0), 24.0);',
-      '  e += vec3(0.25, 0.5, 1.6) * pow(max(abs(R.x), 0.0), 12.0) * smoothstep(-0.2, 0.3, R.y);',
+      '  e += mix(vec3(0.25, 0.5, 1.6), accN(uAcc, 0.5), 0.8) * pow(max(abs(R.x), 0.0), 12.0) * smoothstep(-0.2, 0.3, R.y);',
       '  e += vec3(1.4, 1.0, 0.3) * pow(max(1.0 - abs(R.y - 0.05) * 9.0, 0.0), 6.0) * 0.35;',
       '  e += vec3(0.6, 0.8, 1.2) * pow(max(R.z, 0.0), 16.0) * 0.6;',
       '  return e;',
@@ -76,7 +76,7 @@
       ' vec3 sp; vec3 c = alb * spotsAt(p, n, V, 10.0, sp) * 1.4;\n' +
       ' // filets LED verticaux bleus et ligne jaune au pied des murs\n' +
       ' float u = abs(n.x) > 0.5 ? p.z : p.x; float led = 1.0 - smoothstep(0.02, 0.07, abs(fract(u / 8.0) - 0.5) * 8.0);\n' +
-      ' c += vec3(0.25, 0.5, 2.4) * led * smoothstep(' + (FY + 1).toFixed(1) + ', ' + (FY + 3).toFixed(1) + ', p.y) * (1.0 - smoothstep(' + (FY + RH - 4).toFixed(1) + ', ' + (FY + RH - 1).toFixed(1) + ', p.y)) * 0.55;\n' +
+      ' c += mix(vec3(0.25, 0.5, 2.4), accN(uAcc2, 0.6), 0.85) * led * smoothstep(' + (FY + 1).toFixed(1) + ', ' + (FY + 3).toFixed(1) + ', p.y) * (1.0 - smoothstep(' + (FY + RH - 4).toFixed(1) + ', ' + (FY + RH - 1).toFixed(1) + ', p.y)) * 0.55;\n' +
       ' c += vec3(2.4, 1.7, 0.3) * (1.0 - smoothstep(0.0, 0.08, abs(p.y - (FY + 0.35)))) * 0.8;\n' +
       ' gl_FragColor = vec4(c, 1.0);'
     );
@@ -107,7 +107,7 @@
       ' vec2 uv = vec2((p.x + ' + RX.toFixed(1) + ') / ' + (2 * RX).toFixed(1) + ', (p.y - ' + (FY + 5.5).toFixed(1) + ') / 11.0);\n' +
       ' float a = (uv.y > 0.0 && uv.y < 1.0) ? texture2D(tW, uv).a : 0.0;\n' +
       ' float k = uFocus.x * exp(-(((p.x - ' + SX[0].toFixed(1) + ') / 12.0) * ((p.x - ' + SX[0].toFixed(1) + ') / 12.0))) + uFocus.y * exp(-(((p.x - ' + SX[1].toFixed(1) + ') / 12.0) * ((p.x - ' + SX[1].toFixed(1) + ') / 12.0))) + uFocus.z * exp(-(((p.x - ' + SX[2].toFixed(1) + ') / 12.0) * ((p.x - ' + SX[2].toFixed(1) + ') / 12.0)));\n' +
-      ' c += a * mix(vec3(0.05, 0.09, 0.22), vec3(0.6, 0.85, 2.6), k);\n' +
+      ' c += a * mix(accN(uAcc, 0.06), mix(vec3(0.6, 0.85, 2.6), accN(uAcc, 0.95), 0.85), k);\n' +
       ' gl_FragColor = vec4(c, 1.0);',
       { tW: { value: wtex } }, { pre: 'uniform sampler2D tW;' }
     );
@@ -116,7 +116,7 @@
     // plafond : caissons sombres et trois fentes lumineuses
     var ceilMat = gmat(
       ' vec3 c = vec3(0.004, 0.006, 0.012);\n' +
-      ' for (int i = 0; i < 3; i++) { float sx = ' + SX[0].toFixed(1) + ' + float(i) * ' + (SX[1] - SX[0]).toFixed(1) + '; vec2 q = abs(p.xz - vec2(sx, ' + (SZ + 4).toFixed(1) + ')); float r = max(q.x - 2.2, q.y - 0.5); c += vec3(3.0, 3.2, 3.6) * (1.0 - step(0.0, r)) + vec3(0.2, 0.35, 0.8) * exp(-max(r, 0.0) * 1.2) * 0.25; }\n' +
+      ' for (int i = 0; i < 3; i++) { float sx = ' + SX[0].toFixed(1) + ' + float(i) * ' + (SX[1] - SX[0]).toFixed(1) + '; vec2 q = abs(p.xz - vec2(sx, ' + (SZ + 4).toFixed(1) + ')); float r = max(q.x - 2.2, q.y - 0.5); c += vec3(3.0, 3.2, 3.6) * (1.0 - step(0.0, r)) + accN(uAcc2, 0.33) * exp(-max(r, 0.0) * 1.2) * 0.25; }\n' +
       ' vec2 g = abs(fract(p.xz / 6.0) - 0.5); c += vec3(0.04, 0.07, 0.16) * (1.0 - smoothstep(0.47, 0.49, max(g.x, g.y))) * 0.0 + vec3(0.03, 0.05, 0.12) * smoothstep(0.47, 0.5, max(g.x, g.y));\n' +
       ' gl_FragColor = vec4(c, 1.0);'
     );
@@ -140,7 +140,7 @@
       ' vec3 sp; vec3 d = spotsAt(p, n, V, 320.0, sp);\n' +
       ' vec3 R = reflect(Vd, n); float F = 0.55 + 0.45 * pow(max(1.0 - max(dot(n, V), 0.0), 0.0), 4.0);\n' +
       ' vec3 c = vec3(0.82, 0.88, 1.0) * studio(R) * F * 1.15 + sp * vec3(0.9, 0.95, 1.0) * 0.9 + d * 0.03;\n' +
-      ' c += vec3(0.3, 0.5, 1.5) * pow(max(1.0 - max(dot(n, V), 0.0), 0.0), 3.0) * 0.25;\n' +
+      ' c += mix(vec3(0.3, 0.5, 1.5), accN(uAcc, 0.5), 0.8) * pow(max(1.0 - max(dot(n, V), 0.0), 0.0), 3.0) * 0.25;\n' +
       ' gl_FragColor = vec4(c, 1.0);'
     );
     var KS = 1.25, ky = PH;
@@ -239,7 +239,7 @@
         ' vec2 tile = fract(p.xz / 4.0); float seam = 1.0 - step(0.006, tile.x) * step(tile.x, 0.994) * step(0.006, tile.y) * step(tile.y, 0.994);\n' +
         ' vec3 alb = vec3(0.008, 0.01, 0.016) * (0.8 + 0.4 * fbm3(p.xz * 0.4));\n' +
         ' vec3 sp; vec3 c = alb * spotsAt(p, n, V, 60.0, sp) * 1.5 + sp * 0.1;\n' +
-        ' c += vec3(0.25, 0.45, 1.4) * seam * 0.03;\n' +
+        ' c += accN(uAcc, 0.45) * seam * 0.03;\n' +
         ' float F = 0.05 + 0.95 * pow(max(1.0 - max(-Vd.y, 0.0), 0.0), 5.0);\n' +
         ' float refl = mix(0.38, 0.8, F) * (1.0 - seam * 0.5);\n' +
         ' gl_FragColor = vec4(c, 1.0 - refl); }'

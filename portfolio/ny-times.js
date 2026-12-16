@@ -128,7 +128,7 @@
         c.textBaseline = 'alphabetic'; c.textAlign = 'left';
         // étiquette
         c.font = '700 26px ' + MONO; var tag = d.kicker.toUpperCase(); var tw = c.measureText(tag).width;
-        c.fillStyle = '#040A1F'; c.fillRect(40, 40, tw + 40, 54); c.fillStyle = '#FFFFFF'; c.fillText(tag, 60, 77);
+        c.fillStyle = '#08081C'; c.fillRect(40, 40, tw + 40, 54); c.fillStyle = '#FFFFFF'; c.fillText(tag, 60, 77);
         // nom
         c.fillStyle = d.ink; fitText(c, d.name.toUpperCase(), '400 #px ' + DISP, 230, w - 80); c.fillText(d.name.toUpperCase(), 36, ih + 220);
         // accroche
@@ -154,7 +154,7 @@
       // bandeau défilant au-dessus de la rue
       var tk = canvasTex(2048, 128), tc = tk.c;
       function drawTick() {
-        tc.fillStyle = '#040A1F'; tc.fillRect(0, 0, 2048, 128);
+        tc.fillStyle = '#08081C'; tc.fillRect(0, 0, 2048, 128);
         tc.font = '400 84px ' + DISP; tc.textBaseline = 'middle';
         var parts = [d.name.toUpperCase(), d.key.v, d.key.l.toUpperCase()], x = 20;
         for (var r = 0; r < 3; r++) parts.forEach(function (s, i) { tc.fillStyle = i === 1 ? d.color : '#FFFFFF'; tc.fillText(s, x, 68); x += tc.measureText(s).width + 50; tc.fillStyle = '#FFD23F'; tc.fillText('▲', x - 38, 66); });
@@ -182,9 +182,9 @@
     /* ---------- écrans d'ambiance : uniquement de vrais faits ---------- */
     var fills = [
       { bg: '#1E4FFF', fg: '#FFFFFF', big: 'RIEN NE M’EST DÛ.', small: 'KENZO BECKER' },
-      { bg: '#FFD23F', fg: '#040A1F', big: 'TOUT RESTE À CONSTRUIRE.', small: 'PORTFOLIO 2026' },
-      { bg: '#040A1F', fg: '#FFD23F', big: 'KB', small: '30 000 € · 500+ VENTES · 6 000 €' },
-      { bg: '#0A1A4A', fg: '#FFFFFF', big: '2036', small: 'DANS DIX ANS' }
+      { bg: '#FFD23F', fg: '#08081C', big: 'TOUT RESTE À CONSTRUIRE.', small: 'PORTFOLIO 2026' },
+      { bg: '#08081C', fg: '#FFD23F', big: 'KB', small: '30 000 € · 500+ VENTES · 6 000 €' },
+      { bg: '#FF3D8E', fg: '#FFFFFF', big: '2036', small: 'DANS DIX ANS' }
     ];
     TS.fill.forEach(function (f, i) {
       building(f.side, f.z0, f.z1, f.h);

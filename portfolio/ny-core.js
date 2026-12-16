@@ -5,10 +5,38 @@
   'use strict';
   var NY = window.NY = window.NY || {};
 
+  /* ---------- couleurs des chapitres (interface et 3D) ----------
+     rue et hall : cobalt · Mon ADN : violet · projets : magenta · ascension : corail
+     labo IA : cyan · bureau : ambre · sommet : or. Fondu court autour de chaque passage. */
+  NY.CHROMA = [
+    [0, '#4F6BFF', '#A06BFF'],
+    [5.8, '#A35CFF', '#FF4FB8'],
+    [7.8, '#FF3D8E', '#FF8A3D'],
+    [10.0, '#FF6A4D', '#FFB23D'],
+    [12.8, '#2ED3E6', '#8B6BFF'],
+    [13.86, '#FFB23D', '#FF6A4D'],
+    [15.05, '#FFD23F', '#FF8A3D']
+  ];
+  function hexRGB(h) { var n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+  var CH = NY.CHROMA.map(function (k) { return [k[0], hexRGB(k[1]), hexRGB(k[2])]; });
+  NY.chroma = function (T, out) {
+    out = out || { a: [0, 0, 0], b: [0, 0, 0] };
+    for (var j = 0; j < 3; j++) { out.a[j] = CH[0][1][j]; out.b[j] = CH[0][2][j]; }
+    for (var i = 1; i < CH.length; i++) {
+      var w = (T - (CH[i][0] - .25)) / .5; w = w < 0 ? 0 : w > 1 ? 1 : w; w = w * w * (3 - 2 * w);
+      if (w <= 0) break;
+      for (j = 0; j < 3; j++) { out.a[j] += (CH[i][1][j] - out.a[j]) * w; out.b[j] += (CH[i][2][j] - out.b[j]) * w; }
+    }
+    return out;
+  };
+
   /* ---------- GLSL partagé ---------- */
   NY.COMMON = [
     'uniform float uTime; uniform float uNight; uniform float uFogD; uniform float uSunI; uniform float uDetail;',
     'uniform vec3 uTop; uniform vec3 uMid; uniform vec3 uHor; uniform vec3 uSun; uniform vec3 uSunDir; uniform vec3 uGlow;',
+    'uniform vec3 uAcc; uniform vec3 uAcc2;',
+    // couleur du chapitre ramenée à une luminance donnée (les néons gardent leur puissance quelle que soit la teinte)
+    'vec3 accN(vec3 c, float l){ return c * min(l / max(dot(c, vec3(0.2126, 0.7152, 0.0722)), 1e-3), 6.0); }',
     'float h21(vec2 p){ vec3 q = fract(vec3(p.xyx) * 0.1031); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }',
     'float h11(float p){ p = fract(p * 0.1031); p *= p + 33.33; p *= p + p; return fract(p); }',
     'float vnoise(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);',
@@ -96,7 +124,7 @@
     var tier = forced ? { low: 0, mid: 1, high: 2 }[forced] : (opt.small ? 1 : 2);
     if (!gl2 && tier > 1) tier = 1;
     renderer.setPixelRatio(1);
-    renderer.setClearColor(0x030818, 1);
+    renderer.setClearColor(0x05041a, 1);
     renderer.sortObjects = true;
 
     var scene = new THREE.Scene();
@@ -105,11 +133,13 @@
     var U = {
       uTime: { value: 0 }, uNight: { value: 0 }, uFogD: { value: .0014 }, uSunI: { value: 1 }, uDetail: { value: tier > 0 ? 1 : 0 },
       uTop: { value: new THREE.Color() }, uMid: { value: new THREE.Color() }, uHor: { value: new THREE.Color() },
-      uSun: { value: new THREE.Color() }, uSunDir: { value: new THREE.Vector3(.12, .045, -1).normalize() }, uGlow: { value: new THREE.Color() }
+      uSun: { value: new THREE.Color() }, uSunDir: { value: new THREE.Vector3(.12, .045, -1).normalize() }, uGlow: { value: new THREE.Color() },
+      uAcc: { value: new THREE.Color(.08, .15, 1) }, uAcc2: { value: new THREE.Color(.35, .15, 1) }
     };
     // palettes de l'heure bleue vers la nuit (linéaires)
-    var DUSK = { top: NY.lin('#040c2e'), mid: NY.lin('#16307a'), hor: NY.lin('#5f86e6'), sun: NY.lin('#fff0b8'), glow: NY.lin('#0e1d55') };
-    var NIGHT = { top: NY.lin('#020616'), mid: NY.lin('#061236'), hor: NY.lin('#10265e'), sun: NY.lin('#5a7ad8'), glow: NY.lin('#1a3a9a') };
+    // heure bleue chromatique : indigo profond en haut, violet royal, horizon rose corail ; la nuit garde un liseré violet
+    var DUSK = { top: NY.lin('#070627'), mid: NY.lin('#24196e'), hor: NY.lin('#d8608e'), sun: NY.lin('#ffd2a0'), glow: NY.lin('#2c1466') };
+    var NIGHT = { top: NY.lin('#03031a'), mid: NY.lin('#0d0a40'), hor: NY.lin('#2a1868'), sun: NY.lin('#8c6bff'), glow: NY.lin('#3c1a86') };
     function setNight(n) {
       U.uNight.value = n;
       U.uTop.value.copy(DUSK.top).lerp(NIGHT.top, n);
@@ -174,13 +204,13 @@
         tScene: { value: null }, tBloom: { value: null }, tBlur: { value: null }, uRes: { value: new THREE.Vector2() },
         uExpo: { value: 1 }, uBloom: { value: .9 }, uDof: { value: 0 }, uFocus: { value: .5 }, uFocusW: { value: .22 },
         uVig: { value: .55 }, uGrain: { value: .035 }, uCA: { value: .0025 }, uFade: { value: 1 }, uBars: { value: 0 },
-        uSat: { value: 1.04 }, uWarm: { value: 0 }, uT: { value: 0 }, uHasBloom: { value: 1 }
+        uSat: { value: 1.14 }, uWarm: { value: 0 }, uTint: { value: new THREE.Vector3(.31, .42, 1) }, uTint2: { value: new THREE.Vector3(.63, .42, 1) }, uT: { value: 0 }, uHasBloom: { value: 1 }
       },
       vertexShader: VS, depthTest: false, depthWrite: false,
       fragmentShader: [
         'uniform sampler2D tScene; uniform sampler2D tBloom; uniform sampler2D tBlur; uniform vec2 uRes;',
         'uniform float uExpo; uniform float uBloom; uniform float uDof; uniform float uFocus; uniform float uFocusW; uniform float uVig; uniform float uGrain; uniform float uCA;',
-        'uniform float uFade; uniform float uBars; uniform float uSat; uniform float uWarm; uniform float uT; uniform float uHasBloom; varying vec2 vUv;',
+        'uniform float uFade; uniform float uBars; uniform float uSat; uniform float uWarm; uniform float uT; uniform float uHasBloom; uniform vec3 uTint; uniform vec3 uTint2; varying vec2 vUv;',
         'vec3 san(vec3 c){\n#if __VERSION__ >= 300\n if (any(isnan(c)) || any(isinf(c))) return vec3(0.0);\n#endif\n return min(max(c, vec3(0.0)), vec3(512.0)); }',
         'vec3 aces(vec3 x){ return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0); }',
         'float hh(vec2 p){ vec3 q = fract(vec3(p.xyx) * 0.1031); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }',
@@ -196,8 +226,9 @@
         ' col = pow(max(col, 0.0), vec3(1.0 / 2.2));',
         ' float l = dot(col, vec3(0.2126, 0.7152, 0.0722));',
         ' col = mix(vec3(l), col, uSat);',
-        ' col += vec3(-0.02, 0.0, 0.05) * (1.0 - l) * (1.0 - l);',
-        ' col *= mix(vec3(1.0), vec3(0.97, 1.0, 1.06), smoothstep(0.45, 1.0, l) * (0.5 + uWarm));',
+        // étalonnage du chapitre : ombres teintées par la seconde couleur, lumières par la première
+        ' col += uTint2 * 0.045 * (1.0 - l) * (1.0 - l);',
+        ' col *= mix(vec3(1.0), uTint * 1.15 + 0.15, smoothstep(0.3, 0.95, l) * 0.2);',
         ' col *= 1.0 - uVig * smoothstep(0.12, 0.62, r2 * 1.6);',
         ' float g = hh(uv * uRes + fract(uT * 7.13) * 431.0) - 0.5; col += g * uGrain * (0.6 + 0.4 * (1.0 - l));',
         ' col += (hh(uv * uRes * 1.37) - 0.5) / 255.0;',
@@ -268,6 +299,7 @@
       c.uExpo.value = params.expo; c.uBloom.value = params.bloom; c.uDof.value = useDof ? params.dof : 0;
       c.uFocus.value = params.focus != null ? params.focus : .5;
       c.uFade.value = params.fade; c.uBars.value = params.bars || 0; c.uT.value = params.t;
+      if (params.tint) c.uTint.value.fromArray(params.tint); if (params.tint2) c.uTint2.value.fromArray(params.tint2);
       c.uWarm.value = params.warm || 0; c.uVig.value = params.vig != null ? params.vig : .55;
       c.uGrain.value = tier === 0 ? .02 : .032;
       pass(mComp, null);

@@ -165,6 +165,7 @@
     var intro = null, introDur = 5.8, sweepLobby = false, kpiOn = false;
     // ascenseur : vitesse réelle de la cabine, ressort du corps (inertie, rebond à l'arrêt)
     var lyP = null, lv = 0, lvP = 0, sx = 0, sv = 0, spd = 0;
+    var chr = { a: [0, 0, 0], b: [0, 0, 0] }, tA = [0, 0, 0], tB = [0, 0, 0];
     var lp = new THREE.Vector3(), lt = new THREE.Vector3();
     var G = {
       ctx: ctx, city: city, tower: tower,
@@ -334,6 +335,8 @@
 
       // ascenseur : on sent la cabine partir, filer, freiner, se poser
       var ly = (sg === 3 && NY.SKY && !opt.rm && intro == null) ? NY.SKY.liftY(Tc) : null;
+      // un saut (lien direct, retour en haut) n'est pas une course : pas d'élan fantôme
+      if (ly != null && lyP != null && dt > 0 && Math.abs(ly - lyP) / dt > 250) lyP = null;
       if (ly != null && lyP != null && dt > 0) {
         lv += ((ly - lyP) / dt - lv) * (1 - Math.exp(-dt * 14));
         var acc = NY.clamp((lv - lvP) / dt, -500, 500);
@@ -381,6 +384,12 @@
       adapt += (target - adapt) * (1 - Math.exp(-dt * 1.6));
       var night = sg === 0 ? NY.lerp(.06, .3, NY.smooth(0, 5.5, Tc)) : sg === 1 ? .6 : sg === 2 ? .86 : sg === 3 ? NY.lerp(.8, .95, NY.smooth(10.4, 12.8, Tc)) : NY.lerp(.95, 1, NY.smooth(14.6, 15.5, Tc));
       ctx.setNight(night);
+      // couleur du chapitre : néons, filets, horizon et étalonnage
+      NY.chroma(Tc, chr);
+      for (var ci2 = 0; ci2 < 3; ci2++) { tA[ci2] = chr.a[ci2] / 255; tB[ci2] = chr.b[ci2] / 255; }
+      U.uAcc.value.setRGB(Math.pow(tA[0], 2.2), Math.pow(tA[1], 2.2), Math.pow(tA[2], 2.2));
+      U.uAcc2.value.setRGB(Math.pow(tB[0], 2.2), Math.pow(tB[1], 2.2), Math.pow(tB[2], 2.2));
+      U.uGlow.value.lerp(U.uAcc2.value, .26); U.uHor.value.lerp(U.uAcc.value, .1);
       U.uFogD.value = sg === 0 ? .0016 : sg === 1 ? .0004 : sg === 2 ? .0013 : sg === 3 ? NY.lerp(.0012, .0008, NY.smooth(10.4, 12.6, Tc)) : .00068;
       cam.layers.set(sg === 1 ? 1 : 0);
 
@@ -390,7 +399,7 @@
       if (sky) sky.update(dt, t, Tc, sg);
       G.T = Tc; G.seg = sg; G.lift = sky ? sky.lift : null;
       var inK = sg === 0 ? insideK : 0;
-      ctx.render(sg === 1 ? {
+      var rp = sg === 1 ? {
         thr: 1.25, expo: 1.05, bloom: .75, dof: .4, focus: .5, fade: fade, bars: bars, t: t, warm: .2, vig: .62
       } : sg === 2 ? {
         thr: 1.05, expo: 1.0, bloom: 1.0, dof: Tc < 8.3 ? .2 : .35, focus: .5, fade: fade, bars: bars, t: t, warm: .15, vig: .55
@@ -400,7 +409,9 @@
         thr: NY.lerp(1.1, 1.6, inK), expo: adapt,
         bloom: NY.lerp(.85, .55, inK), dof: NY.lerp(.55, .2, inK),
         focus: .5, fade: fade, bars: bars, t: t, warm: .25 + inK * .3, vig: .5
-      });
+      };
+      rp.tint = tA; rp.tint2 = tB;
+      ctx.render(rp);
     };
     return G;
   };

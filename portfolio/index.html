@@ -215,30 +215,38 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 <!-- IA : le laboratoire créatif -->
 <section class="lobby lab" id="ia" aria-labelledby="ia-h">
   <div class="lb-blk lab-intro" data-t="13.04">
-    <div class="panel">
+    <div class="panel ia-cv">
       <p class="ed-mast r"><span>IA</span><span>Le labo · 56ᵉ étage</span><span>Chap. 05</span></p>
-      <h2 id="ia-h" class="lab-h r">L’intelligence <span>artificielle.</span></h2>
-      <p class="ed-stk ed-stk-s" aria-hidden="true"><b>2 ans</b><span>en autodidacte</span></p>
-      <p class="sr">Deux ans de pratique en autodidacte.</p>
-      <ul class="tools r" aria-label="Outils">
-        <li>ChatGPT</li><li>Claude</li><li>Claude Code</li><li>ElevenLabs</li>
+      <h2 id="ia-h" class="ia-ti"><span>Une idée.</span> <span class="ia-o">Un prompt.</span> <span class="ia-y">Un résultat.</span></h2>
+      <div class="ia-bar" aria-hidden="true"><span class="ia-bk">Demande</span><span class="ia-tx"><span id="ia-typed">Code une appli.</span><i class="ia-car"></i></span><b class="ia-go">↵</b></div>
+      <p class="ed-stk ia-stk" aria-hidden="true"><b>2 ans</b><span>en autodidacte</span></p>
+      <p class="sr">Deux ans de pratique de l’IA, en autodidacte.</p>
+      <ul class="ia-keys" aria-label="Mes outils d’IA">
+        <li style="--kc:#D7FF3A">ChatGPT</li><li style="--kc:#FF8A3D">Claude</li><li style="--kc:#FFD23F">Claude Code</li><li style="--kc:#FF3D8E">ElevenLabs</li>
       </ul>
     </div>
   </div>
   <div class="lb-blk lab-film" data-t="13.3">
-    <div class="trl-wrap">
-      <p class="gal-n r">Bande-annonce · mes réalisations</p>
-      <div class="trl r" id="trl"></div>
+    <div class="panel ia-fil" id="ia-fil">
+      <p class="ed-mast"><span>Demande</span><span>→ résultat</span><span>07 réalisations</span></p>
+      <h3 class="sr">Sept réalisations avec l’IA, de la demande au résultat</h3>
+      <div class="ia-stage">
+        <div class="ia-ask"><p class="ia-n" id="ia-n">01 / 07 · La demande</p><p class="ia-q" id="ia-q" aria-live="polite"></p><p class="ia-tag" id="ia-tag"></p></div>
+        <div class="ia-pile" id="ia-pile"></div>
+      </div>
+      <div class="ia-ctl"><button class="ia-play" id="ia-play" type="button" aria-label="Mettre en pause"><i></i></button><ol class="ia-tabs" id="ia-tabs"></ol></div>
+      <p class="ia-way" aria-hidden="true"><span>Ma méthode</span> Essayer · Corriger · Aller plus loin</p>
     </div>
   </div>
   <div class="lb-blk lab-next" data-t="13.62">
-    <div class="panel">
+    <div class="panel ia-nx">
       <p class="ed-mast r"><span>IA</span><span>Demain, en entreprise</span><span>Chap. 05</span></p>
-      <h3 class="lab-h3 r">Éclairer <span>mes décisions.</span></h3>
-      <ul class="ed-lines ed-num r">
-        <li><b>Visualiser</b><span>Avant d’investir</span></li>
-        <li><b>Automatiser</b><span>Le répétitif</span></li>
-        <li><b>Comparer</b><span>Les options</span></li>
+      <h3 class="ia-ti3">Éclairer <span>mes décisions.</span></h3>
+      <p class="ia-nk">Mes prochaines demandes</p>
+      <ul class="ia-sug">
+        <li style="--kc:#D7FF3A"><i>01</i><b>Visualiser</b><span>avant d’investir</span><kbd aria-hidden="true">↵</kbd></li>
+        <li style="--kc:#FF3D8E"><i>02</i><b>Automatiser</b><span>le répétitif</span><kbd aria-hidden="true">↵</kbd></li>
+        <li style="--kc:#FFD23F"><i>03</i><b>Comparer</b><span>les options</span><kbd aria-hidden="true">↵</kbd></li>
       </ul>
     </div>
   </div>

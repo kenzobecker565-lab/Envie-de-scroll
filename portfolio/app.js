@@ -410,65 +410,107 @@
     }
   }
 
-  /* ================= Laboratoire : bande-annonce de mes réalisations ================= */
+  /* ================= Le labo IA : une idée, un prompt, un résultat =================
+     La couverture tape ses demandes dans une barre de prompt (les touches des outils s'enfoncent à chaque lettre).
+     Le fil montre sept réalisations : la demande s'écrit, puis le résultat est posé sur la pile de réponses
+     et l'écran correspondant s'allume dans le labo 3D. Les demandes résument l'objectif de chaque réalisation. */
   var PROD = [
-    { k: 'Développement d’applications', p: 'Scroll-Up', img: 'scroll_up/01-dessin-piano-ecriture-trois-ecrans-scroll-up', alt: 'Trois écrans de l’application Scroll-Up : dessin, piano, écriture' },
-    { k: 'Création de sites internet', p: 'Ce portfolio', img: 'ambiance/portfolio-site', alt: 'Page d’accueil de ce portfolio' },
-    { k: 'Conception de logos', p: 'Scroll-Up', img: 'scroll_up/02-logo-scroll-up-ruban-ascendant-et-icone', alt: 'Logo Scroll-Up : ruban ascendant et icône', fit: 1 },
-    { k: 'Motion design', p: 'Ce portfolio · ville 3D', img: 'ambiance/portfolio-3d', alt: 'Times Square en 3D dans ce portfolio' },
-    { k: 'Automatisation de documents', p: 'Flunch · prototype', plan: 1, note: 'Prototype · données fictives' },
-    { k: 'Visuels commerciaux', p: 'KB Compagny', img: 'kb_compagny/05-pantalon-taupe-ample-sur-mocassins', alt: 'Visuel de vente KB Compagny : pantalon taupe ample', fit: 1 },
-    { k: 'Présentations professionnelles', p: 'Scroll-Up', img: 'scroll_up/10-scroll-up-04', alt: 'Diapositive de présentation Scroll-Up' }
+    { k: 'Développement d’applications', s: 'Appli', p: 'Scroll-Up', q: 'Une appli qui transforme le scroll en création.', img: 'scroll_up/01-dessin-piano-ecriture-trois-ecrans-scroll-up', alt: 'Trois écrans de l’application Scroll-Up : dessin, piano, écriture', c: '#D7FF3A' },
+    { k: 'Création de sites internet', s: 'Site', p: 'Ce portfolio', q: 'Un portfolio où l’on voyage dans New York.', img: 'ambiance/portfolio-site', alt: 'Page d’accueil de ce portfolio', c: '#FF3D8E' },
+    { k: 'Conception de logos', s: 'Logo', p: 'Scroll-Up', q: 'Un logo qui monte, comme la progression.', img: 'scroll_up/02-logo-scroll-up-ruban-ascendant-et-icone', alt: 'Logo Scroll-Up : ruban ascendant et icône', fit: 1, c: '#FFD23F' },
+    { k: 'Motion design', s: '3D', p: 'Ce portfolio · ville 3D', q: 'Times Square en 3D, en mouvement.', img: 'ambiance/portfolio-3d', alt: 'Times Square en 3D dans ce portfolio', c: '#2EE6A6' },
+    { k: 'Automatisation de documents', s: 'Planning', p: 'Flunch · prototype', q: 'Un planning de la semaine que la RH peut ajuster.', plan: 1, note: 'Prototype · données fictives', c: '#FF8A3D' },
+    { k: 'Visuels commerciaux', s: 'Visuel', p: 'KB Compagny', q: 'Une photo qui montre la coupe du pantalon.', img: 'kb_compagny/05-pantalon-taupe-ample-sur-mocassins', alt: 'Visuel de vente KB Compagny : pantalon taupe ample', fit: 1, c: '#B98BFF' },
+    { k: 'Présentations professionnelles', s: 'Diapos', p: 'Scroll-Up', q: 'Des diapositives pour présenter Scroll-Up.', img: 'scroll_up/10-scroll-up-04', alt: 'Diapositive de présentation Scroll-Up', c: '#4F7BFF' }
   ];
-  (function buildTrailer() {
-    var el = $('#trl'); if (!el) return;
-    var shots = [{ title: 1 }].concat(PROD).concat([{ end: 1 }]);
-    var DUR = shots.map(function (d) { return d.title ? 1.8 : d.end ? 2.4 : 2.1; });
-    var TOT = DUR.reduce(function (a, b) { return a + b; }, 0);
-    function shotHTML(d, i) {
-      if (d.title) return '<div class="tr-shot tr-title"><p class="tr-k">KB · Laboratoire créatif</p><p class="tr-big"><span>Mes</span> <span>réalisations.</span></p></div>';
-      if (d.end) return '<div class="tr-shot tr-end"><p class="tr-big"><span>Essayer.</span> <span>Corriger.</span> <span>Aller plus loin.</span></p><p class="tr-k">ChatGPT · Claude · Claude Code · ElevenLabs</p></div>';
-      var media = d.plan ? '<div class="tr-media tr-plan">' + planHTML(false) + '</div>'
-        : '<div class="tr-media' + (d.fit ? ' tr-fit' : '') + '"><img src="' + img(d.img, 1400) + '" srcset="' + srcset(d.img) + '" sizes="(max-width: 900px) 100vw, 900px" alt="' + esc(d.alt) + '" loading="lazy" decoding="async"></div>';
-      return '<div class="tr-shot">' + media + '<div class="tr-cap"><span class="tr-i">' + String(i).padStart(2, '0') + ' / 07</span><b>' + esc(d.k) + '</b><span class="tr-p">' + esc(d.p) + '</span>' + (d.note ? '<em>' + esc(d.note) + '</em>' : '') + '</div></div>';
-    }
-    el.innerHTML = '<div class="tr-screen">' + shots.map(shotHTML).join('') + '<span class="tr-tc" aria-hidden="true">00:00</span></div>' +
-      '<div class="tr-ctl"><button class="tr-play" type="button" aria-label="Lire la bande-annonce"><i></i></button><span class="tr-bar"><i></i></span><span class="tr-len">' + Math.round(TOT) + ' s</span></div>' +
-      '<ul class="tr-list">' + PROD.map(function (d) { return '<li><b>' + esc(d.k) + '</b><span>' + esc(d.p) + '</span></li>'; }).join('') + '</ul>';
-    var nodes = $$('.tr-shot', el), bar = $('.tr-bar i', el), tc = $('.tr-tc', el), btn = $('.tr-play', el);
-    var t = 0, playing = false, last = 0, cur = -1, seen = false, ended = false;
-    function show(i) { if (i === cur) return; cur = i; nodes.forEach(function (n, k) { n.classList.toggle('on', k === i); n.classList.toggle('past', k < i); }); }
-    function at(tt) { var a = 0; for (var i = 0; i < DUR.length; i++) { a += DUR[i]; if (tt < a) return i; } return DUR.length - 1; }
-    function paint() {
-      show(at(t)); bar.style.transform = 'scaleX(' + (t / TOT).toFixed(4) + ')';
-      tc.textContent = '00:' + String(Math.floor(t)).padStart(2, '0');
-    }
-    function setPlay(on) {
-      playing = on; el.classList.toggle('playing', on);
-      btn.setAttribute('aria-label', on ? 'Mettre en pause la bande-annonce' : (ended ? 'Revoir la bande-annonce' : 'Lire la bande-annonce'));
-      if (on) { last = performance.now(); requestAnimationFrame(tick); }
+  function labPick(i) { if (window.NY && NY.SKY && NY.SKY.labPick) NY.SKY.labPick(i); }
+
+  // couverture : la barre de prompt
+  (function promptBar() {
+    var el = $('#ia-typed'), keys = $$('.ia-keys li'); if (!el) return;
+    var ASK = ['Code une appli.', 'Dessine un logo.', 'Planifie la semaine.', 'Monte une ville en 3D.', 'Rédige mon annonce.'];
+    if (RM || !('IntersectionObserver' in window)) return;
+    var on = false, i = 0, n = ASK[0].length, mode = 'hold', next = 0, kp = null;
+    function press() {
+      if (kp) kp.classList.remove('dn');
+      kp = keys[Math.floor(Math.random() * keys.length)]; if (kp) kp.classList.add('dn');
     }
     function tick(now) {
-      if (!playing) return;
-      t += Math.min(.1, (now - last) / 1000); last = now;
-      if (t >= TOT) { t = TOT - .001; ended = true; el.classList.add('ended'); paint(); setPlay(false); return; }
-      paint(); requestAnimationFrame(tick);
+      if (!on) { if (kp) kp.classList.remove('dn'); return; }
+      requestAnimationFrame(tick);
+      if (now < next) return;
+      var w = ASK[i];
+      if (mode === 'type') { n++; el.textContent = w.slice(0, n); press(); next = now + 55 + Math.random() * 45; if (n >= w.length) { mode = 'hold'; next = now + 1500; el.parentNode.parentNode.classList.add('sent'); } }
+      else if (mode === 'hold') { mode = 'del'; el.parentNode.parentNode.classList.remove('sent'); if (kp) kp.classList.remove('dn'); }
+      else { n = Math.max(0, n - 2); el.textContent = w.slice(0, n); next = now + 22; if (!n) { i = (i + 1) % ASK.length; mode = 'type'; next = now + 260; } }
     }
+    new IntersectionObserver(function (es) {
+      var v = es[0].isIntersecting;
+      if (v && !on) { on = true; next = performance.now() + 700; requestAnimationFrame(tick); } else if (!v) on = false;
+    }, { threshold: .3 }).observe(el.closest('.lb-blk'));
+  })();
+
+  // le fil : demande → résultat
+  (function buildFil() {
+    var box = $('#ia-fil'); if (!box) return;
+    var pile = $('#ia-pile'), q = $('#ia-q'), nEl = $('#ia-n'), tag = $('#ia-tag'), tabs = $('#ia-tabs'), btn = $('#ia-play');
+    pile.innerHTML = PROD.map(function (d, i) {
+      var media = d.plan ? '<div class="ia-med ia-plan">' + planHTML(false) + '</div>'
+        : '<div class="ia-med' + (d.fit ? ' ia-fit' : '') + '"><img src="' + img(d.img, 1400) + '" srcset="' + srcset(d.img) + '" sizes="(max-width: 900px) 92vw, 560px" alt="' + esc(d.alt) + '" loading="lazy" decoding="async"></div>';
+      return '<figure class="ia-card" style="--kc:' + d.c + ';--r:' + ((i % 2 ? 1 : -1) * (2 + (i * 7) % 5)) + 'deg">' + media +
+        '<figcaption><span>Résultat</span><b>' + esc(d.p) + '</b>' + (d.note ? '<em>' + esc(d.note) + '</em>' : '') + '</figcaption></figure>';
+    }).join('');
+    tabs.innerHTML = PROD.map(function (d, i) {
+      return '<li><button type="button" style="--kc:' + d.c + '" aria-label="' + esc(d.k + ' · ' + d.p) + '"><i>' + String(i + 1).padStart(2, '0') + '</i>' + esc(d.s) + '</button></li>';
+    }).join('');
+    var cards = $$('.ia-card', pile), tb = $$('button', tabs);
+    var cur = -1, typed = 0, tT = 0, playing = !RM, vis = false, raf = 0, hold = 0;
+    function show(i, instant) {
+      cur = i; var d = PROD[i];
+      box.style.setProperty('--kc', d.c);
+      nEl.textContent = String(i + 1).padStart(2, '0') + ' / 07 · La demande';
+      tag.innerHTML = '<b>' + esc(d.k) + '</b>';
+      // barre des réalisations trop large (téléphone) : l'onglet actif reste visible, sans faire défiler la page
+      var bt = tb[i], ow = tabs.clientWidth;
+      if (tabs.scrollWidth > ow + 2) tabs.scrollTo({ left: Math.max(0, bt.offsetLeft - tabs.offsetLeft - (ow - bt.offsetWidth) / 2), behavior: instant || RM ? 'auto' : 'smooth' });
+      tb.forEach(function (b, k) { b.classList.toggle('on', k === i); b.classList.toggle('seen', k < i); if (k === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+      cards.forEach(function (c, k) { c.classList.remove('top'); c.classList.toggle('dealt', k < i); c.style.zIndex = k < i ? k + 1 : 0; });
+      box.classList.remove('done');
+      typed = instant ? d.q.length : 0; q.textContent = instant ? d.q : '';
+      if (instant) land();
+      labPick(i);
+    }
+    function land() { var c = cards[cur]; c.classList.add('dealt', 'top'); c.style.zIndex = 20; box.classList.add('done'); hold = performance.now(); }
+    function loop(now) {
+      raf = 0; if (!vis) return;
+      raf = requestAnimationFrame(loop);
+      var d = PROD[cur];
+      if (typed < d.q.length) {
+        if (now - tT > 34) { tT = now; typed = Math.min(d.q.length, typed + (d.q.charAt(typed) === ' ' ? 2 : 1)); q.textContent = d.q.slice(0, typed); if (typed >= d.q.length) land(); }
+      } else if (playing && now - hold > 2600) {
+        if (cur < PROD.length - 1) show(cur + 1); else { playing = false; setBtn(); }
+      }
+    }
+    function setBtn() {
+      var end = !playing && cur === PROD.length - 1 && box.classList.contains('done');
+      btn.classList.toggle('paused', !playing); btn.classList.toggle('again', end);
+      btn.setAttribute('aria-label', playing ? 'Mettre en pause' : end ? 'Revoir depuis le début' : 'Reprendre');
+    }
+    function wake() { if (vis && !raf) raf = requestAnimationFrame(loop); }
+    tb.forEach(function (b, i) { b.addEventListener('click', function () { playing = false; setBtn(); show(i, RM); wake(); }); });
     btn.addEventListener('click', function () {
-      if (ended) { ended = false; el.classList.remove('ended'); t = 0; cur = -1; }
-      setPlay(!playing);
+      if (!playing && cur === PROD.length - 1 && box.classList.contains('done')) { playing = true; show(0, RM); }
+      else playing = !playing;
+      hold = performance.now(); setBtn(); wake();
     });
-    if (RM) { el.classList.add('static'); show(shots.length - 1); bar.style.transform = 'scaleX(1)'; return; }
-    show(0);
-    // lecture automatique quand la bande-annonce est à l'écran, pause sinon : elle ne bloque jamais le défilement
+    if (RM) { playing = false; show(0, true); setBtn(); return; }
+    show(0); setBtn();
+    // le fil se joue quand il est à l'écran et s'arrête sinon : il ne retient jamais le défilement
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        var vis = e.isIntersecting && e.intersectionRatio > .45;
-        if (vis && !playing && !ended && (!seen || el._auto)) { seen = true; el._auto = true; setPlay(true); }
-        else if (!vis && playing) { setPlay(false); el._auto = true; }
-      });
-    }, { threshold: [0, .45, .8] }).observe(el);
-    btn.addEventListener('click', function () { el._auto = playing; });
+      vis = es[0].isIntersecting && es[0].intersectionRatio > .4;
+      if (vis) { labPick(cur); wake(); }
+    }, { threshold: [0, .4, .7] }).observe(box.closest('.lb-blk'));
+    else { vis = true; wake(); }
   })();
 
   /* ================= Compétences : trois postes du bureau ================= */
@@ -581,7 +623,7 @@
       if (c.contains('lb-cards')) return 'stack';
       if (c.contains('lb-who') || c.contains('lb-drive') || c.contains('lb-vision')) return 'door';
       if (c.contains('fl-blk')) return 'drop';
-      if (/\blab-/.test(blk.className)) return 'holo';
+      if (/\blab-/.test(blk.className)) return 'type';
       if (c.contains('sk-blk')) return 'fan';
       return 'rise';
     }
@@ -628,9 +670,9 @@
       if (blk.classList.contains('fl-l') || blk.classList.contains('sk-l') || blk.classList.contains('tp-l') || pn.classList.contains('panel-r') || blk.classList.contains('gal-d')) pn.classList.add('fx-rgt');
       if (!RM) { var sh = document.createElement('i'); sh.className = 'fx-sh'; sh.setAttribute('aria-hidden', 'true'); pn.appendChild(sh); }
       var n = 0;
-      $$('h2:not(.sr), h3, .lift-h, .lab-h, .off-h, .contact-h, .fl-h, .gal-h', pn).forEach(function (h) { n = words(h, n); });
+      $$('h2:not(.sr), h3:not(.sr), .lift-h, .lab-h, .off-h, .contact-h, .fl-h, .gal-h', pn).forEach(function (h) { n = words(h, n); });
       // les éléments d'une carte arrivent l'un après l'autre
-      var kids = $$(k === 'fan' ? '.skp-l > li' : k === 'stack' ? '.wc' : '.kpis > li, .gal-proof, .fl-open, .lab-tools li', pn);
+      var kids = $$(k === 'fan' ? '.skp-l > li' : k === 'stack' ? '.wc' : '.kpis > li, .gal-proof, .fl-open, .ia-keys li, .ia-sug li, .ia-bar', pn);
       kids.forEach(function (c, i) { c.classList.toggle('r', false); c.classList.add('fx-c'); c.style.setProperty('--j', i); });
       if (RM) { pn.classList.add('fx-in'); return; }
       // on observe le bloc, pas la carte : la carte, encore déplacée ou masquée, ne serait jamais « visible »

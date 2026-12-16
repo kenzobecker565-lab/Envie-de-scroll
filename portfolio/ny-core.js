@@ -7,13 +7,13 @@
 
   /* ---------- couleurs des chapitres (interface et 3D) ----------
      rue et hall : cobalt · Mon ADN : violet · projets : magenta · ascension : corail
-     labo IA : cyan · bureau : ambre · sommet : or. Fondu court autour de chaque passage. */
+     labo IA : violet et lime · bureau : ambre · sommet : or. Fondu court autour de chaque passage. */
   NY.CHROMA = [
     [0, '#4F6BFF', '#A06BFF'],
     [5.8, '#A35CFF', '#FF4FB8'],
     [7.8, '#FF3D8E', '#FF8A3D'],
     [10.0, '#FF6A4D', '#FFB23D'],
-    [12.8, '#2ED3E6', '#8B6BFF'],
+    [12.8, '#8A5CFF', '#D7FF3A'],
     [13.86, '#FFB23D', '#FF6A4D'],
     [15.05, '#FFD23F', '#FF8A3D']
   ];

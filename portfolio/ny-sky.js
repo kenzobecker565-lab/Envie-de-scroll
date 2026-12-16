@@ -385,19 +385,22 @@
     var arcR = 15, arcC = V3(0, 0, -497), scrW = 5.4, scrH = scrW * 576 / 1024;
     var bezel = imat(RLab, BODY_.dark);
     var angs = [-.84, -.56, -.28, 0, .28, .56, .84];
+    // l'écran du résultat montré dans le fil (page) s'allume, les autres baissent
+    var scr = [], pick = -1;
+    SKY.labPick = function (i) { pick = i; };
     PROD.forEach(function (d, i) {
       var a = angs[i], T = prodScreen(d, i);
       var x = arcC.x + Math.sin(a) * arcR, z = arcC.z - Math.cos(a) * arcR;
-      var s = mesh(new THREE.PlaneGeometry(scrW, scrH), screenMat(T.tex, 1.25), x, LY + .55 + scrH / 2, z, labG); s.rotation.y = -a;
+      var s = mesh(new THREE.PlaneGeometry(scrW, scrH), screenMat(T.tex, 1.25), x, LY + .55 + scrH / 2, z, labG); s.rotation.y = -a; scr.push(s.material.uniforms.uGain);
       var b = mesh(box(scrW + .14, scrH + .14, .08), bezel, x + Math.sin(a) * .06, LY + .55 + scrH / 2, z - Math.cos(a) * .06, labG); b.rotation.y = -a;
     });
     // console centrale et sculpture lumineuse
     mesh(box(7.5, .82, 1.3), imat(RLab, BODY_.dark), 0, LY + .41, -505, labG);
-    var edgeM = new THREE.ShaderMaterial({ uniforms: U, vertexShader: 'void main(){ gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'void main(){ gl_FragColor = vec4(0.5, 0.9, 3.2, 1.0); }' });
+    var edgeM = new THREE.ShaderMaterial({ uniforms: U, vertexShader: 'void main(){ gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'void main(){ gl_FragColor = vec4(1.6, 0.7, 3.2, 1.0); }' });
     mesh(box(7.52, .03, 1.32), edgeM, 0, LY + .83, -505, labG);
-    var holo = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(1.0, 1)), new THREE.LineBasicMaterial({ color: new THREE.Color(0.55, 0.85, 3.0) }));
+    var holo = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(1.0, 1)), new THREE.LineBasicMaterial({ color: new THREE.Color(1.5, 0.75, 3.0) }));
     holo.position.set(0, LY + 2.05, -505); labG.add(holo);
-    var holo2 = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.OctahedronGeometry(.45, 0)), new THREE.LineBasicMaterial({ color: new THREE.Color(3.0, 2.2, .5) }));
+    var holo2 = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.OctahedronGeometry(.45, 0)), new THREE.LineBasicMaterial({ color: new THREE.Color(2.2, 3.0, .45) }));
     holo2.position.copy(holo.position); labG.add(holo2);
     // trois anneaux holographiques en orbite autour de la sculpture
     var ringM = new THREE.ShaderMaterial({
@@ -584,6 +587,7 @@
       var labOn = sg === 3 && T > 12.6;
       labG.visible = labOn; offG.visible = sg === 4; deckG.visible = sg === 4;
       if (hole) hole.on.value = (labOn || sg === 4) ? 1 : 0;
+      if (labOn) scr.forEach(function (g, i) { var w = pick < 0 ? 1.25 : i === pick ? 1.9 : .8; g.value += (w - g.value) * .08; });
       if (labOn) { holo.rotation.y = t * .35; holo.rotation.x = t * .17; holo2.rotation.y = -t * .8; holo2.position.y = LY + 2.05 + Math.sin(t * 1.3) * .06; holoRings.forEach(function (m, i) { m.rotation.x = Math.PI / 2 + Math.sin(t * .5 + i * 2.1) * .3; m.rotation.y = t * (.3 + i * .15) * (i % 2 ? -1 : 1); }); }
       offDoor(sg === 4 ? NY.smooth(14.9, 15.04, T) : 0);
       goldK.value = sg === 4 ? NY.smooth(15.5, 15.8, T) : 0;

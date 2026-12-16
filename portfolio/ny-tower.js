@@ -40,11 +40,11 @@
         ' float pil = 1.0 - 0.2 * step(0.92, fract(u / cw + 0.04));\n' +
         ' vec3 wall = stone * (amb * (0.7 + 0.5 * cornice) + uSun * uSunI * 0.5 * max(dot(n, uSunDir), 0.0));\n' +
         ' wall *= (v < 13.2 ? rust : 1.0) * pil * (0.88 + 0.24 * vnoise(vec2(u, v) * 0.5));\n' +
-        ' wall += reflCity(reflect(V, n)) * (0.04 + 0.5 * pow(1.0 - max(dot(-V, n), 0.0), 4.0)) * 0.6;\n' +
+        ' wall += reflCity(reflect(V, n)) * (0.04 + 0.5 * pow(max(1.0 - max(dot(-V, n), 0.0), 0.0), 4.0)) * 0.6;\n' +
         ' wall += vec3(0.2, 0.36, 0.5) * (0.22 * exp(-v / 6.0) + 0.5 * exp(-abs(v - 47.0) / 2.0) + 0.25 * exp(-abs(v - 33.0) / 9.0)) * (0.5 + 0.7 * uNight);\n' +
         ' wall += vec3(0.45, 0.7, 0.9) * 0.08 * pow(max(dot(reflect(V, n), normalize(vec3(-uSunDir.x, 0.3, -uSunDir.z))), 0.0), 6.0) * uSunI;\n' +
         ' float r = h21(cell + n.xz * 7.0);\n' +
-        ' vec3 Rr = reflect(V, n); float F = 0.04 + 0.96 * pow(1.0 - max(dot(-V, n), 0.0), 5.0);\n' +
+        ' vec3 Rr = reflect(V, n); float F = 0.04 + 0.96 * pow(max(1.0 - max(dot(-V, n), 0.0), 0.0), 5.0);\n' +
         ' vec3 inner = r > 0.45 && uDetail > 0.5 ? office(vec2((f.x - 0.3) / 0.4, (f.y - 0.18) / 0.68), vec3(dot(V.xz, Tv), V.y, -dot(V, n)), cw * 0.4, fh * 0.68, r, 0.0) : vec3(0.01);\n' +
         ' vec3 pane = inner * 0.8 + reflCity(Rr) * mix(0.25, 1.0, F);\n' +
         ' vec3 col = mix(wall, pane, win);\n' +
@@ -107,7 +107,7 @@
         ' float on = smoothstep(vUv.x - 0.12, vUv.x + 0.02, uOn * 1.15);\n' +
         ' vec3 gold = vec3(0.86, 0.93, 1.0);\n' +
         ' vec3 col = gold * goldEnv(R) * (0.08 + 0.92 * on) * 0.9 + gold * vec3(0.9, 0.95, 1.0) * 1.5 * on;\n' +
-        ' float sw = exp(-pow((vUv.x - uSweep) * 9.0 - (vUv.y - 0.5) * 2.0, 2.0)); col += vec3(1.4, 2.0, 2.4) * sw * on;\n' +
+        ' float sw = exp(-(((vUv.x - uSweep) * 9.0 - (vUv.y - 0.5) * 2.0) * ((vUv.x - uSweep) * 9.0 - (vUv.y - 0.5) * 2.0))); col += vec3(1.4, 2.0, 2.4) * sw * on;\n' +
         ' gl_FragColor = vec4(applyFog(col, vW) * a, a); }'
     });
     nameMat.blending = THREE.CustomBlending; nameMat.blendSrc = THREE.OneFactor; nameMat.blendDst = THREE.OneMinusSrcAlphaFactor;
@@ -149,7 +149,7 @@
         ' float fin = smoothstep(0.42, 0.455, abs(f.x - 0.5));\n' +
         ' float slab = step(f.y, 0.14);\n' +
         ' vec3 R = reflect(V, normalize(n + vec3(Tv.x, 0.0, Tv.y) * (h21(cell) - 0.5) * 0.03));\n' +
-        ' float F = 0.04 + 0.96 * pow(1.0 - max(dot(-V, n), 0.0), 5.0);\n' +
+        ' float F = 0.04 + 0.96 * pow(max(1.0 - max(dot(-V, n), 0.0), 0.0), 5.0);\n' +
         ' float r = h21(cell + vec2(n.x * 5.0, n.z * 3.0));\n' +
         ' float zone = step(0.35, h21(vec2(floor(v / 25.0), floor(u / 12.0))));\n' +
         ' float lit = step(0.52, r) * zone;\n' +
@@ -230,7 +230,7 @@
       '  for (int i = 0; i < 3; i++) {',
       '    float x = ' + (ex - 9) + '.0 + float(i) * 9.0;',
       '    vec3 q = segL(p, vec3(x, 9.2, ' + (Z1 - 8) + '.0), vec3(x, 9.2, ' + (Z0 + 12) + '.0));',
-      '    vec3 l = q - p; float d2 = dot(l, l); l *= inversesqrt(d2);',
+      '    vec3 l = q - p; float d2 = dot(l, l); l *= inversesqrt(max(d2, 1e-4));',
       '    float att = 26.0 / (d2 + 6.0);',
       '    vec3 lc = vec3(0.86, 0.92, 1.0);',
       '    acc += lc * att * max(dot(n, l), 0.0);',
@@ -243,8 +243,8 @@
       '  acc += vec3(0.9, 0.95, 1.0) * cone * 160.0 / (ds * ds) * max(dot(n, ls), 0.0);',
       '  vec3 hs = normalize(ls + V); spec += vec3(0.9, 0.95, 1.0) * cone * 160.0 / (ds * ds) * pow(max(dot(n, hs), 0.0), shin) * (shin + 8.0) / 25.0;',
       '  float fz = clamp((p.z - ' + (Z0) + '.0) / ' + (Z1 - Z0) + '.0, 0.0, 1.0);',
-      '  acc += (uHor * 0.5 + uMid) * 0.35 * pow(fz, 3.0) * (0.5 + 0.5 * max(n.z, 0.0));',
-      '  vec3 F = f0 + (1.0 - f0) * pow(1.0 - max(dot(n, V), 0.0), 5.0);',
+      '  acc += (uHor * 0.5 + uMid) * 0.35 * pow(max(fz, 0.0), 3.0) * (0.5 + 0.5 * max(n.z, 0.0));',
+      '  vec3 F = f0 + (1.0 - f0) * pow(max(1.0 - max(dot(n, V), 0.0), 0.0), 5.0);',
       '  return alb * acc * (1.0 - metal) + spec * F;',
       '}',
       'vec3 lobbyEnv(vec3 R){ float y = R.y; vec3 e = mix(vec3(0.012, 0.016, 0.02), vec3(0.17, 0.26, 0.35), smoothstep(-0.4, 0.8, y)); e += vec3(1.1, 1.7, 2.2) * pow(max(1.0 - abs(y - 0.55) * 6.0, 0.0), 4.0); e += vec3(0.4, 0.6, 0.8) * pow(max(R.z, 0.0), 6.0); return e; }',
@@ -324,7 +324,7 @@
         ' alb = mix(alb, vec3(0.34, 0.62, 0.85), metal);\n' +
         ' vec3 c = lobbyLight(p, n, Vd, alb, mix(0.2, 0.3, metal), metal) + (metal > 0.5 ? alb * lobbyEnv(reflect(Vd, n)) * 0.5 : vec3(0.0));\n' +
         ' c *= 1.0 - seam * 0.5;\n' +
-        ' float F = 0.06 + 0.94 * pow(1.0 - max(-Vd.y, 0.0), 5.0);\n' +
+        ' float F = 0.06 + 0.94 * pow(max(1.0 - max(-Vd.y, 0.0), 0.0), 5.0);\n' +
         ' float refl = mix(0.2, 0.72, F) * (1.0 - metal * 0.6) * (1.0 - seam * 0.6) * (0.85 + 0.15 * fbm3(p.xz * 0.8));\n' +
         ' gl_FragColor = vec4(c, 1.0 - refl); }'
     });
@@ -346,7 +346,7 @@
     var deskZ = Z0 + 14;
     var onyx = lmat(
       ' vec3 p = vW; vec3 c;\n' +
-      ' if (n.z > 0.5) { float v = fbm(vec2(p.x * 0.7, p.y * 2.2)) ; float vein = fbm(vec2(p.x * 2.0 + v * 4.0, p.y * 5.0)); c = vec3(0.26, 0.58, 1.0) * pow(v, 1.6) * (0.4 + 1.2 * vein) * 1.1; c *= 0.55 + 0.45 * smoothstep(0.0, 0.3, p.y); }\n' +
+      ' if (n.z > 0.5) { float v = fbm(vec2(p.x * 0.7, p.y * 2.2)) ; float vein = fbm(vec2(p.x * 2.0 + v * 4.0, p.y * 5.0)); c = vec3(0.26, 0.58, 1.0) * pow(max(v, 0.0), 1.6) * (0.4 + 1.2 * vein) * 1.1; c *= 0.55 + 0.45 * smoothstep(0.0, 0.3, p.y); }\n' +
       ' else if (n.y > 0.5) { vec3 alb = marble(p.xz * 2.0, 1.0); c = lobbyLight(p, n, Vd, alb, 0.1, 0.0) + lobbyEnv(reflect(Vd, n)) * 0.1; }\n' +
       ' else { vec3 alb = vec3(0.35, 0.63, 0.86); c = lobbyLight(p, n, Vd, alb, 0.25, 1.0) + alb * lobbyEnv(reflect(Vd, n)) * 0.6; }\n' +
       ' gl_FragColor = vec4(c, 1.0);');
@@ -382,7 +382,7 @@
         ' vec3 n = normalize(vec3(-ax * 2.2, -ay * 2.2, 1.0));\n' +
         ' vec3 Vd = normalize(vW - cameraPosition); vec3 R = reflect(Vd, n); vec3 gold = vec3(0.38, 0.72, 1.0);\n' +
         ' vec3 c = lobbyLight(vW, n, Vd, gold, 0.18, 1.0) + gold * lobbyEnv(R) * 0.9;\n' +
-        ' float sw = exp(-pow((vUv.x - uSweep) * 6.0 - (vUv.y - 0.5) * 2.0, 2.0)); c += vec3(1.6, 2.4, 3.0) * sw;\n' +
+        ' float sw = exp(-(((vUv.x - uSweep) * 6.0 - (vUv.y - 0.5) * 2.0) * ((vUv.x - uSweep) * 6.0 - (vUv.y - 0.5) * 2.0))); c += vec3(1.6, 2.4, 3.0) * sw;\n' +
         ' gl_FragColor = vec4(c * a, a); }'
     });
     mMat.blending = THREE.CustomBlending; mMat.blendSrc = THREE.OneFactor; mMat.blendDst = THREE.OneMinusSrcAlphaFactor;
@@ -408,7 +408,7 @@
       var m = new THREE.ShaderMaterial({
         uniforms: NY.uni(U, { map: { value: tex } }),
         vertexShader: 'varying vec2 vUv; varying vec3 vW; void main(){ vUv = uv; vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-        fragmentShader: 'uniform sampler2D map; varying vec2 vUv; varying vec3 vW; void main(){ vec3 c = texture2D(map, vUv).rgb; c = pow(c, vec3(2.2)) * 1.5; float px = 0.86 + 0.14 * step(0.2, fract(vUv.x * 450.0)) * step(0.2, fract(vUv.y * 310.0)); gl_FragColor = vec4(c * px, 1.0); }'
+        fragmentShader: 'uniform sampler2D map; varying vec2 vUv; varying vec3 vW; void main(){ vec3 c = texture2D(map, vUv).rgb; c = pow(max(c, 0.0), vec3(2.2)) * 1.5; float px = 0.86 + 0.14 * step(0.2, fract(vUv.x * 450.0)) * step(0.2, fract(vUv.y * 310.0)); gl_FragColor = vec4(c * px, 1.0); }'
       });
       var w = 7, h = w * 620 / 900;
       var mesh = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m);
@@ -459,7 +459,7 @@
       vertexShader: LVS,
       fragmentShader: C + '\n' + NY.FACADE + '\nuniform float uM; varying vec3 vW; varying vec3 vN; varying vec2 vUv;\n' +
         'void main(){ vec3 Vd = normalize(vW - cameraPosition); vec3 n = vec3(0.0, 0.0, 1.0); if (Vd.z > 0.0) n = -n;\n' +
-        ' float F = 0.06 + 0.94 * pow(1.0 - abs(Vd.z), 5.0);\n' +
+        ' float F = 0.06 + 0.94 * pow(max(1.0 - abs(Vd.z), 0.0), 5.0);\n' +
         ' vec3 R = reflect(Vd, n); vec3 rc = Vd.z < 0.0 ? reflCity(R) : vec3(0.16, 0.25, 0.35) * (0.5 + 0.5 * smoothstep(-0.2, 0.6, R.y));\n' +
         ' float a = clamp(F * 0.9 + 0.07, 0.0, 1.0);\n' +
         ' gl_FragColor = vec4(rc * a + vec3(0.004, 0.006, 0.008), a); }'

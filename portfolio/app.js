@@ -79,13 +79,68 @@
     setTimeout(function () { ws.classList.add('done'); }, 900);
     ready();
   }
+  /* ---- écran d'entrée : on prépare New York, puis un clic lance le son et l'ouverture ---- */
+  var gateOn = false, gateT0 = 0, gateReady = false, gateP = 0, gateLast = 0;
+  var wgP = $('#wg-p'), wgN = $('#wg-n'), wgT = $('#wg-t');
+  var GSTEPS = [[0, 'Ouverture du marché'], [.25, 'La rue'], [.5, 'La tour KB'], [.75, 'Times Square'], [.92, 'Le sommet']];
+  function stepGate(now) {
+    if (!gateOn) return;
+    // jamais plus de 6 s d'attente : sur un appareil lent, la 3D finit pendant l'ouverture
+    var target = G && G.progress && now - gateT0 < 6000 ? G.progress() : 1;
+    // progression au temps réel (et non par image) : un appareil lent n'allonge pas l'attente
+    var gdt = Math.min(.25, Math.max(0, (now - (gateLast || now)) / 1000)); gateLast = now;
+    gateP += (target - gateP) * (RM ? 1 : 1 - Math.exp(-gdt * 7));
+    if (target >= 1 && gateP > .985) gateP = 1;
+    if (wgP) wgP.style.transform = 'scaleX(' + gateP.toFixed(3) + ')';
+    if (wgN) wgN.textContent = Math.round(gateP * 100) + ' %';
+    if (wgT) { var lab = GSTEPS[0][1]; GSTEPS.forEach(function (g) { if (gateP >= g[0]) lab = g[1]; }); if (gateP >= 1) lab = 'Séance prête'; if (wgT.textContent !== lab) wgT.textContent = lab; }
+    if (!gateReady && gateP >= 1 && now - gateT0 > 900) {
+      gateReady = true; ws.classList.add('ready');
+      var b = $('#wg-snd'); if (b && !qv.open) try { b.focus({ preventScroll: true }); } catch (e) {}
+    }
+  }
+  function setSound(on) {
+    if (!window.KBSound || !KBSound.ok) return false;
+    var v = KBSound.set(on);
+    if (snd) { snd.setAttribute('aria-pressed', String(v)); snd.title = v ? 'Couper le son' : 'Activer le son'; snd.classList.toggle('on', v); }
+    try { sessionStorage.setItem('kb-snd', v ? '1' : '0'); } catch (e) {}
+    return v;
+  }
+  function enter(sound) {
+    if (!gateOn || !gateReady) return;
+    gateOn = false;
+    try { sessionStorage.setItem('kb-ws', '1'); } catch (e) {}
+    if (sound) { if (window.KBSound) KBSound.quietBell = true; setSound(true); if (window.KBSound) KBSound.quietBell = false; }
+    ws.classList.remove('gate', 'ready');
+    doc.style.overflow = '';
+    if (RM) { ws.classList.add('out'); setTimeout(function () { ws.classList.add('done'); ws.setAttribute('aria-hidden', 'true'); }, 700); ready(); return; }
+    ws.setAttribute('aria-hidden', 'true');
+    startIntro();
+  }
   function runIntro() {
     var seen = false;
-    try { seen = sessionStorage.getItem('kb-ws') === '1'; sessionStorage.setItem('kb-ws', '1'); } catch (e) {}
+    try { seen = sessionStorage.getItem('kb-ws') === '1'; } catch (e) {}
     // lien direct vers une section ou un dossier : on va droit au contenu
-    if (RM || seen || !ws || /[?&]nointro=1/.test(location.search) || /^#[\w-]+$/.test(location.hash)) { if (ws) ws.classList.add('done'); requestAnimationFrame(ready); return; }
+    if (!ws || seen || /[?&]nointro=1/.test(location.search) || /^#[\w-]+$/.test(location.hash)) {
+      if (ws) { ws.classList.add('done'); ws.setAttribute('aria-hidden', 'true'); }
+      requestAnimationFrame(ready);
+      // déjà entré avec le son pendant cette visite : il reprend au premier geste
+      var want = false; try { want = sessionStorage.getItem('kb-snd') === '1'; } catch (e) {}
+      if (want && window.KBSound && KBSound.ok) {
+        var resume = function () { ['pointerdown', 'keydown', 'touchend'].forEach(function (ev) { window.removeEventListener(ev, resume, true); }); if (!KBSound.on) setSound(true); };
+        ['pointerdown', 'keydown', 'touchend'].forEach(function (ev) { window.addEventListener(ev, resume, true); });
+      }
+      return;
+    }
+    gateOn = true; gateT0 = performance.now();
+    ws.classList.add('on', 'gate');
+    doc.style.overflow = 'hidden';
+    $('#wg-snd').addEventListener('click', function (e) { e.stopPropagation(); enter(true); });
+    $('#wg-mute').addEventListener('click', function (e) { e.stopPropagation(); enter(false); });
+    if (!window.KBSound || !KBSound.ok) { $('#wg-snd').hidden = true; $('#wg-mute').textContent = 'Entrer'; }
+  }
+  function startIntro() {
     introOn = true; introT0 = performance.now();
-    ws.classList.add('on');
     if (G) G.intro(true);
     $('#ws-skip').addEventListener('click', function (e) { e.stopPropagation(); endIntro(true); });
     ws.addEventListener('click', function () { endIntro(true); });
@@ -182,7 +237,7 @@
     var cv = S.contact && S.contact.cv;
     if (cv) $('#road-cv').innerHTML = '<a class="btn btn-ghost mag" href="' + esc(cv) + '" download><span>Télécharger mon CV PDF</span></a>';
   })();
-  var liftHud = $('#lift-hud'), lhN = $('#lh-n'), lhA = $('#lh-a'), lhP = $('#lh-p'), lhF = -1;
+  var liftHud = $('#lift-hud'), lhN = $('#lh-n'), lhA = $('#lh-a'), lhP = $('#lh-p'), lhV = $('#lh-v'), lhF = -1, lhS = -1;
   function stepLift(vt) {
     if (!liftHud) return;
     var on = vt > 10.3 && vt < 12.86;
@@ -191,7 +246,14 @@
     var L = G && G.lift, fl, mv;
     if (L) { fl = L.floor; mv = L.moving; }
     else { var k = 0; while (k < LIFT_T.length - 1 && vt > LIFT_T[k] + .14) k++; fl = vt < 10.5 ? 12 : LIFT_F[k]; mv = false; }
-    if (fl !== lhF) { lhN.textContent = fl; lhF = fl; }
+    if (fl !== lhF) {
+      lhN.textContent = fl; lhF = fl;
+      // le chiffre défile : il tombe d'en haut à chaque étage franchi
+      if (mv && !RM) { lhN.classList.remove('tick'); void lhN.offsetWidth; lhN.classList.add('tick'); }
+    }
+    var sp = G ? Math.round(Math.abs(G.liftVel || 0)) : 0;
+    if (sp !== lhS && lhV) { lhV.textContent = sp + ' m/s'; lhS = sp; }
+    liftHud.style.setProperty('--spd', G ? (G.liftSpd || 0).toFixed(3) : 0);
     liftHud.classList.toggle('mv', !!mv);
     lhP.style.transform = 'scaleX(' + clamp((fl - 12) / 44, 0, 1).toFixed(3) + ')';
   }
@@ -376,6 +438,85 @@
     if (c.linkedin) out += '<a class="btn btn-ghost mag" href="' + esc(c.linkedin) + '" target="_blank" rel="noopener"><span>LinkedIn</span></a>';
     if (c.cv) out += '<a class="btn btn-ghost mag" href="' + esc(c.cv) + '" download><span>Télécharger mon CV PDF</span></a>';
     var el = $('#contact-cta'); if (el) el.innerHTML = out;
+  })();
+
+  /* ================= Cartes animées : chaque décor a sa façon de poser ses textes =================
+     hall : la carte pivote comme une porte · chiffres et galerie : distribuées comme des cartes à jouer
+     ascenseur : la plaque d'étage tombe et s'imprime · labo : balayage holographique
+     bureau : les compétences s'ouvrent en éventail · ailleurs : la carte se lève vers nous.
+     Elles rejouent à chaque passage ; un reflet balaie la carte, qui s'incline sous la souris. */
+  (function cardFx() {
+    if (!('IntersectionObserver' in window)) return;
+    function kind(blk) {
+      var c = blk.classList;
+      if (c.contains('lb-kpi') || /\bgal-/.test(blk.className)) return 'deal';
+      if (c.contains('lb-cards')) return 'stack';
+      if (c.contains('lb-who') || c.contains('lb-drive') || c.contains('lb-vision')) return 'door';
+      if (c.contains('fl-blk')) return 'drop';
+      if (/\blab-/.test(blk.className)) return 'holo';
+      if (c.contains('sk-blk')) return 'fan';
+      return 'rise';
+    }
+    // titres : un mot après l'autre (les mots restent des mots : rien ne change pour le calage du texte)
+    function words(el, start) {
+      var i = start || 0;
+      (function walk(n) {
+        Array.prototype.slice.call(n.childNodes).forEach(function (c) {
+          if (c.nodeType === 3) {
+            if (!c.nodeValue.trim()) return;
+            var f = document.createDocumentFragment();
+            c.nodeValue.split(/(\s+)/).forEach(function (w) {
+              if (!w) return;
+              if (/^\s+$/.test(w)) { f.appendChild(document.createTextNode(w)); return; }
+              var sp = document.createElement('span'); sp.className = 'fw'; sp.style.setProperty('--i', i++); sp.textContent = w; f.appendChild(sp);
+            });
+            c.parentNode.replaceChild(f, c);
+          } else if (c.nodeType === 1 && !c.classList.contains('fw')) {
+            // texte en dégradé (or) : on l'anime d'un bloc pour garder le dégradé intact
+            var cs = getComputedStyle(c), clip = cs.webkitBackgroundClip || cs.backgroundClip;
+            if (clip === 'text') { c.classList.add('fw'); c.style.setProperty('--i', i++); } else walk(c);
+          }
+        });
+      })(el);
+      return i;
+    }
+    var fxIO = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var el = e.target._fxp || e.target;
+        if (e.isIntersecting && e.intersectionRatio >= .18) { if (!el.classList.contains('fx-in')) { el.classList.add('fx-in'); el.classList.toggle('fx-out', false); } }
+        else if (!e.isIntersecting && el.classList.contains('fx-in')) { el.classList.toggle('fx-in', false); el.classList.add('fx-out'); }
+      });
+    }, { threshold: [0, .18, .4] });
+    $$('.lobby .lb-blk').forEach(function (blk) {
+      var pn = blk.querySelector('.panel, .trl'); if (!pn || pn._fx) return;
+      pn._fx = 1;
+      var k = kind(blk);
+      pn.classList.toggle('r', false);
+      pn.classList.add('fx', 'fx-' + k);
+      // côté de la charnière : là où la carte touche le bord de l'écran
+      if (blk.classList.contains('fl-l') || blk.classList.contains('sk-l') || blk.classList.contains('tp-l') || pn.classList.contains('panel-r') || blk.classList.contains('gal-d')) pn.classList.add('fx-rgt');
+      if (!RM) { var sh = document.createElement('i'); sh.className = 'fx-sh'; sh.setAttribute('aria-hidden', 'true'); pn.appendChild(sh); }
+      var n = 0;
+      $$('h2:not(.sr), h3, .lift-h, .lab-h, .off-h, .contact-h, .fl-h, .gal-h', pn).forEach(function (h) { n = words(h, n); });
+      // les éléments d'une carte arrivent l'un après l'autre
+      var kids = $$(k === 'fan' ? '.skp-l > li' : k === 'stack' ? '.wc' : '.kpis > li, .gal-proof, .fl-open, .lab-tools li', pn);
+      kids.forEach(function (c, i) { c.classList.toggle('r', false); c.classList.add('fx-c'); c.style.setProperty('--j', i); });
+      if (RM) { pn.classList.add('fx-in'); return; }
+      // on observe le bloc, pas la carte : la carte, encore déplacée ou masquée, ne serait jamais « visible »
+      blk._fxp = pn; fxIO.observe(blk);
+      if (FINE) {
+        pn.addEventListener('pointermove', function (e) {
+          var b = pn.getBoundingClientRect(), x = (e.clientX - b.left) / b.width - .5, y = (e.clientY - b.top) / b.height - .5;
+          pn.style.setProperty('--ty', (x * 7).toFixed(2)); pn.style.setProperty('--tx', (-y * 6).toFixed(2));
+          pn.style.setProperty('--gx', ((x + .5) * 100).toFixed(1) + '%'); pn.style.setProperty('--gy', ((y + .5) * 100).toFixed(1) + '%');
+          pn.classList.add('fx-hov');
+        });
+        pn.addEventListener('pointerleave', function () { pn.style.setProperty('--tx', 0); pn.style.setProperty('--ty', 0); pn.classList.toggle('fx-hov', false); });
+      }
+    });
+    // les grandes phrases du sommet arrivent aussi mot à mot
+    $$('.roof-k').forEach(function (el) { words(el, 0); el.classList.add('fx-words'); if (RM) el.classList.add('fx-in'); else fxIO.observe(el); });
+    $$('.sig').forEach(function (el) { el.classList.add('fx-lines'); if (RM) el.classList.add('fx-in'); else fxIO.observe(el); });
   })();
 
   /* ================= Révélations à observer ================= */
@@ -732,11 +873,7 @@
   var snd = $('#snd');
   if (snd) {
     if (!window.KBSound || !KBSound.ok) snd.hidden = true;
-    snd.addEventListener('click', function () {
-      var on = KBSound.set(!KBSound.on);
-      snd.setAttribute('aria-pressed', String(on)); snd.title = on ? 'Couper le son' : 'Activer le son';
-      snd.classList.toggle('on', on);
-    });
+    snd.addEventListener('click', function () { setSound(!KBSound.on); });
   }
 
   /* ================= Textes qui tiennent dans leur cadre ================= */
@@ -789,13 +926,14 @@
     measureTapes(); measureMarks();
     if (G) G.resize(W, H);
   }
-  var glFirst = true, glReady = false, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0, wasMv = false;
+  var glFirst = true, glReady = false, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0, wasMv = false, lastWh = 0;
   function loop(now) {
     requestAnimationFrame(loop);
     sy = window.scrollY || window.pageYOffset || 0;
     vel = lerp(vel, sy - lastSy, .25); lastSy = sy;
     var p = clamp(sy / docH, 0, 1);
     var T = scrollT();
+    stepGate(now);
     stepIntro(now);
 
     // bandeaux
@@ -829,7 +967,14 @@
       if (window.KBSound && KBSound.on) {
         KBSound.scene(G.T, (G.seg === 1 || (G.seg === 3 && G.T > 12.8) || (G.seg === 4 && G.T < 15.05) || G.tower.inside(G.ctx.cam.position)) ? 1 : 0, now);
         var door = (G.T > 2.85 && G.T < 3.4) || (G.T > 10.36 && G.T < 10.46) || (G.T > 12.72 && G.T < 12.84) || (G.T > 14.9 && G.T < 15.04) ? 1 : 0; if (door && !lastDoor) KBSound.door(); lastDoor = door;
-        if (G.lift && KBSound.lift) { var mv = G.lift.moving && G.seg === 3; KBSound.lift(mv); if (!mv && wasMv && G.seg === 3) KBSound.ding(); wasMv = mv; }
+        if (G.lift && KBSound.lift) {
+          // élan de la cabine (avec hystérésis : pas de « ding » en rafale)
+          var ls = G.seg === 3 ? (G.liftSpd || 0) : 0, mv = wasMv ? ls > .025 : ls > .07;
+          KBSound.lift(mv, ls);
+          if (mv && !wasMv && now - lastWh > 700) { KBSound.whoosh(.9, true); lastWh = now; }
+          if (!mv && wasMv && G.seg === 3) KBSound.ding();
+          wasMv = mv;
+        }
         var cut = G.seg || 0; if (cut !== wasCut) KBSound.whoosh(1.3, cut > wasCut); wasCut = cut;
       }
     }

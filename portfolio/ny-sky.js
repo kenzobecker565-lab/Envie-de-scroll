@@ -54,7 +54,7 @@
       '  vec3 acc = (uMid * 0.25 + uHor * 0.2 + vec3(0.04, 0.07, 0.16) * uNight) * (0.45 + 0.55 * max(n.y, 0.0));',
       '  spec = vec3(0.0);',
       '  for (int i = 0; i < 4; i++) {',
-      '    vec3 l = uLp[i] - p; float d2 = dot(l, l); l *= inversesqrt(d2);',
+      '    vec3 l = uLp[i] - p; float d2 = dot(l, l); l *= inversesqrt(max(d2, 1e-4));',
       '    float att = 1.0 / (d2 * 0.06 + 1.0);',
       '    acc += uLc[i] * att * max(dot(n, l), 0.0);',
       '    vec3 h = normalize(l + V); spec += uLc[i] * att * pow(max(dot(n, h), 0.0), shin) * ks;',
@@ -62,7 +62,7 @@
       '  if (uStrip.z > 0.0) {',
       '    float zl = floor(p.z / uStrip.y + 0.5) * uStrip.y;',
       '    for (int k = -1; k <= 1; k++) {',
-      '      vec3 q = vec3(p.x, uStrip.x, zl + float(k) * uStrip.y); vec3 l = q - p; float d2 = dot(l, l); l *= inversesqrt(d2);',
+      '      vec3 q = vec3(p.x, uStrip.x, zl + float(k) * uStrip.y); vec3 l = q - p; float d2 = dot(l, l); l *= inversesqrt(max(d2, 1e-4));',
       '      float att = uStrip.z / (d2 + 2.0);',
       '      acc += uStripC * att * max(dot(n, l), 0.0);',
       '      vec3 h = normalize(l + V); spec += uStripC * att * pow(max(dot(n, h), 0.0), shin) * ks;',
@@ -73,7 +73,7 @@
       'float grain(vec2 p){ return fbm3(p); }'
     ].join('\n');
     var IVS = 'varying vec3 vW; varying vec3 vN; varying vec2 vUv; void main(){ vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; vN = normalize(mat3(modelMatrix) * normal); vUv = uv; gl_Position = projectionMatrix * viewMatrix * w; }';
-    var HEAD = 'void main(){ vec3 p = vW; vec3 Vd = normalize(p - cameraPosition); vec3 V = -Vd; vec3 n = normalize(vN); if (dot(n, V) < 0.0) n = -n; vec3 R = reflect(Vd, n); float F = 0.04 + 0.96 * pow(1.0 - max(dot(n, V), 0.0), 5.0); vec3 sp;\n';
+    var HEAD = 'void main(){ vec3 p = vW; vec3 Vd = normalize(p - cameraPosition); vec3 V = -Vd; vec3 n = normalize(vN); if (dot(n, V) < 0.0) n = -n; vec3 R = reflect(Vd, n); float F = 0.04 + 0.96 * pow(max(1.0 - max(dot(n, V), 0.0), 0.0), 5.0); vec3 sp;\n';
     function room(lights, strip, stripC) {
       var lp = [], lc = [];
       for (var i = 0; i < 4; i++) { var L = lights[i] || [[0, -9999, 0], [0, 0, 0]]; lp.push(V3(L[0][0], L[0][1], L[0][2])); lc.push(V3(L[1][0], L[1][1], L[1][2])); }
@@ -159,7 +159,7 @@
         uniforms: NY.uni(U, { map: { value: tex }, uGain: { value: gain || 1.4 } }),
         vertexShader: 'varying vec2 vUv; varying vec3 vW; void main(){ vUv = uv; vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
         fragmentShader: C + '\nuniform sampler2D map; uniform float uGain; varying vec2 vUv; varying vec3 vW;\n' +
-          'void main(){ vec3 c = pow(texture2D(map, vUv).rgb, vec3(2.2)) * uGain; float s = 0.94 + 0.06 * smoothstep(0.0, 0.04, abs(fract(vUv.y * 0.5 - uTime * 0.05) - 0.5)); gl_FragColor = vec4(applyFog(c * s, vW), 1.0); }'
+          'void main(){ vec3 c = pow(max(texture2D(map, vUv).rgb, 0.0), vec3(2.2)) * uGain; float s = 0.94 + 0.06 * smoothstep(0.0, 0.04, abs(fract(vUv.y * 0.5 - uTime * 0.05) - 0.5)); gl_FragColor = vec4(applyFog(c * s, vW), 1.0); }'
       });
     }
     function cover(c, im, x, y, w, h, fit) {
@@ -280,6 +280,38 @@
     var indB = mesh(new THREE.PlaneGeometry(.62, .2), indMat, -hw + .08, 1.55, hd - .5, cab); indB.rotation.y = Math.PI / 2;
     var indC = mesh(new THREE.PlaneGeometry(.9, .28), indMat, 0, DH + .42, -hd + .06, cab);
     cab.position.set(LF.x, LF.base, LF.zc);
+    // traînées de lumière : les feux de la gaine et de la façade défilent quand la cabine file
+    var rush = (function () {
+      var N = 120, pos = [], sd = [], idx = [], rnd = (function (a) { return function () { a = (a * 16807) % 2147483647; return (a - 1) / 2147483646; }; })(77);
+      for (var i = 0; i < N; i++) {
+        var side = rnd() < .5 ? -1 : 1, near = rnd() < .55;
+        var x = near ? side * (1.1 + rnd() * 3.2) : (rnd() * 2 - 1) * 11;
+        var z = near ? hd + .5 + rnd() * 2.5 : hd + 3 + rnd() * 10;
+        var w = near ? .025 + rnd() * .03 : .07 + rnd() * .1, ph = rnd() * 40, warm = rnd() < .22 ? 1 : 0;
+        [[-.5, -.5], [.5, -.5], [.5, .5], [-.5, .5]].forEach(function (c) { pos.push(c[0], c[1], 0); sd.push(x, z, ph, w + warm * 10); });
+        var b = i * 4; idx.push(b, b + 1, b + 2, b, b + 2, b + 3);
+      }
+      var g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+      g.setAttribute('aS', new THREE.Float32BufferAttribute(sd, 4));
+      g.setIndex(idx);
+      var uY = { value: 0 }, uSpd = { value: 0 };
+      var m = new THREE.Mesh(g, new THREE.ShaderMaterial({
+        uniforms: { uY: uY, uSpd: uSpd }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+        vertexShader: 'attribute vec4 aS; uniform float uY, uSpd; varying vec2 vQ; varying float vA, vW;\n' +
+          'void main(){ float R = 40.0; float yy = mod(aS.z - uY * 1.0, R) - R * 0.5;\n' +
+          ' float len = 0.25 + uSpd * 7.0; float wd = mod(aS.w, 10.0); vW = step(9.0, aS.w);\n' +
+          ' vec3 p = vec3(aS.x + position.x * wd, 1.6 + yy + position.y * len, aS.y);\n' +
+          ' vQ = position.xy; vA = uSpd * (1.0 - smoothstep(R * 0.28, R * 0.5, abs(yy)));\n' +
+          ' gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0); }',
+        fragmentShader: 'varying vec2 vQ; varying float vA, vW;\n' +
+          'void main(){ float a = (1.0 - abs(vQ.x) * 2.0) * (1.0 - smoothstep(0.3, 0.5, abs(vQ.y))) * (0.25 + 0.75 * (0.5 - vQ.y));\n' +
+          ' vec3 c = mix(vec3(0.45, 0.65, 1.6), vec3(1.6, 1.1, 0.4), vW);\n' +
+          ' gl_FragColor = vec4(c * clamp(a, 0.0, 1.0) * vA * 1.5, 1.0); }'
+      }));
+      m.frustumCulled = false; m.renderOrder = 6; m.visible = false; cab.add(m);
+      return { m: m, uY: uY, uSpd: uSpd };
+    })();
 
     /* ================= le laboratoire créatif (56ᵉ étage) ================= */
     var labG = new THREE.Group(); labG.name = 'lab'; scene.add(labG);
@@ -489,7 +521,7 @@
         ' vec3 n = normalize(vec3(-ax * 1.8, -ay * 1.8, 1.0)); vec3 V = normalize(vW - cameraPosition); vec3 R = reflect(V, n);\n' +
         ' vec3 env = mix(vec3(0.05, 0.03, 0.01), vec3(1.6, 1.15, 0.5), smoothstep(-0.3, 0.6, R.y)) + vec3(2.4, 1.9, 1.0) * pow(max(1.0 - abs(R.y - 0.2) * 6.0, 0.0), 4.0);\n' +
         ' float on = smoothstep(vUv.y - 0.15, vUv.y + 0.02, uOn * 1.2);\n' +
-        ' float sw = exp(-pow((vUv.x + vUv.y * 0.6 - uOn * 2.2 + 0.3) * 5.0, 2.0));\n' +
+        ' float sw = exp(-(((vUv.x + vUv.y * 0.6 - uOn * 2.2 + 0.3) * 5.0) * ((vUv.x + vUv.y * 0.6 - uOn * 2.2 + 0.3) * 5.0)));\n' +
         ' vec3 col = vec3(1.0, 0.78, 0.32) * env * 0.9 + vec3(1.0, 0.8, 0.35) * 0.7 + vec3(3.0, 2.4, 1.2) * sw;\n' +
         ' float A = a * on; gl_FragColor = vec4(applyFog(col, vW) * A, A); }'
     });
@@ -511,6 +543,11 @@
       var moving = Math.abs(y - api.lift.y) > .002;
       api.lift.y = y; api.lift.moving = moving; api.lift.floor = SKY.floor(y);
       cab.position.y = y;
+      // vitesse réelle (m/s) : nourrit les traînées de lumière
+      var vNow = dt > 0 ? (y - (api.lift._py == null ? y : api.lift._py)) / dt : 0; api.lift._py = y;
+      api.lift.vel = (api.lift.vel || 0) + (vNow - (api.lift.vel || 0)) * (1 - Math.exp(-dt * 10));
+      var rs = sg === 3 ? NY.clamp(Math.abs(api.lift.vel) / 28, 0, 1) : 0;
+      rush.uSpd.value = rs; rush.uY.value = y; rush.m.visible = rs > .01;
       var l0 = RL.uLp.value; l0[0].set(LF.x, y + 3.05, LF.zc); l0[1].set(LF.x, y + 3.05, LF.zc + 1.2);
       if (api.lift.floor !== indF || (moving ? 1 : 0) !== indMove) { indF = api.lift.floor; indMove = moving ? 1 : 0; drawInd(indF, moving); }
       frontDoor(sg === 3 ? 1 - NY.smooth(10.36, 10.46, T) : sg < 3 ? 1 : 0);

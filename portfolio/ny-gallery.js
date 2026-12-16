@@ -106,7 +106,7 @@
       ' vec3 sp; vec3 c = alb * spotsAt(p, n, V, 10.0, sp) * 1.4;\n' +
       ' vec2 uv = vec2((p.x + ' + RX.toFixed(1) + ') / ' + (2 * RX).toFixed(1) + ', (p.y - ' + (FY + 5.5).toFixed(1) + ') / 11.0);\n' +
       ' float a = (uv.y > 0.0 && uv.y < 1.0) ? texture2D(tW, uv).a : 0.0;\n' +
-      ' float k = uFocus.x * exp(-pow((p.x - ' + SX[0].toFixed(1) + ') / 12.0, 2.0)) + uFocus.y * exp(-pow((p.x - ' + SX[1].toFixed(1) + ') / 12.0, 2.0)) + uFocus.z * exp(-pow((p.x - ' + SX[2].toFixed(1) + ') / 12.0, 2.0));\n' +
+      ' float k = uFocus.x * exp(-(((p.x - ' + SX[0].toFixed(1) + ') / 12.0) * ((p.x - ' + SX[0].toFixed(1) + ') / 12.0))) + uFocus.y * exp(-(((p.x - ' + SX[1].toFixed(1) + ') / 12.0) * ((p.x - ' + SX[1].toFixed(1) + ') / 12.0))) + uFocus.z * exp(-(((p.x - ' + SX[2].toFixed(1) + ') / 12.0) * ((p.x - ' + SX[2].toFixed(1) + ') / 12.0)));\n' +
       ' c += a * mix(vec3(0.05, 0.09, 0.22), vec3(0.6, 0.85, 2.6), k);\n' +
       ' gl_FragColor = vec4(c, 1.0);',
       { tW: { value: wtex } }, { pre: 'uniform sampler2D tW;' }
@@ -138,9 +138,9 @@
     var kingGeo = new THREE.LatheGeometry(prof.map(function (q) { return new THREE.Vector2(q[0], q[1]); }), 64);
     var chrome = gmat(
       ' vec3 sp; vec3 d = spotsAt(p, n, V, 320.0, sp);\n' +
-      ' vec3 R = reflect(Vd, n); float F = 0.55 + 0.45 * pow(1.0 - max(dot(n, V), 0.0), 4.0);\n' +
+      ' vec3 R = reflect(Vd, n); float F = 0.55 + 0.45 * pow(max(1.0 - max(dot(n, V), 0.0), 0.0), 4.0);\n' +
       ' vec3 c = vec3(0.82, 0.88, 1.0) * studio(R) * F * 1.15 + sp * vec3(0.9, 0.95, 1.0) * 0.9 + d * 0.03;\n' +
-      ' c += vec3(0.3, 0.5, 1.5) * pow(1.0 - max(dot(n, V), 0.0), 3.0) * 0.25;\n' +
+      ' c += vec3(0.3, 0.5, 1.5) * pow(max(1.0 - max(dot(n, V), 0.0), 0.0), 3.0) * 0.25;\n' +
       ' gl_FragColor = vec4(c, 1.0);'
     );
     var KS = 1.25, ky = PH;
@@ -167,7 +167,7 @@
     var rockMat = gmat(
       ' vec3 sp; vec3 d = spotsAt(p, n, V, 30.0, sp);\n' +
       ' float g = n3d(p * 1.6); vec3 alb = mix(vec3(0.02, 0.022, 0.03), vec3(0.07, 0.075, 0.09), g);\n' +
-      ' vec3 c = alb * d * 1.3 + sp * 0.06 + vec3(0.1, 0.2, 0.6) * pow(1.0 - max(dot(n, V), 0.0), 3.0) * 0.18;\n' +
+      ' vec3 c = alb * d * 1.3 + sp * 0.06 + vec3(0.1, 0.2, 0.6) * pow(max(1.0 - max(dot(n, V), 0.0), 0.0), 3.0) * 0.18;\n' +
       ' // fissures lumineuses autour du diamant\n' +
       ' float dd = length(p - uD); float nz = n3d(p * 1.3); float cr = 1.0 - smoothstep(0.0, 0.014, abs(nz - 0.5));\n' +
       ' c += vec3(0.75, 0.88, 1.2) * cr * exp(-dd * 1.1) * (1.6 + uPulse * 1.2) + vec3(0.2, 0.35, 0.9) * exp(-dd * 1.8) * 0.35;\n' +
@@ -179,7 +179,7 @@
     var dprof = [[0, -1.55], [1.62, -.02], [1.66, .1], [1.08, .66], [0, .66]];
     var diaGeo = flat(new THREE.LatheGeometry(dprof.map(function (q) { return new THREE.Vector2(q[0], q[1]); }), 16));
     var diaMat = gmat(
-      ' vec3 R = reflect(Vd, n); float cosT = max(dot(n, V), 0.0); float F = 0.17 + 0.83 * pow(1.0 - cosT, 5.0);\n' +
+      ' vec3 R = reflect(Vd, n); float cosT = max(dot(n, V), 0.0); float F = 0.17 + 0.83 * pow(max(1.0 - cosT, 0.0), 5.0);\n' +
       ' vec3 tr = refract(Vd, n, 1.0 / 2.42);\n' +
       ' vec3 inner = vec3(studio(normalize(tr + vec3(0.06, 0.0, 0.0))).r, studio(tr).g, studio(normalize(tr - vec3(0.06, 0.0, 0.0))).b);\n' +
       ' vec3 sp; vec3 d = spotsAt(p, n, V, 900.0, sp);\n' +
@@ -194,7 +194,7 @@
     /* ---------- 3 · l'escalier doré qui monte vers la lumière ---------- */
     var gold = gmat(
       ' vec3 sp; vec3 d = spotsAt(p, n, V, 260.0, sp);\n' +
-      ' vec3 R = reflect(Vd, n); float F = 0.6 + 0.4 * pow(1.0 - max(dot(n, V), 0.0), 4.0);\n' +
+      ' vec3 R = reflect(Vd, n); float F = 0.6 + 0.4 * pow(max(1.0 - max(dot(n, V), 0.0), 0.0), 4.0);\n' +
       ' vec3 g = vec3(1.0, 0.74, 0.26);\n' +
       ' vec3 c = g * studio(R) * F * 1.25 + g * sp * 1.1 + g * d * 0.08;\n' +
       ' c += g * 1.6 * smoothstep(' + (FY + 9).toFixed(1) + ', ' + (FY + 16).toFixed(1) + ', p.y) * (0.6 + 0.4 * uPulse);\n' +
@@ -214,7 +214,7 @@
     var beamMat = new THREE.ShaderMaterial({
       uniforms: { uPulse: glow, uTime: U.uTime }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-      fragmentShader: 'uniform float uPulse; uniform float uTime; varying vec2 vUv; void main(){ float e = pow(sin(vUv.x * 3.14159), 3.0); float a = e * smoothstep(0.0, 1.0, vUv.y) * (0.05 + 0.07 * uPulse); gl_FragColor = vec4(vec3(1.0, 0.82, 0.45) * a, 1.0); }'
+      fragmentShader: 'uniform float uPulse; uniform float uTime; varying vec2 vUv; void main(){ float e = pow(max(sin(vUv.x * 3.14159), 0.0), 3.0); float a = e * smoothstep(0.0, 1.0, vUv.y) * (0.05 + 0.07 * uPulse); gl_FragColor = vec4(vec3(1.0, 0.82, 0.45) * a, 1.0); }'
     });
     var beam = new THREE.Mesh(new THREE.CylinderGeometry(2.6, 3.4, 12, 32, 1, true), beamMat);
     beam.position.set(SX[2], FY + 13, SZ); group.add(beam);
@@ -222,7 +222,7 @@
     var coneMat = new THREE.ShaderMaterial({
       uniforms: { uFocus: focus }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
       vertexShader: 'varying vec2 vUv; varying float vI; attribute float aI; void main(){ vUv = uv; vI = aI; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-      fragmentShader: 'uniform vec3 uFocus; varying vec2 vUv; varying float vI; void main(){ float k = vI < 0.5 ? uFocus.x : (vI < 1.5 ? uFocus.y : uFocus.z); float e = pow(sin(vUv.x * 3.14159), 2.0); float a = e * pow(vUv.y, 1.6) * (0.012 + 0.05 * k); gl_FragColor = vec4(vec3(0.75, 0.85, 1.0) * a, 1.0); }'
+      fragmentShader: 'uniform vec3 uFocus; varying vec2 vUv; varying float vI; void main(){ float k = vI < 0.5 ? uFocus.x : (vI < 1.5 ? uFocus.y : uFocus.z); float e = ((sin(vUv.x * 3.14159)) * (sin(vUv.x * 3.14159))); float a = e * pow(max(vUv.y, 0.0), 1.6) * (0.012 + 0.05 * k); gl_FragColor = vec4(vec3(0.75, 0.85, 1.0) * a, 1.0); }'
     });
     SX.forEach(function (x, i) {
       var g = new THREE.CylinderGeometry(.6, 5.2, 16.5, 32, 1, true);
@@ -240,7 +240,7 @@
         ' vec3 alb = vec3(0.008, 0.01, 0.016) * (0.8 + 0.4 * fbm3(p.xz * 0.4));\n' +
         ' vec3 sp; vec3 c = alb * spotsAt(p, n, V, 60.0, sp) * 1.5 + sp * 0.1;\n' +
         ' c += vec3(0.25, 0.45, 1.4) * seam * 0.03;\n' +
-        ' float F = 0.05 + 0.95 * pow(1.0 - max(-Vd.y, 0.0), 5.0);\n' +
+        ' float F = 0.05 + 0.95 * pow(max(1.0 - max(-Vd.y, 0.0), 0.0), 5.0);\n' +
         ' float refl = mix(0.38, 0.8, F) * (1.0 - seam * 0.5);\n' +
         ' gl_FragColor = vec4(c, 1.0 - refl); }'
     });

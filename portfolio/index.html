@@ -14,12 +14,24 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,400..900&family=JetBrains+Mono:wght@500;700&display=swap">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(){var d=document.documentElement,s=false;d.classList.add('js');try{s=sessionStorage.getItem('kb-ws')==='1'}catch(e){}
+if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.classList.add('nogate');})()</script>
 </head>
 <body>
 
 <!-- Ouverture : Bienvenue à Wall Street -->
-<div class="ws" id="ws" aria-hidden="true">
+<div class="ws gate" id="ws" role="dialog" aria-modal="true" aria-labelledby="wg-h">
+  <div class="ws-gate" id="ws-gate">
+    <p class="wg-k">L’ascension · Portfolio 2026</p>
+    <p class="wg-h" id="wg-h"><span>Kenzo</span> <em>Becker</em></p>
+    <p class="wg-sub">Un voyage en 3D dans New York, de la rue jusqu’au sommet.</p>
+    <div class="wg-load" aria-hidden="true"><div class="wg-bar"><i id="wg-p"></i></div><p class="wg-st"><span id="wg-t">Ouverture du marché</span><b id="wg-n">0 %</b></p></div>
+    <div class="wg-go">
+      <button class="wg-in" id="wg-snd" type="button"><span>Entrer avec le son</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      <button class="wg-mute" id="wg-mute" type="button">Entrer sans le son</button>
+    </div>
+    <p class="wg-hint">Casque conseillé · Faites défiler pour avancer</p>
+  </div>
   <div class="ws-grid"></div>
   <p class="ws-top"><span>Wall Street · New York</span><span class="ws-live"><i></i><b id="ws-state">Pré-ouverture</b></span></p>
   <p class="ws-clock" id="ws-clock">08:59:57</p>
@@ -299,7 +311,7 @@
 
 </main>
 
-<div class="lift-hud" id="lift-hud" aria-hidden="true"><span class="lh-k">Ascenseur</span><b id="lh-n">12</b><i id="lh-a"></i><span class="lh-bar"><i id="lh-p"></i></span></div>
+<div class="lift-hud" id="lift-hud" aria-hidden="true"><span class="lh-k">Ascenseur<em id="lh-v">0 m/s</em></span><b id="lh-n">12</b><i id="lh-a"></i><span class="lh-bar"><i id="lh-p"></i></span></div>
 
 <!-- Dossier projet -->
 <div class="deal" id="deal" role="dialog" aria-modal="true" aria-labelledby="deal-title" hidden>

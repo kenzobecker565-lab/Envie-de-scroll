@@ -64,7 +64,7 @@
         uniforms: NY.uni(U, Object.assign({ map: { value: tex }, uGain: { value: gain || 1.6 }, uOff: { value: 0 }, uRep: { value: 1 } }, extra || {})),
         vertexShader: scrVS,
         fragmentShader: C + '\nuniform sampler2D map; uniform float uGain; uniform float uOff; uniform float uRep; varying vec2 vUv; varying vec3 vW;\n' +
-          'void main(){ vec2 uv = vec2(fract(vUv.x * uRep + uOff), vUv.y); vec3 c = texture2D(map, uv).rgb; c = pow(c, vec3(2.2));\n' +
+          'void main(){ vec2 uv = vec2(fract(vUv.x * uRep + uOff), vUv.y); vec3 c = texture2D(map, uv).rgb; c = pow(max(c, 0.0), vec3(2.2));\n' +
           ' float d = length(vW - cameraPosition);\n' +
           ' vec2 g = fract(vUv * vec2(' + cols.toFixed(1) + ', ' + rows.toFixed(1) + ')); float led = smoothstep(0.62, 0.25, length(g - 0.5));\n' +
           ' c *= mix(1.0, 0.45 + 1.1 * led, clamp(1.0 - d / 90.0, 0.0, 1.0) * 0.7);\n' +
@@ -172,7 +172,7 @@
       var gm = new THREE.ShaderMaterial({
         uniforms: { uC: { value: NY.lin(d.color) } }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
         vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-        fragmentShader: 'uniform vec3 uC; varying vec2 vUv; void main(){ float a = pow(1.0 - vUv.x, 1.6) * pow(sin(vUv.y * 3.14159), 2.0) * 0.32; gl_FragColor = vec4(uC * a, 1.0); }'
+        fragmentShader: 'uniform vec3 uC; varying vec2 vUv; void main(){ float a = pow(max(1.0 - vUv.x, 0.0), 1.6) * ((sin(vUv.y * 3.14159)) * (sin(vUv.y * 3.14159))) * 0.32; gl_FragColor = vec4(uC * a, 1.0); }'
       });
       var gp = new THREE.Mesh(new THREE.PlaneGeometry(26, W * 1.1), gm);
       gp.rotation.x = -Math.PI / 2; gp.rotation.z = lot.side > 0 ? Math.PI : 0;

@@ -3,6 +3,11 @@
    Les textes fixes de l'accueil, de « Qui suis-je », de l'IA et du contact sont dans index.html. */
 
 window.SITE = {
+  /* Musique du portfolio : dépose le fichier dans portfolio/audio/ et indique son chemin.
+     Elle démarre quand on clique sur « Entrer » (les navigateurs interdisent le son avant un clic).
+     Sans fichier, une ambiance musicale synthétisée prend le relais. */
+  music: { src: '', vol: .6 },   // ex. 'audio/musique.mp3'
+
   /* Coordonnées : laisse vide ce qui n'est pas prêt. Un champ vide n'est pas affiché. */
   contact: {
     email: '',      // ex. 'prenom.nom@exemple.fr'

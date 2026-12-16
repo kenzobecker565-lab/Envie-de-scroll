@@ -55,9 +55,13 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 - **Le bureau de direction** : neuf compétences en trois postes (le bureau, les écrans, la table de réunion), chacune reliée à une réalisation, sans pourcentage.
 - **Le toit** : la ville entière, le monogramme KB qui s'allume en or, « Rien ne m'est dû. Tout reste à construire. », puis le stage recherché (19 avril → 12 juin 2027) et les contacts.
 - **Vue rapide** (bouton en haut et sur l'accueil) : l'essentiel en une fenêtre pour un recruteur pressé — résumé, stage recherché, chiffres, accès direct aux quatre dossiers, compétences, contact.
-- **Son** : bouton discret dans la barre, coupé par défaut.
+- **Écran d'entrée** : le nom, une barre de préparation de la 3D, puis deux boutons « Entrer avec le son » / « Entrer sans le son ». Il n'apparaît qu'une fois par session (et jamais sur un lien direct).
+- **Son** : bouton discret dans la barre. **Musique** : renseigner `music.src` dans `data.js` (fichier audio dans `audio/`) ; elle démarre avec le bouton « Entrer avec le son » et l'ambiance s'efface derrière elle. Un morceau commercial demande une licence avant toute mise en ligne publique.
+- **Cartes animées** : chaque bloc de texte entre comme une carte (porte qui pivote dans le hall, cartes distribuées sur les chiffres et la galerie, plaque d'étage qui tombe dans l'ascenseur, balayage holographique au labo, éventail au bureau), titres mot à mot, reflet au passage de la souris.
+- **Ascenseur** : inertie de la cabine (départ, freinage, petit rebond à l'arrêt), vibrations et champ élargi selon la vitesse, traînées de lumière, compteur d'étages et vitesse en m/s, souffle qui monte avec la vitesse.
 - **Chargement progressif** : la page s'affiche tout de suite ; pendant l'ouverture, chaque matériau 3D est préparé par petites tranches (compilation, puis un dessin d'essai invisible), et la ville apparaît en fondu quand le GPU a fini. Les décors suivants (galerie, labo, bureau, toit) se préparent en arrière-plan, donc rien ne se fige en arrivant dessus. Un lien direct vers une section ou un dossier saute l'ouverture.
 - **Qualité automatique** : la résolution et les effets baissent si l'appareil peine. Paramètre `?q=low`, `?q=mid` ou `?q=high` pour forcer un niveau.
+- **Robustesse GPU** : calculs de shaders protégés (pas de `pow` sur négatif, pas de division par zéro) et post-traitement qui neutralise tout pixel invalide — supprime le grand carré noir observé sur certaines cartes graphiques Windows.
 - Sans WebGL : décor photo de la ligne d'horizon. Animations réduites : pas d'ouverture, pas de mouvement continu, caméra sans inertie.
 - Dossiers projets plein écran (`#dossier-scroll-up`, `#dossier-kb-compagny`, `#dossier-etoile`, `#dossier-flunch`), clavier (Échap, focus gardé), textes alternatifs, aucun défilement horizontal parasite (vérifié de 320 à 1920 px).
 

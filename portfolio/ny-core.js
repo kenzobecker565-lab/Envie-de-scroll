@@ -21,14 +21,14 @@
     '  c = mix(c, uTop, smoothstep(0.2, 0.85, e));',
     '  c = mix(c, uHor * 0.3 + uGlow * 0.6, smoothstep(0.0, -0.2, e));',
     '  float s = max(dot(d, uSunDir), 0.0);',
-    '  c += uSun * uSunI * (pow(s, 900.0) * 26.0 + pow(s, 64.0) * 0.8 + pow(s, 7.0) * 0.22);',
+    '  c += uSun * uSunI * (pow(max(s, 0.0), 900.0) * 26.0 + pow(max(s, 0.0), 64.0) * 0.8 + pow(max(s, 0.0), 7.0) * 0.22);',
     '  c += uGlow * exp(-abs(e) * 12.0) * 0.55;',
     '  return c;',
     '}',
     'float fogAmt(vec3 wp){ float d = length(wp - cameraPosition); float hf = exp(-max(wp.y, 0.0) * 0.0055); return 1.0 - exp(-d * uFogD * (0.3 + 0.7 * hf)); }',
     'vec3 fogCol(vec3 wp){ vec3 v = normalize(wp - cameraPosition); vec3 d = normalize(vec3(v.x, max(v.y, 0.0) * 0.35 + 0.012, v.z));',
     '  float e = d.y; vec3 c = mix(uHor, uMid, smoothstep(0.0, 0.26, e)); c = mix(c, uTop, smoothstep(0.2, 0.85, e));',
-    '  float s = max(dot(d, uSunDir), 0.0); c += uSun * uSunI * pow(s, 6.0) * 0.18 + uGlow * 0.4;',
+    '  float s = max(dot(d, uSunDir), 0.0); c += uSun * uSunI * pow(max(s, 0.0), 6.0) * 0.18 + uGlow * 0.4;',
     '  return c * 0.85; }',
     'vec3 applyFog(vec3 col, vec3 wp){ return mix(col, fogCol(wp), fogAmt(wp)); }'
   ].join('\n');
@@ -147,7 +147,8 @@
       uniforms: { tIn: { value: null }, uPx: { value: new THREE.Vector2() }, uThr: { value: 1.0 }, uKnee: { value: .6 } },
       vertexShader: VS, depthTest: false, depthWrite: false,
       fragmentShader: 'uniform sampler2D tIn; uniform vec2 uPx; uniform float uThr; uniform float uKnee; varying vec2 vUv;\n' +
-        'vec3 tap(vec2 o){ vec3 c = texture2D(tIn, vUv + o * uPx).rgb; float l = max(c.r, max(c.g, c.b)); return c / (1.0 + l * 0.25); }\n' +
+        'vec3 san(vec3 c){\n#if __VERSION__ >= 300\n if (any(isnan(c)) || any(isinf(c))) return vec3(0.0);\n#endif\n return min(max(c, vec3(0.0)), vec3(512.0)); }\n' +
+        'vec3 tap(vec2 o){ vec3 c = san(texture2D(tIn, vUv + o * uPx).rgb); float l = max(c.r, max(c.g, c.b)); return c / (1.0 + l * 0.25); }\n' +
         'void main(){ vec3 c = (tap(vec2(-1.0, -1.0)) + tap(vec2(1.0, -1.0)) + tap(vec2(-1.0, 1.0)) + tap(vec2(1.0, 1.0))) * 0.25;\n' +
         ' float l = max(c.r, max(c.g, c.b)); float s = clamp(l - uThr + uKnee, 0.0, 2.0 * uKnee); s = s * s / (4.0 * uKnee + 1e-4);\n' +
         ' float w = max(s, l - uThr) / max(l, 1e-4); gl_FragColor = vec4(c * w, 1.0); }'
@@ -180,18 +181,19 @@
         'uniform sampler2D tScene; uniform sampler2D tBloom; uniform sampler2D tBlur; uniform vec2 uRes;',
         'uniform float uExpo; uniform float uBloom; uniform float uDof; uniform float uFocus; uniform float uFocusW; uniform float uVig; uniform float uGrain; uniform float uCA;',
         'uniform float uFade; uniform float uBars; uniform float uSat; uniform float uWarm; uniform float uT; uniform float uHasBloom; varying vec2 vUv;',
+        'vec3 san(vec3 c){\n#if __VERSION__ >= 300\n if (any(isnan(c)) || any(isinf(c))) return vec3(0.0);\n#endif\n return min(max(c, vec3(0.0)), vec3(512.0)); }',
         'vec3 aces(vec3 x){ return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0); }',
         'float hh(vec2 p){ vec3 q = fract(vec3(p.xyx) * 0.1031); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }',
         'void main(){',
         ' vec2 uv = vUv; vec2 d = uv - 0.5; float r2 = dot(d, d);',
         ' vec2 ca = d * uCA * (0.4 + r2 * 3.0);',
-        ' vec3 col = vec3(texture2D(tScene, uv - ca).r, texture2D(tScene, uv).g, texture2D(tScene, uv + ca).b);',
+        ' vec3 col = san(vec3(texture2D(tScene, uv - ca).r, texture2D(tScene, uv).g, texture2D(tScene, uv + ca).b));',
         ' float m = uDof * clamp(smoothstep(uFocusW, uFocusW + 0.32, abs(uv.y - uFocus)) + smoothstep(0.18, 0.5, r2) * 0.6, 0.0, 1.0);',
-        ' if (m > 0.001) { vec2 px = 1.0 / uRes * 2.0; vec3 b = texture2D(tBlur, uv).rgb * 0.4 + (texture2D(tBlur, uv + vec2(px.x, px.y)).rgb + texture2D(tBlur, uv - vec2(px.x, px.y)).rgb + texture2D(tBlur, uv + vec2(px.x, -px.y)).rgb + texture2D(tBlur, uv - vec2(px.x, -px.y)).rgb) * 0.15; col = mix(col, b, m); }',
-        ' if (uHasBloom > 0.5) col += texture2D(tBloom, uv).rgb * uBloom;',
+        ' if (m > 0.001) { vec2 px = 1.0 / uRes * 2.0; vec3 b = texture2D(tBlur, uv).rgb * 0.4 + (texture2D(tBlur, uv + vec2(px.x, px.y)).rgb + texture2D(tBlur, uv - vec2(px.x, px.y)).rgb + texture2D(tBlur, uv + vec2(px.x, -px.y)).rgb + texture2D(tBlur, uv - vec2(px.x, -px.y)).rgb) * 0.15; col = mix(col, san(b), m); }',
+        ' if (uHasBloom > 0.5) col += san(texture2D(tBloom, uv).rgb) * uBloom;',
         ' col *= uExpo;',
         ' col = aces(col);',
-        ' col = pow(col, vec3(1.0 / 2.2));',
+        ' col = pow(max(col, 0.0), vec3(1.0 / 2.2));',
         ' float l = dot(col, vec3(0.2126, 0.7152, 0.0722));',
         ' col = mix(vec3(l), col, uSat);',
         ' col += vec3(-0.02, 0.0, 0.05) * (1.0 - l) * (1.0 - l);',

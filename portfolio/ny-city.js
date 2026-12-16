@@ -40,7 +40,7 @@
         '   cl *= 0.75 + 0.5 * n2;\n' +
         '   c = mix(c, cl, cov * 0.88);\n' +
         ' }\n' +
-        ' vec2 g = floor(vec2(atan(d.z, d.x) * 340.0, d.y * 340.0));\n' +
+        ' vec2 g = floor(vec2(atan(d.z, d.x + 1e-6) * 340.0, d.y * 340.0));\n' +
         ' float st = step(0.9972, h21(g)) * smoothstep(0.2, 0.6, d.y) * (1.0 - cov) * (0.25 + uNight);\n' +
         ' c += st * 1.4 * (0.55 + 0.45 * sin(uTime * 1.7 + g.x * 3.1));\n' +
         ' gl_FragColor = vec4(c, 1.0);\n}'
@@ -99,10 +99,10 @@
         ' vec3 V = normalize(vW - cameraPosition);\n' +
         ' vec3 R = vec3(V.x, -V.y, V.z);\n' +
         ' R.xz += (vec2(vnoise(p * 2.6), vnoise(p * 2.6 + 5.0)) - 0.5) * 0.08 * (1.0 - puddle);\n' +
-        ' float F = 0.025 + 0.975 * pow(1.0 - max(-V.y, 0.0), 5.0);\n' +
+        ' float F = 0.025 + 0.975 * pow(max(1.0 - max(-V.y, 0.0), 0.0), 5.0);\n' +
         ' vec3 sk = skyCol(normalize(vec3(R.x, max(R.y, 0.02), R.z)));\n' +
         ' float open = smoothstep(0.02, 0.25, R.y / (abs(R.x) + 0.04));\n' +
-        ' vec2 g = vec2(atan(R.x, -R.z) * 180.0, R.y * 220.0);\n' +
+        ' vec2 g = vec2(atan(R.x, -R.z + 1e-6) * 180.0, R.y * 220.0);\n' +
         ' vec3 bref = vec3(0.004, 0.005, 0.008) + vec3(1.0, 0.62, 0.34) * step(0.86, h21(floor(g))) * 0.5 * smoothstep(0.0, 0.3, R.y);\n' +
         ' if (R.z < 0.0 && p.y > -484.0) { float tt = (-484.0 - p.y) / R.z; float hy = tt * R.y; float hx = p.x + R.x * tt;\n' +
         '   if (hy < 52.0 && abs(hx) < 92.0) { open = 0.0; bref = vec3(0.012, 0.01, 0.009) + vec3(0.5, 0.36, 0.2) * 0.25 * exp(-hy / 6.0); } }\n' +
@@ -222,7 +222,7 @@
       // ville reflétée dans les vitrages : ciel, silhouettes d'immeubles et fenêtres allumées
       'vec3 reflCity(vec3 R){',
       '  vec3 s = skyCol(normalize(vec3(R.x, max(R.y, 0.0) * 0.85 + 0.02, R.z)));',
-      '  float az = atan(R.x, -R.z);',
+      '  float az = atan(R.x, -R.z + 1e-6);',
       '  float hb = 0.04 + 0.2 * h11(floor(az * 26.0) + 7.0) * (0.4 + 0.6 * h11(floor(az * 6.0)));',
       '  float b = 1.0 - smoothstep(hb - 0.004, hb + 0.004, R.y);',
       '  vec2 g = vec2(az * 240.0, R.y * 260.0);',
@@ -327,7 +327,7 @@
         '   vec3 pn = normalize(n + vec3(Tv.x, 0.0, Tv.y) * (h21(cell + 3.7) - 0.5) * 0.05 + vec3(0.0, (h21(cell + 9.1) - 0.5) * 0.035, 0.0));\n' +
         '   vec3 R = reflect(V, pn);\n' +
         '   float cosT = max(dot(-V, n), 0.0);\n' +
-        '   float F = 0.04 + 0.96 * pow(1.0 - cosT, 5.0);\n' +
+        '   float F = 0.04 + 0.96 * pow(max(1.0 - cosT, 0.0), 5.0);\n' +
         '   vec3 refl = reflCity(R);\n' +
         '   vec3 rd = vec3(dot(V.xz, Tv), V.y, -dot(V, n));\n' +
         '   vec3 inner = vec3(0.0);\n' +
@@ -433,7 +433,7 @@
           ' vQ = position.xy; vW = w; vC = aC.rgb * (1.0 - fogAmt(g));\n' +
           ' gl_Position = projectionMatrix * viewMatrix * vec4(w, 1.0); }',
         fragmentShader: C + '\nvarying vec2 vQ; varying vec3 vC; varying vec3 vW;\n' +
-          'void main(){ float t = vQ.y * 0.5 + 0.5; float a = exp(-vQ.x * vQ.x * 5.0) * pow(1.0 - abs(vQ.y), 1.3);\n' +
+          'void main(){ float t = vQ.y * 0.5 + 0.5; float a = exp(-vQ.x * vQ.x * 5.0) * pow(max(1.0 - abs(vQ.y), 0.0), 1.3);\n' +
           ' float rip = 0.45 + 0.75 * vnoise(vec2(vW.x * 1.3, vW.z * 6.0)) * vnoise(vW.xz * 0.9);\n' +
           ' float puddle = smoothstep(0.45, 0.72, fbm3(vW.xz * 0.2 + 3.0));\n' +
           ' gl_FragColor = vec4(vC * a * rip * (0.35 + 0.75 * puddle) * 0.55, 1.0); }'
@@ -478,7 +478,7 @@
         fragmentShader: C + '\nvarying vec3 vW; varying vec3 vN; varying float vH;\n' +
           'void main(){ vec3 V = normalize(cameraPosition - vW); float edge = pow(abs(dot(V, vN)), 1.6);\n' +
           ' float dust = 0.7 + 0.3 * vnoise(vec2(vW.y * 1.5 - uTime * 0.25, (vW.x + vW.z) * 1.2));\n' +
-          ' float a = edge * pow(1.0 - vH, 1.2) * smoothstep(0.0, 0.08, vH) * dust * 0.05 * (0.6 + 0.6 * uNight);\n' +
+          ' float a = edge * pow(max(1.0 - vH, 0.0), 1.2) * smoothstep(0.0, 0.08, vH) * dust * 0.05 * (0.6 + 0.6 * uNight);\n' +
           ' gl_FragColor = vec4(vec3(1.0, 0.66, 0.36) * a * (1.0 - fogAmt(vW)), 1.0); }'
       }));
       cm.frustumCulled = false; cm.renderOrder = 6; scene.add(cm);
@@ -618,7 +618,7 @@
         ' gl_Position = projectionMatrix * viewMatrix * vec4(w, 1.0); }',
       fragmentShader: C + '\nvarying vec3 vW; varying vec3 vN; varying vec3 vC; varying float vP; varying vec4 vB; varying vec3 vL;\n' +
         'void main(){ vec3 V = normalize(vW - cameraPosition); vec3 n = normalize(vN); vec3 R = reflect(V, n);\n' +
-        ' float F = 0.05 + 0.95 * pow(1.0 - max(dot(-V, n), 0.0), 5.0);\n' +
+        ' float F = 0.05 + 0.95 * pow(max(1.0 - max(dot(-V, n), 0.0), 0.0), 5.0);\n' +
         ' vec3 sk = skyCol(normalize(vec3(R.x, abs(R.y) * 0.7 + 0.03, R.z)));\n' +
         ' float lampRef = pow(max(sin(vW.z * 0.2417 + vW.x * 0.1), 0.0), 30.0) * step(0.2, R.y);\n' +
         ' vec3 amb = uMid * 0.6 + uTop * 0.4 + vec3(1.0, 0.6, 0.3) * 0.25;\n' +
@@ -825,7 +825,7 @@
         uniforms: NY.uni(U, { map: { value: tex }, uOff: { value: 0 }, uGain: { value: 1.6 } }),
         vertexShader: 'varying vec2 vUv; varying vec3 vW; void main(){ vUv = uv; vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
         fragmentShader: C + '\nuniform sampler2D map; uniform float uOff; uniform float uGain; varying vec2 vUv; varying vec3 vW;\n' +
-          'void main(){ vec3 c = texture2D(map, vec2(vUv.x + uOff, vUv.y)).rgb; c = pow(c, vec3(2.2)) * uGain;\n' +
+          'void main(){ vec3 c = texture2D(map, vec2(vUv.x + uOff, vUv.y)).rgb; c = pow(max(c, 0.0), vec3(2.2)) * uGain;\n' +
           ' float px = step(0.16, fract(vUv.x * 300.0)) * step(0.16, fract(vUv.y * 160.0)); c *= 0.78 + 0.22 * px;\n' +
           ' gl_FragColor = vec4(applyFog(c, vW), 1.0); }'
       });

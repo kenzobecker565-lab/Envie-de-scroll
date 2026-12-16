@@ -25,6 +25,7 @@
       [3.15, [EX, 1.85, -477.5], [EX, 2.5, -520], 54],
       [3.55, [EX, 1.8, -491], [EX, 5.6, -536], 58],
       [4.15, [41, 1.8, -500], [26, 4.0, -509], 58],
+      [4.45, [EX, 1.85, -503], [EX, 4.6, -540], 58],
       [4.75, [69, 1.8, -505], [84, 4.0, -508], 58],
       [5.3, [EX + 2, 1.9, -508], [EX - 7, 6.6, -536], 50],
       [5.6, [EX + 1, 2.4, -512], [EX - 4, 7.8, -536], 46]
@@ -34,6 +35,7 @@
       [6.0, [0, GY + 5.5, 21], [0, GY + 5, -6], 52],
       [6.15, [6, GY + 4.8, 18], [-2, GY + 5, -4], 50],
       [6.55, [-15, GY + 4.2, 9.5], [-21, GY + 5.4, -2], 46],
+      [6.78, [-9.5, GY + 4.8, 19], [-9.5, GY + 4.3, -2], 50],
       [7.0, [7, GY + 3.6, 8.5], [1.5, GY + 3.4, -2], 44],
       [7.45, [37, GY + 4.2, 15], [23.5, GY + 7.2, -2], 50],
       [7.6, [34, GY + 5.4, 11], [24, GY + 12, -2], 50]
@@ -53,15 +55,22 @@
       [10.2, [4.5, 3.4, -478.5], [0, 1.9, -489], 50],
       [10.32, [1.2, 1.85, -483.6], [0, 1.75, -489.5], 52],
       [10.42, [.2, 1.66, -487.0], [-5, 1.6, -488.6], 56],
-      [10.52, [0, 1.65, -488.3], [0, -1.2, -468], 58],
-      [10.66, [-.5, 1.65, -488.3], [8, -3.5, -468], 58],
-      [10.94, [.5, 1.65, -488.2], [-8, -5.5, -468], 58],
-      [11.22, [-.5, 1.65, -488.3], [9, -7.5, -468], 58],
-      [11.5, [.5, 1.65, -488.2], [-9, -9, -468], 58],
-      [11.78, [-.5, 1.65, -488.3], [9, -10.5, -468], 58],
-      [12.06, [.5, 1.65, -488.2], [-9, -11.5, -468], 58],
-      [12.34, [-.5, 1.65, -488.3], [8, -12, -468], 58],
-      [12.62, [0, 1.7, -488.2], [0, -5, -466], 56],
+      [10.52, [0, 1.65, -487.9], [0, .5, -468], 60],
+      [10.66, [-0.45, 1.65, -487.4], [8, -2.2, -468], 60],
+      [10.80, [0, 1.6, -487.6], [-2, 4.2, -468], 64],
+      [10.94, [0.45, 1.65, -487.4], [-8, -2.5, -468], 60],
+      [11.08, [0, 1.6, -487.6], [2, 4.2, -468], 64],
+      [11.22, [-0.45, 1.65, -487.4], [8, -2.8, -468], 60],
+      [11.36, [0, 1.6, -487.6], [-2, 4.2, -468], 64],
+      [11.50, [0.45, 1.65, -487.4], [-8, -3.1, -468], 60],
+      [11.64, [0, 1.6, -487.6], [2, 4.2, -468], 64],
+      [11.78, [-0.45, 1.65, -487.4], [8, -3.4, -468], 60],
+      [11.92, [0, 1.6, -487.6], [-2, 4.2, -468], 64],
+      [12.06, [0.45, 1.65, -487.4], [-8, -3.7, -468], 60],
+      [12.20, [0, 1.6, -487.6], [2, 4.2, -468], 64],
+      [12.34, [-0.45, 1.65, -487.4], [8, -4.0, -468], 60],
+      [12.48, [0, 1.6, -487.6], [-2, 4.2, -468], 64],
+      [12.62, [0, 1.7, -487.8], [0, -1.2, -466], 58],
       [12.76, [.3, 1.66, -487.6], [6, 1.6, -488.2], 56],
       [12.88, [0, 1.66, -488.0], [0, 1.6, -500], 56],
       [13.04, [0, 1.7, -492.6], [0, 1.95, -512], 54],
@@ -76,12 +85,13 @@
       [14.45, [-5.2, 400.0, -509.5], [4.5, 400.9, -524.6], 50],
       [14.7, [4.6, 400.1, -514.5], [-10, 399.3, -512.5], 50],
       [14.92, [1.6, 399.9, -507.5], [-2, 399.9, -496], 52],
-      [15.12, [0, 399.8, -500.5], [4, 388, -450], 54],
-      [15.22, [8, 399.8, -493.5], [60, 397, -494], 54],
-      [15.34, [20.5, 399.75, -489.6], [150, 300, -950], 54],
+      [15.12, [0, 400.9, -500.5], [18, 406, -430], 54],
+      [15.22, [8, 403, -494], [70, 352, -450], 54],
+      [15.34, [20.5, 403.5, -489.6], [150, 300, -950], 54],
       [15.52, [25, 404, -477], [48, 372, -800], 52],
-      [15.72, [15, 409, -463], [1.5, 415.5, -502], 50],
-      [15.95, [13, 412, -452], [-14, 413.5, -502], 48]
+      [15.72, [16, 408, -466], [9, 410, -502], 48],
+      // final : le monogramme au-dessus de la signature, plus derrière elle
+      [15.95, [12, 409, -458], [-.25, 407.5, -502], 46]
     ]
   };
   // fondus entre les décors : hall → galerie → Times Square → vue aérienne
@@ -153,6 +163,8 @@
     var o = { p: [0, 0, 0], l: [0, 0, 0], f: 52 }, tmp = { p: [0, 0, 0], l: [0, 0, 0], f: 52 };
     var Tc = null, last = 0, t0 = performance.now(), adapt = 1, insideK = 0;
     var intro = null, introDur = 5.8, sweepLobby = false, kpiOn = false;
+    // ascenseur : vitesse réelle de la cabine, ressort du corps (inertie, rebond à l'arrêt)
+    var lyP = null, lv = 0, lvP = 0, sx = 0, sv = 0, spd = 0;
     var lp = new THREE.Vector3(), lt = new THREE.Vector3();
     var G = {
       ctx: ctx, city: city, tower: tower,
@@ -179,7 +191,7 @@
        4. galerie, labo, bureau et toit se préparent ensuite en arrière-plan. */
     var PCS = gl.getExtension('KHR_parallel_shader_compile');
     var gl2 = !!ctx.gl2 && typeof gl.fenceSync === 'function';
-    var W = { live: false, prime: false, q: null, t0: 0, frames: 0, fence: null, rt: null };
+    var W = { live: false, prime: false, q: null, t0: 0, frames: 0, fence: null, rt: null, done: 0, total: 0 };
     var doneMat = typeof WeakSet !== 'undefined' ? new WeakSet() : null;
     // tous les objets dessinables ; « neuf » = premier objet d'un matériau (à compiler)
     function meshesOf(roots) {
@@ -260,6 +272,7 @@
           return true;
         });
         W.q.splice.apply(W.q, [1, 0].concat(jobs));
+        W.total = W.done + W.q.length;
         return true;
       });
       W.q = q; W.t0 = performance.now();
@@ -268,11 +281,13 @@
       var end = performance.now() + budget;
       while (W.q.length) {
         if (!W.q[0]()) break;
-        W.q.shift();
+        W.q.shift(); W.done++;
         if (performance.now() > end) break;
       }
     }
     G.ready = function () { return W.live; };
+    // avancement réel de la préparation (0 → 1), pour l'écran d'entrée
+    G.progress = function () { return W.live ? 1 : W.total ? Math.min(.99, W.done / W.total) : 0; };
 
     function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
     G.frame = function (now, T, mx, my) {
@@ -317,6 +332,25 @@
         if (k >= introDur) { intro = null; S.name.value = 1; }
       }
 
+      // ascenseur : on sent la cabine partir, filer, freiner, se poser
+      var ly = (sg === 3 && NY.SKY && !opt.rm && intro == null) ? NY.SKY.liftY(Tc) : null;
+      if (ly != null && lyP != null && dt > 0) {
+        lv += ((ly - lyP) / dt - lv) * (1 - Math.exp(-dt * 14));
+        var acc = NY.clamp((lv - lvP) / dt, -500, 500);
+        sv += (-190 * sx - 16 * sv - acc * .32) * dt; sx = NY.clamp(sx + sv * dt, -.2, .2);
+      } else { lv = 0; sv *= .8; sx *= .85; }
+      lvP = lv; lyP = ly;
+      spd += (NY.clamp(Math.abs(lv) / 30, 0, 1) - spd) * (1 - Math.exp(-dt * 5));
+      if (spd > .002 || Math.abs(sx) > .002) {
+        var amp = spd * .022 + Math.abs(sx) * .06;
+        o.p[0] += amp * (Math.sin(t * 37.1) + Math.sin(t * 23.3 + 1.7)) * .5;
+        o.p[1] += sx + amp * Math.sin(t * 43.7) * .6;
+        o.l[1] += sx * .5;
+        o.l[0] += amp * 3 * Math.sin(t * 19.3 + .4);
+        o.f += spd * 9;
+      }
+      G.liftSpd = spd; G.liftVel = lv;
+
       // regard qui suit légèrement la souris
       var px = (mx || 0), py = (my || 0);
       lp.set(o.p[0], o.p[1], o.p[2]);
@@ -325,6 +359,8 @@
       var port = NY.clamp((1 - cam.aspect) / .5, 0, 1);
       // Times Square sur écran portrait : on recentre l'écran (le panneau passe dessous)
       if (sg === 2 && Tc > 8.3) o.l[0] *= 1 + port * .75;
+      // final, écran large : le monogramme passe dans le tiers droit, loin de la signature et du panneau de contact
+      if (sg === 4) o.l[0] -= 12.5 * (1 - port) * NY.smooth(15.72, 15.95, Tc);
       lt.set(o.l[0] + px * 2.2, o.l[1] - py * 1.2 - heroK * (5 + port * 31), o.l[2]);
       var right = new THREE.Vector3().subVectors(lt, lp).cross(cam.up).normalize();
       lp.addScaledVector(right, px * .25); lp.y += -py * .12;

@@ -678,13 +678,43 @@
     if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
     if (/^[0-7]$/.test(e.key)) { e.preventDefault(); goTo(+e.key - 1); }
   });
+  /* repères mesurés une fois (au chargement et au redimensionnement) : plus aucune lecture de mise en page
+     à chaque image. Pour chaque chapitre : son haut et le centre de chacun de ses panneaux (ses « étapes »). */
+  var secTop = [], secSteps = [], prog = $('#prog-i'), progBox = $('#prog'), mbS = $('#mb-s'), mbar = $('#mbar'), stepKey = '';
+  function measureNav() {
+    secTop = secs.map(function (s) { return s ? s.getBoundingClientRect().top + sy : 1e9; });
+    secSteps = secs.map(function (s) {
+      return s ? $$('[data-t]', s).map(function (b) { var r = b.getBoundingClientRect(); return r.top + sy + r.height / 2; }) : [];
+    });
+    // repères de chapitre sur la barre de progression
+    if (progBox) {
+      $$('s', progBox).forEach(function (e) { e.remove(); });
+      secTop.forEach(function (t, i) { if (i && t < 1e9) { var e = document.createElement('s'); e.style.left = (clamp((t - H * .45) / docH, 0, 1) * 100).toFixed(2) + '%'; progBox.appendChild(e); } });
+    }
+  }
   function stepNav(p) {
     var y = sy;
     nav.classList.toggle('solid', y > H * .5);
     if (!navLinks.classList.contains('open')) nav.classList.toggle('hide', vel > 2 && y > H && !dealOpen);
     if (vel < -2) nav.classList.remove('hide');
+    if (prog) prog.style.transform = 'scaleX(' + p.toFixed(4) + ')';
     var cur = -1;
-    secs.forEach(function (s, i) { if (s && s.getBoundingClientRect().top < H * .45) cur = i; });
+    for (var i = 0; i < secTop.length; i++) if (secTop[i] - y < H * .45) cur = i;
+    // étape dans le chapitre : panneau dépassé le plus proche (l'ADN compte ses trois traits)
+    var n = 0, k = 0;
+    if (cur >= 0) {
+      var st = secSteps[cur] || [], c = y + H * .5;
+      if (secIds[cur] === 'adn') { n = 3; k = edI; }
+      else if (st.length > 1) { n = st.length; for (var j = 0; j < st.length; j++) if (st[j] - H * .3 <= c) k = j; }
+    }
+    var sk = cur + ':' + k + '/' + n;
+    if (sk !== stepKey) {
+      stepKey = sk;
+      var sp = n ? (k + 1) / n : 0;
+      if (mbS) mbS.textContent = n ? (k + 1) + '/' + n : '';
+      if (mbar) mbar.style.setProperty('--sp', sp.toFixed(3));
+      rail.forEach(function (a, i) { a.style.setProperty('--sp', i === cur ? (n ? sp : 1).toFixed(3) : i < cur ? 1 : 0); });
+    }
     if (cur === navCur) return;
     navCur = cur;
     links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
@@ -692,6 +722,85 @@
     mbN.textContent = String(cur + 1).padStart(2, '0'); mbT.textContent = chNames[cur + 1];
     $('#mb-p').disabled = cur < 0; $('#mb-nx').disabled = cur >= secs.length - 1;
   }
+
+  /* ================= Diapos : un panneau à la fois (souris, pavé tactile, clavier) =================
+     Un cran de molette, un geste du pavé tactile, ↓ / ↑, Page suivante, Espace amènent le panneau suivant
+     (ou précédent) au centre de l'écran ; le voyage 3D se joue pendant le glissé. Un panneau plus haut
+     que l'écran se lit d'abord en défilement normal jusqu'à son bord. Au doigt : défilement libre.
+     La barre de défilement, les touches Début / Fin et les chiffres 0 à 7 restent disponibles. */
+  var stops = [], slide = null, lastWheel = 0, slideEnd = 0, slideQ = 0;
+  function measureStops() {
+    var list = [{ y: 0, top: 0, bot: H }];
+    $$('.st-blk, .lb-blk:not(.ed-blk), .snap-pt').forEach(function (el) {
+      var r = el.getBoundingClientRect(), mid = r.top + sy + r.height / 2;
+      if (!r.height && !el.classList.contains('snap-pt')) return;
+      // hauteur lue sur le contenu (le bloc lui-même fait toujours au moins un écran)
+      var top = mid, bot = mid;
+      Array.prototype.forEach.call(el.children, function (c) {
+        var q = c.getBoundingClientRect(); if (!q.height) return;
+        top = Math.min(top, q.top + sy); bot = Math.max(bot, q.bottom + sy);
+      });
+      list.push({ y: clamp(mid - H / 2, 0, docH), top: top, bot: bot });
+    });
+    list.push({ y: docH, top: docH, bot: docH + H });
+    list.sort(function (a, b) { return a.y - b.y; });
+    stops = list.filter(function (s, i) { return !i || s.y - list[i - 1].y > 40; });
+  }
+  function slideOff(keys) {
+    return RM || (!keys && !FINE) || dealOpen || (qv && qv.open) || (lb && lb.open) || navLinks.classList.contains('open') || gateOn || introOn || doc.style.overflow === 'hidden';
+  }
+  // panneau plus haut que l'écran : on le lit jusqu'au bord avant de passer au suivant
+  function tallLeft(dir) {
+    var c = sy + H / 2;
+    for (var i = 0; i < stops.length; i++) {
+      var s = stops[i];
+      if (s.bot - s.top > H - 24 && s.top <= c && c <= s.bot) return dir > 0 ? s.bot > sy + H + 4 : s.top < sy - 4;
+    }
+    return false;
+  }
+  function slideTo(dir) {
+    var t = null, i;
+    if (dir > 0) { for (i = 0; i < stops.length; i++) if (stops[i].y > sy + 6) { t = stops[i]; break; } }
+    else { for (i = stops.length - 1; i >= 0; i--) if (stops[i].y < sy - 6) { t = stops[i]; break; } }
+    if (!t) return;
+    var d = Math.abs(t.y - sy) / H;
+    slide = { from: sy, to: t.y, t0: performance.now(), dur: 640 + Math.min(1, Math.max(0, d - 1)) * 420, dir: dir, set: sy };
+  }
+  function stepSlide(now) {
+    if (!slide) return;
+    var y0 = window.scrollY || window.pageYOffset || 0;
+    // la barre de défilement ou un saut de chapitre a repris la main : on s'efface
+    if (Math.abs(y0 - slide.set) > 3) { slide = null; slideQ = 0; return; }
+    var k = clamp((now - slide.t0) / slide.dur, 0, 1), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+    slide.set = Math.round(slide.from + (slide.to - slide.from) * e);
+    window.scrollTo(0, slide.set);
+    if (k >= 1) { slide = null; slideEnd = now; if (slideQ) { var q = slideQ; slideQ = 0; slideTo(q); } }
+  }
+  window.addEventListener('wheel', function (e) {
+    if (slideOff(false) || e.ctrlKey || !e.deltaY || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    if (e.target.closest && e.target.closest('.deal, .qv, .lb, .gal-strip, .nav-links')) return;
+    var dir = e.deltaY > 0 ? 1 : -1, now = performance.now();
+    if (!slide && tallLeft(dir)) { lastWheel = now; return; }
+    e.preventDefault();
+    // un cran de molette (pas entier, grand) compte toujours ; un geste du pavé tactile compte une fois,
+    // on ignore son élan jusqu'à ce qu'il retombe
+    var notch = e.deltaMode === 1 || (Math.abs(e.deltaY) >= 80 && e.deltaY % 1 === 0);
+    var fresh = now - lastWheel > 170;
+    lastWheel = now;
+    if (slide) { if (notch && dir === slide.dir && now - slide.t0 > 180) slideQ = dir; return; }
+    if (fresh || (notch && now - slideEnd > 60)) slideTo(dir);
+  }, { passive: false });
+  document.addEventListener('keydown', function (e) {
+    if (slideOff(true) || e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented) return;
+    var t = e.target;
+    if (t && (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable)) return;
+    var k = e.key, dir = k === 'ArrowDown' || k === 'PageDown' || (k === ' ' && !e.shiftKey) ? 1 : k === 'ArrowUp' || k === 'PageUp' || (k === ' ' && e.shiftKey) ? -1 : 0;
+    if (!dir) return;
+    if (k === ' ' && t && t.closest && t.closest('button, a, summary, [role="button"]')) return;
+    if (!slide && tallLeft(dir)) return;
+    e.preventDefault();
+    if (slide) slideQ = dir; else slideTo(dir);
+  });
 
   /* ================= Curseur et aimant ================= */
   var cur = $('#cur'), curT = $('#cur-t'), cx = 0, cy = 0;
@@ -1071,16 +1180,18 @@
   /* ================= Boucle ================= */
   var docH = 1;
   function measure() {
-    W = window.innerWidth; H = window.innerHeight;
+    W = window.innerWidth; H = window.innerHeight; sy = window.scrollY || window.pageYOffset || 0;
     docH = Math.max(1, document.documentElement.scrollHeight - H);
     fitAll(document); if (dealOpen) fitAll(dealScroll);
-    measureTapes(); measureMarks();
+    measureTapes(); measureMarks(); measureNav(); measureStops();
     if (G) G.resize(W, H);
   }
-  var glFirst = true, glReady = false, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0, wasMv = false, wasPass = false, lastWh = 0;
+  var glFirst = true, glReady = false, lastT = -1, scrollAt = 0, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0, wasMv = false, wasPass = false, lastWh = 0;
   function loop(now) {
     requestAnimationFrame(loop);
+    stepSlide(now);
     sy = window.scrollY || window.pageYOffset || 0;
+    if (sy !== lastSy) scrollAt = now;
     vel = lerp(vel, sy - lastSy, .25); lastSy = sy;
     var p = clamp(sy / docH, 0, 1);
     var T = scrollT();
@@ -1115,6 +1226,8 @@
     if (G && (!dealOpen || !G.ready()) && !document.hidden) {
       // animations réduites : on ne redessine qu'au défilement, sauf pendant la préparation et juste après
       var rdy = G.ready();
+      // la préparation 3D restante attend un temps mort (ni défilement, ni ouverture, ni dossier)
+      G.busy = introOn || now - scrollAt < 350; G.boost = gateOn;
       if (!RM || !rdy || !glReady || Math.abs(T - lastT) > .002 || glFirst || G.introT != null) { G.frame(now, T, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glFirst = false; lastT = T; }
       glReady = rdy;
       if (window.KBSound && KBSound.on) {

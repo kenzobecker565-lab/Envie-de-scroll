@@ -303,7 +303,7 @@
       c.fillStyle = inkOf(col); c.textAlign = 'center'; c.textBaseline = 'middle';
       fit(c, num, '400 #px ' + DISP, r * 1.15, r * 1.5); c.fillText(num, x, y + r * .06);
     }
-    var draws = [];
+    var draws = [], later = [];
     function mosaic(st, col) {
       var T = tex(1024, 256), c = T.c, rnd = NY.rng(7 + st.num.length * 13);
       function draw() {
@@ -427,7 +427,8 @@
         T.tex.needsUpdate = true;
       }
       draws.push(draw); draw();
-      var img = new Image(); img.decoding = 'async'; img.onload = function () { im = img; draw(); }; img.src = 'img/' + ps[0] + '-700.webp';
+      // l'affiche n'est chargée qu'à l'approche du métro : rien de plus au démarrage
+      later.push(function () { var img = new Image(); img.decoding = 'async'; img.onload = function () { im = img; draw(); }; img.src = 'img/' + ps[0] + '-700.webp'; });
       var sd = j % 2 ? 1 : -1, zz = M.zs(5) - HALF - 12 - j * 14;
       var m = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 2.32), signMat(T.tex, 1.25));
       m.position.set(sd * (TW - .04), Y + 2.3, zz); m.rotation.y = -sd * P2; group.add(m);
@@ -457,6 +458,7 @@
     return {
       group: group,
       update: function (dt, t, T, sg) {
+        if (later.length && T > 9) { later.forEach(function (f) { f(); }); later.length = 0; }
         group.visible = sg === 3 && T < M.MT + .02;
         var dd = M.zs(1) - M.zAt(T), on = group.visible && dd > 22 && dd < 120;
         train.visible = on;

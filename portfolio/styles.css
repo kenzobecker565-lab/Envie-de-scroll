@@ -1919,3 +1919,29 @@ body::before {
 }
 @media (max-height: 720px) and (max-width: 900px) { .cv-sum { display: none; } }
 @media (max-height: 640px) and (min-width: 901px) { .cv-sum a small { display: none; } .cv-sum a { padding: 7px 0; } }
+
+
+/* ================= Confort de navigation =================
+   - défilement en diapos à la souris et au clavier (voir app.js, « Diapos ») ; au doigt, défilement libre
+   - barre de progression du voyage en haut de l'écran, avec un repère par chapitre
+   - l'étape en cours dans le chapitre : remplissage du trait du rail (ordinateur), « 2/4 » et trait sous la
+     barre de chapitres (mobile) */
+/* « Mon ADN » : une affiche fixe sur deux écrans et demi, trois arrêts (un par trait) */
+.ed-blk { position: relative; }
+.snap-pt { position: absolute; left: 0; width: 1px; height: 1px; pointer-events: none; }
+.snap-pt:nth-child(1) { top: 65vh; }
+.snap-pt:nth-child(2) { top: 130vh; }
+.snap-pt:nth-child(3) { top: 186vh; }
+@media (max-width: 640px) { .snap-pt:nth-child(2) { top: 122vh; } .snap-pt:nth-child(3) { top: 168vh; } }
+
+.prog { position: fixed; top: 0; left: 0; right: 0; z-index: 125; height: 3px; background: rgba(246, 244, 255, .08); pointer-events: none; transition: opacity .4s; }
+.prog i { position: absolute; inset: 0; background: var(--spectrum); transform-origin: 0 50%; transform: scaleX(0); }
+.prog s { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: #08081C; text-decoration: none; }
+body:has(.ws.on:not(.out):not(.done)) .prog, body:has(.deal:not([hidden])) .prog { opacity: 0; }
+
+.rail a.on i { background: linear-gradient(90deg, rgb(var(--a)), rgb(var(--b))) 0 0 / calc(var(--sp, 1) * 100%) 100% no-repeat, rgba(246, 244, 255, .25); transition: width .4s var(--ease), background-size .4s var(--ease); }
+@media (max-width: 900px) {
+  .mb-c small { font: 700 10px/1 var(--fm); letter-spacing: .08em; color: rgba(246, 244, 255, .6); font-variant-numeric: tabular-nums; }
+  .mb-c small:empty { display: none; }
+  .mbar::after { content: ''; position: absolute; left: 0; bottom: 0; height: 3px; width: calc(var(--sp, 0) * 100%); background: rgb(var(--a)); transition: width .4s var(--ease); pointer-events: none; }
+}

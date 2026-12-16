@@ -248,6 +248,10 @@
           var late = sg === 0 && (o.name === 'lab' || o.name === 'metro' || o.name === 'office' || o.name === 'deck' || (gal && (o === gal.group || o === gal.mirror)));
           (late ? later : first).push(o);
         });
+        // préparation tardive dans l'ordre du voyage : l'ADN d'abord, le toit en dernier
+        var LATE = ['gal', 'metro', 'lab', 'office', 'deck'];
+        function rank(o) { return gal && (o === gal.group || o === gal.mirror) ? 0 : Math.max(0, LATE.indexOf(o.name)); }
+        later.sort(function (a, b) { return rank(a) - rank(b); });
         var jobs = []; prepare(first, jobs);
         // une image complète invisible (post-traitement compris), puis la barrière
         jobs.push(function () { W.prime = true; return true; });
@@ -294,7 +298,9 @@
         if (!W.prime) return;
       }
       var priming = W.prime; W.prime = false;
-      if (W.live && W.q.length) warmStep(3);
+      // la suite de la préparation se fait dans les temps morts : jamais pendant un défilement ni pendant
+      // l'ouverture (pas d'à-coup sous le doigt), plus vite pendant l'écran d'entrée (on attend le clic)
+      if (W.live && W.q.length && (G.boost || !G.busy)) warmStep(G.boost ? 24 : 4);
       var dt = Math.min(.1, Math.max(0, (now - (last || now)) / 1000)); last = now;
       var t = (now - t0) / 1000;
       U.uTime.value = t;

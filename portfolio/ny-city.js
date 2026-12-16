@@ -879,25 +879,26 @@
       fit(c, '3×3', W / 2, H * .62, '400 #px ' + DISP, H * .2, W * .8, GOLD);
       fit(c, 'KENZO BECKER · 2026', W / 2, H * .86, '500 #px ' + MONO, H * .03, W * .8, MET);
     }, GOLD);
-    addBoard(-1, -178, 9, 64, 4.4, tickerDraw(OBS, IVORY, GOLD, [['30 000 € CA CUMULÉ', '▲'], ['500+ VENTES', '▲'], ['6 000 € MEILLEUR MOIS', '▲'], ['20 ENTREPRISES PROSPECTÉES', '●'], ['5 PARTENARIATS', '▲']]), GOLD, true);
+    addBoard(-1, -178, 9, 64, 4.4, tickerDraw(OBS, IVORY, GOLD, [['KENZO BECKER', '▲'], ['FONDATEUR · KB COMPAGNY', '▲'], ['FONDATEUR · SCROLL-UP', '▲'], ['CHEF DE PROJET · ÉTOILE 3×3', '●'], ['BUT GACO · 2ᵉ ANNÉE', '▲']]), GOLD, true);
     addBoard(-1, -262, 17, 26, 17, function (c, W, H) {
       c.fillStyle = NAVY; c.fillRect(0, 0, W, H);
       chart(c, W, H, EMER);
-      fit(c, '30 000 €', W * .06, H * .17, '400 #px ' + DISP, H * .17, W * .6, IVORY, 'left');
-      fit(c, 'CHIFFRE D’AFFAIRES CUMULÉ · KB COMPAGNY', W * .06, H * .3, '500 #px ' + MONO, H * .04, W * .86, GOLD, 'left');
+      fit(c, 'KB COMPAGNY', W * .06, H * .17, '400 #px ' + DISP, H * .17, W * .6, IVORY, 'left');
+      fit(c, 'ACHAT-REVENTE · DEPUIS MARS 2026', W * .06, H * .3, '500 #px ' + MONO, H * .04, W * .86, GOLD, 'left');
     }, EMER);
     addBoard(1, -300, 30, 15, 20, function (c, W, H) {
       c.fillStyle = IVORY; c.fillRect(0, 0, W, H);
-      fit(c, '500+', W / 2, H * .42, '400 #px ' + DISP, H * .34, W * .86, OBS);
-      fit(c, 'VENTES RÉALISÉES', W / 2, H * .68, '600 #px ' + SANS, H * .055, W * .8, OBS);
-      fit(c, 'KB COMPAGNY', W / 2, H * .78, '500 #px ' + MONO, H * .04, W * .8, '#6A55E0');
+      fit(c, 'SCROLL', W / 2, H * .34, '400 #px ' + DISP, H * .26, W * .86, OBS);
+      fit(c, 'UP', W / 2, H * .56, '400 #px ' + DISP, H * .2, W * .86, '#6A55E0');
+      fit(c, 'CRÉER AU LIEU DE SCROLLER', W / 2, H * .72, '600 #px ' + SANS, H * .05, W * .8, OBS);
+      fit(c, 'APPLICATION · 2026', W / 2, H * .8, '500 #px ' + MONO, H * .04, W * .8, '#6A55E0');
     }, IVORY);
     addBoard(1, -398, 11, 22, 13, function (c, W, H) {
       c.fillStyle = OBS; c.fillRect(0, 0, W, H); frame(c, W, H, GOLD);
-      fit(c, 'Stage 2027', W / 2, H * .38, '400 #px ' + DISP, H * .22, W * .84, IVORY);
-      fit(c, 'banque · assurances', W / 2, H * .66, '400 #px ' + DISP, H * .14, W * .84, GOLD);
+      fit(c, 'Entrez.', W / 2, H * .38, '400 #px ' + DISP, H * .22, W * .84, IVORY);
+      fit(c, 'la tour KB · 56 étages', W / 2, H * .66, '400 #px ' + DISP, H * .14, W * .84, GOLD);
     }, GOLD);
-    addBoard(-1, -420, 26, 60, 4, tickerDraw(NAVY, IVORY, EMER, [['SCROLL-UP', '5 · 15 · 30 MIN'], ['KB COMPAGNY', '500+ VENTES'], ['ÉTOILE 3×3', '5 PARTENARIATS'], ['FLUNCH', 'IA × RH'], ['BUT GACO', '2ᵉ ANNÉE']]), EMER, true);
+    addBoard(-1, -420, 26, 60, 4, tickerDraw(NAVY, IVORY, EMER, [['SCROLL-UP', 'DEPUIS SEPT. 2026'], ['KB COMPAGNY', 'DEPUIS MARS 2026'], ['ÉTOILE 3×3', '2026 – 2027'], ['FLUNCH', 'STAGE 2026'], ['BUT GACO', '2ᵉ ANNÉE']]), EMER, true);
     function drawBoards() { boards.forEach(function (b) { b.draw(b.cv.getContext('2d'), b.cv.width, b.cv.height); b.tex.needsUpdate = true; }); }
     drawBoards();
     if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('400 100px "Anton"'), document.fonts.load('700 100px "Archivo"'), document.fonts.load('500 40px "JetBrains Mono"')]).then(drawBoards, function () {});

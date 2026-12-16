@@ -14,11 +14,11 @@
   ];
 
   // clés de caméra : [T, position, cible, champ]
-  var EX = 55, GY = (NY.GAL ? NY.GAL.y : -900), GZ = (NY.GAL ? NY.GAL.z : -2);
+  var EX = 55, GX = (NY.GAL ? NY.GAL.x : 0), GY = (NY.GAL ? NY.GAL.y : 190), GZ = (NY.GAL ? NY.GAL.z : -820);
   // pose en orbite autour de l'axe de l'hélice : angle, hauteur, rayon, hauteur visée, décalage de cadrage, champ
   function orb(T, a, h, r, ty, off, f) {
     var sa = Math.sin(a), ca = Math.cos(a);
-    return [T, [sa * r, GY + h, GZ + ca * r], [ca * off, GY + ty, GZ - sa * off], f];
+    return [T, [GX + sa * r, GY + h, GZ + ca * r], [GX + ca * off, GY + ty, GZ - sa * off], f];
   }
   NY.KEYS = {
     street: [
@@ -35,16 +35,16 @@
       [5.3, [EX + 2, 1.9, -508], [EX - 7, 6.6, -536], 50],
       [5.6, [EX + 1, 2.4, -512], [EX - 4, 7.8, -536], 46]
     ],
-    // « Mon ADN » : montée en spirale autour de la double hélice (y = −900) ; l'hélice reste à gauche, l'affiche à droite
+    // « Mon ADN » : montée en spirale autour de la double hélice, au-dessus des toits ; l'hélice reste à gauche, l'affiche à droite
     gallery: [
-      orb(6.0, .25, 10, 40, 18, 8, 50),
-      orb(6.15, .7, 7, 30, 13, 7.5, 50),
-      orb(6.55, 1.25, 7, 22, 9, 6.5, 46),
-      orb(6.78, 1.85, 12.5, 21.5, 13.5, 6.5, 48),
-      orb(7.0, 2.45, 19.5, 21, 19.5, 6.5, 46),
-      orb(7.25, 3.05, 25.5, 21.5, 25.5, 6.5, 48),
-      orb(7.45, 3.6, 31, 21, 30.5, 6.5, 46),
-      orb(7.6, 4.0, 42, 25, 37, 5, 50)
+      orb(6.0, .25, 70, 125, 45, 30, 50),
+      orb(6.15, .7, 34, 88, 30, 22, 50),
+      orb(6.55, 1.25, 16, 58, 18, 17, 46),
+      orb(6.78, 1.85, 33, 56, 33, 17, 48),
+      orb(7.0, 2.45, 48, 55, 48, 17, 46),
+      orb(7.25, 3.05, 63, 56, 63, 17, 48),
+      orb(7.45, 3.6, 78, 55, 78, 17, 46),
+      orb(7.6, 4.0, 112, 76, 90, 12, 50)
     ],
     // Times Square : on plonge sur le carrefour, puis on longe les quatre écrans
     times: [
@@ -130,7 +130,7 @@
     var k = seg(T);
     sample([NY.KEYS.street, NY.KEYS.gallery, NY.KEYS.times, NY.KEYS.lift, NY.KEYS.top][k], T, out);
     // écran en portrait : l'affiche couvre toute la largeur, l'hélice revient au centre du cadre
-    if (k === 1 && typeof innerWidth !== 'undefined' && innerWidth < innerHeight) { out.l[0] = 0; out.l[2] = GZ; }
+    if (k === 1 && typeof innerWidth !== 'undefined' && innerWidth < innerHeight) { out.l[0] = GX; out.l[2] = GZ; }
     if (k === 3 && NY.SKY) { var y = NY.SKY.liftY(T); out.p[1] += y; out.l[1] += y; }
     return out;
   };
@@ -139,6 +139,9 @@
     // seuls les trajets en plein air comptent (Times Square, envol final autour du sommet)
     for (var T = 8; T <= 9.8; T += .02) { NY.pose(T, o); s.push(o.p.slice()); }
     for (T = 15.4; T <= 15.95; T += .02) { NY.pose(T, o); s.push(o.p.slice()); }
+    // l'hélice ADN et son orbite : aucun immeuble ne traverse l'hélice ni la caméra
+    for (T = 6.0; T <= 7.6; T += .02) { NY.pose(T, o); s.push(o.p.slice()); }
+    if (NY.GAL) for (var a = 0; a < 6.28; a += .785) s.push([NY.GAL.x + Math.cos(a) * NY.GAL.r, NY.GAL.y, NY.GAL.z + Math.sin(a) * NY.GAL.r]);
     return s;
   };
 
@@ -157,8 +160,8 @@
     function buildGal() {
       if (gal || !NY.gallery) return;
       gal = NY.gallery(ctx); gal.setVisible(true);
-      // la scène ADN vit sur son propre calque : la caméra ne voit qu’elle quand on y est
-      [gal.group, gal.mirror].forEach(function (g) { g.traverse(function (o) { o.layers.set(1); }); });
+      // l'hélice vit dans la ville : elle n'est affichée que pendant « Mon ADN »
+      gal.setVisible(false);
     }
     function buildTimes() { if (times || !NY.times) return; times = NY.times(ctx); times.setVisible(true); }
     var updates = city.update.concat(tower.update);
@@ -390,7 +393,7 @@
       // adaptation de l'œil : léger éblouissement en entrant
       var target = NY.lerp(1.0, .82, insideK);
       adapt += (target - adapt) * (1 - Math.exp(-dt * 1.6));
-      var night = sg === 0 ? NY.lerp(.06, .3, NY.smooth(0, 5.5, Tc)) : sg === 1 ? .6 : sg === 2 ? .86 : sg === 3 ? NY.lerp(.8, .95, NY.smooth(10.4, 12.8, Tc)) : NY.lerp(.95, 1, NY.smooth(14.6, 15.5, Tc));
+      var night = sg === 0 ? NY.lerp(.06, .3, NY.smooth(0, 5.5, Tc)) : sg === 1 ? NY.lerp(.55, .8, NY.smooth(6, 7.6, Tc)) : sg === 2 ? .86 : sg === 3 ? NY.lerp(.8, .95, NY.smooth(10.4, 12.8, Tc)) : NY.lerp(.95, 1, NY.smooth(14.6, 15.5, Tc));
       ctx.setNight(night);
       // couleur du chapitre : néons, filets, horizon et étalonnage
       NY.chroma(Tc, chr);
@@ -398,17 +401,18 @@
       U.uAcc.value.setRGB(Math.pow(tA[0], 2.2), Math.pow(tA[1], 2.2), Math.pow(tA[2], 2.2));
       U.uAcc2.value.setRGB(Math.pow(tB[0], 2.2), Math.pow(tB[1], 2.2), Math.pow(tB[2], 2.2));
       U.uGlow.value.lerp(U.uAcc2.value, .26); U.uHor.value.lerp(U.uAcc.value, .1);
-      U.uFogD.value = sg === 0 ? .0016 : sg === 1 ? .0004 : sg === 2 ? .0013 : sg === 3 ? NY.lerp(.0012, .0008, NY.smooth(10.4, 12.6, Tc)) : .00068;
-      cam.layers.set(sg === 1 ? 1 : 0);
+      U.uFogD.value = sg === 0 ? .0016 : sg === 1 ? .0011 : sg === 2 ? .0013 : sg === 3 ? NY.lerp(.0012, .0008, NY.smooth(10.4, 12.6, Tc)) : .00068;
+      cam.layers.set(0);
+      if (gal) gal.setVisible(sg === 1);
 
-      if (sg !== 1) for (var i = 0; i < updates.length; i++) updates[i](dt, t, now);
+      for (var i = 0; i < updates.length; i++) updates[i](dt, t, now);
       if (gal && sg === 1) gal.update(dt, t, NY.clamp((Tc - 6.55) / .45, 0, 2) * (Tc < 6.55 ? 0 : 1));
       if (times && sg >= 2) times.update(dt, t);
       if (sky) sky.update(dt, t, Tc, sg);
       G.T = Tc; G.seg = sg; G.lift = sky ? sky.lift : null;
       var inK = sg === 0 ? insideK : 0;
       var rp = sg === 1 ? {
-        thr: 1.25, expo: 1.05, bloom: .75, dof: .4, focus: .5, fade: fade, bars: bars, t: t, warm: .2, vig: .62
+        thr: 1.15, expo: 1.0, bloom: .85, dof: .15, focus: .5, fade: fade, bars: bars, t: t, warm: .2, vig: .58
       } : sg === 2 ? {
         thr: 1.05, expo: 1.0, bloom: 1.0, dof: Tc < 8.3 ? .2 : .35, focus: .5, fade: fade, bars: bars, t: t, warm: .15, vig: .55
       } : sg >= 3 ? {

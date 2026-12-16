@@ -67,7 +67,7 @@
     var d2 = 'M' + b.map(function (q) { return q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join(' L');
     $('#ws-l1').setAttribute('d', d1); $('#ws-l2').setAttribute('d', d2);
     $('#ws-area').setAttribute('d', d1 + ' L1000 300 L0 300 Z');
-    var items = [['KB COMPAGNY', '30 000 €'], ['VENTES', '500+'], ['MEILLEUR MOIS', '6 000 €'], ['ÉTOILE 3×3', '5 PARTENARIATS'], ['SCROLL-UP', '5 · 15 · 30 MIN'], ['BUT GACO', '2ᵉ ANNÉE']];
+    var items = [['KB COMPAGNY', 'FONDATEUR'], ['SCROLL-UP', 'FONDATEUR'], ['ÉTOILE 3×3', 'CHEF DE PROJET'], ['FLUNCH', 'STAGE'], ['BUT GACO', '2ᵉ ANNÉE'], ['IA', 'AUTODIDACTE']];
     var one = items.map(function (it) { return '<span>' + esc(it[0]) + ' <b>▲ ' + esc(it[1]) + '</b></span>'; }).join('');
     $('#ws-tick').innerHTML = '<div>' + one + one + one + '</div>';
   })();
@@ -175,7 +175,7 @@
   /* ================= Bandeaux ================= */
   var TAPES = {
     a: [['Compétiteur', '▲'], ['Déterminé', '▲'], ['Ambitieux', '▲']],
-    b: [['KB Compagny', '500+ ventes'], ['Scroll-Up', '5 · 15 · 30 min'], ['Étoile 3×3', '5 partenariats'], ['Flunch', 'IA × RH'], ['BUT GACO', '2ᵉ année']],
+    b: [['KB Compagny', 'fondateur'], ['Scroll-Up', 'fondateur'], ['Étoile 3×3', 'chef de projet'], ['Flunch', 'stage'], ['BUT GACO', '2ᵉ année']],
     c: [['Scroll-Up', 'depuis sept. 2026'], ['KB Compagny', 'depuis mars 2026'], ['Étoile 3×3', '2026 – 2027'], ['Flunch', 'janv. – févr. 2026']],
     d: [['Stage banque et assurances', '8 semaines'], ['19 avril → 12 juin 2027', '▲'], ['Rimogne', 'Permis B'], ['Mobile dans les Ardennes', '●']]
   };
@@ -225,7 +225,7 @@
     });
     box.innerHTML = items.map(function (it, i) {
       return '<div class="lb-blk fl-blk fl-' + (i % 2 ? 'l' : 'r') + (it.end ? ' fl-end' : '') + '" data-t="' + LIFT_T[i] + '">' +
-        '<article class="panel fl">' +
+        '<article class="panel fl" data-n="' + LIFT_F[i] + '">' +
         '<p class="fl-top r"><span class="fl-n">Étage ' + LIFT_F[i] + '</span><span>' + esc(it.date) + '</span><span>' + esc(it.kind) + '</span></p>' +
         '<h3 class="fl-h r">' + esc(it.title) + '</h3>' +
         '<p class="fl-place r">' + esc(it.place) + '</p>' +
@@ -283,7 +283,7 @@
     if (i === edI) return;
     edI = i;
     edW.forEach(function (w, k) { w.classList.toggle('on', k === i); });
-    if (edN) edN.textContent = '0' + (i + 1) + ' / 03';
+    if (edN) edN.textContent = 'Trait 0' + (i + 1) + ' / 03';
   }
 
   /* ================= Projets : pile de dossiers ================= */
@@ -351,7 +351,7 @@
         '</article></div>';
     }).join('');
     if (jump) jump.innerHTML = list.map(function (d) {
-      return '<button type="button" data-deal="' + d.id + '" style="--c:' + d.color + '"><i></i>' + esc(d.name) + '</button>';
+      return '<button type="button" data-deal="' + d.id + '" style="--c:' + d.color + '"><i></i><b>' + esc(d.name) + '</b><small>' + esc(d.kicker) + '</small></button>';
     }).join('');
   })();
   function stepStack() {
@@ -442,7 +442,7 @@
     box.innerHTML = groups.map(function (g, gi) {
       var list = S.skills.filter(function (k) { return (k.g || 0) === gi; });
       return '<div class="lb-blk sk-blk sk-' + (gi % 2 ? 'l' : 'r') + '" data-t="' + ts[gi] + '"><article class="panel skp">' +
-        '<p class="gal-n r">' + String(gi + 1).padStart(2, '0') + ' · ' + esc(g.k) + '</p><h3 class="skp-h r">' + esc(g.h) + '</h3>' +
+        '<p class="gal-n r"><span>Compétences</span><span>' + esc(g.k) + '</span><span>Chap. 06</span></p><h3 class="skp-h r">' + esc(g.h) + '</h3>' +
         '<p class="skp-hint" aria-hidden="true"><span class="h-fine">Survolez, puis cliquez pour retourner une carte</span><span class="h-touch">Touchez une carte pour la retourner</span></p>' +
         '<ul class="skp-l skh" aria-label="' + esc(g.h) + '">' + list.map(function (k, j) {
           var no = String(++num).padStart(2, '0'), ix = '<span>' + no + '</span><em>' + SUIT[gi % 3] + '</em>';

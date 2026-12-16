@@ -181,9 +181,9 @@
 
     /* ---------- écrans d'ambiance : uniquement de vrais faits ---------- */
     var fills = [
-      { bg: '#1E4FFF', fg: '#FFFFFF', big: 'STAGE 2027', small: 'BANQUE · ASSURANCES' },
+      { bg: '#1E4FFF', fg: '#FFFFFF', big: 'AMBITION', small: 'KENZO BECKER · 2026' },
       { bg: '#FFD23F', fg: '#08081C', big: 'BUT GACO', small: 'CHARLEVILLE-MÉZIÈRES' },
-      { bg: '#08081C', fg: '#FFD23F', big: 'KB', small: '30 000 € · 500+ VENTES · 6 000 €' },
+      { bg: '#08081C', fg: '#FFD23F', big: 'KB', small: 'COMPAGNY · DEPUIS MARS 2026' },
       { bg: '#FF3D8E', fg: '#FFFFFF', big: '2036', small: 'DANS DIX ANS' }
     ];
     TS.fill.forEach(function (f, i) {
@@ -213,7 +213,7 @@
     var bt = canvasTex(4096, 160), bc = bt.c;
     function drawBig() {
       bc.fillStyle = '#030818'; bc.fillRect(0, 0, 4096, 160); bc.textBaseline = 'middle';
-      var items = [['KB COMPAGNY', '30 000 € CA CUMULÉ'], ['VENTES', '500+'], ['MEILLEUR MOIS', '6 000 €'], ['ÉTOILE 3×3', '20 → 5 PARTENARIATS'], ['SCROLL-UP', '5 · 15 · 30 MIN'], ['VISION', '2036']], x = 30;
+      var items = [['SCROLL-UP', 'FONDATEUR'], ['KB COMPAGNY', 'FONDATEUR'], ['ÉTOILE 3×3', 'CHEF DE PROJET'], ['FLUNCH', 'STAGE RH'], ['BUT GACO', 'MRPE'], ['VISION', '2036']], x = 30;
       for (var r = 0; r < 2; r++) items.forEach(function (it) {
         bc.font = '400 96px ' + DISP; bc.fillStyle = '#FFFFFF'; bc.fillText(it[0], x, 86); x += bc.measureText(it[0]).width + 26;
         bc.fillStyle = '#FFD23F'; bc.fillText('▲ ' + it[1], x, 86); x += bc.measureText('▲ ' + it[1]).width + 80;

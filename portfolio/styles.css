@@ -1701,3 +1701,86 @@ body::before {
   .lobby .panel:not(.skp) .ed-stk-s { bottom: -6px; width: 78px; }
 }
 @media (max-width: 640px) { .ed-lines b { flex: none; width: 104px; letter-spacing: .16em; } }
+/* accueil : trois rôles plutôt que des chiffres (les chiffres vivent dans le hall) */
+.hero-roles { grid-template-columns: repeat(3, minmax(0, auto)); }
+@media (max-width: 900px) { .hero-roles { grid-template-columns: repeat(3, minmax(0, auto)); } }
+
+/* ================= Variété des pages et lisibilité =================
+   Chaque section garde l'esprit magazine mais change de mise en page : sommaire (projets),
+   fiche à numéro géant (étages), manifeste numéroté (IA demain), chiffre vedette (hall).
+   Le contour est réservé à quelques accents ; les libellés techniques sont plus grands. */
+
+/* projets : un sommaire de magazine */
+.lobby .panel:not(.skp) .ts-jump { display: block; margin-top: 8px; counter-reset: som; }
+.lobby .panel:not(.skp) .ts-jump button {
+  counter-increment: som; position: relative; display: grid; grid-template-columns: 3.2em 1fr auto; align-items: baseline; gap: 0 14px;
+  width: 100%; padding: 14px 4px; background: none; box-shadow: none; border-bottom: 1px solid rgba(246, 244, 255, .28);
+  text-align: left; cursor: pointer; transition: padding .35s var(--ease), background .35s;
+}
+.lobby .panel:not(.skp) .ts-jump button::before { content: counter(som, decimal-leading-zero); font: 400 clamp(26px, 2.6vw, 38px)/1 var(--fd); color: var(--c); text-shadow: 3px 3px 0 rgba(8, 8, 28, .9); }
+.lobby .panel:not(.skp) .ts-jump button i { display: none; }
+.lobby .panel:not(.skp) .ts-jump button b { font: 400 clamp(28px, 3vw, 46px)/.95 var(--fd); text-transform: uppercase; color: var(--ink); }
+.lobby .panel:not(.skp) .ts-jump button small { font: 700 12px/1.2 var(--fm); letter-spacing: .14em; text-transform: uppercase; color: rgba(246, 244, 255, .7); text-align: right; }
+.lobby .panel:not(.skp) .ts-jump button:hover, .lobby .panel:not(.skp) .ts-jump button:focus-visible { padding-left: 14px; background: linear-gradient(90deg, color-mix(in oklab, var(--c) 28%, transparent), transparent 70%); box-shadow: none; }
+.lobby .panel:not(.skp) .ts-jump button:hover b { color: var(--c); }
+
+/* étages : une fiche avec le numéro d'étage géant en filigrane */
+.lobby .panel.fl::after {
+  display: block; content: attr(data-n); position: absolute; right: -.08em; top: -.42em; z-index: -1; width: auto; height: auto; border: 0;
+  font: 400 clamp(170px, 19vw, 300px)/1 var(--fd); color: transparent; -webkit-text-stroke: 2px rgb(var(--a) / .55); pointer-events: none;
+}
+.fl-r .panel.fl::after { right: auto; left: -.08em; }
+
+/* IA demain : un manifeste numéroté */
+.ed-num { grid-template-columns: 1fr; gap: 0; counter-reset: man; }
+.ed-num li { counter-increment: man; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 20px; padding: 12px 0; border-top: 1px solid rgba(246, 244, 255, .25); }
+.ed-num li:nth-child(n) { border-top-color: rgba(246, 244, 255, .25); }
+.ed-num li::before { content: counter(man, decimal-leading-zero); grid-row: 1 / 3; font: 400 clamp(44px, 4.4vw, 64px)/.9 var(--fd); color: #FFD23F; text-shadow: 3px 3px 0 rgb(var(--a)); }
+.ed-num b { align-self: end; }
+.ed-num span { font-size: clamp(24px, 2.4vw, 34px); }
+
+/* hall : le premier chiffre en vedette */
+.lobby .kpis li:first-child { display: grid; grid-template-columns: auto 1fr; align-items: end; column-gap: 22px; }
+.lobby .kpis li:first-child b { grid-row: 1 / 3; font-size: clamp(72px, min(10vw, 16vh), 168px) !important; color: #FFD23F !important; text-shadow: .035em .035em 0 rgb(var(--a)), .07em .07em 0 rgb(var(--b) / .8); }
+
+/* deuxièmes lignes des titres : une façon différente par section, le contour devient un accent rare */
+.lobby .panel:not(.skp) .kpi-h > em:not(.fw) { color: #FFD23F; -webkit-text-fill-color: #FFD23F; -webkit-text-stroke: 0; text-shadow: .035em .035em 0 rgb(var(--a)); }
+.lobby .panel:not(.skp) .deals-h > span:not(.fw) { display: inline-block; margin-top: .06em; padding: .02em .14em 0; background: #FFD23F; color: #08081C; -webkit-text-fill-color: #08081C; -webkit-text-stroke: 0; rotate: -1.5deg; box-shadow: .06em .06em 0 rgb(var(--a)); }
+.lobby .panel:not(.skp) .lab-h > span:not(.fw) { color: color-mix(in oklab, rgb(var(--a)) 55%, #FFFFFF); -webkit-text-fill-color: color-mix(in oklab, rgb(var(--a)) 55%, #FFFFFF); -webkit-text-stroke: 0; text-shadow: .035em .035em 0 rgba(8, 8, 28, .9); }
+.lobby .panel:not(.skp) .lab-h3 > span:not(.fw) { color: #FFD23F; -webkit-text-fill-color: #FFD23F; -webkit-text-stroke: 0; text-shadow: .035em .035em 0 rgb(var(--a)); }
+.lobby .panel:not(.skp) .contact-h > span:not(.fw) + span:not(.fw) { color: #FFD23F; -webkit-text-fill-color: #FFD23F; -webkit-text-stroke: 0; text-shadow: .035em .035em 0 rgb(var(--b)); }
+/* parcours garde le contour : c'est la seule section en contour, avec « Déjà » sur la couverture */
+
+/* libellés techniques : plus grands, moins espacés */
+.ed-mast, .lobby .fl-top, .lobby .tp-top, .skp > .gal-n { font-size: 12.5px !important; letter-spacing: .15em !important; }
+.lobby .fl-top .fl-n, .lobby .tp-top .tp-tag { font-size: 12.5px !important; letter-spacing: .15em !important; }
+.ed-lines b, .ed-w small, .lobby .kpis small { font-size: 12px; letter-spacing: .15em; }
+.lobby .panel:not(.skp) :is(.tools li, .facts li) { font-size: 13px; letter-spacing: .1em; }
+.skp > .gal-n span:first-child { color: color-mix(in oklab, rgb(var(--a)) 60%, #FFFFFF); }
+.ed-w b { -webkit-text-stroke-color: rgba(246, 244, 255, .55); }
+/* labo : les écrans derrière le texte sont chargés, le voile est plus dense */
+.lab .panel:not(.skp)::before { background: radial-gradient(closest-side, rgba(8, 8, 28, .93), rgba(8, 8, 28, .72) 62%, transparent); }
+
+/* ADN : les autocollants prennent la couleur de leur tronçon d'hélice (chapitre, magenta, or) */
+.ed-w:nth-of-type(1) .ed-tag { background: rgb(var(--a)); color: var(--on, #FFFFFF); rotate: -3deg; }
+.ed-w:nth-of-type(2) .ed-tag { background: #FF2E9A; color: #FFFFFF; rotate: 2deg; }
+.ed-w:nth-of-type(3) .ed-tag { background: #FFC233; color: #08081C; rotate: -2deg; }
+.ed-w:nth-of-type(2).on b { text-shadow: .04em .04em 0 #FF2E9A, .08em .08em 0 rgba(8, 8, 28, .8); }
+.ed-w:nth-of-type(3).on b { text-shadow: .04em .04em 0 #FFC233, .08em .08em 0 rgba(8, 8, 28, .8); }
+.ed-w:nth-of-type(2).on small { color: #FF6DB8; }
+.ed-w:nth-of-type(3).on small { color: #FFC233; }
+
+@media (max-width: 640px) {
+  .ed-mast, .lobby .fl-top, .lobby .tp-top, .skp > .gal-n, .lobby .fl-top .fl-n, .lobby .tp-top .tp-tag { font-size: 11px !important; letter-spacing: .1em !important; }
+  .lobby .panel:not(.skp) .ts-jump button { grid-template-columns: 2.4em 1fr; }
+  .lobby .panel:not(.skp) .ts-jump button small { grid-column: 2; text-align: left; margin-top: 4px; font-size: 11px; }
+  .lobby .panel.fl::after { font-size: 150px; top: -.3em; }
+  .lobby .kpis li:first-child { grid-template-columns: 1fr; }
+  .lobby .kpis li:first-child b { grid-row: auto; font-size: clamp(60px, 19vw, 92px) !important; }
+}
+/* Times Square : voile plus dense derrière les fiches projets (bandeaux 3D très chargés) */
+.ts .panel.tp::before { background: radial-gradient(closest-side, rgba(8, 8, 28, .94), rgba(8, 8, 28, .78) 62%, transparent); }
+.ts .tp-key span { color: rgba(246, 244, 255, .86); }
+.ts .tp-key { background: rgba(8, 8, 28, .82); padding: 14px 16px 16px; border-top: 3px solid var(--c); }
+.ts .tp-note { position: relative; padding: 6px 16px; background: rgba(8, 8, 28, .82); margin-top: -20px; }
+.ts .tp-top { background: rgba(8, 8, 28, .82); padding: 8px 10px; }

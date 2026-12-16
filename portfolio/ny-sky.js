@@ -118,6 +118,11 @@
       ceil: ' float zl = abs(fract(p.z / uStrip.y + 0.5) - 0.5) * uStrip.y; float strip = 1.0 - smoothstep(0.06, 0.12, zl);\n' +
         ' vec3 c = vec3(0.01, 0.012, 0.018) + uStripC * strip * 1.6;\n' +
         ' gl_FragColor = vec4(c, 1.0);',
+      // plafond du labo : laque noire, fines lignes néon, double halo au-dessus de la console
+      labCeil: ' float zl = abs(fract(p.z / 4.0 + 0.5) - 0.5) * 4.0; float strip = 1.0 - smoothstep(0.015, 0.05, zl);\n' +
+        ' float d = length(p.xz - vec2(0.0, -505.0)); float halo = exp(-pow((d - 3.4) * 5.0, 2.0)) + 0.45 * exp(-pow((d - 5.6) * 12.0, 2.0));\n' +
+        ' vec3 c = vec3(0.008, 0.009, 0.018) + accN(uAcc, 0.4) * strip * 0.6 * smoothstep(9.0, 3.0, abs(p.x) * 0.3) + accN(uAcc, 0.28) * halo;\n' +
+        ' gl_FragColor = vec4(c, 1.0);',
       // parquet du bureau : chêne fumé en lames
       oak: ' vec2 q = p.xz; float row = floor(q.y / 0.22); float off = h11(row) * 3.0; float plank = floor((q.x + off) / 1.8);\n' +
         ' float seam = smoothstep(0.0, 0.012, abs(fract(q.y / 0.22) - 0.5) * 0.22 - 0.1) ;\n' +
@@ -238,7 +243,14 @@
     var ceilLight = new THREE.Mesh(new THREE.PlaneGeometry(CW - .6, CD - .6), new THREE.ShaderMaterial({
       uniforms: U, side: THREE.DoubleSide,
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-      fragmentShader: 'varying vec2 vUv; void main(){ vec2 q = fract(vUv * vec2(9.0, 7.0)); float d = step(0.08, q.x) * step(0.08, q.y); gl_FragColor = vec4(vec3(0.85, 0.95, 1.1) * (0.5 + 0.5 * d), 1.0); }'
+      // plafond laqué noir : un anneau lumineux à la couleur du chapitre, une coupole douce et un filet doré
+      fragmentShader: 'uniform vec3 uAcc; uniform float uTime; varying vec2 vUv;\n' +
+        'vec3 accN(vec3 c, float l){ return c * min(l / max(dot(c, vec3(0.2126, 0.7152, 0.0722)), 1e-3), 6.0); }\n' +
+        'void main(){ vec2 q = (vUv - 0.5) * 2.0; vec2 b = max(abs(q) - vec2(0.42, 0.3), 0.0); float rr = length(b);\n' +
+        ' float ring = exp(-pow((rr - 0.26) * 26.0, 2.0)); float core = exp(-dot(q, q) * 1.8);\n' +
+        ' float fr = max(abs(q.x), abs(q.y)); float trim = exp(-pow((fr - 0.9) * 90.0, 2.0));\n' +
+        ' vec3 c = vec3(0.012, 0.012, 0.022) + accN(uAcc, 1.5) * ring * (0.9 + 0.1 * sin(uTime * 2.0)) + vec3(1.05, 0.98, 0.9) * core * 0.55 + vec3(1.3, 0.9, 0.36) * trim * 0.8;\n' +
+        ' gl_FragColor = vec4(c, 1.0); }'
     }));
     ceilLight.rotation.x = Math.PI / 2; ceilLight.position.set(0, CH - .005, 0); cab.add(ceilLight);
     // montants d'angle et lisses
@@ -318,7 +330,7 @@
     var RLab = room([[[0, LY + 3.2, -512], [2.4, 3.6, 8.0]], [[0, LY + 2.2, -505], [1.4, 2.0, 3.6]], [[-14, LY + 3, -500], [1.2, 1.6, 3]], [[14, LY + 3, -500], [1.2, 1.6, 3]]], [LY + 3.98, 4, 9, 0], [0.75, 0.85, 1.0]);
     var labPts = octo(68, 48, 7, .35);
     slab(labPts, LY - .3, .3, imat(RLab, BODY_.labFloor), -514, labG);
-    slab(labPts, LY + 4.0, .3, imat(RLab, BODY_.ceil), -514, labG);
+    slab(labPts, LY + 4.0, .3, imat(RLab, BODY_.labCeil), -514, labG);
     perimeter(labPts, LY, 4.0, -514, RLab, labG);
     // portes vitrées de l'immeuble face à l'ascenseur
     var labDoor;
@@ -387,6 +399,21 @@
     holo.position.set(0, LY + 2.05, -505); labG.add(holo);
     var holo2 = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.OctahedronGeometry(.45, 0)), new THREE.LineBasicMaterial({ color: new THREE.Color(3.0, 2.2, .5) }));
     holo2.position.copy(holo.position); labG.add(holo2);
+    // trois anneaux holographiques en orbite autour de la sculpture
+    var ringM = new THREE.ShaderMaterial({
+      uniforms: U, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+      vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+      fragmentShader: C + '\nvarying vec2 vUv; void main(){ float d = step(0.55, fract(vUv.x * 36.0 + uTime * 0.4)); gl_FragColor = vec4(accN(uAcc, 0.7) * (0.3 + 0.7 * d), 1.0); }'
+    });
+    var holoRings = [1.25, 1.45, 1.65].map(function (r, i) {
+      var m = new THREE.Mesh(new THREE.TorusGeometry(r, .012 + i * .004, 6, 96), ringM);
+      m.position.copy(holo.position); labG.add(m); return m;
+    });
+    // néons verticaux au mur, à la couleur du chapitre
+    var neonM = new THREE.ShaderMaterial({ uniforms: U, vertexShader: 'varying float vY; void main(){ vY = position.y; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+      fragmentShader: C + '\nvarying float vY; void main(){ gl_FragColor = vec4(accN(uAcc, 1.6) * (0.7 + 0.3 * sin(vY * 3.0 + uTime)), 1.0); }' });
+    [-30, -24, -18, 18, 24, 30].forEach(function (x) { mesh(box(.07, 3.4, .07), neonM, x, LY + 2.0, -537.4, labG); });
+    [-526, -518, -510, -502].forEach(function (z) { [-1, 1].forEach(function (sd) { mesh(box(.07, 3.4, .07), neonM, sd * 33.4, LY + 2.0, z, labG); }); });
     var beam = mesh(new THREE.CylinderGeometry(.9, .25, 1.15, 24, 1, true), new THREE.ShaderMaterial({
       uniforms: U, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
@@ -424,12 +451,12 @@
     mesh(box(.68, .12, .62), leather, 0, .5, 0, chair); mesh(box(.68, .86, .1), leather, 0, 1.0, -.3, chair);
     [-1, 1].forEach(function (sd) { mesh(box(.06, .26, .5), steel, sd * .36, .64, 0, chair); });
     mesh(new THREE.CylinderGeometry(.04, .04, .42, 8), steel, 0, .24, 0, chair); mesh(new THREE.CylinderGeometry(.34, .34, .03, 16), steel, 0, .03, 0, chair);
-    // mur d'écrans financiers : uniquement mes vrais chiffres
+    // mur d'écrans : ma façon de travailler (les chiffres restent dans le hall)
     var KP = [
-      { t: 'KB COMPAGNY · CHIFFRE D’AFFAIRES CUMULÉ', v: '30 000 €', s: 'Le chiffre d’affaires n’est pas le bénéfice', c: '#FFD23F' },
-      { t: 'KB COMPAGNY · UNE SAISON', flow: ['1 000 €', '150', '2 500 €'], fl: ['INVESTIS', 'ARTICLES', 'DE CA'], c: '#FF6A4D' },
-      { t: 'KB COMPAGNY · MEILLEUR MOIS', v: '6 000 €', s: 'Plus de 500 ventes réalisées', c: '#FFD23F' },
-      { t: 'ÉTOILE DE CHARLEVILLE 3×3', flow: ['20', '5'], fl: ['ENTREPRISES PROSPECTÉES', 'PARTENARIATS'], c: '#FF6A4D' }
+      { t: 'KB COMPAGNY · MA MÉTHODE', flow: ['ACHETER', 'FIXER', 'REVENDRE'], fl: ['EN VOLUME', 'MES PRIX', 'EN LIGNE'], c: '#FF6A4D' },
+      { t: 'TABLEAU DE BORD · EXCEL', v: 'VENTES · MARGES', s: 'Pour décider quels articles racheter', c: '#FFD23F' },
+      { t: 'ANNONCES · AVEC L’IA', v: 'TENDANCES', s: 'Visuels et textes adaptés aux acheteurs', c: '#FFD23F' },
+      { t: 'ÉTOILE DE CHARLEVILLE 3×3', flow: ['PROSPECTER', 'PRÉSENTER', 'CONVAINCRE'], fl: ['LES ENTREPRISES', 'LE PROJET', 'LES PARTENAIRES'], c: '#FF6A4D' }
     ];
     function kpiScreen(d) {
       var T = canvasTex(1024, 600), c = T.c;
@@ -556,7 +583,7 @@
       var labOn = sg === 3 && T > 12.4;
       labG.visible = labOn; offG.visible = sg === 4; deckG.visible = sg === 4;
       if (hole) hole.on.value = (labOn || sg === 4) ? 1 : 0;
-      if (labOn) { holo.rotation.y = t * .35; holo.rotation.x = t * .17; holo2.rotation.y = -t * .8; holo2.position.y = LY + 2.05 + Math.sin(t * 1.3) * .06; }
+      if (labOn) { holo.rotation.y = t * .35; holo.rotation.x = t * .17; holo2.rotation.y = -t * .8; holo2.position.y = LY + 2.05 + Math.sin(t * 1.3) * .06; holoRings.forEach(function (m, i) { m.rotation.x = Math.PI / 2 + Math.sin(t * .5 + i * 2.1) * .3; m.rotation.y = t * (.3 + i * .15) * (i % 2 ? -1 : 1); }); }
       offDoor(sg === 4 ? NY.smooth(14.9, 15.04, T) : 0);
       goldK.value = sg === 4 ? NY.smooth(15.5, 15.8, T) : 0;
       kb.visible = kbHalo.visible = goldK.value > 0;

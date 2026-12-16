@@ -214,19 +214,21 @@
   });
 
 
-  /* ================= Parcours : un étage par étape ================= */
+  /* ================= Parcours : la ligne KB, une station de métro par étape ================= */
   var ARR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-  var LIFT_T = [10.66, 10.94, 11.22, 11.5, 11.78, 12.06, 12.34, 12.62], LIFT_F = [15, 21, 27, 33, 39, 45, 51, 56];
+  var LIFT_T = [10.66, 10.94, 11.22, 11.5, 11.78, 12.06, 12.34, 12.62], LIFT_F = ['01', '02', '03', '04', '05', '06', '07', '56'];
+  var MH_N = ['KB'].concat(LIFT_F), MH_NAME = ['Départ'];
   (function buildLift() {
     var box = $('#lift-floors');
     if (!box) return;
     var items = S.timeline.slice(0, 7).map(function (it) {
-      return { date: it.date, kind: it.kind, title: it.title, place: it.place, text: it.text, deal: it.deal };
+      return { date: it.date, kind: it.kind, title: it.title, place: it.place, text: it.text, deal: it.deal, stop: it.stop || it.title };
     });
+    items.forEach(function (it) { MH_NAME.push(it.stop); }); MH_NAME.push('Labo IA');
     box.innerHTML = items.map(function (it, i) {
       return '<div class="lb-blk fl-blk fl-' + (i % 2 ? 'l' : 'r') + (it.end ? ' fl-end' : '') + '" data-t="' + LIFT_T[i] + '">' +
         '<article class="panel fl" data-n="' + LIFT_F[i] + '">' +
-        '<p class="fl-top r"><span class="fl-n">Étage ' + LIFT_F[i] + '</span><span>' + esc(it.date) + '</span><span>' + esc(it.kind) + '</span></p>' +
+        '<p class="fl-top r"><span class="fl-n">Station ' + LIFT_F[i] + '</span><span>' + esc(it.date) + '</span><span>' + esc(it.kind) + '</span></p>' +
         '<h3 class="fl-h r">' + esc(it.title) + '</h3>' +
         '<p class="fl-place r">' + esc(it.place) + '</p>' +
         '<p class="fl-t r">' + esc(it.text) + '</p>' +
@@ -236,25 +238,30 @@
     var cv = S.contact && S.contact.cv;
     if (cv) $('#road-cv').innerHTML = '<a class="btn btn-ghost mag" href="' + esc(cv) + '" download><span>Télécharger mon CV PDF</span></a>';
   })();
-  var liftHud = $('#lift-hud'), lhN = $('#lh-n'), lhA = $('#lh-a'), lhP = $('#lh-p'), lhV = $('#lh-v'), lhF = -1, lhS = -1;
+  var liftHud = $('#lift-hud'), lhN = $('#lh-n'), lhP = $('#lh-p'), lhV = $('#lh-v'), mhK = $('#mh-k'), mhName = $('#mh-name'), mhLine = $('#mh-line'), lhF = '', lhS = -1;
+  var mhDots = [];
+  if (mhLine) for (var di = 0; di < 9; di++) { var dot = document.createElement('s'); dot.style.left = (di / 8 * 100) + '%'; mhLine.appendChild(dot); mhDots.push(dot); }
   function stepLift(vt) {
     if (!liftHud) return;
-    var on = vt > 10.3 && vt < 12.86;
+    var on = vt > 10.1 && vt < 12.72;
     liftHud.classList.toggle('on', on);
     if (!on) return;
-    var L = G && G.lift, fl, mv;
-    if (L) { fl = L.floor; mv = L.moving; }
-    else { var k = 0; while (k < LIFT_T.length - 1 && vt > LIFT_T[k] + .14) k++; fl = vt < 10.5 ? 12 : LIFT_F[k]; mv = false; }
-    if (fl !== lhF) {
-      lhN.textContent = fl; lhF = fl;
-      // le chiffre défile : il tombe d'en haut à chaque étage franchi
-      if (mv && !RM) { lhN.classList.remove('tick'); void lhN.offsetWidth; lhN.classList.add('tick'); }
+    var a = 0; while (a < LIFT_T.length && vt >= LIFT_T[a] - .08) a++;
+    var mv = !!(G && (G.liftSpd || 0) > .05 && a < 8);
+    var st = mv ? a + 1 : a, key = st + (mv ? 'm' : 's');
+    if (key !== lhF) {
+      lhF = key;
+      lhN.textContent = MH_N[st]; mhName.textContent = MH_NAME[st] || '';
+      mhK.textContent = mv ? 'Prochain arrêt' : st === 0 ? 'Départ' : st === 8 ? 'Terminus' : 'Station';
+      if (!RM) { lhN.classList.remove('tick'); void lhN.offsetWidth; lhN.classList.add('tick'); }
+      mhDots.forEach(function (d, i) { d.classList.toggle('on', i <= a); d.classList.toggle('nx', mv && i === st); });
     }
-    var sp = G ? Math.round(Math.abs(G.liftVel || 0)) : 0;
-    if (sp !== lhS && lhV) { lhV.textContent = sp + ' m/s'; lhS = sp; }
+    var sp = G ? Math.min(99, Math.round(Math.abs(G.liftVel || 0) * 1.1)) : 0;
+    if (sp !== lhS && lhV) { lhV.textContent = sp + ' km/h'; lhS = sp; }
     liftHud.style.setProperty('--spd', G ? (G.liftSpd || 0).toFixed(3) : 0);
-    liftHud.classList.toggle('mv', !!mv);
-    lhP.style.transform = 'scaleX(' + clamp((fl - 12) / 44, 0, 1).toFixed(3) + ')';
+    liftHud.classList.toggle('mv', mv);
+    var M = window.NY && NY.METRO, fr = M ? (M.stopZ(0) - M.zAt(vt)) / (M.gap * 8) : a / 8;
+    lhP.style.transform = 'scaleX(' + clamp(fr, 0, 1).toFixed(3) + ')';
   }
 
   /* ================= Chromatique : la couleur du chapitre teinte toute l'interface ================= */
@@ -500,7 +507,7 @@
 
   /* ================= Cartes animées : chaque décor a sa façon de poser ses textes =================
      hall : la carte pivote comme une porte · chiffres et galerie : distribuées comme des cartes à jouer
-     ascenseur : la plaque d'étage tombe et s'imprime · labo : balayage holographique
+     métro : la plaque de station tombe et s'imprime · labo : balayage holographique
      bureau : les compétences s'ouvrent en éventail · ailleurs : la carte se lève vers nous.
      Elles rejouent à chaque passage ; un reflet balaie la carte, qui s'incline sous la souris. */
   (function cardFx() {
@@ -1075,7 +1082,7 @@
       if (!RM || !rdy || !glReady || Math.abs(T - lastT) > .002 || glFirst || G.introT != null) { G.frame(now, T, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glFirst = false; lastT = T; }
       glReady = rdy;
       if (window.KBSound && KBSound.on) {
-        KBSound.scene(G.T, (G.seg === 1 || (G.seg === 3 && G.T > 12.8) || (G.seg === 4 && G.T < 15.05) || G.tower.inside(G.ctx.cam.position)) ? 1 : 0, now);
+        KBSound.scene(G.T, (G.seg === 1 || G.seg === 3 || (G.seg === 4 && G.T < 15.05) || G.tower.inside(G.ctx.cam.position)) ? 1 : 0, now);
         var door = (G.T > 2.85 && G.T < 3.4) || (G.T > 10.36 && G.T < 10.46) || (G.T > 12.72 && G.T < 12.84) || (G.T > 14.9 && G.T < 15.04) ? 1 : 0; if (door && !lastDoor) KBSound.door(); lastDoor = door;
         if (G.lift && KBSound.lift) {
           // élan de la cabine (avec hystérésis : pas de « ding » en rafale)

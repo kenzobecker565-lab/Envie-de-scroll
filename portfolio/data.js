@@ -18,19 +18,19 @@ window.SITE = {
 
   /* Parcours, du plus ancien au plus récent. lvl : hauteur du point sur la courbe (0 à 1). */
   timeline: [
-    { date: '2025', title: 'Baccalauréat général', place: 'Lycée François Bazin · Mention assez bien',
+    { date: '2025', title: 'Baccalauréat général', stop: 'Bac', place: 'Lycée François Bazin · Mention assez bien',
       text: 'Spécialités : sciences économiques et sociales, géopolitique.', kind: 'Formation', lvl: .12 },
-    { date: 'Juillet 2025', title: 'Vendeur polyvalent en confiserie', place: 'Stand de confiserie',
+    { date: 'Juillet 2025', title: 'Vendeur polyvalent en confiserie', stop: 'Confiserie', place: 'Stand de confiserie',
       text: 'Accueil, conseil, vente, encaissement et gestion du stand.', kind: 'Expérience', lvl: .24 },
-    { date: '2025 – 2028 · En cours', title: 'BUT GACO · 2ᵉ année', place: 'IUT de Reims-Châlons-Charleville, site de Charleville-Mézières',
+    { date: '2025 – 2028 · En cours', title: 'BUT GACO · 2ᵉ année', stop: 'BUT GACO', place: 'IUT de Reims-Châlons-Charleville, site de Charleville-Mézières',
       text: 'Gestion administrative et commerciale des organisations, parcours MRPE.', kind: 'Formation', lvl: .36 },
-    { date: 'Janvier – février 2026', title: 'Assistant RH et gestion chez Flunch', place: 'Stage en restauration · Charleville-Mézières',
+    { date: 'Janvier – février 2026', title: 'Assistant RH et gestion chez Flunch', stop: 'Flunch', place: 'Stage en restauration · Charleville-Mézières',
       text: 'Préparation des plannings, suivi des ventes et accueil des clients.', kind: 'Stage', lvl: .5, deal: 'flunch' },
-    { date: 'Depuis mars 2026', title: 'Fondateur de KB Compagny', place: 'Micro-entreprise',
+    { date: 'Depuis mars 2026', title: 'Fondateur de KB Compagny', stop: 'KB Compagny', place: 'Micro-entreprise',
       text: 'Achat-revente de vêtements et d’accessoires, lancée sans apport pendant mes études.', kind: 'Entreprise', lvl: .66, deal: 'kb-compagny' },
-    { date: 'Depuis septembre 2026', title: 'Fondateur de Scroll-Up', place: 'Projet entrepreneurial',
+    { date: 'Depuis septembre 2026', title: 'Fondateur de Scroll-Up', stop: 'Scroll-Up', place: 'Projet entrepreneurial',
       text: 'Étude de marché, conception du modèle économique et lancement d’une première version de l’application.', kind: 'Entreprise', lvl: .8, deal: 'scroll-up' },
-    { date: '2026 – 2027', title: 'Chef de projet · Étoile de Charleville', place: 'Projet BUT GACO',
+    { date: '2026 – 2027', title: 'Chef de projet · Étoile de Charleville', stop: 'Étoile 3×3', place: 'Projet BUT GACO',
       text: 'Coordination de l’équipe étudiante qui prépare un tournoi de basket 3×3 avec le club.', kind: 'Projet', lvl: .92, deal: 'etoile' }
   ],
 

@@ -37,7 +37,7 @@
     padF = ac.createBiquadFilter(); padF.type = 'lowpass'; padF.frequency.value = 500; padF.Q.value = .6;
     padG = ac.createGain(); padG.gain.value = .0;
     padF.connect(padG); padG.connect(master); padG.connect(verbIn);
-    // ronronnement de l'ascenseur (moteur et air dans la gaine)
+    // grondement de la rame de métro (moteur et air dans le tunnel)
     var lo = ac.createOscillator(); lo.type = 'sawtooth'; lo.frequency.value = 62;
     var ln = ac.createBufferSource(); ln.buffer = noiseBuf(4, true); ln.loop = true;
     liftF = ac.createBiquadFilter(); liftF.type = 'lowpass'; liftF.frequency.value = 240;

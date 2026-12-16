@@ -1,5 +1,5 @@
 /* Phase 3 : les hauteurs de la tour KB.
-   - L'ascenseur panoramique en verre sur la façade avant (huit arrêts, un par étape du parcours).
+   - L'ascenseur panoramique en verre sur la façade avant (décor de la tour ; le parcours se fait en métro, voir ny-metro.js).
    - Le laboratoire créatif au 56ᵉ étage : un mur d'écrans qui montre mes vraies productions.
    - Le bureau de direction au dernier étage : bois sombre, métal, écrans de mes vrais chiffres.
    - La terrasse du sommet et le monogramme KB en métal doré. */
@@ -566,7 +566,8 @@
     if (hole) { hole.a.value.set(SKY.holeLab[0], SKY.holeLab[1], SKY.holeLab[2], SKY.holeLab[3]); hole.b.value.set(SKY.holeOff[0], SKY.holeOff[1], SKY.holeOff[2], SKY.holeOff[3]); }
     api.update = function (dt, t, T, sg) {
       // cabine : en bas avant la montée, au 56ᵉ ensuite
-      var y = sg < 3 ? LF.base : sg === 3 ? SKY.liftY(T) : LY;
+      // le parcours se fait en métro : la cabine attend au 56ᵉ pour l'arrivée au labo
+      var y = sg < 3 ? LF.base : sg === 3 ? (T >= 12.7 ? LY : LF.base) : LY;
       var moving = Math.abs(y - api.lift.y) > .002;
       api.lift.y = y; api.lift.moving = moving; api.lift.floor = SKY.floor(y);
       cab.position.y = y;
@@ -578,9 +579,9 @@
       var l0 = RL.uLp.value; l0[0].set(LF.x, y + 3.05, LF.zc); l0[1].set(LF.x, y + 3.05, LF.zc + 1.2);
       if (api.lift.floor !== indF || (moving ? 1 : 0) !== indMove) { indF = api.lift.floor; indMove = moving ? 1 : 0; drawInd(indF, moving); }
       frontDoor(sg === 3 ? 1 - NY.smooth(10.36, 10.46, T) : sg < 3 ? 1 : 0);
-      var bk2 = sg === 3 ? NY.smooth(12.72, 12.84, T) : 0;
+      var bk2 = sg === 3 && T >= 12.7 ? 1 : 0;
       backDoor(bk2); labDoor(bk2);
-      var labOn = sg === 3 && T > 12.4;
+      var labOn = sg === 3 && T > 12.6;
       labG.visible = labOn; offG.visible = sg === 4; deckG.visible = sg === 4;
       if (hole) hole.on.value = (labOn || sg === 4) ? 1 : 0;
       if (labOn) { holo.rotation.y = t * .35; holo.rotation.x = t * .17; holo2.rotation.y = -t * .8; holo2.position.y = LY + 2.05 + Math.sin(t * 1.3) * .06; holoRings.forEach(function (m, i) { m.rotation.x = Math.PI / 2 + Math.sin(t * .5 + i * 2.1) * .3; m.rotation.y = t * (.3 + i * .15) * (i % 2 ? -1 : 1); }); }

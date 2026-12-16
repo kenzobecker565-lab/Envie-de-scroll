@@ -56,29 +56,9 @@
       [9.55, [8, 8, -1195], [-12, 38, -1232], 52],
       [9.8, [0, 40, -1240], [0, 90, -1400], 52]
     ],
-    // ascenseur puis laboratoire : hauteurs relatives au plancher de la cabine (NY.SKY.liftY)
+    // parcours en métro (NY.METRO.pose), puis le laboratoire : hauteurs relatives au plancher du 56ᵉ (NY.SKY.liftY)
     lift: [
-      [10.2, [4.5, 3.4, -478.5], [0, 1.9, -489], 50],
-      [10.32, [1.2, 1.85, -483.6], [0, 1.75, -489.5], 52],
-      [10.42, [.2, 1.66, -487.0], [-5, 1.6, -488.6], 56],
-      [10.52, [0, 1.65, -487.9], [0, .5, -468], 60],
-      [10.66, [-0.45, 1.65, -487.4], [8, -2.2, -468], 60],
-      [10.80, [0, 1.6, -487.6], [-2, 4.2, -468], 64],
-      [10.94, [0.45, 1.65, -487.4], [-8, -2.5, -468], 60],
-      [11.08, [0, 1.6, -487.6], [2, 4.2, -468], 64],
-      [11.22, [-0.45, 1.65, -487.4], [8, -2.8, -468], 60],
-      [11.36, [0, 1.6, -487.6], [-2, 4.2, -468], 64],
-      [11.50, [0.45, 1.65, -487.4], [-8, -3.1, -468], 60],
-      [11.64, [0, 1.6, -487.6], [2, 4.2, -468], 64],
-      [11.78, [-0.45, 1.65, -487.4], [8, -3.4, -468], 60],
-      [11.92, [0, 1.6, -487.6], [-2, 4.2, -468], 64],
-      [12.06, [0.45, 1.65, -487.4], [-8, -3.7, -468], 60],
-      [12.20, [0, 1.6, -487.6], [2, 4.2, -468], 64],
-      [12.34, [-0.45, 1.65, -487.4], [8, -4.0, -468], 60],
-      [12.48, [0, 1.6, -487.6], [-2, 4.2, -468], 64],
-      [12.62, [0, 1.7, -487.8], [0, -1.2, -466], 58],
-      [12.76, [.3, 1.66, -487.6], [6, 1.6, -488.2], 56],
-      [12.88, [0, 1.66, -488.0], [0, 1.6, -500], 56],
+      [12.74, [0, 1.7, -490.6], [0, 1.95, -512], 56],
       [13.04, [0, 1.7, -492.6], [0, 1.95, -512], 54],
       [13.3, [-2.2, 1.75, -495.5], [-.6, 2.25, -511.5], 52],
       [13.55, [3.4, 1.8, -498.5], [1.5, 2.1, -513], 50],
@@ -131,6 +111,7 @@
     sample([NY.KEYS.street, NY.KEYS.gallery, NY.KEYS.times, NY.KEYS.lift, NY.KEYS.top][k], T, out);
     // écran en portrait : l'affiche couvre toute la largeur, l'hélice revient au centre du cadre
     if (k === 1 && typeof innerWidth !== 'undefined' && innerWidth < innerHeight) { out.l[0] = GX; out.l[2] = GZ; }
+    if (k === 3 && NY.METRO && T < NY.METRO.MT) return NY.METRO.pose(T, out);
     if (k === 3 && NY.SKY) { var y = NY.SKY.liftY(T); out.p[1] += y; out.l[1] += y; }
     return out;
   };
@@ -156,6 +137,7 @@
     var city = NY.city(ctx);
     var tower = NY.tower(ctx, city);
     var sky = NY.sky ? NY.sky(ctx, tower) : null;
+    var metro = NY.metro ? NY.metro(ctx) : null;
     var gal = null, times = null;
     function buildGal() {
       if (gal || !NY.gallery) return;
@@ -174,7 +156,7 @@
     var o = { p: [0, 0, 0], l: [0, 0, 0], f: 52 }, tmp = { p: [0, 0, 0], l: [0, 0, 0], f: 52 };
     var Tc = null, last = 0, t0 = performance.now(), adapt = 1, insideK = 0;
     var intro = null, introDur = 5.8, sweepLobby = false, kpiOn = false;
-    // ascenseur : vitesse réelle de la cabine, ressort du corps (inertie, rebond à l'arrêt)
+    // métro : vitesse réelle de la rame, ressort du corps (inertie, rebond au freinage)
     var lyP = null, lv = 0, lvP = 0, sx = 0, sv = 0, spd = 0;
     var chr = { a: [0, 0, 0], b: [0, 0, 0] }, tA = [0, 0, 0], tB = [0, 0, 0];
     var lp = new THREE.Vector3(), lt = new THREE.Vector3();
@@ -263,7 +245,7 @@
       var q = [function () { buildTimes(); return true; }, function () { buildGal(); return true; }];
       q.push(function () {
         ctx.scene.children.forEach(function (o) {
-          var late = sg === 0 && (o.name === 'lab' || o.name === 'office' || o.name === 'deck' || (gal && (o === gal.group || o === gal.mirror)));
+          var late = sg === 0 && (o.name === 'lab' || o.name === 'metro' || o.name === 'office' || o.name === 'deck' || (gal && (o === gal.group || o === gal.mirror)));
           (late ? later : first).push(o);
         });
         var jobs = []; prepare(first, jobs);
@@ -325,6 +307,8 @@
         var d = Math.abs(Tc - CUTS[ci]);
         if (d < .3) fade = Math.min(fade, Math.pow(NY.smooth(0, .3, d), .8));
       }
+      // terminus du métro → labo : fondu bref
+      if (NY.METRO) { var dm = Math.abs(Tc - NY.METRO.MT); if (dm < .1) fade = Math.min(fade, Math.pow(NY.smooth(0, .1, dm), .8)); }
       var sg = seg(Tc);
       NY.pose(Tc, o);
 
@@ -344,8 +328,8 @@
         if (k >= introDur) { intro = null; S.name.value = 1; }
       }
 
-      // ascenseur : on sent la cabine partir, filer, freiner, se poser
-      var ly = (sg === 3 && NY.SKY && !opt.rm && intro == null) ? NY.SKY.liftY(Tc) : null;
+      // métro : on sent la rame partir, filer, freiner, s'arrêter à quai
+      var ly = (sg === 3 && NY.METRO && Tc < NY.METRO.MT && !opt.rm && intro == null) ? NY.METRO.zAt(Tc) : null;
       // un saut (lien direct, retour en haut) n'est pas une course : pas d'élan fantôme
       if (ly != null && lyP != null && dt > 0 && Math.abs(ly - lyP) / dt > 250) lyP = null;
       if (ly != null && lyP != null && dt > 0) {
@@ -409,6 +393,7 @@
       if (gal && sg === 1) gal.update(dt, t, NY.clamp((Tc - 6.55) / .45, 0, 2) * (Tc < 6.55 ? 0 : 1));
       if (times && sg >= 2) times.update(dt, t);
       if (sky) sky.update(dt, t, Tc, sg);
+      if (metro) metro.update(dt, t, Tc, sg);
       G.T = Tc; G.seg = sg; G.lift = sky ? sky.lift : null;
       var inK = sg === 0 ? insideK : 0;
       var rp = sg === 1 ? {

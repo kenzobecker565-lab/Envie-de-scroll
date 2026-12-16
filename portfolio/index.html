@@ -187,11 +187,11 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 </section>
 
 
-<!-- PARCOURS : l'ascenseur panoramique -->
+<!-- PARCOURS : la ligne KB, un métro sous la ville (une station par étape) -->
 <section class="lobby lift" id="parcours" aria-labelledby="road-h">
   <div class="lb-blk lift-intro" data-t="10.32">
     <div class="panel">
-      <p class="ed-mast r"><span>Parcours</span><span>7 étages</span><span>Chap. 04</span></p>
+      <p class="ed-mast r"><span>Parcours</span><span>Ligne KB · 7 stations</span><span>Chap. 04</span></p>
       <h2 id="road-h" class="lift-h r">Du bac <span>à fondateur.</span></h2>
       <p class="road-cv" id="road-cv"></p>
     </div>
@@ -262,7 +262,7 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 
 </main>
 
-<div class="lift-hud" id="lift-hud" aria-hidden="true"><span class="lh-k">Ascenseur<em id="lh-v">0 m/s</em></span><b id="lh-n">12</b><i id="lh-a"></i><span class="lh-bar"><i id="lh-p"></i></span></div>
+<div class="lift-hud metro-hud" id="lift-hud" aria-hidden="true"><span class="lh-k">Ligne KB<em id="lh-v">0 km/h</em></span><b id="lh-n">KB</b><span class="mh-st"><small id="mh-k">Départ</small><strong id="mh-name">Ligne KB</strong></span><span class="mh-line" id="mh-line"><i id="lh-p"></i></span></div>
 
 <!-- Dossier projet -->
 <div class="deal" id="deal" role="dialog" aria-modal="true" aria-labelledby="deal-title" hidden>
@@ -292,6 +292,7 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 <script src="ny-gallery.js"></script>
 <script src="ny-times.js"></script>
 <script src="ny-sky.js"></script>
+<script src="ny-metro.js"></script>
 <script src="ny-director.js"></script>
 <script src="sound.js"></script>
 <script src="app.js"></script>

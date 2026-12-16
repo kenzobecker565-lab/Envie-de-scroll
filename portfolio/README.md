@@ -4,7 +4,7 @@ Site de portfolio en français, construit à partir du prototype de contenu de d
 
 Le concept : **« L'ascension »**. Entre maison de luxe, Wall Street et keynote, le portfolio est un seul voyage en 3D dans New York, piloté par le défilement : une avenue de Manhattan à l'heure bleue, l'entrée dans un gratte-ciel par ses portes vitrées, un hall en marbre noir et acier, puis l'envol le long de la tour jusqu'au sommet.
 
-**Phase 1** : l'ouverture « Bienvenue à Wall Street », la rue, l'entrée dans la tour, le hall et la nouvelle identité.
+**Phase 1** : l'ouverture (aujourd'hui le tableau des départs), la rue, l'entrée dans la tour, le hall et la nouvelle identité.
 
 **Phase 2** : « Mon ADN » devient une scène 3D à part (aujourd'hui une double hélice d'ADN géante) ; les projets deviennent Times Square, un immeuble et un écran géant par dossier, avec un accès direct aux quatre dossiers.
 
@@ -30,7 +30,7 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 
 | Fichier | Rôle |
 | --- | --- |
-| `index.html` | Structure de la page et textes fixes (ouverture, accueil, rue, hall, ADN, IA, contact, vue rapide) |
+| `index.html` | Structure de la page et textes fixes (tableau des départs, couverture d'accueil, rue, hall, ADN, IA, contact, vue rapide) |
 | `data.js` | Les données : coordonnées, parcours, compétences et les quatre dossiers projets (textes, chiffres, couleurs, visuels) |
 | `styles.css` | Le système visuel « chromatique » : encre #08081C, une couleur par chapitre (cobalt #4F6BFF, violet #A35CFF, magenta #FF3D8E, corail #FF6A4D, cyan #2ED3E6, ambre #FFB23D, or #FFD23F) qui teinte interface et 3D au fil de l'ascension, spectre complet en filet de progression, style affiche (cartes à bandeau de couleur et ombre en aplat, étiquettes en pastilles pleines, titres à écho décalé en deux couleurs, lumières colorées et trame de points sur les bords), fenêtres et enseignes néon dans la ville 3D, blanc #F6F4FF, lavande #A9A3C9 ; titres en Anton (pleins et en contour), textes en Archivo étendue, étiquettes en JetBrains Mono |
 | `ny-core.js` | Moteur de rendu : Three.js, rendu HDR, bloom, profondeur de champ, étalonnage, grain, brouillard, et trois niveaux de qualité qui s'adaptent seuls à la fluidité |
@@ -41,7 +41,7 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 | `ny-metro.js` | Le parcours : la ligne KB, un métro sous la ville. Neuf stations carrelées (départ, sept étapes, terminus « Labo IA »), panneaux en mosaïque et enseignes suspendues générés à partir de `data.js`, quais, colonnes, tunnels en béton éclairés par des lampes, rails ; la rame freine à chaque station et le regard se tourne vers le panneau |
 | `ny-sky.js` | Le haut de la tour : ascenseur panoramique sur la façade (rails, cabine vitrée, portes), laboratoire créatif (sept écrans en arc, console, hologramme et ses anneaux, néons muraux, plafond à fines lignes), bureau de direction (bureau en bois sombre, écrans des chiffres réels, table de réunion, bibliothèque), terrasse du toit et monogramme KB en or |
 | `ny-director.js` | La mise en scène : trajet de la caméra selon le défilement, cinématique d'ouverture, ouverture des portes, passage jour → nuit, exposition dans le hall |
-| `sound.js` | L'ambiance sonore, coupée par défaut : cloche d'ouverture, ville, portes, hall, métro (grondement et carillon de station), montée de la musique jusqu'au sommet puis apaisement. Tout est synthétisé dans le navigateur (aucun fichier audio, aucun droit à gérer) |
+| `sound.js` | L'ambiance sonore, coupée par défaut : volets du tableau des départs et carillon, ville, portes, hall, métro (grondement et carillon de station), montée de la musique jusqu'au sommet puis apaisement. Tout est synthétisé dans le navigateur (aucun fichier audio, aucun droit à gérer) |
 | `app.js` | Le pilotage : défilement, ouverture, compteurs, vue rapide, son, animations des sections, dossiers plein écran et visionneuse |
 | `img/` | Les visuels en WebP (700 et 1400 px). `img/ambiance/skyline-*` sert de décor quand la 3D n'est pas disponible |
 
@@ -51,7 +51,9 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 - **Affiche éditoriale** : toutes les sections sont des pages de magazine posées sur la 3D (bandeau de titre avec numéro de chapitre, titres géants à écho, seconde ligne en contour jaune, chiffres en colonnes, autocollants, citations en bande). Chaque section a sa propre mise en page : couverture, chiffre vedette géant pour « En chiffres », sommaire numéroté pour les projets, fiche d'étage avec grand numéro pour le parcours, manifeste numéroté au labo. Les bandeaux de titre suivent tous le même ordre : chapitre, sous-titre, « Chap. 0N ». « Qui suis-je » en couverture (19 ans, déjà entrepreneur) ; « Mon ADN » en une seule affiche qui reste à l'écran pendant que la caméra monte en spirale autour de la double hélice, le trait en cours s'allume avec son autocollant de preuve.
 - **Textes resserrés** : la devise n'apparaît qu'à l'accueil, plus aucun passage en double, page environ 40 % plus courte.
 - **Compétences en cartes de collection holographiques** : chaque poste du bureau tient une main de trois cartes en éventail. Face : monogramme géant, numéro et signe, nom et preuve, reflet irisé qui suit la souris. Au clic, au toucher ou au clavier, la carte se retourne en 3D et son dos détaille ce qui a été fait. La main s'écarte autour de la carte survolée ; sur mobile, les cartes s'empilent.
-- **Ouverture « Bienvenue à Wall Street »** (environ 6 s) : écran noir, horloge 08:59:57 → 09:00:00, cloche, courbes bleues et jaunes, puis la caméra fonce dans l'avenue jusqu'au nom. Une fois par visite ; « Passer l'introduction », un clic, Échap, la molette ou un glissé l'écourtent.
+- **Écran de chargement « Tableau des départs »** : un tableau à volets de la ligne KB. Le nom se pose lettre par lettre, l'horloge affiche l'heure réelle, et chaque chapitre (À propos, Mon ADN, Projets, Parcours, Labo IA, Compétences, Contact) passe de « En approche » à « À l'heure » à mesure que New York se charge. Un bouton « Embarquer avec le son » ou « sans le son » lance le départ.
+- **Départ** (environ 6 s) : le tableau annonce « Départ immédiat » et l'embarquement avec un cliquetis de volets et un carillon, s'efface, puis deux portes de rame s'ouvrent sur l'avenue et la caméra fonce jusqu'au nom. Une fois par visite ; « Passer l'introduction », un clic, Échap, la molette ou un glissé l'écourtent.
+- **Accueil en couverture de magazine** : bandeau « Portfolio · Édition 2026 », nom géant (KENZO en blanc, BECKER en jaune, double écho de couleur), pastille « 19 ans », la devise sur bande jaune, les deux boutons, et un sommaire cliquable vers quatre chapitres (en pastilles sur mobile).
 - **La rue** : avenue à l'heure bleue, nom KENZO BECKER en lettres lumineuses sur le socle de la tour, « Rien ne m'est dû. » puis « Tout reste à construire. », et l'arrivée devant les portes vitrées qui s'ouvrent.
 - **Le hall** : marbre noir, acier brossé, lumières froides, monogramme KB lumineux, signature ; présentation, motivation, chiffres clés (30 000 €, 500+, 6 000 €, 20, 5) sur des écrans cerclés d'acier et dans le panneau « En chiffres » (seul endroit où ils sont détaillés), vision 2036. L'accueil, la rue et les bandeaux présentent des rôles (fondateur, chef de projet, stage) plutôt que de répéter les chiffres.
 - **Mon ADN et les projets** : la double hélice d'ADN, puis Times Square et ses quatre écrans géants.

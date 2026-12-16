@@ -52,25 +52,51 @@
     if (io && !RM) io.observe(el); else { el.classList.add('in'); if (fn) fn(); }
   }
 
-  /* ================= Ouverture : Bienvenue à Wall Street ================= */
+  /* ================= Ouverture : le tableau des départs de la ligne KB ================= */
   var ws = $('#ws'), introOn = false, introT0 = 0;
   function ready() { document.body.classList.add('ready'); }
-  function chartPath(seed, n, lo, hi) {
-    var sd = seed, y = hi, pts = [];
-    for (var i = 0; i <= n; i++) { sd = (sd * 9301 + 49297) % 233280; y = clamp(y - (hi - lo) / n * 1.15 + (sd / 233280 - .5) * 34, lo, 290); pts.push([i / n * 1000, y]); }
-    return pts;
+  /* ---- volets : chaque case fait défiler quelques lettres avant de se poser ---- */
+  var FCH = 'ABCDEFGHIJKLMNOPQRSTUVWXYZÉÀ0123456789', flaps = [];
+  function flapCell(c, ch) { c.textContent = ch === ' ' ? ' ' : ch; c._v = ch; }
+  function flap(box, txt, delay, stag, steps) {
+    if (!box) return;
+    var cs = box._c || (box._c = $$('i', box)), n = cs.length, now = performance.now();
+    txt = String(txt).toUpperCase();
+    while (txt.length < n) txt += ' ';
+    cs.forEach(function (c, i) {
+      var ch = txt.charAt(i);
+      if (c._v === undefined) c._v = c.textContent === ' ' ? ' ' : c.textContent;
+      flaps = flaps.filter(function (f) { return f.c !== c; });
+      if (c._v === ch) return;
+      if (RM) { flapCell(c, ch); return; }
+      flaps.push({ c: c, ch: ch, n: (steps == null ? 4 : steps) + Math.floor(Math.random() * 3), at: now + (delay || 0) + i * (stag == null ? 28 : stag) });
+    });
   }
-  (function () {
-    if (!ws) return;
-    var a = chartPath(11, 60, 40, 270), b = chartPath(5, 60, 90, 285);
-    var d1 = 'M' + a.map(function (q) { return q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join(' L');
-    var d2 = 'M' + b.map(function (q) { return q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join(' L');
-    $('#ws-l1').setAttribute('d', d1); $('#ws-l2').setAttribute('d', d2);
-    $('#ws-area').setAttribute('d', d1 + ' L1000 300 L0 300 Z');
-    var items = [['KB COMPAGNY', 'FONDATEUR'], ['SCROLL-UP', 'FONDATEUR'], ['ÉTOILE 3×3', 'CHEF DE PROJET'], ['FLUNCH', 'STAGE'], ['BUT GACO', '2ᵉ ANNÉE'], ['IA', 'AUTODIDACTE']];
-    var one = items.map(function (it) { return '<span>' + esc(it[0]) + ' <b>▲ ' + esc(it[1]) + '</b></span>'; }).join('');
-    $('#ws-tick').innerHTML = '<div>' + one + one + one + '</div>';
-  })();
+  var flapOdd = false;
+  function stepFlaps(now) {
+    if (!flaps.length) return;
+    flapOdd = !flapOdd;
+    flaps = flaps.filter(function (f) {
+      if (now < f.at) return true;
+      var c = f.c;
+      flapCell(c, f.n-- > 0 ? FCH.charAt(Math.floor(Math.random() * FCH.length)) : f.ch);
+      c.classList.remove('f1', 'f2'); c.classList.add(flapOdd ? 'f1' : 'f2');
+      f.at = now + 70;
+      return f.n >= 0;
+    });
+  }
+  var dbK = $('#db-k'), dbClock = $('#db-clock'), dbName = $$('.db-name .sf'), dbRows = $$('#db-rows li'), dbLast = '', dbState = [];
+  function dbTime() {
+    var d = new Date(), t = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
+    if (t !== dbLast) { dbLast = t; flap(dbClock, t, 0, 40, 3); }
+  }
+  function dbStatus(i, st, delay) {
+    if (dbState[i] === st) return;
+    dbState[i] = st;
+    var r = dbRows[i]; if (!r) return;
+    r.setAttribute('data-st', st);
+    flap($('.db-s', r), { a: 'En approche', h: 'À l’heure', e: 'Embarquement' }[st].replace('’', '\''), delay || 0, 30, 3);
+  }
   function endIntro(skip) {
     if (!introOn) return;
     introOn = false;
@@ -79,12 +105,14 @@
     setTimeout(function () { ws.classList.add('done'); }, 900);
     ready();
   }
-  /* ---- écran d'entrée : on prépare New York, puis un clic lance le son et l'ouverture ---- */
+  /* ---- écran d'entrée : on prépare New York, puis un clic lance le son et le départ ---- */
   var gateOn = false, gateT0 = 0, gateReady = false, gateP = 0, gateLast = 0;
   var wgP = $('#wg-p'), wgN = $('#wg-n'), wgT = $('#wg-t');
-  var GSTEPS = [[0, 'Ouverture du marché'], [.25, 'La rue'], [.5, 'La tour KB'], [.75, 'Times Square'], [.92, 'Le sommet']];
+  var GSTEPS = [[0, 'Mise en service'], [.25, 'Ouverture des voies'], [.5, 'Signalisation'], [.75, 'Rames en approche'], [.92, 'Derniers contrôles']];
   function stepGate(now) {
+    stepFlaps(now);
     if (!gateOn) return;
+    dbTime();
     // jamais plus de 6 s d'attente : sur un appareil lent, la 3D finit pendant l'ouverture
     var target = G && G.progress && now - gateT0 < 6000 ? G.progress() : 1;
     // progression au temps réel (et non par image) : un appareil lent n'allonge pas l'attente
@@ -93,8 +121,10 @@
     if (target >= 1 && gateP > .985) gateP = 1;
     if (wgP) wgP.style.transform = 'scaleX(' + gateP.toFixed(3) + ')';
     if (wgN) wgN.textContent = Math.round(gateP * 100) + ' %';
-    if (wgT) { var lab = GSTEPS[0][1]; GSTEPS.forEach(function (g) { if (gateP >= g[0]) lab = g[1]; }); if (gateP >= 1) lab = 'Séance prête'; if (wgT.textContent !== lab) wgT.textContent = lab; }
-    if (!gateReady && gateP >= 1 && now - gateT0 > 900) {
+    if (wgT) { var lab = GSTEPS[0][1]; GSTEPS.forEach(function (g) { if (gateP >= g[0]) lab = g[1]; }); if (gateP >= 1) lab = 'Voie libre'; if (wgT.textContent !== lab) wgT.textContent = lab; }
+    // chaque chapitre passe « à l'heure » quand le chargement le dépasse (le tableau s'allume d'abord)
+    if (now - gateT0 > 700) dbRows.forEach(function (r, i) { if (gateP >= (i + 1) / (dbRows.length + 1) || gateP >= 1) dbStatus(i, 'h'); });
+    if (!gateReady && gateP >= 1 && now - gateT0 > 1500) {
       gateReady = true; ws.classList.add('ready');
       var b = $('#wg-snd'); if (b && !qv.open) try { b.focus({ preventScroll: true }); } catch (e) {}
     }
@@ -115,6 +145,11 @@
     doc.style.overflow = '';
     if (RM) { ws.classList.add('out'); setTimeout(function () { ws.classList.add('done'); ws.setAttribute('aria-hidden', 'true'); }, 700); ready(); return; }
     ws.setAttribute('aria-hidden', 'true');
+    // départ immédiat : le tableau se met à jour, puis les portes s'ouvrent sur New York
+    ws.classList.add('dep');
+    flap(dbK, 'Départ immédiat', 0, 26, 3);
+    dbRows.forEach(function (r, i) { dbStatus(i, 'e', 120 + i * 70); });
+    if (window.KBSound && KBSound.flap) KBSound.flap(1.1);
     startIntro();
   }
   function runIntro() {
@@ -135,9 +170,14 @@
     gateOn = true; gateT0 = performance.now();
     ws.classList.add('on', 'gate');
     doc.style.overflow = 'hidden';
+    // le tableau s'allume : le nom, puis l'état de chaque départ
+    flap(dbName[0], 'Kenzo', 150, 70, 6);
+    flap(dbName[1], 'Becker', 380, 70, 6);
+    dbRows.forEach(function (r, i) { dbStatus(i, 'a', 500 + i * 60); });
+    dbTime();
     $('#wg-snd').addEventListener('click', function (e) { e.stopPropagation(); enter(true); });
     $('#wg-mute').addEventListener('click', function (e) { e.stopPropagation(); enter(false); });
-    if (!window.KBSound || !KBSound.ok) { $('#wg-snd').hidden = true; $('#wg-mute').textContent = 'Entrer'; }
+    if (!window.KBSound || !KBSound.ok) { $('#wg-snd').hidden = true; $('#wg-mute').textContent = 'Embarquer'; }
   }
   function startIntro() {
     introOn = true; introT0 = performance.now();
@@ -148,21 +188,17 @@
     window.addEventListener('wheel', function w() { endIntro(true); window.removeEventListener('wheel', w); }, { passive: true });
     window.addEventListener('touchmove', function tm() { endIntro(true); window.removeEventListener('touchmove', tm); }, { passive: true });
   }
-  var wsClock = $('#ws-clock'), wsState = $('#ws-state'), wsLast = -1, wsWhoosh = false;
+  var wsDing = false, wsWhoosh = false;
   function stepIntro(now) {
     if (!introOn) return;
     var k = (now - introT0) / 1000;
     if (G && G.introT != null) k = G.introT;
-    // 08:59:57 → 09:00:00, puis la cloche
-    var sec = Math.min(3, Math.floor(k / .4));
-    if (sec !== wsLast) {
-      wsLast = sec;
-      wsClock.textContent = sec < 3 ? '08:59:5' + (7 + sec) : '09:00:00';
-      if (sec === 3) { ws.classList.add('open'); wsState.textContent = 'Séance ouverte'; if (window.KBSound) KBSound.bell(); }
-    }
     ws.style.setProperty('--k', k.toFixed(3));
-    if (k > 2.2) ws.classList.add('reveal');
-    if (k > 2.5 && !wsWhoosh) { wsWhoosh = true; if (window.KBSound) KBSound.whoosh(2.8, true); }
+    // annonce, le tableau s'efface, les portes s'ouvrent, la 3D prend le relais
+    if (k > .75 && !wsDing) { wsDing = true; if (window.KBSound) KBSound.ding(); }
+    if (k > 1.25) ws.classList.add('open');
+    if (k > 1.45 && !wsWhoosh) { wsWhoosh = true; if (window.KBSound) { KBSound.door(); KBSound.whoosh(2.6, true); } }
+    if (k > 2.6) ws.classList.add('reveal');
     if (k > 4.8) ready();
     if (!G && k > 3.2) endIntro(false);
     if (G && (k > 5.7 || G.introT == null)) endIntro(false);
@@ -992,7 +1028,7 @@
   }
 
   /* ================= Textes qui tiennent dans leur cadre ================= */
-  var FIT = '.hero-name, .adn-h > span, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h, .gal-h, .gal-s, .tp-name, .tp-key b, .lift-h, .fl-h, .lab-h, .lab-h3, .off-h, .skp-h, .skp-l b, .tr-big, .sig span';
+  var FIT = '.cv-name, .adn-h > span, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h, .gal-h, .gal-s, .tp-name, .tp-key b, .lift-h, .fl-h, .lab-h, .lab-h3, .off-h, .skp-h, .skp-l b, .tr-big, .sig span';
   function fitW(el, min) {
     el.style.fontSize = '';
     if (!el.clientWidth) return;

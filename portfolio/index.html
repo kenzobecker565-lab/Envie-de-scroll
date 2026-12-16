@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kenzo Becker</title>
-<meta name="claude:search" content="Portfolio cinéma « L’ascension » d’un étudiant entrepreneur de 19 ans, entre maison de luxe et finance new-yorkaise : ouverture Wall Street avec cloche de séance et courbes dorées, traversée 3D de Manhattan au coucher du soleil (circulation, feux, vapeur, chaussée mouillée), nom en lettres d’or sur un socle de granit, entrée dans un gratte-ciel par des portes vitrées et hall en marbre noir et laiton avec monogramme KB doré et écrans de chiffres clés, puis envol autour de la tour. Noir obsidienne, bleu nuit, bleu nuit, bleu électrique, blanc et jaune ; titres monumentaux en Anton (KENZO plein, BECKER en contour), textes en Archivo étendue.">
+<meta name="claude:search" content="Portfolio cinéma « L’ascension » d’un étudiant entrepreneur de 19 ans, entre maison de luxe et finance new-yorkaise : écran de chargement en tableau des départs à volets (nom lettre par lettre, chapitres « à l’heure »), portes de rame qui s’ouvrent, accueil en couverture de magazine, traversée 3D de Manhattan au coucher du soleil (circulation, feux, vapeur, chaussée mouillée), nom en lettres d’or sur un socle de granit, entrée dans un gratte-ciel par des portes vitrées et hall en marbre noir et laiton avec monogramme KB doré et écrans de chiffres clés, puis envol autour de la tour. Noir obsidienne, bleu nuit, bleu nuit, bleu électrique, blanc et jaune ; titres monumentaux en Anton (KENZO plein, BECKER en contour), textes en Archivo étendue.">
 <meta name="description" content="Kenzo Becker, 19 ans, étudiant en BUT GACO et entrepreneur : Scroll-Up, KB Compagny, Étoile de Charleville 3×3, Flunch. Rien ne m’est dû. Tout reste à construire.">
 <meta name="theme-color" content="#08081C">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -19,25 +19,33 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 </head>
 <body>
 
-<!-- Ouverture : Bienvenue à Wall Street -->
+<!-- Ouverture : le tableau des départs de la ligne KB -->
 <div class="ws gate" id="ws" role="dialog" aria-modal="true" aria-labelledby="wg-h">
-  <div class="ws-gate" id="ws-gate">
-    <p class="wg-k">L’ascension · Portfolio 2026</p>
-    <p class="wg-h" id="wg-h"><span>Kenzo</span> <em>Becker</em></p>
-    <p class="wg-sub">Un voyage en 3D dans New York, de la rue jusqu’au sommet.</p>
-    <div class="wg-load" aria-hidden="true"><div class="wg-bar"><i id="wg-p"></i></div><p class="wg-st"><span id="wg-t">Ouverture du marché</span><b id="wg-n">0 %</b></p></div>
+  <div class="wd wd-l" aria-hidden="true"></div><div class="wd wd-r" aria-hidden="true"></div>
+  <div class="ws-gate db" id="ws-gate">
+    <p class="db-top"><span class="db-logo" aria-hidden="true">KB</span><span class="sf db-k" id="db-k" aria-hidden="true"><i>T</i><i>A</i><i>B</i><i>L</i><i>E</i><i>A</i><i>U</i><i>&nbsp;</i><i>D</i><i>E</i><i>S</i><i>&nbsp;</i><i>D</i><i>É</i><i>P</i><i>A</i><i>R</i><i>T</i><i>S</i></span><span class="sf db-clock" id="db-clock" aria-hidden="true"><i>&nbsp;</i><i>&nbsp;</i><i>:</i><i>&nbsp;</i><i>&nbsp;</i></span><span class="db-ed">Portfolio 2026</span></p>
+    <div class="db-l">
+    <p class="db-name" id="wg-h" aria-label="Kenzo Becker"><span class="sf" aria-hidden="true"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><span class="sf" aria-hidden="true"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></p>
+    <p class="db-sub">Étudiant en BUT GACO <b>·</b> Entrepreneur</p>
     <div class="wg-go">
-      <button class="wg-in" id="wg-snd" type="button"><span>Entrer avec le son</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-      <button class="wg-mute" id="wg-mute" type="button">Entrer sans le son</button>
+      <button class="wg-in" id="wg-snd" type="button"><span>Embarquer avec le son</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      <button class="wg-mute" id="wg-mute" type="button">Embarquer sans le son</button>
     </div>
-    <p class="wg-hint">Casque conseillé · Faites défiler pour avancer</p>
+    </div>
+    <div class="db-tab" aria-hidden="true">
+      <p class="db-h"><span>N°</span><span>Destination</span><span>État</span></p>
+      <ol class="db-rows" id="db-rows">
+      <li style="--rc:#1E4FFF"><span class="sf db-n"><i>0</i><i>1</i></span><span class="sf db-d"><i>À</i><i>&nbsp;</i><i>P</i><i>R</i><i>O</i><i>P</i><i>O</i><i>S</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
+      <li style="--rc:#FF3D8E"><span class="sf db-n"><i>0</i><i>2</i></span><span class="sf db-d"><i>M</i><i>O</i><i>N</i><i>&nbsp;</i><i>A</i><i>D</i><i>N</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
+      <li style="--rc:#FFD23F"><span class="sf db-n"><i>0</i><i>3</i></span><span class="sf db-d"><i>P</i><i>R</i><i>O</i><i>J</i><i>E</i><i>T</i><i>S</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
+      <li style="--rc:#FF4B2B"><span class="sf db-n"><i>0</i><i>4</i></span><span class="sf db-d"><i>P</i><i>A</i><i>R</i><i>C</i><i>O</i><i>U</i><i>R</i><i>S</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
+      <li style="--rc:#8A5CFF"><span class="sf db-n"><i>0</i><i>5</i></span><span class="sf db-d"><i>L</i><i>A</i><i>B</i><i>O</i><i>&nbsp;</i><i>I</i><i>A</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
+      <li style="--rc:#2EE6A6"><span class="sf db-n"><i>0</i><i>6</i></span><span class="sf db-d"><i>C</i><i>O</i><i>M</i><i>P</i><i>É</i><i>T</i><i>E</i><i>N</i><i>C</i><i>E</i><i>S</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
+      <li style="--rc:#00C2FF"><span class="sf db-n"><i>0</i><i>7</i></span><span class="sf db-d"><i>C</i><i>O</i><i>N</i><i>T</i><i>A</i><i>C</i><i>T</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
+      </ol>
+    </div>
+    <div class="db-foot"><div class="wg-load" aria-hidden="true"><div class="wg-bar"><i id="wg-p"></i></div><p class="wg-st"><span id="wg-t">Mise en service</span><b id="wg-n">0 %</b></p></div><p class="wg-hint">Casque conseillé · Faites défiler pour avancer</p></div>
   </div>
-  <div class="ws-grid"></div>
-  <p class="ws-top"><span>Wall Street · New York</span><span class="ws-live"><i></i><b id="ws-state">Pré-ouverture</b></span></p>
-  <p class="ws-clock" id="ws-clock">08:59:57</p>
-  <svg class="ws-chart" id="ws-chart" viewBox="0 0 1000 300" preserveAspectRatio="none"><defs><linearGradient id="wsg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" style="stop-color: rgb(var(--a))" stop-opacity=".45"/><stop offset="1" style="stop-color: rgb(var(--a))" stop-opacity="0"/></linearGradient></defs><path class="ws-area" id="ws-area"/><path class="ws-l1" id="ws-l1"/><path class="ws-l2" id="ws-l2"/></svg>
-  <p class="ws-word" id="ws-word"><span>Bienvenue</span> <em>à Wall Street</em></p>
-  <div class="ws-tick" id="ws-tick"></div>
   <button class="ws-skip" id="ws-skip" type="button">Passer l’introduction</button>
 </div>
 
@@ -87,23 +95,26 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 
 <main id="main">
 
-<!-- ACCUEIL : avenue de Manhattan -->
+<!-- ACCUEIL : la couverture du magazine, posée sur l'avenue -->
 <section class="hero" id="top" data-t="0" aria-label="Accueil">
-  <div class="hero-in">
-    <p class="hero-meta"><span class="live"><i></i>Séance ouverte · 09:00:00</span><span>Portfolio 2026</span></p>
-    <h1 class="hero-name" id="hero-name"><span>Kenzo</span> <span class="hn-out">Becker</span></h1>
-    <p class="hero-role">19 ans · Étudiant en BUT GACO · Entrepreneur</p>
-    <p class="hero-claim"><span class="c1">Rien ne m’est dû.</span> <span class="c2">Tout reste à construire.</span></p>
-    <div class="hero-cta" id="hero-cta">
-      <a class="btn btn-gold mag" href="#projets"><span>Découvrir mes projets</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <button class="btn btn-ghost mag" type="button" data-qv><span>Vue rapide</span></button>
+  <div class="cv">
+    <p class="cv-mast"><span>Portfolio</span><span class="cv-ed">Édition 2026</span><span>Défilez ↓</span></p>
+    <div class="cv-l">
+      <div class="cv-nm"><h1 class="cv-name" id="hero-name"><span>Kenzo</span> <span>Becker</span></h1><p class="cv-stk" aria-hidden="true"><b>19</b>ans</p></div>
+      <p class="cv-role">Étudiant en BUT GACO <b>·</b> Entrepreneur</p>
+      <p class="cv-claim">Tout reste à construire.</p>
+      <div class="hero-cta" id="hero-cta">
+        <a class="btn btn-gold mag" href="#projets"><span>Découvrir mes projets</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <button class="btn btn-ghost mag" type="button" data-qv><span>Vue rapide</span></button>
+      </div>
     </div>
-    <ul class="hero-kpis hero-roles" aria-label="Ce que je fais">
-      <li><b>KB Compagny</b><span>Fondateur</span></li>
-      <li><b>Scroll-Up</b><span>Fondateur</span></li>
-      <li><b>Étoile 3×3</b><span>Chef de projet</span></li>
-    </ul>
-    <span class="hero-hint" aria-hidden="true">Défilez pour entrer <i></i></span>
+    <nav class="cv-sum" aria-label="Au sommaire">
+      <p class="cv-sum-k">Au sommaire</p>
+      <a href="#apropos" style="--sc:#4F7BFF"><b>01</b><span>Qui suis-je<small>19 ans, déjà entrepreneur</small></span></a>
+      <a href="#projets" style="--sc:#FFD23F"><b>03</b><span>Mes projets<small>KB Compagny · Scroll-Up · Étoile 3×3</small></span></a>
+      <a href="#parcours" style="--sc:#FF4B2B"><b>04</b><span>Mon parcours<small>7 stations en métro</small></span></a>
+      <a href="#ia" style="--sc:#A98BFF"><b>05</b><span>Le labo IA<small>2 ans en autodidacte</small></span></a>
+    </nav>
   </div>
 </section>
 

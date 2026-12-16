@@ -1,5 +1,6 @@
 /* Son du portfolio : la musique (fichier indiqué dans data.js) et des bruitages synthétisés
-   en direct (ville, portes, ascenseur, cloche). Démarre au clic sur « Entrer » ou sur le bouton son.
+   en direct (ville, portes, métro, volets du tableau des départs, carillon). Démarre au clic sur « Embarquer »
+   ou sur le bouton son.
    Sans fichier de musique, une nappe synthétisée la remplace. */
 (function () {
   'use strict';
@@ -97,6 +98,18 @@
       var o = ac.createOscillator(), og = ac.createGain(); o.type = 'sine'; o.frequency.value = fr;
       env(og, t + .25 + i * .18, .005, .08, 1.2); o.connect(og); og.connect(master); og.connect(verbIn); o.start(t); o.stop(t + 2);
     });
+  };
+  // cliquetis du tableau des départs : une rafale de petits volets qui retombent
+  K.flap = function (dur) {
+    if (!K.on) return;
+    var t0 = ac.currentTime + .02, d = dur || 1, n = Math.round(d * 34), buf = noiseBuf(.03, false);
+    for (var i = 0; i < n; i++) {
+      var t = t0 + d * Math.pow(i / n, 1.15) + Math.random() * .02;
+      var s = ac.createBufferSource(); s.buffer = buf;
+      var f = ac.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 1800 + Math.random() * 2600; f.Q.value = 2.2;
+      var g = ac.createGain(); env(g, t, .001, .05 + Math.random() * .05, .025);
+      s.connect(f); f.connect(g); g.connect(master); s.start(t); s.stop(t + .05);
+    }
   };
   K.lift = function (moving, spd) {
     if (!K.on || !liftG) return;

@@ -115,13 +115,18 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 
 <!-- LE HALL : qui suis-je -->
 <section class="lobby" id="apropos" aria-labelledby="who-h">
-  <div class="lb-blk lb-who" data-t="3.6">
-    <div class="panel r">
-      <p class="kick"><span class="tag tag-gold">Qui suis-je ?</span></p>
-      <h2 id="who-h" class="sr">Qui suis-je ?</h2>
-      <p class="who-big">J’ai 19 ans et, depuis aussi longtemps que je m’en souvienne, j’ai toujours aimé <em>la compétition.</em> Le goût du <em>défi,</em> l’envie de <em>progresser</em> et cette volonté d’avoir <em>un coup d’avance</em> ont progressivement façonné ma manière de travailler.</p>
-      <p class="who-c r">Je suis convaincu qu’un diplôme constitue une base et que la différence se construit également dans ce que l’on décide d’entreprendre de sa propre initiative.</p>
-    </div>
+  <div class="lb-blk lb-who ed-wrap" data-t="3.6">
+    <article class="ed ed-who r" aria-labelledby="who-h">
+      <p class="ed-mast"><span>Qui suis-je ?</span><span>Édition 2026</span><span>N° 19</span></p>
+      <h2 id="who-h" class="ed-big"><span>19 ans.</span> <span class="ed-o">Déjà</span> <span>entrepreneur.</span></h2>
+      <p class="ed-stk" aria-hidden="true"><span>BUT GACO</span><b>2ᵉ année</b></p>
+      <ul class="ed-lines">
+        <li><b>Moteur</b><span>La compétition</span></li>
+        <li><b>Réflexe</b><span>Un coup d’avance</span></li>
+        <li><b>Cap</b><span>Progresser</span></li>
+      </ul>
+      <p class="ed-q">Le diplôme est une base. La différence, je la construis.</p>
+    </article>
   </div>
 
   <div class="lb-blk lb-kpi" data-t="4.75">
@@ -154,33 +159,14 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 
 <!-- ADN : la galerie sous la tour -->
 <section class="lobby gal" id="adn" aria-labelledby="adn-h">
-  <h2 id="adn-h" class="sr">Mon ADN : compétiteur, déterminé, ambitieux</h2>
-  <div class="lb-blk gal-k" data-t="6.55">
-    <div class="panel gal-p">
-      <p class="gal-n r">Mon ADN · 01 · Le roi</p>
-      <h3 class="gal-h r">Compétiteur.</h3>
-      <p class="gal-s r">Le goût du défi.</p>
-      <p class="gal-t r">À la tête d’une équipe de quatre étudiants, j’ai porté notre projet auprès de l’Étoile de Charleville.</p>
-      <p class="gal-proof r"><span>Preuve</span>Étoile de Charleville 3×3</p>
-    </div>
-  </div>
-  <div class="lb-blk gal-d" data-t="7.0">
-    <div class="panel gal-p">
-      <p class="gal-n r">02 · Le diamant</p>
-      <h3 class="gal-h r">Déterminé.</h3>
-      <p class="gal-s r">Continuer après un blocage.</p>
-      <p class="gal-t r">Quand des articles restaient invendus ou qu’une plateforme bloquait mon compte, j’ai plusieurs fois pensé à arrêter. J’ai défendu mes dossiers, appris les règles et revu mes choix de produits.</p>
-      <p class="gal-proof r"><span>Preuve</span>KB Compagny</p>
-    </div>
-  </div>
-  <div class="lb-blk gal-a" data-t="7.45">
-    <div class="panel gal-p">
-      <p class="gal-n r">03 · L’escalier</p>
-      <h3 class="gal-h r">Ambitieux.</h3>
-      <p class="gal-s r">Toujours un coup d’avance.</p>
-      <p class="gal-t r">Avec Scroll-Up, je me suis lancé un défi : jusqu’où aller en créant une application entière avec l’IA ?</p>
-      <p class="gal-proof r"><span>Preuve</span>Scroll-Up</p>
-    </div>
+  <div class="lb-blk ed-blk" data-t="7.0">
+    <article class="ed ed-adn r" id="ed-adn" aria-labelledby="adn-h">
+      <p class="ed-mast"><span>Mon ADN</span><span>Preuves à l’appui</span><span id="ed-n">01 / 03</span></p>
+      <h2 id="adn-h" class="sr">Mon ADN : compétiteur, déterminé, ambitieux</h2>
+      <div class="ed-w on"><b>Compétiteur.</b><span class="ed-tag">4 étudiants · 5 partenaires</span><small>Étoile de Charleville 3×3</small></div>
+      <div class="ed-w"><b>Déterminé.</b><span class="ed-tag">Compte bloqué ? J’ai continué.</span><small>KB Compagny</small></div>
+      <div class="ed-w"><b>Ambitieux.</b><span class="ed-tag">Une appli entière, créée avec l’IA.</span><small>Scroll-Up</small></div>
+    </article>
   </div>
 </section>
 

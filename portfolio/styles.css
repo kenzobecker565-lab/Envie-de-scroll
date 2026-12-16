@@ -1545,3 +1545,54 @@ body::before {
   .nav-links a.nav-cta { margin: 10px 0 0; padding: 6px 14px; background: #FFD23F !important; color: #08081C !important; box-shadow: 5px 5px 0 rgb(var(--a)); }
 }
 @media (max-width: 1080px) { .nav-links a.on:not(.nav-cta) { color: rgb(var(--a)) !important; } .nav-links a.on:not(.nav-cta)::before { content: '→ '; } }
+
+/* ================= Affiche éditoriale : « Qui suis-je » et « Mon ADN » =================
+   une couverture de magazine posée sur la 3D : bandeau de titre, mots géants, pastilles et autocollants,
+   légendes d'une ligne. Pour l'ADN, l'affiche reste à l'écran pendant que la caméra passe devant les
+   trois sculptures : le mot de la sculpture s'allume, son autocollant se colle. */
+.ed { position: relative; width: 100%; max-width: 660px; padding: 0 0 6px; color: var(--ink); isolation: isolate; }
+.ed::before { content: ''; position: absolute; inset: -14% -18%; z-index: -1; pointer-events: none; background: radial-gradient(closest-side, rgba(8, 8, 28, .82), rgba(8, 8, 28, .45) 60%, transparent); }
+.ed-mast { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 18px; padding: 10px 0; border-top: 4px solid var(--ink); border-bottom: 1px solid rgba(246, 244, 255, .5); font: 700 11px/1 var(--fm); letter-spacing: .22em; text-transform: uppercase; color: rgba(246, 244, 255, .8); text-shadow: none; }
+.ed-mast span:first-child { color: rgb(var(--a)); }
+/* couverture « Qui suis-je » */
+.ed-who .ed-big { margin: 0; font: 400 clamp(62px, min(8.6vw, 15vh), 150px)/.84 var(--fd); text-transform: uppercase; letter-spacing: -.005em; }
+.ed-who .ed-big span { display: block; text-shadow: .035em .035em 0 rgb(var(--a)), .07em .07em 0 rgb(var(--b) / .8); }
+.ed-who .ed-big .ed-o { color: transparent; -webkit-text-fill-color: transparent; -webkit-text-stroke: max(2px, .025em) #FFD23F; text-shadow: none; }
+.ed-stk { position: absolute; right: -6px; top: 56px; width: clamp(96px, 9vw, 128px); aspect-ratio: 1; margin: 0; display: grid; place-content: center; text-align: center; gap: 4px; border-radius: 50%; background: #FFD23F; color: #08081C; rotate: 12deg; box-shadow: 6px 6px 0 rgb(var(--a)); font: 700 11px/1.1 var(--fm); letter-spacing: .12em; text-transform: uppercase; text-shadow: none; }
+.ed-stk b { font: 400 clamp(20px, 2vw, 28px)/1 var(--fd); letter-spacing: 0; color: #08081C; }
+.ed-lines { list-style: none; margin: 26px 0 22px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.ed-lines li { padding-top: 10px; border-top: 3px solid rgb(var(--a)); }
+.ed-lines li:nth-child(2) { border-top-color: rgb(var(--b)); }
+.ed-lines li:nth-child(3) { border-top-color: #FFD23F; }
+.ed-lines b { display: block; margin-bottom: 6px; font: 700 10px/1 var(--fm); letter-spacing: .22em; text-transform: uppercase; color: rgba(246, 244, 255, .7); }
+.ed-lines span { display: block; font: 400 clamp(20px, 1.9vw, 28px)/1 var(--fd); text-transform: uppercase; color: var(--ink); }
+.ed-q { display: inline-block; margin: 0; padding: .35em .6em; rotate: -1.5deg; background: #FFD23F; color: #08081C; box-shadow: 6px 6px 0 rgb(var(--a)); font: 800 italic clamp(15px, 1.35vw, 20px)/1.3 var(--fb); text-shadow: none; }
+/* affiche « Mon ADN » : elle reste à l'écran pendant toute la galerie */
+.ed-blk { display: block; min-height: 250vh; padding: 0 var(--pad); }
+.ed-adn { position: sticky; top: calc(var(--navh) + 7vh); margin-left: auto; max-width: 640px; }
+.ed-w { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0 14px; border-bottom: 1px solid rgba(246, 244, 255, .22); }
+.ed-w b { font: 400 clamp(56px, min(7.2vw, 12vh), 124px)/.86 var(--fd); text-transform: uppercase; color: transparent; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2px rgba(246, 244, 255, .4); transition: color .4s, -webkit-text-stroke-color .4s, text-shadow .4s, translate .6s var(--ease); }
+.ed-w.on b { color: var(--ink); -webkit-text-fill-color: var(--ink); -webkit-text-stroke-color: transparent; text-shadow: .04em .04em 0 rgb(var(--a)), .08em .08em 0 rgb(var(--b) / .8); translate: 10px 0; }
+.ed-tag { padding: 8px 12px; background: #FFD23F; color: #08081C; font: 700 12px/1.2 var(--fm); letter-spacing: .1em; text-transform: uppercase; box-shadow: 4px 4px 0 #08081C; rotate: -3deg; opacity: 0; scale: .6; transition: opacity .35s ease, scale .5s cubic-bezier(.3, 1.6, .5, 1); text-shadow: none; }
+.ed-w:nth-of-type(2) .ed-tag { background: rgb(var(--a)); color: var(--on, #FFFFFF); rotate: 2deg; }
+.ed-w:nth-of-type(3) .ed-tag { background: #FFFFFF; rotate: -2deg; }
+.ed-w.on .ed-tag { opacity: 1; scale: 1; }
+.ed-w small { flex-basis: 100%; font: 700 10px/1 var(--fm); letter-spacing: .2em; text-transform: uppercase; color: rgba(246, 244, 255, .45); transition: color .4s; }
+.ed-w small::before { content: 'Preuve · '; }
+.ed-w.on small { color: rgb(var(--a)); }
+.rm .ed-w b, .rm .ed-tag { transition: none; }
+@media (max-width: 640px) {
+  .ed { max-width: none; }
+  .ed-wrap { align-items: center; }
+  .ed-who .ed-big { font-size: clamp(54px, 17vw, 84px); }
+  .ed-stk { top: 44px; right: 0; width: 88px; font-size: 9px; }
+  .ed-lines { grid-template-columns: 1fr; gap: 10px; margin: 20px 0 18px; }
+  .ed-lines li { display: flex; align-items: baseline; gap: 12px; }
+  .ed-lines b { width: 70px; margin: 0; }
+  .ed-blk { min-height: 230vh; padding: 0 14px; }
+  .ed-adn { top: calc(var(--navh) + 3vh); }
+  .ed-w b { font-size: clamp(44px, 14vw, 66px); }
+  .ed-tag { font-size: 10.5px; }
+}
+.ed-mast span:first-child { color: color-mix(in oklab, rgb(var(--a)) 60%, #FFFFFF); }
+.ed-adn::before { background: radial-gradient(closest-side, rgba(8, 8, 28, .88), rgba(8, 8, 28, .55) 62%, transparent); }

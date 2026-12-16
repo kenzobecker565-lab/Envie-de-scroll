@@ -84,12 +84,12 @@
     add(new THREE.PlaneGeometry(RZ1 - RZ0, RH), wallMat, RX, RH / 2, (RZ0 + RZ1) / 2, [0, -Math.PI / 2, 0]);
     add(new THREE.PlaneGeometry(RX * 2, RH), wallMat, 0, RH / 2, RZ1, [0, Math.PI, 0]);
 
-    // mur du fond : les trois mots en contour, celui qu'on regarde s'allume
+    // mur du fond : les mots sont désormais portés par l'affiche « Mon ADN » (interface) ; le mur reste sobre
     var wcv = document.createElement('canvas'); wcv.width = 4096; wcv.height = 512;
     var wtex = new THREE.CanvasTexture(wcv); wtex.anisotropy = 8; wtex.minFilter = THREE.LinearMipmapLinearFilter;
     function drawWords() {
       var c = wcv.getContext('2d'); c.clearRect(0, 0, wcv.width, wcv.height);
-      var words = ['COMPÉTITEUR', 'DÉTERMINÉ', 'AMBITIEUX'];
+      var words = [];
       c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round';
       words.forEach(function (w, i) {
         var cx = wcv.width * ((SX[i] + RX) / (2 * RX)), size = 440;

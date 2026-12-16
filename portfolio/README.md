@@ -46,6 +46,9 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 
 ## Ce qui est fait
 
+- **Navigation par chapitres** : rail des sept chapitres sur ordinateur (le nom apparaît au survol), barre précédent / suivant sur mobile, touches 1 à 7, saut de chapitre par fondu de couleur, bouton Contact mis en avant.
+- **Affiche éditoriale** : « Qui suis-je » en couverture de magazine (19 ans, déjà entrepreneur), « Mon ADN » en une seule affiche qui reste à l'écran pendant la galerie ; le mot de la sculpture regardée s'allume avec son autocollant de preuve.
+- **Textes resserrés** : la devise n'apparaît qu'à l'accueil, plus aucun passage en double, page environ 40 % plus courte.
 - **Compétences en cartes de collection holographiques** : chaque poste du bureau tient une main de trois cartes en éventail. Face : monogramme géant, numéro et signe, nom et preuve, reflet irisé qui suit la souris. Au clic, au toucher ou au clavier, la carte se retourne en 3D et son dos détaille ce qui a été fait. La main s'écarte autour de la carte survolée ; sur mobile, les cartes s'empilent.
 - **Ouverture « Bienvenue à Wall Street »** (environ 6 s) : écran noir, horloge 08:59:57 → 09:00:00, cloche, courbes bleues et jaunes, puis la caméra fonce dans l'avenue jusqu'au nom. Une fois par visite ; « Passer l'introduction », un clic, Échap, la molette ou un glissé l'écourtent.
 - **La rue** : avenue à l'heure bleue, nom KENZO BECKER en lettres lumineuses sur le socle de la tour, « Rien ne m'est dû. » puis « Tout reste à construire. », et l'arrivée devant les portes vitrées qui s'ouvrent.

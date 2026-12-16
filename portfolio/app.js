@@ -275,6 +275,17 @@
     if (pr !== chProg) { chProg = pr; doc.style.setProperty('--prog', pr); }
   }
 
+  /* ================= Mon ADN : l'affiche suit la caméra, un mot par sculpture ================= */
+  var edA = $('#ed-adn'), edW = edA ? $$('.ed-w', edA) : [], edN = $('#ed-n'), edI = 0;
+  function stepAdn(vt) {
+    if (!edA) return;
+    var i = vt < 6.78 ? 0 : vt < 7.25 ? 1 : 2;
+    if (i === edI) return;
+    edI = i;
+    edW.forEach(function (w, k) { w.classList.toggle('on', k === i); });
+    if (edN) edN.textContent = '0' + (i + 1) + ' / 03';
+  }
+
   /* ================= Projets : pile de dossiers ================= */
   var stack = $('#stack'), cards = [];
   var ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
@@ -1054,6 +1065,7 @@
     doc.classList.toggle('in-lobby', vt > 3.25);
     stepLift(vt);
     stepChroma(vt);
+    stepAdn(vt);
 
     // 3D : la rue, l'entrée, le hall, puis l'ascension
     // dossier ouvert : la 3D est en pause, mais sa préparation continue derrière

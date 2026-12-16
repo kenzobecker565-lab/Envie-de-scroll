@@ -14,7 +14,12 @@
   ];
 
   // clés de caméra : [T, position, cible, champ]
-  var EX = 55, GY = (NY.GAL ? NY.GAL.y : -900);
+  var EX = 55, GY = (NY.GAL ? NY.GAL.y : -900), GZ = (NY.GAL ? NY.GAL.z : -2);
+  // pose en orbite autour de l'axe de l'hélice : angle, hauteur, rayon, hauteur visée, décalage de cadrage, champ
+  function orb(T, a, h, r, ty, off, f) {
+    var sa = Math.sin(a), ca = Math.cos(a);
+    return [T, [sa * r, GY + h, GZ + ca * r], [ca * off, GY + ty, GZ - sa * off], f];
+  }
   NY.KEYS = {
     street: [
       [0.0, [1.5, 3.4, -330], [0, 22, -484], 50],
@@ -30,15 +35,16 @@
       [5.3, [EX + 2, 1.9, -508], [EX - 7, 6.6, -536], 50],
       [5.6, [EX + 1, 2.4, -512], [EX - 4, 7.8, -536], 46]
     ],
-    // galerie « Mon ADN » sous la tour (y = −900) : le roi, le diamant, l'escalier
+    // « Mon ADN » : montée en spirale autour de la double hélice (y = −900) ; l'hélice reste à gauche, l'affiche à droite
     gallery: [
-      [6.0, [0, GY + 5.5, 21], [0, GY + 5, -6], 52],
-      [6.15, [6, GY + 4.8, 18], [-2, GY + 5, -4], 50],
-      [6.55, [-15, GY + 4.2, 9.5], [-21, GY + 5.4, -2], 46],
-      [6.78, [-9.5, GY + 4.8, 19], [-9.5, GY + 4.3, -2], 50],
-      [7.0, [7, GY + 3.6, 8.5], [1.5, GY + 3.4, -2], 44],
-      [7.45, [37, GY + 4.2, 15], [23.5, GY + 7.2, -2], 50],
-      [7.6, [34, GY + 5.4, 11], [24, GY + 12, -2], 50]
+      orb(6.0, .25, 10, 40, 18, 8, 50),
+      orb(6.15, .7, 7, 30, 13, 7.5, 50),
+      orb(6.55, 1.25, 7, 22, 9, 6.5, 46),
+      orb(6.78, 1.85, 12.5, 21.5, 13.5, 6.5, 48),
+      orb(7.0, 2.45, 19.5, 21, 19.5, 6.5, 46),
+      orb(7.25, 3.05, 25.5, 21.5, 25.5, 6.5, 48),
+      orb(7.45, 3.6, 31, 21, 30.5, 6.5, 46),
+      orb(7.6, 4.0, 42, 25, 37, 5, 50)
     ],
     // Times Square : on plonge sur le carrefour, puis on longe les quatre écrans
     times: [
@@ -94,7 +100,7 @@
       [15.95, [12, 409, -458], [-.25, 407.5, -502], 46]
     ]
   };
-  // fondus entre les décors : hall → galerie → Times Square → vue aérienne
+  // fondus entre les décors : hall → hélice ADN → Times Square → vue aérienne
   var CUTS = [5.8, 7.8, 10.0, 13.86], CUT = CUTS[0];
   NY.CUTS = CUTS;
   function seg(T) { return T < CUTS[0] ? 0 : T < CUTS[1] ? 1 : T < CUTS[2] ? 2 : T < CUTS[3] ? 3 : 4; }
@@ -123,6 +129,8 @@
     out = out || { p: [0, 0, 0], l: [0, 0, 0], f: 50 };
     var k = seg(T);
     sample([NY.KEYS.street, NY.KEYS.gallery, NY.KEYS.times, NY.KEYS.lift, NY.KEYS.top][k], T, out);
+    // écran en portrait : l'affiche couvre toute la largeur, l'hélice revient au centre du cadre
+    if (k === 1 && typeof innerWidth !== 'undefined' && innerWidth < innerHeight) { out.l[0] = 0; out.l[2] = GZ; }
     if (k === 3 && NY.SKY) { var y = NY.SKY.liftY(T); out.p[1] += y; out.l[1] += y; }
     return out;
   };
@@ -149,7 +157,7 @@
     function buildGal() {
       if (gal || !NY.gallery) return;
       gal = NY.gallery(ctx); gal.setVisible(true);
-      // la galerie vit sur son propre calque : la caméra ne voit qu'elle quand on y est
+      // la scène ADN vit sur son propre calque : la caméra ne voit qu’elle quand on y est
       [gal.group, gal.mirror].forEach(function (g) { g.traverse(function (o) { o.layers.set(1); }); });
     }
     function buildTimes() { if (times || !NY.times) return; times = NY.times(ctx); times.setVisible(true); }

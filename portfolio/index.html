@@ -131,8 +131,8 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 
   <div class="lb-blk lb-kpi" data-t="4.75">
     <div class="panel">
-      <p class="kick r"><span class="tag tag-gold">En chiffres</span></p>
-      <h2 class="kpi-h r">Des résultats, <em>pas des promesses.</em></h2>
+      <p class="ed-mast r"><span>En chiffres</span><span>Bilan terrain</span><span>Chap. 01</span></p>
+      <h2 class="kpi-h r">Des résultats. <em>Pas des promesses.</em></h2>
       <ul class="kpis">
         <li class="r"><b data-count="30000" data-suf=" €">30 000 €</b><span>de chiffre d’affaires cumulé</span><small>KB Compagny</small></li>
         <li class="r"><b data-count="500" data-suf="+">500+</b><span>ventes réalisées</span><small>KB Compagny</small></li>
@@ -145,13 +145,17 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 
   <div class="lb-blk lb-vision" data-t="5.62">
     <div class="panel vision-in">
+      <p class="ed-mast r"><span>Ma vision</span><span>Horizon 2036</span><span>Chap. 01</span></p>
       <div class="vision-l">
-        <p class="kick r"><span class="tag tag-ghost">Ma vision de l’avenir</span></p>
         <h2 id="vision-h" class="vision-h r">Dans dix ans.</h2>
         <div class="odo r" id="odo" aria-label="De 2026 à 2036"><span class="odo-d" data-from="2" data-to="2"></span><span class="odo-d" data-from="0" data-to="0"></span><span class="odo-d" data-from="2" data-to="3"></span><span class="odo-d" data-from="6" data-to="6"></span></div>
       </div>
       <div class="vision-r">
-        <p class="r">Dans dix ans, je m’imagine <strong>à la tête de ma propre entreprise</strong>, peut-être Scroll-Up, le projet qui me tient aujourd’hui le plus à cœur. Je me projette également dans <strong>une carrière évolutive au sein du secteur bancaire</strong>, tout en continuant à développer mes propres initiatives.</p>
+        <ul class="ed-lines ed-col r">
+          <li><b>Cap</b><span>Ma propre entreprise</span></li>
+          <li><b>Carrière</b><span>Banque, en montée</span></li>
+          <li><b>Projet phare</b><span>Scroll-Up</span></li>
+        </ul>
       </div>
     </div>
   </div>
@@ -174,9 +178,8 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 <section class="lobby ts" id="projets" aria-labelledby="deals-h">
   <div class="lb-blk ts-intro" data-t="8.15">
     <div class="panel">
-      <p class="kick r"><span class="tag tag-gold">Projets · Times Square</span></p>
+      <p class="ed-mast r"><span>Projets</span><span>Times Square</span><span>Chap. 03</span></p>
       <h2 id="deals-h" class="deals-h r">Quatre dossiers. <span>Ouvrez-les.</span></h2>
-      <p class="adn-p r">Ouvrez un dossier ou avancez dans l’avenue.</p>
       <div class="ts-jump r" id="ts-jump"></div>
     </div>
   </div>
@@ -189,7 +192,7 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 <section class="lobby lift" id="parcours" aria-labelledby="road-h">
   <div class="lb-blk lift-intro" data-t="10.32">
     <div class="panel">
-      <p class="gal-n r">Parcours · L’ascenseur</p>
+      <p class="ed-mast r"><span>Parcours</span><span>7 étages</span><span>Chap. 04</span></p>
       <h2 id="road-h" class="lift-h r">Une courbe <span>qui monte.</span></h2>
       <p class="road-cv" id="road-cv"></p>
     </div>
@@ -201,9 +204,10 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 <section class="lobby lab" id="ia" aria-labelledby="ia-h">
   <div class="lb-blk lab-intro" data-t="13.04">
     <div class="panel">
-      <p class="gal-n r">Laboratoire créatif · 56ᵉ étage</p>
+      <p class="ed-mast r"><span>Labo IA</span><span>56ᵉ étage</span><span>Chap. 05</span></p>
       <h2 id="ia-h" class="lab-h r">L’intelligence <span>artificielle.</span></h2>
-      <p class="gal-t r">Deux ans de pratique en autodidacte.</p>
+      <p class="ed-stk ed-stk-s" aria-hidden="true"><b>2 ans</b><span>en autodidacte</span></p>
+      <p class="sr">Deux ans de pratique en autodidacte.</p>
       <ul class="tools r" aria-label="Outils">
         <li>ChatGPT</li><li>Claude</li><li>Claude Code</li><li>ElevenLabs</li>
       </ul>
@@ -217,9 +221,13 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
   </div>
   <div class="lb-blk lab-next" data-t="13.62">
     <div class="panel">
-      <p class="gal-n r">Dans ma future carrière</p>
+      <p class="ed-mast r"><span>Demain</span><span>En entreprise</span><span>Chap. 05</span></p>
       <h3 class="lab-h3 r">Éclairer <span>mes décisions.</span></h3>
-      <p class="gal-t r">Je veux utiliser l’IA pour visualiser une idée avant d’y investir du temps, automatiser les tâches répétitives et comparer plusieurs options.</p>
+      <ul class="ed-lines r">
+        <li><b>Visualiser</b><span>Avant d’investir</span></li>
+        <li><b>Automatiser</b><span>Le répétitif</span></li>
+        <li><b>Comparer</b><span>Les options</span></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -234,9 +242,10 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 <section class="lobby roof" id="contact" aria-labelledby="contact-h">
   <div class="lb-blk roof-c" data-t="15.95">
     <div class="panel">
-      <p class="gal-n r">Ardennes · Stage 2027</p>
+      <p class="ed-mast r"><span>Contact</span><span>Stage 2027</span><span>Chap. 07</span></p>
       <h2 id="contact-h" class="contact-h r"><span>Parlons</span> <span>de la suite.</span></h2>
-      <p class="contact-p r">Je recherche un <strong>stage de huit semaines</strong> pour découvrir le métier de <strong>conseiller en banque et assurances</strong>.</p>
+      <p class="ed-stk" aria-hidden="true"><span>Stage</span><b>8 sem.</b></p>
+      <p class="ed-q contact-p r">Je cherche un stage de conseiller en banque et assurances.</p>
       <div class="board r" aria-label="Du 19 avril au 12 juin 2027">
         <div class="board-row"><span class="board-l">Départ</span><span class="flap" data-text="19 AVRIL"></span></div>
         <div class="board-row"><span class="board-l">Arrivée</span><span class="flap" data-text="12 JUIN"></span></div>

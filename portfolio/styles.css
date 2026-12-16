@@ -2032,3 +2032,12 @@ html.js.nav-up .fx-words:not(.fx-in) .fw, html.js.nav-up .fx:not(.fx-in) .fw { t
   .fin-l li { padding-top: 6px; padding-bottom: 6px; }
   .fin-l span { display: none; }
 }
+
+/* Curseur : toujours au-dessus de l'écran de chargement ; dans les fenêtres (vue rapide, visionneuse),
+   qui passent au premier plan du navigateur, on rend la flèche normale */
+.cur { z-index: 400; }
+.has-cursor:has(dialog[open]) .cur { display: none; }
+.has-cursor dialog[open] { cursor: auto; }
+.has-cursor dialog[open] :is(a, button, [data-deal], label) { cursor: pointer; }
+.cur i { box-shadow: 0 0 0 2px rgba(8, 8, 28, .85), 0 0 12px rgb(var(--a) / .6); }
+.cur.on i { box-shadow: 0 0 0 1px rgb(var(--a) / .6), 0 0 0 2px rgba(8, 8, 28, .5); }

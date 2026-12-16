@@ -138,8 +138,8 @@
     };
     // palettes de l'heure bleue vers la nuit (linéaires)
     // heure bleue chromatique : indigo profond en haut, violet royal, horizon rose corail ; la nuit garde un liseré violet
-    var DUSK = { top: NY.lin('#070627'), mid: NY.lin('#24196e'), hor: NY.lin('#d8608e'), sun: NY.lin('#ffd2a0'), glow: NY.lin('#2c1466') };
-    var NIGHT = { top: NY.lin('#03031a'), mid: NY.lin('#0d0a40'), hor: NY.lin('#2a1868'), sun: NY.lin('#8c6bff'), glow: NY.lin('#3c1a86') };
+    var DUSK = { top: NY.lin('#0a0630'), mid: NY.lin('#2e1488'), hor: NY.lin('#ff5a8c'), sun: NY.lin('#ffc890'), glow: NY.lin('#3a1478') };
+    var NIGHT = { top: NY.lin('#04031f'), mid: NY.lin('#140b56'), hor: NY.lin('#4a1a86'), sun: NY.lin('#9c6bff'), glow: NY.lin('#4a1a9a') };
     function setNight(n) {
       U.uNight.value = n;
       U.uTop.value.copy(DUSK.top).lerp(NIGHT.top, n);
@@ -204,7 +204,7 @@
         tScene: { value: null }, tBloom: { value: null }, tBlur: { value: null }, uRes: { value: new THREE.Vector2() },
         uExpo: { value: 1 }, uBloom: { value: .9 }, uDof: { value: 0 }, uFocus: { value: .5 }, uFocusW: { value: .22 },
         uVig: { value: .55 }, uGrain: { value: .035 }, uCA: { value: .0025 }, uFade: { value: 1 }, uBars: { value: 0 },
-        uSat: { value: 1.14 }, uWarm: { value: 0 }, uTint: { value: new THREE.Vector3(.31, .42, 1) }, uTint2: { value: new THREE.Vector3(.63, .42, 1) }, uT: { value: 0 }, uHasBloom: { value: 1 }
+        uSat: { value: 1.3 }, uWarm: { value: 0 }, uTint: { value: new THREE.Vector3(.31, .42, 1) }, uTint2: { value: new THREE.Vector3(.63, .42, 1) }, uT: { value: 0 }, uHasBloom: { value: 1 }
       },
       vertexShader: VS, depthTest: false, depthWrite: false,
       fragmentShader: [
@@ -227,8 +227,8 @@
         ' float l = dot(col, vec3(0.2126, 0.7152, 0.0722));',
         ' col = mix(vec3(l), col, uSat);',
         // étalonnage du chapitre : ombres teintées par la seconde couleur, lumières par la première
-        ' col += uTint2 * 0.045 * (1.0 - l) * (1.0 - l);',
-        ' col *= mix(vec3(1.0), uTint * 1.15 + 0.15, smoothstep(0.3, 0.95, l) * 0.2);',
+        ' col += uTint2 * 0.07 * (1.0 - l) * (1.0 - l);',
+        ' col *= mix(vec3(1.0), uTint * 1.15 + 0.15, smoothstep(0.3, 0.95, l) * 0.26);',
         ' col *= 1.0 - uVig * smoothstep(0.12, 0.62, r2 * 1.6);',
         ' float g = hh(uv * uRes + fract(uT * 7.13) * 431.0) - 0.5; col += g * uGrain * (0.6 + 0.4 * (1.0 - l));',
         ' col += (hh(uv * uRes * 1.37) - 0.5) / 255.0;',

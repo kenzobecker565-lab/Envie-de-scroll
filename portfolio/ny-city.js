@@ -333,6 +333,11 @@
         '   vec3 inner = vec3(0.0);\n' +
         '   if (lit > 0.5 && uDetail > 0.5) inner = office(f, rd, cw, fh, r, cool);\n' +
         '   else if (lit > 0.5) inner = mix(vec3(1.0, 0.7, 0.42), vec3(0.8, 0.9, 1.0), cool) * 0.9;\n' +
+        // fenêtres néon : une tour sur deux s'allume dans une couleur franche (l'une d'elles suit le chapitre)
+        '   float nI = floor(fract(s * 13.7) * 5.0);\n' +
+        '   vec3 nh = nI < 0.5 ? accN(uAcc, 0.5) : nI < 1.5 ? vec3(1.0, 0.16, 0.5) : nI < 2.5 ? vec3(0.12, 0.78, 1.0) : nI < 3.5 ? vec3(0.62, 0.3, 1.0) : vec3(1.0, 0.42, 0.12);\n' +
+        '   float neonB = step(0.42, fract(s * 5.31)) * (0.55 + 0.45 * step(0.5, fract(r * 17.0)));\n' +
+        '   inner = mix(inner, dot(inner, vec3(0.3333)) * nh * 2.4, neonB * 0.85);\n' +
         '   float blind = step(0.75, fract(r * 91.0)) * step(1.0 - fract(r * 53.0) * 0.7, f.y);\n' +
         '   inner = mix(inner, inner * 0.25 + vec3(0.06, 0.05, 0.04) * lit, blind);\n' +
         '   float tint = glass ? 0.55 : 0.85;\n' +
@@ -341,6 +346,7 @@
         '   float px = max(fwidth(u) / cw, fwidth(v) / fh);\n' +
         '   float winFrac = (wx1 - wx0) * (wy1 - wy0);\n' +
         '   vec3 avgIn = mix(vec3(1.0, 0.7, 0.44), vec3(0.8, 0.9, 1.0), 0.4) * 0.55 * litP * zone;\n' +
+        '   avgIn = mix(avgIn, dot(avgIn, vec3(0.3333)) * nh * 2.4, step(0.42, fract(s * 5.31)) * 0.65);\n' +
         '   vec3 avg = mix(wall, avgIn + refl * (glass ? 0.5 : 0.3), winFrac);\n' +
         '   col = mix(detailed, avg, max(smoothstep(0.08, 0.24, px), smoothstep(700.0, 1500.0, dist)));\n' +
         '   if (v < 4.6) {\n' +
@@ -350,11 +356,15 @@
         '     float glassS = shop * step(0.06, fx) * step(fx, 0.94) * step(0.5, v) * step(v, 3.6);\n' +
         '     col = mix(wall * 0.5, sc * (0.6 + 0.4 * step(0.5, fract(fx * 6.0 + 0.2))) + refl * F * 0.6, glassS);\n' +
         '     float signb = step(0.8, h21(vec2(shopId, s))) * step(3.75, v) * step(v, 4.35) * step(0.15, fx) * step(fx, 0.85);\n' +
-        '     col += mix(vec3(1.0, 0.86, 0.6), vec3(0.9, 0.95, 1.0), step(0.5, h21(vec2(shopId, 8.0)))) * 2.2 * signb;\n' +
+        '     float sI = floor(h21(vec2(shopId, 8.0)) * 4.0);\n' +
+        '     vec3 sgc = sI < 0.5 ? vec3(1.0, 0.2, 0.55) : sI < 1.5 ? vec3(0.15, 0.85, 1.0) : sI < 2.5 ? accN(uAcc, 0.6) : vec3(1.0, 0.7, 0.2);\n' +
+        '     col += sgc * 2.6 * signb;\n' +
         '   }\n' +
         '   if (kind > 1.5 && kind < 2.5) col += vec3(1.0, 0.82, 0.55) * 1.4 * smoothstep(230.0, 390.0, v) * (0.5 + 0.5 * win);\n' +
         '   float crown = step(0.62, s) * step(130.0, vTop) * vInfo.z * smoothstep(vTop - 16.0, vTop - 2.0, v);\n' +
-        '   col += mix(vec3(1.0, 0.8, 0.5), vec3(0.85, 0.92, 1.0), step(0.8, s)) * crown * (0.3 + 1.6 * uNight) * (0.6 + 0.4 * win);\n' +
+        '   float cI = floor(fract(s * 29.3) * 4.0);\n' +
+        '   vec3 crc = cI < 0.5 ? vec3(1.0, 0.8, 0.5) : cI < 1.5 ? vec3(1.0, 0.25, 0.6) : cI < 2.5 ? vec3(0.2, 0.8, 1.0) : accN(uAcc2, 0.7);\n' +
+        '   col += crc * crown * (0.3 + 1.8 * uNight) * (0.6 + 0.4 * win);\n' +
         ' }\n' +
         ' gl_FragColor = vec4(applyFog(col, vW), 1.0);\n' +
         '}'

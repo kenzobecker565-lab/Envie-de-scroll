@@ -1294,3 +1294,80 @@ html { background: var(--bg); }
 .fx-hov > .fx-sh { background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgb(var(--a) / .16), transparent 50%); }
 /* écran d'entrée : halo chromatique discret derrière le nom (les couleurs du voyage) */
 .ws.gate { background: radial-gradient(48% 42% at 30% 40%, rgba(79, 107, 255, .2), transparent 70%), radial-gradient(42% 40% at 72% 58%, rgba(255, 61, 142, .14), transparent 70%), radial-gradient(40% 36% at 52% 92%, rgba(255, 178, 61, .1), transparent 70%), #07061A; }
+
+/* ================= Pop graphique : aplats, échos de couleur, trame et lumières ================= */
+/* lumières de couleur sur les bords de l'écran (couleur du chapitre + seconde couleur) et trame de points */
+body::after {
+  content: ''; position: fixed; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    radial-gradient(60% 55% at 0% 0%, rgb(var(--a) / .34), transparent 62%),
+    radial-gradient(55% 60% at 100% 100%, rgb(var(--b) / .3), transparent 62%),
+    radial-gradient(40% 40% at 100% 0%, rgb(var(--b) / .12), transparent 70%);
+  mix-blend-mode: screen;
+}
+body::before {
+  content: ''; position: fixed; z-index: 1; pointer-events: none; right: 0; top: 0; width: 42vw; height: 46vh;
+  background: radial-gradient(circle, rgb(var(--b) / .55) 1.1px, transparent 1.7px) 0 0 / 11px 11px;
+  -webkit-mask: radial-gradient(100% 100% at 100% 0%, #000, transparent 70%); mask: radial-gradient(100% 100% at 100% 0%, #000, transparent 70%);
+  opacity: .55;
+}
+.no-gl body::before { display: none; }
+
+/* cartes : bandeau de couleur franc, ombre portée en aplat de la seconde couleur */
+.panel {
+  background:
+    linear-gradient(90deg, rgb(var(--a)), rgb(var(--b))) 0 0 / 100% 5px no-repeat,
+    radial-gradient(120% 90% at 100% 100%, rgb(var(--b) / .2), transparent 55%),
+    linear-gradient(155deg, rgb(var(--a) / .26), rgba(8, 8, 28, .82) 58%);
+  box-shadow:
+    inset 0 0 0 1px rgb(var(--a) / .34),
+    14px 14px 0 -1px rgb(var(--b) / .9),
+    14px 14px 0 0 rgb(var(--b) / .9),
+    0 40px 90px rgba(0, 0, 0, .5), 0 0 90px rgb(var(--a) / .16);
+}
+.panel::before, .panel::after { border-color: rgb(var(--a)); width: 30px; height: 30px; border-width: 2px; }
+
+/* étiquettes : pastilles pleines à la couleur du chapitre */
+.tag {
+  padding: 7px 12px 7px 10px !important; gap: 10px;
+  background: linear-gradient(100deg, rgb(var(--a)), rgb(var(--b))) !important;
+  color: var(--on, #FFFFFF) !important; letter-spacing: .2em;
+  box-shadow: 4px 4px 0 rgba(8, 8, 28, .9) !important;
+}
+.tag::before { width: 8px; height: 8px; background: currentColor; }
+.st-k { display: inline-block; padding: 7px 12px; background: rgb(var(--a)); color: var(--on, #FFFFFF) !important; box-shadow: 5px 5px 0 rgb(var(--b)); }
+
+/* grands titres pleins : écho décalé en deux couleurs, façon affiche */
+.hero-name > span:first-child, .st-h > span:first-child, .st-in,
+.kpi-h, .drive-h, .vision-h, .adn-h > span:first-child, .deals-h, .lift-h, .lab-h, .off-h, .contact-h > span:first-child, .gal-h, .lab-h3 {
+  text-shadow: .035em .035em 0 rgb(var(--a)), .07em .07em 0 rgb(var(--b) / .8);
+}
+.panel h2, .panel h3 { text-shadow: .04em .04em 0 rgb(var(--a)); }
+.panel h2 span, .panel h3 span, .panel h2 em, .panel h3 em, .adn-h span:nth-child(2), .adn-h span:nth-child(3) { text-shadow: none; }
+
+/* chiffres : dégradé de la couleur du chapitre vers l'or */
+.hero-kpis b, .kpis b {
+  background: linear-gradient(100deg, #FFFFFF 0%, color-mix(in oklab, rgb(var(--a)) 55%, #FFFFFF) 55%, #FFD23F 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+}
+.hero-kpis li { border-left: 3px solid rgb(var(--a)); padding-left: 12px; }
+.hero-kpis li:nth-child(even) { border-left-color: rgb(var(--b)); }
+
+/* bouton or : ombre en aplat qui répond au survol */
+.btn-gold { box-shadow: 6px 6px 0 rgb(var(--a)); transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+.btn-gold:hover { box-shadow: 9px 9px 0 rgb(var(--b)); }
+.btn-ghost { box-shadow: inset 0 0 0 2px rgb(var(--a)), 5px 5px 0 rgb(var(--b) / .7); }
+
+/* filet de progression plus épais, le spectre complet */
+.nav::after { height: 3px; box-shadow: 0 0 14px rgb(var(--a) / .7); }
+
+@media (max-width: 720px) {
+  .panel { box-shadow: inset 0 0 0 1px rgb(var(--a) / .34), 8px 8px 0 0 rgb(var(--b) / .9), 0 30px 60px rgba(0, 0, 0, .5); }
+  body::before { width: 70vw; height: 30vh; }
+}
+@media (prefers-reduced-transparency: reduce) { body::after, body::before { display: none; } }
+/* petites étiquettes des cartes : même pastille pleine */
+.gal-n, .wc-k { display: inline-block; width: auto; padding: 6px 11px; background: linear-gradient(100deg, rgb(var(--a)), rgb(var(--b))); color: var(--on, #FFFFFF) !important; box-shadow: 4px 4px 0 rgba(8, 8, 28, .9); letter-spacing: .18em; }
+/* accroche : « Tout reste à construire » posé sur un aplat de couleur */
+.hero-claim .c2 { color: var(--on, #FFFFFF) !important; -webkit-text-fill-color: currentColor; background: linear-gradient(100deg, rgb(var(--a)), rgb(var(--b))); padding: .04em .28em .02em; box-decoration-break: clone; -webkit-box-decoration-break: clone; box-shadow: .18em .18em 0 #FFD23F; }
+.hero-claim { line-height: 1.34; }

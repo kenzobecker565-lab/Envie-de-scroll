@@ -422,12 +422,23 @@
   (function buildOffice() {
     var box = $('#off-groups'); if (!box) return;
     var groups = S.skillGroups || [{ k: 'Compétences', h: '' }], ts = [14.2, 14.45, 14.7];
+    // une main de cartes par poste : chaque compétence est une carte, avec son numéro, son signe et son monogramme
+    var SUIT = ['◆', '●', '▲'], num = 0;
+    var CC = ['#FF6A4D', '#FFD23F', '#2ED3E6', '#FF3D8E', '#FFB23D', '#8B8BFF', '#4FE3B0', '#B98BFF', '#FF8A3D'];
+    function mono(n) {
+      var w = n.split(/[\s’']+/).filter(function (x) { return x.length > 2; });
+      return esc((w.length > 1 ? w[0][0] + w[1][0] : n.slice(0, 2)).toUpperCase());
+    }
     box.innerHTML = groups.map(function (g, gi) {
       var list = S.skills.filter(function (k) { return (k.g || 0) === gi; });
       return '<div class="lb-blk sk-blk sk-' + (gi % 2 ? 'l' : 'r') + '" data-t="' + ts[gi] + '"><article class="panel skp">' +
         '<p class="gal-n r">' + String(gi + 1).padStart(2, '0') + ' · ' + esc(g.k) + '</p><h3 class="skp-h r">' + esc(g.h) + '</h3>' +
-        '<ul class="skp-l">' + list.map(function (k) {
-          return '<li class="r"><b>' + esc(k.name) + '</b><p>' + esc(k.text) + '</p><span>' + esc(k.proof) + '</span></li>';
+        '<ul class="skp-l skh" aria-label="' + esc(g.h) + '">' + list.map(function (k, j) {
+          var no = String(++num).padStart(2, '0'), ix = '<span>' + no + '</span><em>' + SUIT[gi % 3] + '</em>';
+          return '<li class="r skc" style="--cc:' + CC[(num - 1) % CC.length] + ';--k:' + (j - (list.length - 1) / 2) + '">' +
+            '<i class="skc-ix" aria-hidden="true">' + ix + '</i><i class="skc-ix skc-ix2" aria-hidden="true">' + ix + '</i>' +
+            '<span class="skc-mono" aria-hidden="true">' + mono(k.name) + '</span>' +
+            '<b>' + esc(k.name) + '</b><p>' + esc(k.text) + '</p><span class="skc-pf">' + esc(k.proof) + '</span></li>';
         }).join('') + '</ul></article></div>';
     }).join('');
   })();

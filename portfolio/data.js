@@ -50,7 +50,7 @@ window.SITE = {
   /* Les quatre dossiers. Chaque bloc a un type (t) que app.js sait dessiner. */
   deals: [
     {
-      id: 'scroll-up', name: 'Scroll-Up', dot: '.', color: '#D7FF3A', ink: '#0B0C10', accent: '#FF3D7F',
+      id: 'scroll-up', name: 'Scroll-Up', dot: '.', color: '#2F6BFF', ink: '#FFFFFF', accent: '#F2C14E',
       kicker: 'Projet entrepreneurial', when: 'Depuis septembre 2026',
       hook: 'Et si l’envie de scroller servait à créer ?',
       key: { v: '5 · 15 · 30', l: 'minutes pour créer au lieu de scroller' },
@@ -88,7 +88,7 @@ window.SITE = {
       ]
     },
     {
-      id: 'kb-compagny', name: 'KB Compagny', dot: '.', color: '#FFC233', ink: '#120D02', accent: '#18E08A',
+      id: 'kb-compagny', name: 'KB Compagny', dot: '.', color: '#F2C14E', ink: '#050B24', accent: '#2F6BFF',
       kicker: 'Fondateur et gérant', when: 'Mars 2026',
       hook: 'Tout a commencé dans mon placard.',
       key: { v: '0 €', l: 'd’apport au départ : j’ai commencé par vendre mes propres affaires' },
@@ -122,7 +122,7 @@ window.SITE = {
       ]
     },
     {
-      id: 'etoile', name: 'Étoile 3×3', dot: '', color: '#2B5BFF', ink: '#FFFFFF', accent: '#FFD400',
+      id: 'etoile', name: 'Étoile 3×3', dot: '', color: '#13307F', ink: '#FFFFFF', accent: '#F2C14E',
       kicker: 'Basketball · BUT GACO', when: '2026 – 2027',
       hook: 'Un tournoi pensé pour durer.',
       key: { v: '3×3', l: 'un tournoi de basket préparé avec le club' },
@@ -153,7 +153,7 @@ window.SITE = {
       ]
     },
     {
-      id: 'flunch', name: 'Flunch', dot: '.', color: '#FF4B2B', ink: '#FFFFFF', accent: '#FFD9A0',
+      id: 'flunch', name: 'Flunch', dot: '.', color: '#9FD0FF', ink: '#050B24', accent: '#2F6BFF',
       kicker: 'Stage', when: 'Janvier – février 2026',
       hook: 'Dans les coulisses d’un service à Charleville-Mézières.',
       key: { v: 'IA × RH', l: 'un prototype de planning pour la responsable RH' },

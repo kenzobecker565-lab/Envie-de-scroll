@@ -68,7 +68,7 @@
   }
   var gateOn = false, gateT0 = 0, gateReady = false, gateP = 0, gateLast = 0;
   var wgP = $('#wg-p'), wgN = $('#wg-n'), wgT = $('#wg-t'), prPl = $$('.pr-pl'), prSw = $$('.pr-bars i');
-  var PASS = [[.08, 'Passe cyan'], [.32, 'Passe magenta'], [.56, 'Passe jaune'], [.8, 'Passe noire']];
+  var PASS = [[.08, 'Passe bleu ciel'], [.32, 'Passe bleu électrique'], [.56, 'Passe or'], [.8, 'Passe encre']];
   function stepGate(now) {
     if (!gateOn) return;
     // jamais plus de 6 s d'attente : sur un appareil lent, la 3D finit pendant l'ouverture
@@ -247,7 +247,7 @@
       rs.setProperty('--a', a.join(' ')); rs.setProperty('--b', b.join(' '));
       // texte posé sur la couleur : sombre si elle est claire, blanc sinon
       var lum = (.2126 * a[0] + .7152 * a[1] + .0722 * a[2]) / 255;
-      rs.setProperty('--on', lum > .5 ? '#08081C' : '#FFFFFF');
+      rs.setProperty('--on', lum > .5 ? '#050B24' : '#FFFFFF');
     }
     var pr = Math.round(clamp((vt || 0) / 15.95, 0, 1) * 1000) / 1000;
     if (pr !== chProg) { chProg = pr; doc.style.setProperty('--prog', pr); }
@@ -350,13 +350,13 @@
      Le fil montre sept réalisations : la demande s'écrit, puis le résultat est posé sur la pile de réponses
      et l'écran correspondant s'allume dans le labo 3D. Les demandes résument l'objectif de chaque réalisation. */
   var PROD = [
-    { k: 'Développement d’applications', s: 'Appli', p: 'Scroll-Up', q: 'Une appli qui transforme le scroll en création.', img: 'scroll_up/01-dessin-piano-ecriture-trois-ecrans-scroll-up', alt: 'Trois écrans de l’application Scroll-Up : dessin, piano, écriture', c: '#D7FF3A' },
-    { k: 'Création de sites internet', s: 'Site', p: 'Ce portfolio', q: 'Un portfolio où l’on voyage dans New York.', img: 'ambiance/portfolio-site', alt: 'Page d’accueil de ce portfolio', c: '#FF3D8E' },
-    { k: 'Conception de logos', s: 'Logo', p: 'Scroll-Up', q: 'Un logo qui monte, comme la progression.', img: 'scroll_up/02-logo-scroll-up-ruban-ascendant-et-icone', alt: 'Logo Scroll-Up : ruban ascendant et icône', fit: 1, c: '#FFD23F' },
-    { k: 'Motion design', s: '3D', p: 'Ce portfolio · ville 3D', q: 'Times Square en 3D, en mouvement.', img: 'ambiance/portfolio-3d', alt: 'Times Square en 3D dans ce portfolio', c: '#2EE6A6' },
-    { k: 'Automatisation de documents', s: 'Planning', p: 'Flunch · prototype', q: 'Un planning de la semaine que la RH peut ajuster.', plan: 1, note: 'Prototype · données fictives', c: '#FF8A3D' },
-    { k: 'Visuels commerciaux', s: 'Visuel', p: 'KB Compagny', q: 'Une photo qui montre la coupe du pantalon.', img: 'kb_compagny/05-pantalon-taupe-ample-sur-mocassins', alt: 'Visuel de vente KB Compagny : pantalon taupe ample', fit: 1, c: '#B98BFF' },
-    { k: 'Présentations professionnelles', s: 'Diapos', p: 'Scroll-Up', q: 'Des diapositives pour présenter Scroll-Up.', img: 'scroll_up/10-scroll-up-04', alt: 'Diapositive de présentation Scroll-Up', c: '#4F7BFF' }
+    { k: 'Développement d’applications', s: 'Appli', p: 'Scroll-Up', q: 'Une appli qui transforme le scroll en création.', img: 'scroll_up/01-dessin-piano-ecriture-trois-ecrans-scroll-up', alt: 'Trois écrans de l’application Scroll-Up : dessin, piano, écriture', c: '#9FD0FF' },
+    { k: 'Création de sites internet', s: 'Site', p: 'Ce portfolio', q: 'Un portfolio où l’on voyage dans New York.', img: 'ambiance/portfolio-site', alt: 'Page d’accueil de ce portfolio', c: '#4A82FF' },
+    { k: 'Conception de logos', s: 'Logo', p: 'Scroll-Up', q: 'Un logo qui monte, comme la progression.', img: 'scroll_up/02-logo-scroll-up-ruban-ascendant-et-icone', alt: 'Logo Scroll-Up : ruban ascendant et icône', fit: 1, c: '#F2C14E' },
+    { k: 'Motion design', s: '3D', p: 'Ce portfolio · ville 3D', q: 'Times Square en 3D, en mouvement.', img: 'ambiance/portfolio-3d', alt: 'Times Square en 3D dans ce portfolio', c: '#6FC3FF' },
+    { k: 'Automatisation de documents', s: 'Planning', p: 'Flunch · prototype', q: 'Un planning de la semaine que la RH peut ajuster.', plan: 1, note: 'Prototype · données fictives', c: '#E9B949' },
+    { k: 'Visuels commerciaux', s: 'Visuel', p: 'KB Compagny', q: 'Une photo qui montre la coupe du pantalon.', img: 'kb_compagny/05-pantalon-taupe-ample-sur-mocassins', alt: 'Visuel de vente KB Compagny : pantalon taupe ample', fit: 1, c: '#8FB4FF' },
+    { k: 'Présentations professionnelles', s: 'Diapos', p: 'Scroll-Up', q: 'Des diapositives pour présenter Scroll-Up.', img: 'scroll_up/10-scroll-up-04', alt: 'Diapositive de présentation Scroll-Up', c: '#3B76FF' }
   ];
   function labPick(i) { if (window.NY && NY.SKY && NY.SKY.labPick) NY.SKY.labPick(i); }
 
@@ -454,7 +454,7 @@
     var groups = S.skillGroups || [{ k: 'Compétences', h: '' }], ts = [14.2, 14.45, 14.7];
     // une main de cartes par poste : chaque compétence est une carte, avec son numéro, son signe et son monogramme
     var SUIT = ['◆', '●', '▲'], num = 0;
-    var CC = ['#FF6A4D', '#FFD23F', '#2ED3E6', '#FF3D8E', '#FFB23D', '#8B8BFF', '#4FE3B0', '#B98BFF', '#FF8A3D'];
+    var CC = ['#F2C14E', '#F2C14E', '#F2C14E', '#4A82FF', '#4A82FF', '#4A82FF', '#9FD0FF', '#9FD0FF', '#9FD0FF'];
     function mono(n) {
       var w = n.split(/[\s’']+/).filter(function (x) { return x.length > 2; });
       return esc((w.length > 1 ? w[0][0] + w[1][0] : n.slice(0, 2)).toUpperCase());
@@ -965,7 +965,7 @@
     if (RM || !cv) return;
     var ctx = cv.getContext('2d'), b = cv.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
     cv.width = b.width * dpr; cv.height = b.height * dpr; ctx.scale(dpr, dpr);
-    var cols = [d.ink, d.accent, '#ffffff', '#FF3D7F', '#2B5BFF'], ps = [];
+    var cols = [d.ink, d.accent, '#ffffff', '#4A82FF', '#2B5BFF'], ps = [];
     for (var i = 0; i < 140; i++) ps.push({ x: b.width * (.2 + Math.random() * .2), y: b.height * .6, vx: (Math.random() * 1.2 - .2) * 13, vy: -6 - Math.random() * 13, r: Math.random() * 6, vr: Math.random() * .4 - .2, w: 5 + Math.random() * 8, h: 3 + Math.random() * 6, c: cols[i % cols.length] });
     var t0 = performance.now();
     (function f(now) {

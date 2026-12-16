@@ -20,7 +20,7 @@
     var GL = [
       'uniform vec3 uFocus; uniform float uScan;',
       'const float FY = ' + FY.toFixed(1) + '; const float Y0 = ' + Y0.toFixed(1) + '; const float SH = ' + SH.toFixed(1) + ';',
-      'vec3 segCol(float s){ return s < 0.5 ? accN(uAcc, 0.55) : (s < 1.5 ? vec3(1.6, 0.29, 0.96) : vec3(1.7, 1.3, 0.34)); }',
+      'vec3 segCol(float s){ return s < 0.5 ? accN(uAcc, 0.55) : (s < 1.5 ? vec3(1.5, 1.85, 2.6) : vec3(1.7, 1.3, 0.34)); }',
       // poids d'éclairage d'un point selon sa hauteur : tronçon regardé plein feu, les autres en veille
       'float segOf(float y){ return clamp(floor((y - FY - Y0) / SH), 0.0, 2.0); }',
       'float litAt(float y){ float s = segOf(y); float k = s < 0.5 ? uFocus.x : (s < 1.5 ? uFocus.y : uFocus.z); return 0.16 + 0.84 * k; }',
@@ -70,7 +70,7 @@
       ' float s = segOf(vW.y); float L = litAt(vW.y); vec3 col = segCol(s);\n' +
       // A–T / C–G : chaque moitié prend une nuance propre, liseré blanc au centre
       ' float hs = step(0.0, vSide); float k = mod(vK + hs * 2.0, 4.0);\n' +
-      ' vec3 base = k < 1.0 ? col : (k < 2.0 ? vec3(0.95) * 0.5 + col * 0.3 : (k < 3.0 ? col.zxy * 0.8 : vec3(0.15, 0.85, 1.2)));\n' +
+      ' vec3 base = k < 1.0 ? col : (k < 2.0 ? vec3(0.95) * 0.5 + col * 0.3 : (k < 3.0 ? vec3(1.7, 1.3, 0.34) * 0.55 : vec3(0.15, 0.85, 1.2)));\n' +
       ' float rim = pow(1.0 - abs(dot(n, V)), 1.8);\n' +
       ' vec3 c = base * (0.18 + 0.9 * rim) * L + vec3(1.5) * (1.0 - smoothstep(0.04 * ' + K.toFixed(2) + ', 0.12 * ' + K.toFixed(2) + ', abs(vSide))) * L * 0.6;\n' +
       ' c += vec3(1.0) * scanAt(vW.y) * 0.35;\n' +

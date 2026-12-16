@@ -824,7 +824,7 @@
     /* ================= écrans lumineux le long de l'avenue ================= */
     var boards = [], tickers = [];
     var SERIF = '"Archivo", "Arial Black", sans-serif', DISP = '"Anton", Impact, sans-serif', SANS = '"Archivo", Helvetica, Arial, sans-serif', MONO = '"JetBrains Mono", Menlo, monospace';
-    var GOLD = '#FFD23F', IVORY = '#FFFFFF', OBS = '#08081C', NAVY = '#1B1550', EMER = '#4F6BFF', MET = '#A9A3C9';
+    var GOLD = '#F2C14E', IVORY = '#FFFFFF', OBS = '#050B24', NAVY = '#1B1550', EMER = '#4F6BFF', MET = '#A9A3C9';
     var boardStreak = streakLayer(12, false), bsN = 0;
     function addBoard(side, z, y, w, h, draw, glow, ticker) {
       var cv = document.createElement('canvas');
@@ -889,9 +889,9 @@
     addBoard(1, -300, 30, 15, 20, function (c, W, H) {
       c.fillStyle = IVORY; c.fillRect(0, 0, W, H);
       fit(c, 'SCROLL', W / 2, H * .34, '400 #px ' + DISP, H * .26, W * .86, OBS);
-      fit(c, 'UP', W / 2, H * .56, '400 #px ' + DISP, H * .2, W * .86, '#6A55E0');
+      fit(c, 'UP', W / 2, H * .56, '400 #px ' + DISP, H * .2, W * .86, '#2F6BFF');
       fit(c, 'CRÉER AU LIEU DE SCROLLER', W / 2, H * .72, '600 #px ' + SANS, H * .05, W * .8, OBS);
-      fit(c, 'APPLICATION · 2026', W / 2, H * .8, '500 #px ' + MONO, H * .04, W * .8, '#6A55E0');
+      fit(c, 'APPLICATION · 2026', W / 2, H * .8, '500 #px ' + MONO, H * .04, W * .8, '#2F6BFF');
     }, IVORY);
     addBoard(1, -398, 11, 22, 13, function (c, W, H) {
       c.fillStyle = OBS; c.fillRect(0, 0, W, H); frame(c, W, H, GOLD);

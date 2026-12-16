@@ -9,13 +9,13 @@
      rue et hall : cobalt · Mon ADN : violet · projets : magenta · ascension : corail
      labo IA : violet et lime · bureau : ambre · sommet : or. Fondu court autour de chaque passage. */
   NY.CHROMA = [
-    [0, '#4F6BFF', '#A06BFF'],
-    [5.8, '#A35CFF', '#FF4FB8'],
-    [7.8, '#FF3D8E', '#FF8A3D'],
-    [10.0, '#FF6A4D', '#FFB23D'],
-    [12.8, '#8A5CFF', '#D7FF3A'],
-    [13.86, '#FFB23D', '#FF6A4D'],
-    [15.05, '#FFD23F', '#FF8A3D']
+    [0, '#2F6BFF', '#6FB0FF'],
+    [5.8, '#3B76FF', '#F2C14E'],
+    [7.8, '#2F6BFF', '#8CC8FF'],
+    [10.0, '#3B76FF', '#F2C14E'],
+    [12.8, '#4A82FF', '#9FD0FF'],
+    [13.86, '#2F6BFF', '#F2C14E'],
+    [15.05, '#F2C14E', '#4A82FF']
   ];
   function hexRGB(h) { var n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
   var CH = NY.CHROMA.map(function (k) { return [k[0], hexRGB(k[1]), hexRGB(k[2])]; });
@@ -137,9 +137,9 @@
       uAcc: { value: new THREE.Color(.08, .15, 1) }, uAcc2: { value: new THREE.Color(.35, .15, 1) }
     };
     // palettes de l'heure bleue vers la nuit (linéaires)
-    // heure bleue chromatique : indigo profond en haut, violet royal, horizon rose corail ; la nuit garde un liseré violet
-    var DUSK = { top: NY.lin('#0a0630'), mid: NY.lin('#2e1488'), hor: NY.lin('#ff5a8c'), sun: NY.lin('#ffc890'), glow: NY.lin('#3a1478') };
-    var NIGHT = { top: NY.lin('#04031f'), mid: NY.lin('#140b56'), hor: NY.lin('#4a1a86'), sun: NY.lin('#9c6bff'), glow: NY.lin('#4a1a9a') };
+    // heure bleue de Manhattan : bleu nuit en haut, bleu électrique, horizon clair et soleil doré ; la nuit garde un liseré bleu
+    var DUSK = { top: NY.lin('#041040'), mid: NY.lin('#1a4fd0'), hor: NY.lin('#8cc4ff'), sun: NY.lin('#ffd89a'), glow: NY.lin('#2457e0') };
+    var NIGHT = { top: NY.lin('#020823'), mid: NY.lin('#0b2a8a'), hor: NY.lin('#2f6bff'), sun: NY.lin('#9fd0ff'), glow: NY.lin('#1a48c8') };
     function setNight(n) {
       U.uNight.value = n;
       U.uTop.value.copy(DUSK.top).lerp(NIGHT.top, n);

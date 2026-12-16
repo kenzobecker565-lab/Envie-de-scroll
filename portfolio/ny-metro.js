@@ -82,8 +82,8 @@
       'float inSt(float z){ return 1.0 - smoothstep(HALF - 0.5, HALF + 0.5, abs(z - stZ(z))); }',
       // trajet k : de la station k à la station k + 1
       'float secOf(float z){ return floor((Z0 - z) / GAP); }',
-      'vec3 pal(float i){ float k = mod(floor(i), 5.0); return k < 0.5 ? vec3(0.25, 0.45, 2.4) : k < 1.5 ? vec3(2.4, 0.35, 1.3) : k < 2.5 ? vec3(2.3, 1.7, 0.3) : k < 3.5 ? vec3(0.3, 2.1, 1.4) : vec3(1.3, 0.5, 2.4); }',
-      'vec3 lampCol(float sec){ return sec == 1.0 ? vec3(0.75, 0.85, 1.15) : sec == 2.0 ? vec3(0.0) : sec == 4.0 ? vec3(1.2, 0.4, 0.22) : sec == 5.0 ? vec3(0.5, 0.33, 0.18) : sec == 6.0 ? vec3(0.55, 0.75, 1.5) : sec == 7.0 ? vec3(1.35, 0.95, 0.35) : vec3(1.0, 0.66, 0.36); }',
+      'vec3 pal(float i){ float k = mod(floor(i), 5.0); return k < 0.5 ? vec3(0.25, 0.45, 2.4) : k < 1.5 ? vec3(2.3, 1.7, 0.3) : k < 2.5 ? vec3(1.4, 1.7, 2.4) : k < 3.5 ? vec3(0.35, 0.85, 2.6) : vec3(2.6, 2.0, 0.7); }',
+      'vec3 lampCol(float sec){ return sec == 1.0 ? vec3(0.75, 0.85, 1.15) : sec == 2.0 ? vec3(0.0) : sec == 4.0 ? vec3(0.45, 0.7, 1.4) : sec == 5.0 ? vec3(0.5, 0.42, 0.22) : sec == 6.0 ? vec3(0.55, 0.75, 1.5) : sec == 7.0 ? vec3(1.35, 0.95, 0.35) : vec3(1.0, 0.66, 0.36); }',
       'float lampSp(float sec){ return sec == 6.0 ? 3.5 : 10.0; }',
       'vec3 lightAt(vec3 p, vec3 n){',
       '  float st = inSt(p.z);',
@@ -208,12 +208,12 @@
       '    conc = mix(conc, vec3(0.015), clamp(cab, 0.0, 1.0));',
       '    float sp = lampSp(sec), zl = floor(p.z / sp + 0.5) * sp;',
       '    float lamp = 1.0 - smoothstep(0.16, 0.24, length(vec2((p.z - zl) * 0.6, p.y - (MY + 3.5))));',
-      '    vec3 lcE = lampCol(sec) * 3.0; if (sec == 4.0) lcE = mod(zl / sp, 2.0) < 0.5 ? vec3(3.4, 0.5, 0.25) : vec3(3.2, 2.0, 0.9);',
+      '    vec3 lcE = lampCol(sec) * 3.0; if (sec == 4.0) lcE = mod(zl / sp, 2.0) < 0.5 ? vec3(0.6, 1.2, 3.6) : vec3(3.2, 2.2, 0.8);',
       '    em += lcE * lamp * (1.0 - st);',
       // trajet 4 : virage balisé de chevrons
       '    float zc = floor((p.z - 6.0) / 12.0 + 0.5) * 12.0 + 6.0;',
       '    float bd = step(abs(p.z - zc), 0.7) * step(abs(p.y - (MY + 1.9)), 0.4) * (sec == 4.0 ? 1.0 : 0.0);',
-      '    em += mix(vec3(1.5), vec3(1.8, 0.12, 0.08), step(0.5, fract((p.z * sign(n.x) + p.y) * 1.4))) * bd * 0.55 * (1.0 - st);',
+      '    em += mix(vec3(1.5), vec3(2.4, 1.7, 0.35), step(0.5, fract((p.z * sign(n.x) + p.y) * 1.4))) * bd * 0.55 * (1.0 - st);',
       // trajet 6 : express, filets de vitesse
       '    em += vec3(0.4, 0.9, 2.4) * (step(abs(p.y - (MY + 3.0)), 0.03) + step(abs(p.y - (MY + 1.2)), 0.02)) * (sec == 6.0 ? 1.0 : 0.0) * (1.0 - st);',
       // balise au chiffre du chapitre tous les quarante mètres
@@ -283,7 +283,7 @@
     var railMesh = new THREE.Mesh(NY.merge(rails), railM); railMesh.frustumCulled = false; group.add(railMesh);
 
     var TL = SITE.timeline || [];
-    var COLS = ['#1E4FFF', '#1E4FFF', '#FF3D8E', '#FFD23F', '#FF4B2B', '#2EE6A6', '#8A5CFF', '#00C2FF', '#FFD23F'];
+    var COLS = ['#2F6BFF', '#2F6BFF', '#F2C14E', '#4A82FF', '#F2C14E', '#2F6BFF', '#F2C14E', '#4A82FF', '#F2C14E'];
     var ST = [{ name: 'Départ', date: 'Ligne KB · 7 stations', num: 'KB' }];
     for (var i = 0; i < 7; i++) {
       var it = TL[i] || {};
@@ -332,7 +332,7 @@
         bullet(c, 82, 88, 50, col, st.num);
         c.fillStyle = '#FFFFFF'; c.textAlign = 'left'; c.textBaseline = 'alphabetic';
         fit(c, st.name.toUpperCase(), '400 #px ' + DISP, 86, 600); c.fillText(st.name.toUpperCase(), 156, 120);
-        c.fillStyle = '#FFD23F'; c.textAlign = 'right';
+        c.fillStyle = '#F2C14E'; c.textAlign = 'right';
         fit(c, st.date.toUpperCase(), '700 #px ' + MONO, 24, 230); c.fillText(st.date.toUpperCase(), 1000, 116);
         T.tex.needsUpdate = true;
       }
@@ -407,11 +407,11 @@
 
     /* ---------- trajet 5 : caissons lumineux aux visuels de mes projets ---------- */
     var POST = [
-      ['kb_compagny/02-pantalon-rouge-raye-porte-coupe-droite', 'KB Compagny', '#FFD23F'],
-      ['scroll_up/05-scroll-up-du-scroll-a-la-creation', 'Scroll-Up', '#FF3D8E'],
-      ['kb_compagny/05-pantalon-taupe-ample-sur-mocassins', 'KB Compagny', '#FFD23F'],
-      ['scroll_up/03-mascotte-minuton-au-chronometre-dore', 'Scroll-Up', '#FF3D8E'],
-      ['scroll_up/08-scroll-up-trois-ecrans-pour-resoudre', 'Scroll-Up', '#FF3D8E']
+      ['kb_compagny/02-pantalon-rouge-raye-porte-coupe-droite', 'KB Compagny', '#F2C14E'],
+      ['scroll_up/05-scroll-up-du-scroll-a-la-creation', 'Scroll-Up', '#4A82FF'],
+      ['kb_compagny/05-pantalon-taupe-ample-sur-mocassins', 'KB Compagny', '#F2C14E'],
+      ['scroll_up/03-mascotte-minuton-au-chronometre-dore', 'Scroll-Up', '#4A82FF'],
+      ['scroll_up/08-scroll-up-trois-ecrans-pour-resoudre', 'Scroll-Up', '#4A82FF']
     ];
     POST.forEach(function (ps, j) {
       var T = tex(512, 330), c = T.c, im = null;

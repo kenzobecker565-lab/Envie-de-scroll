@@ -280,10 +280,10 @@
     var ind = canvasTex(512, 160), indF = -1, indMove = 0;
     function drawInd(fl, mv) {
       var c = ind.c; c.fillStyle = '#02050D'; c.fillRect(0, 0, 512, 160);
-      c.fillStyle = '#FFD23F'; c.font = '400 118px ' + DISP; c.textAlign = 'right'; c.textBaseline = 'middle';
+      c.fillStyle = '#F2C14E'; c.font = '400 118px ' + DISP; c.textAlign = 'right'; c.textBaseline = 'middle';
       c.fillText(String(fl), 300, 84);
-      c.font = '700 24px ' + MONO; c.textAlign = 'left'; c.fillStyle = '#FF6A4D'; c.fillText('ÉTAGE', 330, 58);
-      c.fillStyle = mv ? '#FFD23F' : 'rgba(255,210,63,.3)'; c.beginPath(); c.moveTo(340, 128); c.lineTo(370, 88); c.lineTo(400, 128); c.closePath(); c.fill();
+      c.font = '700 24px ' + MONO; c.textAlign = 'left'; c.fillStyle = '#9FD0FF'; c.fillText('ÉTAGE', 330, 58);
+      c.fillStyle = mv ? '#F2C14E' : 'rgba(242,193,78,.3)'; c.beginPath(); c.moveTo(340, 128); c.lineTo(370, 88); c.lineTo(400, 128); c.closePath(); c.fill();
       ind.tex.needsUpdate = true;
     }
     drawInd(SKY.floor(LF.base), false);
@@ -369,11 +369,11 @@
     function prodScreen(d, i) {
       var T = canvasTex(1024, 576), c = T.c;
       function draw(im) {
-        c.fillStyle = d.bg || '#08081C'; c.fillRect(0, 0, 1024, 576);
+        c.fillStyle = d.bg || '#050B24'; c.fillRect(0, 0, 1024, 576);
         if (d.plan) planCanvas(c, 40, 40, 944, 420);
         else if (im) { if (d.fit) { c.fillStyle = d.bg; c.fillRect(0, 0, 1024, 490); cover(c, im, 0, 0, 1024, 490, 1); } else cover(c, im, 0, 0, 1024, 490); }
-        c.fillStyle = '#08081C'; c.fillRect(0, 490, 1024, 86);
-        c.fillStyle = '#FFD23F'; c.fillRect(0, 490, 10, 86);
+        c.fillStyle = '#050B24'; c.fillRect(0, 490, 1024, 86);
+        c.fillStyle = '#F2C14E'; c.fillRect(0, 490, 10, 86);
         c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillStyle = '#FFFFFF';
         fitFont(c, d.k.toUpperCase(), '400 #px ' + DISP, 40, 620); c.fillText(d.k.toUpperCase(), 32, 534);
         c.fillStyle = '#2ED3E6'; c.textAlign = 'right'; fitFont(c, d.p.toUpperCase(), '700 #px ' + MONO, 20, 340); c.fillText(d.p.toUpperCase(), 1000, 534);
@@ -396,11 +396,11 @@
     });
     // console centrale et sculpture lumineuse
     mesh(box(7.5, .82, 1.3), imat(RLab, BODY_.dark), 0, LY + .41, -505, labG);
-    var edgeM = new THREE.ShaderMaterial({ uniforms: U, vertexShader: 'void main(){ gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'void main(){ gl_FragColor = vec4(1.6, 0.7, 3.2, 1.0); }' });
+    var edgeM = new THREE.ShaderMaterial({ uniforms: U, vertexShader: 'void main(){ gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'void main(){ gl_FragColor = vec4(0.6, 1.2, 3.4, 1.0); }' });
     mesh(box(7.52, .03, 1.32), edgeM, 0, LY + .83, -505, labG);
-    var holo = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(1.0, 1)), new THREE.LineBasicMaterial({ color: new THREE.Color(1.5, 0.75, 3.0) }));
+    var holo = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(1.0, 1)), new THREE.LineBasicMaterial({ color: new THREE.Color(0.7, 1.25, 3.2) }));
     holo.position.set(0, LY + 2.05, -505); labG.add(holo);
-    var holo2 = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.OctahedronGeometry(.45, 0)), new THREE.LineBasicMaterial({ color: new THREE.Color(2.2, 3.0, .45) }));
+    var holo2 = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.OctahedronGeometry(.45, 0)), new THREE.LineBasicMaterial({ color: new THREE.Color(3.0, 2.2, .6) }));
     holo2.position.copy(holo.position); labG.add(holo2);
     // trois anneaux holographiques en orbite autour de la sculpture
     var ringM = new THREE.ShaderMaterial({
@@ -440,7 +440,7 @@
     mesh(box(3.3, .55, .04), wood, 0, OY + .45, DZ + .7, offG);
     mesh(box(3.9, .015, .03), gold, 0, OY + .83, DZ + .87, offG);
     // plaque nominative et lampe en laiton
-    var nameT = canvasTex(512, 96); (function () { var c = nameT.c; c.fillStyle = '#1a1206'; c.fillRect(0, 0, 512, 96); c.fillStyle = '#FFD23F'; c.textAlign = 'center'; c.textBaseline = 'middle'; fitFont(c, 'KENZO BECKER', '400 #px ' + DISP, 58, 470); c.fillText('KENZO BECKER', 256, 50); nameT.tex.needsUpdate = true; })();
+    var nameT = canvasTex(512, 96); (function () { var c = nameT.c; c.fillStyle = '#1a1206'; c.fillRect(0, 0, 512, 96); c.fillStyle = '#F2C14E'; c.textAlign = 'center'; c.textBaseline = 'middle'; fitFont(c, 'KENZO BECKER', '400 #px ' + DISP, 58, 470); c.fillText('KENZO BECKER', 256, 50); nameT.tex.needsUpdate = true; })();
     var plate = mesh(new THREE.PlaneGeometry(.62, .115), screenMat(nameT.tex, 1.0), 0, OY + .9, DZ + .42, offG); plate.rotation.x = -.35;
     mesh(box(.66, .02, .16), gold, 0, OY + .835, DZ + .44, offG);
     mesh(new THREE.CylinderGeometry(.012, .012, .5, 8), gold, -1.45, OY + 1.08, DZ - .45, offG);
@@ -456,10 +456,10 @@
     mesh(new THREE.CylinderGeometry(.04, .04, .42, 8), steel, 0, .24, 0, chair); mesh(new THREE.CylinderGeometry(.34, .34, .03, 16), steel, 0, .03, 0, chair);
     // mur d'écrans : ma façon de travailler (les chiffres restent dans le hall)
     var KP = [
-      { t: 'KB COMPAGNY · MA MÉTHODE', flow: ['ACHETER', 'FIXER', 'REVENDRE'], fl: ['EN VOLUME', 'MES PRIX', 'EN LIGNE'], c: '#FF6A4D' },
-      { t: 'TABLEAU DE BORD · EXCEL', v: 'VENTES · MARGES', s: 'Pour décider quels articles racheter', c: '#FFD23F' },
-      { t: 'ANNONCES · AVEC L’IA', v: 'TENDANCES', s: 'Visuels et textes adaptés aux acheteurs', c: '#FFD23F' },
-      { t: 'ÉTOILE DE CHARLEVILLE 3×3', flow: ['PROSPECTER', 'PRÉSENTER', 'CONVAINCRE'], fl: ['LES ENTREPRISES', 'LE PROJET', 'LES PARTENAIRES'], c: '#FF6A4D' }
+      { t: 'KB COMPAGNY · MA MÉTHODE', flow: ['ACHETER', 'FIXER', 'REVENDRE'], fl: ['EN VOLUME', 'MES PRIX', 'EN LIGNE'], c: '#9FD0FF' },
+      { t: 'TABLEAU DE BORD · EXCEL', v: 'VENTES · MARGES', s: 'Pour décider quels articles racheter', c: '#F2C14E' },
+      { t: 'ANNONCES · AVEC L’IA', v: 'TENDANCES', s: 'Visuels et textes adaptés aux acheteurs', c: '#F2C14E' },
+      { t: 'ÉTOILE DE CHARLEVILLE 3×3', flow: ['PROSPECTER', 'PRÉSENTER', 'CONVAINCRE'], fl: ['LES ENTREPRISES', 'LE PROJET', 'LES PARTENAIRES'], c: '#9FD0FF' }
     ];
     function kpiScreen(d) {
       var T = canvasTex(1024, 600), c = T.c;
@@ -468,7 +468,7 @@
       for (var x = 0; x < 1024; x += 64) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 600); c.stroke(); }
       for (var y = 0; y < 600; y += 60) { c.beginPath(); c.moveTo(0, y); c.lineTo(1024, y); c.stroke(); }
       c.fillStyle = '#FFB23D'; c.fillRect(0, 0, 1024, 6);
-      c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillStyle = '#D8C3A4'; fitFont(c, d.t, '700 #px ' + MONO, 30, 940); c.fillText(d.t, 42, 60);
+      c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillStyle = '#C9D4F0'; fitFont(c, d.t, '700 #px ' + MONO, 30, 940); c.fillText(d.t, 42, 60);
       if (d.v) {
         c.fillStyle = d.c; fitFont(c, d.v, '400 #px ' + DISP, 250, 940); c.fillText(d.v, 38, 290);
         c.fillStyle = '#FFFFFF'; fitFont(c, d.s.toUpperCase(), '700 #px ' + MONO, 26, 940); c.fillText(d.s.toUpperCase(), 42, 500);
@@ -476,8 +476,8 @@
         var n = d.flow.length, w = 940 / n;
         d.flow.forEach(function (v, i) {
           var x0 = 42 + w * i;
-          c.fillStyle = i === n - 1 ? '#FFD23F' : '#FFFFFF'; c.textAlign = 'left'; fitFont(c, v, '400 #px ' + DISP, 170, w - 70); c.fillText(v, x0, 280);
-          c.fillStyle = '#D8C3A4'; fitFont(c, d.fl[i], '700 #px ' + MONO, 24, w - 40); c.fillText(d.fl[i], x0 + 4, 420);
+          c.fillStyle = i === n - 1 ? '#F2C14E' : '#FFFFFF'; c.textAlign = 'left'; fitFont(c, v, '400 #px ' + DISP, 170, w - 70); c.fillText(v, x0, 280);
+          c.fillStyle = '#C9D4F0'; fitFont(c, d.fl[i], '700 #px ' + MONO, 24, w - 40); c.fillText(d.fl[i], x0 + 4, 420);
           if (i < n - 1) { c.fillStyle = d.c; c.beginPath(); var ax = x0 + w - 50; c.moveTo(ax, 260); c.lineTo(ax + 30, 280); c.lineTo(ax, 300); c.closePath(); c.fill(); }
         });
       }

@@ -98,9 +98,9 @@
         c.textAlign = 'left'; c.fillStyle = d.ink; c.font = '700 24px ' + MONO; c.fillText('EMPL. ' + String.fromCharCode(65 + r), x + 18, y + 90 + rh * (r + .5));
         for (var k = 0; k < 7; k++) {
           var v = rnd(); var cx = x + 150 + cw * k + 6, cy = y + 90 + rh * r + 6;
-          c.fillStyle = v < .38 ? '#FFD9A0' : v < .7 ? 'rgba(255,255,255,.9)' : 'rgba(0,0,0,.22)';
+          c.fillStyle = v < .38 ? '#F2C14E' : v < .7 ? 'rgba(255,255,255,.9)' : 'rgba(0,0,0,.22)';
           c.fillRect(cx, cy, cw - 12, rh - 12);
-          if (v < .7) { c.fillStyle = '#7A1606'; c.textAlign = 'center'; c.font = '700 24px ' + MONO; c.fillText(v < .38 ? 'AC' : 'CA', cx + (cw - 12) / 2, cy + (rh - 12) / 2); }
+          if (v < .7) { c.fillStyle = '#050B24'; c.textAlign = 'center'; c.font = '700 24px ' + MONO; c.fillText(v < .38 ? 'AC' : 'CA', cx + (cw - 12) / 2, cy + (rh - 12) / 2); }
         }
       }
       c.textAlign = 'left';
@@ -128,7 +128,7 @@
         c.textBaseline = 'alphabetic'; c.textAlign = 'left';
         // étiquette
         c.font = '700 26px ' + MONO; var tag = d.kicker.toUpperCase(); var tw = c.measureText(tag).width;
-        c.fillStyle = '#08081C'; c.fillRect(40, 40, tw + 40, 54); c.fillStyle = '#FFFFFF'; c.fillText(tag, 60, 77);
+        c.fillStyle = '#050B24'; c.fillRect(40, 40, tw + 40, 54); c.fillStyle = '#FFFFFF'; c.fillText(tag, 60, 77);
         // nom
         c.fillStyle = d.ink; fitText(c, d.name.toUpperCase(), '400 #px ' + DISP, 230, w - 80); c.fillText(d.name.toUpperCase(), 36, ih + 220);
         // accroche
@@ -154,10 +154,10 @@
       // bandeau défilant au-dessus de la rue
       var tk = canvasTex(2048, 128), tc = tk.c;
       function drawTick() {
-        tc.fillStyle = '#08081C'; tc.fillRect(0, 0, 2048, 128);
+        tc.fillStyle = '#050B24'; tc.fillRect(0, 0, 2048, 128);
         tc.font = '400 84px ' + DISP; tc.textBaseline = 'middle';
         var parts = [d.name.toUpperCase(), d.key.v, d.key.l.toUpperCase()], x = 20;
-        for (var r = 0; r < 3; r++) parts.forEach(function (s, i) { tc.fillStyle = i === 1 ? d.color : '#FFFFFF'; tc.fillText(s, x, 68); x += tc.measureText(s).width + 50; tc.fillStyle = '#FFD23F'; tc.fillText('▲', x - 38, 66); });
+        for (var r = 0; r < 3; r++) parts.forEach(function (s, i) { tc.fillStyle = i === 1 ? d.color : '#FFFFFF'; tc.fillText(s, x, 68); x += tc.measureText(s).width + 50; tc.fillStyle = '#F2C14E'; tc.fillText('▲', x - 38, 66); });
         tk.tex.needsUpdate = true;
       }
       drawTick();
@@ -182,9 +182,9 @@
     /* ---------- écrans d'ambiance : uniquement de vrais faits ---------- */
     var fills = [
       { bg: '#1E4FFF', fg: '#FFFFFF', big: 'AMBITION', small: 'KENZO BECKER · 2026' },
-      { bg: '#FFD23F', fg: '#08081C', big: 'BUT GACO', small: 'CHARLEVILLE-MÉZIÈRES' },
-      { bg: '#08081C', fg: '#FFD23F', big: 'KB', small: 'COMPAGNY · DEPUIS MARS 2026' },
-      { bg: '#FF3D8E', fg: '#FFFFFF', big: '2036', small: 'DANS DIX ANS' }
+      { bg: '#F2C14E', fg: '#050B24', big: 'BUT GACO', small: 'CHARLEVILLE-MÉZIÈRES' },
+      { bg: '#050B24', fg: '#F2C14E', big: 'KB', small: 'COMPAGNY · DEPUIS MARS 2026' },
+      { bg: '#4A82FF', fg: '#FFFFFF', big: '2036', small: 'DANS DIX ANS' }
     ];
     TS.fill.forEach(function (f, i) {
       building(f.side, f.z0, f.z1, f.h);
@@ -216,7 +216,7 @@
       var items = [['SCROLL-UP', 'FONDATEUR'], ['KB COMPAGNY', 'FONDATEUR'], ['ÉTOILE 3×3', 'CHEF DE PROJET'], ['FLUNCH', 'STAGE RH'], ['BUT GACO', 'MRPE'], ['VISION', '2036']], x = 30;
       for (var r = 0; r < 2; r++) items.forEach(function (it) {
         bc.font = '400 96px ' + DISP; bc.fillStyle = '#FFFFFF'; bc.fillText(it[0], x, 86); x += bc.measureText(it[0]).width + 26;
-        bc.fillStyle = '#FFD23F'; bc.fillText('▲ ' + it[1], x, 86); x += bc.measureText('▲ ' + it[1]).width + 80;
+        bc.fillStyle = '#F2C14E'; bc.fillText('▲ ' + it[1], x, 86); x += bc.measureText('▲ ' + it[1]).width + 80;
       });
       bt.tex.needsUpdate = true;
     }

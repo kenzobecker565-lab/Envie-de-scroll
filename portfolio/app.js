@@ -158,60 +158,41 @@
   });
 
 
-  /* ================= Parcours ================= */
-  var roadPin = $('#road-pin'), roadTrack = $('#road-track'), roadList = $('#road-list'), roadLine = $('#road-line'), roadArea = $('#road-area'), roadSvg = $('#road-curve'), roadProg = $('#road-prog');
-  var roadLen = 0, roadDist = 0, rps = [];
-  (function buildRoad() {
-    if (!roadList) return;
-    roadList.innerHTML = S.timeline.map(function (it) {
-      return '<li class="rp" style="--l:' + it.lvl + '"><span class="rp-dot"></span><div class="rp-card">' +
-        '<p class="rp-k"><span>' + esc(it.date) + '</span><span>' + esc(it.kind) + '</span></p>' +
-        '<h3>' + esc(it.title) + '</h3><p class="rp-place">' + esc(it.place) + '</p><p>' + esc(it.text) + '</p>' +
-        (it.deal ? '<button class="rp-open" type="button" data-deal="' + it.deal + '">Ouvrir le dossier →</button>' : '') +
-        '</div></li>';
-    }).join('') + '<li class="road-end"><p>Prochaine étape : <span>la banque.</span></p></li>';
-    rps = $$('.rp', roadList);
+  /* ================= Parcours : un étage par étape ================= */
+  var ARR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  var LIFT_T = [10.66, 10.94, 11.22, 11.5, 11.78, 12.06, 12.34, 12.62], LIFT_F = [15, 21, 27, 33, 39, 45, 51, 56];
+  (function buildLift() {
+    var box = $('#lift-floors');
+    if (!box) return;
+    var items = S.timeline.slice(0, 7).map(function (it) {
+      return { date: it.date, kind: it.kind, title: it.title, place: it.place, text: it.text, deal: it.deal };
+    });
+    items.push({ date: '2027', kind: 'Objectif', title: 'Prochaine étape : la banque.', place: 'Banque et assurances', text: 'Un stage de huit semaines, du 19 avril au 12 juin 2027, pour découvrir le métier de conseiller.', end: 1 });
+    box.innerHTML = items.map(function (it, i) {
+      return '<div class="lb-blk fl-blk fl-' + (i % 2 ? 'l' : 'r') + (it.end ? ' fl-end' : '') + '" data-t="' + LIFT_T[i] + '">' +
+        '<article class="panel fl">' +
+        '<p class="fl-top r"><span class="fl-n">Étage ' + LIFT_F[i] + '</span><span>' + esc(it.date) + '</span><span>' + esc(it.kind) + '</span></p>' +
+        '<h3 class="fl-h r">' + esc(it.title) + '</h3>' +
+        '<p class="fl-place r">' + esc(it.place) + '</p>' +
+        '<p class="fl-t r">' + esc(it.text) + '</p>' +
+        (it.deal ? '<button class="btn btn-ghost fl-open r" type="button" data-deal="' + it.deal + '"><span>Ouvrir le dossier</span>' + ARR + '</button>' : '') +
+        '</article></div>';
+    }).join('');
     var cv = S.contact && S.contact.cv;
     if (cv) $('#road-cv').innerHTML = '<a class="btn btn-ghost mag" href="' + esc(cv) + '" download><span>Télécharger mon CV PDF</span></a>';
   })();
-  function layoutRoad() {
-    if (!roadTrack || RM) return;
-    var tw = roadTrack.scrollWidth, ch = roadSvg.clientHeight || 200;
-    roadDist = Math.max(0, tw - W);
-    roadPin.style.height = (roadDist + H) + 'px';
-    roadSvg.setAttribute('viewBox', '0 0 ' + tw + ' ' + ch);
-    roadSvg.style.width = tw + 'px';
-    var pts = rps.map(function (li) { var l = +li.style.getPropertyValue('--l'); return [li.offsetLeft + roadList.offsetLeft + 24, 10 + (1 - l) * (ch - 20)]; });
-    if (!pts.length) return;
-    var all = [[0, ch - 6]].concat(pts);
-    var last = pts[pts.length - 1];
-    all.push([last[0] + Math.min(480, W * .7), 8]);
-    var sd = 7;
-    function rr() { sd = (sd * 9301 + 49297) % 233280; return sd / 233280; }
-    var d = 'M' + all[0][0] + ',' + all[0][1];
-    for (var i = 1; i < all.length; i++) {
-      var a0 = all[i - 1], b0 = all[i];
-      for (var k = 1; k <= 4; k++) {
-        var t = k / 5, y = lerp(a0[1], b0[1], t) + (rr() - .5) * ch * .12;
-        d += ' L' + lerp(a0[0], b0[0], t).toFixed(1) + ',' + clamp(y, 4, ch - 4).toFixed(1);
-      }
-      d += ' L' + b0[0].toFixed(1) + ',' + b0[1].toFixed(1);
-    }
-    roadLine.setAttribute('d', d);
-    roadArea.setAttribute('d', d + ' L' + all[all.length - 1][0] + ',' + ch + ' L0,' + ch + ' Z');
-    roadLen = roadLine.getTotalLength ? roadLine.getTotalLength() : 4000;
-    roadLine.style.strokeDasharray = roadLen;
-  }
-  function stepRoad() {
-    if (!roadPin || RM) return;
-    var r = roadPin.getBoundingClientRect();
-    var p = roadDist ? clamp(-r.top / roadDist, 0, 1) : 0;
-    roadTrack.style.transform = 'translate3d(' + (-p * roadDist).toFixed(1) + 'px,0,0)';
-    roadLine.style.strokeDashoffset = roadLen * (1 - clamp(p * 1.08 + .06, 0, 1));
-    roadArea.style.opacity = clamp(p * 3, 0, 1);
-    if (roadProg) roadProg.style.transform = 'scaleX(' + p + ')';
-    var cx = W * .6;
-    rps.forEach(function (li) { var b = li.getBoundingClientRect(); li.classList.toggle('on', b.left < cx); });
+  var liftHud = $('#lift-hud'), lhN = $('#lh-n'), lhA = $('#lh-a'), lhP = $('#lh-p'), lhF = -1;
+  function stepLift(vt) {
+    if (!liftHud) return;
+    var on = vt > 10.3 && vt < 12.86;
+    liftHud.classList.toggle('on', on);
+    if (!on) return;
+    var L = G && G.lift, fl, mv;
+    if (L) { fl = L.floor; mv = L.moving; }
+    else { var k = 0; while (k < LIFT_T.length - 1 && vt > LIFT_T[k] + .14) k++; fl = vt < 10.5 ? 12 : LIFT_F[k]; mv = false; }
+    if (fl !== lhF) { lhN.textContent = fl; lhF = fl; }
+    liftHud.classList.toggle('mv', !!mv);
+    lhP.style.transform = 'scaleX(' + clamp((fl - 12) / 44, 0, 1).toFixed(3) + ')';
   }
 
   /* ================= Projets : pile de dossiers ================= */
@@ -295,49 +276,80 @@
     }
   }
 
-  /* ================= IA : terminal ================= */
-  var term = $('#term');
-  var TERM = [
-    ['tp', '$ '], ['', 'nouvel outil repéré sur les réseaux\n'],
-    ['tc', '→ '], ['', 'à quoi peut-il servir pour mes projets ?\n'],
-    ['tc', '→ '], ['', 'premier essai\n'],
-    ['tc', '→ '], ['', 'ce qui manque : identifié\n'],
-    ['tc', '→ '], ['', 'je recommence\n\n'],
-    ['tp', '$ '], ['', 'défi « créer une application entière avec l’IA »\n'],
-    ['tk', '? '], ['', 'commencer à dessiner en cinq minutes, en quelques gestes\n'],
-    ['tc', '→ '], ['', 'de l’idée aux premiers écrans\n\n'],
-    ['tp', '✓ '], ['', 'essayer · corriger · aller plus loin']
+  /* ================= Laboratoire : bande-annonce de mes réalisations ================= */
+  var PROD = [
+    { k: 'Développement d’applications', p: 'Scroll-Up', img: 'scroll_up/01-dessin-piano-ecriture-trois-ecrans-scroll-up', alt: 'Trois écrans de l’application Scroll-Up : dessin, piano, écriture' },
+    { k: 'Création de sites internet', p: 'Ce portfolio', img: 'ambiance/portfolio-site', alt: 'Page d’accueil de ce portfolio' },
+    { k: 'Conception de logos', p: 'Scroll-Up', img: 'scroll_up/02-logo-scroll-up-ruban-ascendant-et-icone', alt: 'Logo Scroll-Up : ruban ascendant et icône', fit: 1 },
+    { k: 'Motion design', p: 'Ce portfolio · ville 3D', img: 'ambiance/portfolio-3d', alt: 'Times Square en 3D dans ce portfolio' },
+    { k: 'Automatisation de documents', p: 'Flunch · prototype', plan: 1, note: 'Prototype · données fictives' },
+    { k: 'Visuels commerciaux', p: 'KB Compagny', img: 'kb_compagny/05-pantalon-taupe-ample-sur-mocassins', alt: 'Visuel de vente KB Compagny : pantalon taupe ample', fit: 1 },
+    { k: 'Présentations professionnelles', p: 'Scroll-Up', img: 'scroll_up/10-scroll-up-04', alt: 'Diapositive de présentation Scroll-Up' }
   ];
-  function runTerm() {
-    if (!term) return;
-    if (RM) { term.innerHTML = TERM.map(function (s) { return s[0] ? '<span class="' + s[0] + '">' + esc(s[1]) + '</span>' : esc(s[1]); }).join('') + '<span class="caret"></span>'; return; }
-    var seg = 0, ch = 0, done = '';
-    (function type() {
-      if (seg >= TERM.length) { term.innerHTML = done + '<span class="caret"></span>'; return; }
-      var s = TERM[seg]; ch++;
-      var part = s[1].slice(0, ch);
-      var cur = s[0] ? '<span class="' + s[0] + '">' + esc(part) + '</span>' : esc(part);
-      term.innerHTML = done + cur + '<span class="caret"></span>';
-      if (ch >= s[1].length) { done += cur; seg++; ch = 0; setTimeout(type, s[1].indexOf('\n') > -1 ? 260 : 60); }
-      else setTimeout(type, 18 + Math.random() * 30);
-    })();
-  }
-  if (term) watch(term.closest('.term'), runTerm);
+  (function buildTrailer() {
+    var el = $('#trl'); if (!el) return;
+    var shots = [{ title: 1 }].concat(PROD).concat([{ end: 1 }]);
+    var DUR = shots.map(function (d) { return d.title ? 1.8 : d.end ? 2.4 : 2.1; });
+    var TOT = DUR.reduce(function (a, b) { return a + b; }, 0);
+    function shotHTML(d, i) {
+      if (d.title) return '<div class="tr-shot tr-title"><p class="tr-k">KB · Laboratoire créatif</p><p class="tr-big"><span>Mes</span> <span>réalisations.</span></p></div>';
+      if (d.end) return '<div class="tr-shot tr-end"><p class="tr-big"><span>Essayer.</span> <span>Corriger.</span> <span>Aller plus loin.</span></p><p class="tr-k">ChatGPT · Claude · Claude Code · ElevenLabs</p></div>';
+      var media = d.plan ? '<div class="tr-media tr-plan">' + planHTML(false) + '</div>'
+        : '<div class="tr-media' + (d.fit ? ' tr-fit' : '') + '"><img src="' + img(d.img, 1400) + '" srcset="' + srcset(d.img) + '" sizes="(max-width: 900px) 100vw, 900px" alt="' + esc(d.alt) + '" loading="lazy" decoding="async"></div>';
+      return '<div class="tr-shot">' + media + '<div class="tr-cap"><span class="tr-i">' + String(i).padStart(2, '0') + ' / 07</span><b>' + esc(d.k) + '</b><span class="tr-p">' + esc(d.p) + '</span>' + (d.note ? '<em>' + esc(d.note) + '</em>' : '') + '</div></div>';
+    }
+    el.innerHTML = '<div class="tr-screen">' + shots.map(shotHTML).join('') + '<span class="tr-tc" aria-hidden="true">00:00</span></div>' +
+      '<div class="tr-ctl"><button class="tr-play" type="button" aria-label="Lire la bande-annonce"><i></i></button><span class="tr-bar"><i></i></span><span class="tr-len">' + Math.round(TOT) + ' s</span></div>' +
+      '<ul class="tr-list">' + PROD.map(function (d) { return '<li><b>' + esc(d.k) + '</b><span>' + esc(d.p) + '</span></li>'; }).join('') + '</ul>';
+    var nodes = $$('.tr-shot', el), bar = $('.tr-bar i', el), tc = $('.tr-tc', el), btn = $('.tr-play', el);
+    var t = 0, playing = false, last = 0, cur = -1, seen = false, ended = false;
+    function show(i) { if (i === cur) return; cur = i; nodes.forEach(function (n, k) { n.classList.toggle('on', k === i); n.classList.toggle('past', k < i); }); }
+    function at(tt) { var a = 0; for (var i = 0; i < DUR.length; i++) { a += DUR[i]; if (tt < a) return i; } return DUR.length - 1; }
+    function paint() {
+      show(at(t)); bar.style.transform = 'scaleX(' + (t / TOT).toFixed(4) + ')';
+      tc.textContent = '00:' + String(Math.floor(t)).padStart(2, '0');
+    }
+    function setPlay(on) {
+      playing = on; el.classList.toggle('playing', on);
+      btn.setAttribute('aria-label', on ? 'Mettre en pause la bande-annonce' : (ended ? 'Revoir la bande-annonce' : 'Lire la bande-annonce'));
+      if (on) { last = performance.now(); requestAnimationFrame(tick); }
+    }
+    function tick(now) {
+      if (!playing) return;
+      t += Math.min(.1, (now - last) / 1000); last = now;
+      if (t >= TOT) { t = TOT - .001; ended = true; el.classList.add('ended'); paint(); setPlay(false); return; }
+      paint(); requestAnimationFrame(tick);
+    }
+    btn.addEventListener('click', function () {
+      if (ended) { ended = false; el.classList.remove('ended'); t = 0; cur = -1; }
+      setPlay(!playing);
+    });
+    if (RM) { el.classList.add('static'); show(shots.length - 1); bar.style.transform = 'scaleX(1)'; return; }
+    show(0);
+    // lecture automatique quand la bande-annonce est à l'écran, pause sinon : elle ne bloque jamais le défilement
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var vis = e.isIntersecting && e.intersectionRatio > .45;
+        if (vis && !playing && !ended && (!seen || el._auto)) { seen = true; el._auto = true; setPlay(true); }
+        else if (!vis && playing) { setPlay(false); el._auto = true; }
+      });
+    }, { threshold: [0, .45, .8] }).observe(el);
+    btn.addEventListener('click', function () { el._auto = playing; });
+  })();
 
-  /* ================= Compétences ================= */
-  var GLYPH = {
-    pink: '<svg viewBox="0 0 44 44"><path d="M6 10h32v20H20l-8 7v-7H6z"/><path d="M14 19h16M14 24h10"/></svg>',
-    gold: '<svg viewBox="0 0 44 44"><path d="M6 38h32"/><path d="M11 32V24M19 32V18M27 32V22M35 32V8"/><path d="M8 20l10-8 8 6 12-12"/></svg>',
-    blue: '<svg viewBox="0 0 44 44"><path d="M10 40V6"/><path d="M10 7h24l-5 7 5 7H10"/></svg>',
-    lime: '<svg viewBox="0 0 44 44"><path d="M24 4L10 25h11l-3 15 16-23H23z"/></svg>'
-  };
-  var skGrid = $('#sk-grid');
-  if (skGrid) {
-    skGrid.innerHTML = S.skills.map(function (s, i) {
-      return '<article class="sk sk-' + s.color + ' r tilt" style="--d:' + (i % 2) * .1 + 's"><span class="sk-glyph" aria-hidden="true">' + (GLYPH[s.color] || '') + '</span>' +
-        '<h3>' + esc(s.name) + '</h3><p>' + esc(s.text) + '</p><span class="sk-proof">' + esc(s.proof) + '</span></article>';
+  /* ================= Compétences : trois postes du bureau ================= */
+  (function buildOffice() {
+    var box = $('#off-groups'); if (!box) return;
+    var groups = S.skillGroups || [{ k: 'Compétences', h: '' }], ts = [14.2, 14.45, 14.7];
+    box.innerHTML = groups.map(function (g, gi) {
+      var list = S.skills.filter(function (k) { return (k.g || 0) === gi; });
+      return '<div class="lb-blk sk-blk sk-' + (gi % 2 ? 'l' : 'r') + '" data-t="' + ts[gi] + '"><article class="panel skp">' +
+        '<p class="gal-n r">' + String(gi + 1).padStart(2, '0') + ' · ' + esc(g.k) + '</p><h3 class="skp-h r">' + esc(g.h) + '</h3>' +
+        '<ul class="skp-l">' + list.map(function (k) {
+          return '<li class="r"><b>' + esc(k.name) + '</b><p>' + esc(k.text) + '</p><span>' + esc(k.proof) + '</span></li>';
+        }).join('') + '</ul></article></div>';
     }).join('');
-  }
+  })();
 
   /* ================= Contact ================= */
   var FLAPC = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
@@ -347,10 +359,11 @@
     watch(f, function () {
       if (RM) return;
       $$('b:not(.sp)', f).forEach(function (b, k) {
-        var final = b.textContent, n = 0, max = 8 + k * 3;
+        var final = b.textContent, end = performance.now() + (8 + k * 3) * 45;
         var iv = setInterval(function () {
-          b.textContent = n >= max ? final : FLAPC[Math.floor(Math.random() * FLAPC.length)];
-          if (n++ >= max) clearInterval(iv);
+          var done = performance.now() >= end;
+          b.textContent = done ? final : FLAPC[Math.floor(Math.random() * FLAPC.length)];
+          if (done) clearInterval(iv);
         }, 45);
       });
     });
@@ -726,7 +739,7 @@
   }
 
   /* ================= Textes qui tiennent dans leur cadre ================= */
-  var FIT = '.hero-name, .adn-h > span, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h, .gal-h, .gal-s, .tp-name, .tp-key b';
+  var FIT = '.hero-name, .adn-h > span, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h, .gal-h, .gal-s, .tp-name, .tp-key b, .lift-h, .fl-h, .lab-h, .lab-h3, .off-h, .skp-h, .skp-l b, .tr-big, .sig span';
   function fitW(el, min) {
     el.style.fontSize = '';
     if (!el.clientWidth) return;
@@ -772,10 +785,10 @@
     W = window.innerWidth; H = window.innerHeight;
     docH = Math.max(1, document.documentElement.scrollHeight - H);
     fitAll(document); if (dealOpen) fitAll(dealScroll);
-    measureTapes(); layoutRoad(); measureMarks();
+    measureTapes(); measureMarks();
     if (G) G.resize(W, H);
   }
-  var glFirst = true, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0;
+  var glFirst = true, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0, wasMv = false;
   function loop(now) {
     requestAnimationFrame(loop);
     sy = window.scrollY || window.pageYOffset || 0;
@@ -790,7 +803,6 @@
       if (t.w) { if (t.x < -t.w) t.x += t.w; if (t.x > 0) t.x -= t.w; }
       t.el.style.transform = 'translate3d(' + t.x.toFixed(1) + 'px,0,0)';
     });
-    stepRoad();
     stepStack();
     stepNav(p);
 
@@ -799,19 +811,20 @@
 
     // voile : absent dans la rue et le hall (les textes ont leur propre verre), présent ensuite
     var vt = G ? G.T : T;
-    var st = clamp((vt - 9.95) * 4, 0, 1) * .66;
-    var ct = $('#contact').getBoundingClientRect();
-    if (ct.top < H * .55) st = .46;
+    // les textes des dernières scènes ont leur propre verre : pas de voile, sauf au-dessus du pied de page
+    var st = 0;
     scrimV = lerp(scrimV, st, RM ? 1 : .08);
     scrim.style.opacity = scrimV.toFixed(3);
-    doc.classList.toggle('in-lobby', vt > 3.25 && vt < 9.95);
+    doc.classList.toggle('in-lobby', vt > 3.25);
+    stepLift(vt);
 
     // 3D : la rue, l'entrée, le hall, puis l'ascension
     if (G && !dealOpen && !document.hidden) {
       if (!RM || Math.abs(T - lastT) > .002 || glFirst || G.introT != null) { G.frame(now, T, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glFirst = false; lastT = T; }
       if (window.KBSound && KBSound.on) {
-        KBSound.scene(G.T, (G.seg === 1 || G.tower.inside(G.ctx.cam.position)) ? 1 : 0, now);
-        var door = G.T > 2.85 && G.T < 3.4 ? 1 : 0; if (door && !lastDoor) KBSound.door(); lastDoor = door;
+        KBSound.scene(G.T, (G.seg === 1 || (G.seg === 3 && G.T > 12.8) || (G.seg === 4 && G.T < 15.05) || G.tower.inside(G.ctx.cam.position)) ? 1 : 0, now);
+        var door = (G.T > 2.85 && G.T < 3.4) || (G.T > 10.36 && G.T < 10.46) || (G.T > 12.72 && G.T < 12.84) || (G.T > 14.9 && G.T < 15.04) ? 1 : 0; if (door && !lastDoor) KBSound.door(); lastDoor = door;
+        if (G.lift && KBSound.lift) { var mv = G.lift.moving && G.seg === 3; KBSound.lift(mv); if (!mv && wasMv && G.seg === 3) KBSound.ding(); wasMv = mv; }
         var cut = G.seg || 0; if (cut !== wasCut) KBSound.whoosh(1.3, cut > wasCut); wasCut = cut;
       }
     }

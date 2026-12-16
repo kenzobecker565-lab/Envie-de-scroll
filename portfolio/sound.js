@@ -4,7 +4,7 @@
   'use strict';
   var AC = window.AudioContext || window.webkitAudioContext;
   var K = { on: false, ok: !!AC };
-  var ac = null, master, comp, verb, verbIn, amb, ambF, ambG, roomG, pad = null, padF, padG, last = 0, nextHorn = 0, scene = { T: 0, inside: 0 };
+  var ac = null, liftG = null, liftF = null, master, comp, verb, verbIn, amb, ambF, ambG, roomG, pad = null, padF, padG, last = 0, nextHorn = 0, scene = { T: 0, inside: 0 };
 
   function noiseBuf(sec, brown) {
     var n = Math.floor(ac.sampleRate * sec), b = ac.createBuffer(1, n, ac.sampleRate), d = b.getChannelData(0), l = 0;
@@ -35,6 +35,13 @@
     padF = ac.createBiquadFilter(); padF.type = 'lowpass'; padF.frequency.value = 500; padF.Q.value = .6;
     padG = ac.createGain(); padG.gain.value = .0;
     padF.connect(padG); padG.connect(master); padG.connect(verbIn);
+    // ronronnement de l'ascenseur (moteur et air dans la gaine)
+    var lo = ac.createOscillator(); lo.type = 'sawtooth'; lo.frequency.value = 62;
+    var ln = ac.createBufferSource(); ln.buffer = noiseBuf(4, true); ln.loop = true;
+    liftF = ac.createBiquadFilter(); liftF.type = 'lowpass'; liftF.frequency.value = 240;
+    liftG = ac.createGain(); liftG.gain.value = 0;
+    var loG = ac.createGain(); loG.gain.value = .25; lo.connect(loG); loG.connect(liftF); ln.connect(liftF); liftF.connect(liftG); liftG.connect(master);
+    lo.start(); ln.start();
     pad = [];
     [146.83, 220, 261.63, 329.63, 392].forEach(function (f, i) {
       [-6, 6].forEach(function (det) {
@@ -81,6 +88,22 @@
       env(og, t + .25 + i * .18, .005, .08, 1.2); o.connect(og); og.connect(master); og.connect(verbIn); o.start(t); o.stop(t + 2);
     });
   };
+  K.lift = function (moving) {
+    if (!K.on || !liftG) return;
+    var t = ac.currentTime;
+    liftG.gain.setTargetAtTime(moving ? .2 : 0, t, moving ? .25 : .4);
+    liftF.frequency.setTargetAtTime(moving ? 420 : 200, t, .5);
+  };
+  K.ding = function () {
+    if (!K.on) return;
+    var t = ac.currentTime + .02;
+    [[1046.5, 0], [783.99, .22]].forEach(function (n) {
+      [1, 2.01, 3.9].forEach(function (h, i) {
+        var o = ac.createOscillator(), g = ac.createGain(); o.type = 'sine'; o.frequency.value = n[0] * h;
+        env(g, t + n[1], .004, [.09, .03, .012][i], 1.6 / h); o.connect(g); g.connect(master); g.connect(verbIn); o.start(t + n[1]); o.stop(t + n[1] + 2);
+      });
+    });
+  };
   function horn() {
     var t = ac.currentTime + .01, d = .18 + Math.random() * .35, f0 = 330 + Math.random() * 90;
     var g = ac.createGain(); env(g, t, .02, .025, d);
@@ -94,13 +117,15 @@
     scene.T = T; scene.inside = inside;
     if (!K.on || !ac) return;
     var t = ac.currentTime;
-    var high = Math.max(0, Math.min(1, (T - 10) / 5));
+    var high = Math.max(0, Math.min(1, (T - 10) / 5.4));
+    // point culminant sur le toit, puis la musique ralentit et s'apaise
+    var peak = Math.max(0, Math.min(1, (T - 15.1) / .35)) * (1 - Math.max(0, Math.min(1, (T - 15.75) / .25)) * .6);
     ambF.frequency.setTargetAtTime(inside ? 260 : 700 - high * 420, t, .4);
     ambG.gain.setTargetAtTime(inside ? .12 : .32 * (1 - high * .7), t, .5);
     roomG.gain.setTargetAtTime(inside ? .025 : 0, t, .6);
-    padG.gain.setTargetAtTime(.16 + high * .22 + (inside ? .06 : 0), t, 1.2);
-    padF.frequency.setTargetAtTime(420 + high * 2400 + (inside ? 300 : 0), t, 1.2);
-    var ci = T < 3 ? 0 : T < 5.8 ? 1 : T < 7.8 ? 2 : T < 10 ? 0 : 3;
+    padG.gain.setTargetAtTime(.16 + high * .2 + peak * .14 + (inside ? .06 : 0), t, T > 15.7 ? 2.6 : 1.2);
+    padF.frequency.setTargetAtTime(420 + high * 2000 + peak * 1200 + (inside ? 300 : 0) - (T > 15.8 ? 1400 : 0), t, T > 15.7 ? 2.6 : 1.2);
+    var ci = T < 3 ? 0 : T < 5.8 ? 1 : T < 7.8 ? 2 : T < 10 ? 0 : T < 12.9 ? 3 : T < 13.86 ? 2 : T < 15.4 ? 1 : 0;
     if (ci !== last) { chord(ci); last = ci; }
     if (!inside && (T < 5.8 || (T > 8.3 && T < 10)) && now > nextHorn) { horn(); nextHorn = now + 5000 + Math.random() * 9000; }
   };

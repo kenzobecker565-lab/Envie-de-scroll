@@ -6,7 +6,9 @@ Le concept : **« L'ascension »**. Entre maison de luxe, Wall Street et keynote
 
 **Phase 1** : l'ouverture « Bienvenue à Wall Street », la rue, l'entrée dans la tour, le hall et la nouvelle identité.
 
-**Phase 2 (cette version)** : « Mon ADN » devient une galerie sous la tour avec trois sculptures (le roi d'échecs, le diamant qui sort de la roche, l'escalier doré) ; les projets deviennent Times Square, un immeuble et un écran géant par dossier, avec un accès direct aux quatre dossiers. Le parcours, l'IA, les compétences et le contact gardent leur mise en page au-dessus de la vue aérienne ; ils seront refaits en phase 3.
+**Phase 2** : « Mon ADN » devient une galerie sous la tour avec trois sculptures (le roi d'échecs, le diamant qui sort de la roche, l'escalier doré) ; les projets deviennent Times Square, un immeuble et un écran géant par dossier, avec un accès direct aux quatre dossiers.
+
+**Phase 3 (cette version)** : le parcours devient un ascenseur panoramique en verre qui monte le long de la tour, une étape par étage ; l'IA devient un laboratoire créatif au 56ᵉ étage, avec une bande-annonce de 19 s des réalisations ; les compétences prennent place dans un bureau de direction au sommet ; la conclusion se joue sur le toit, face à Manhattan illuminée, avec le monogramme KB en lettres d'or, la signature et le stage recherché.
 
 C'est un site **statique**, sans étape de compilation : du HTML, du CSS et du JavaScript, plus les visuels en WebP. La 3D utilise **Three.js r128** (chargé depuis cdnjs). Sans WebGL, ou si le système demande de réduire les animations, le site reste complet et lisible.
 
@@ -36,8 +38,9 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 | `ny-tower.js` | La tour KB : socle en granit avec le nom lumineux, marquise en acier, portes vitrées automatiques, hall (marbre noir, laque bleu nuit, acier, monogramme KB, écrans des chiffres clés), et la tour à gradins jusqu'à sa flèche |
 | `ny-gallery.js` | Mon ADN : galerie sombre, sol poli avec reflets, projecteurs, mots en contour au mur, roi d'échecs en acier, diamant taillé dans sa roche, escalier doré en spirale |
 | `ny-times.js` | Times Square : quatre immeubles et leurs écrans géants (visuel, nom, chiffre clé réel, prototype Flunch signalé comme tel), bandeaux défilants, écrans d'ambiance et bandeau des chiffres clés |
+| `ny-sky.js` | Le haut de la tour : ascenseur panoramique (rails, cabine vitrée, portes, afficheur d'étage), laboratoire créatif (sept écrans en arc, console, hologramme), bureau de direction (bureau en bois sombre, écrans des chiffres réels, table de réunion, bibliothèque), terrasse du toit et monogramme KB en or |
 | `ny-director.js` | La mise en scène : trajet de la caméra selon le défilement, cinématique d'ouverture, ouverture des portes, passage jour → nuit, exposition dans le hall |
-| `sound.js` | L'ambiance sonore, coupée par défaut : cloche d'ouverture, ville, portes, hall. Tout est synthétisé dans le navigateur (aucun fichier audio, aucun droit à gérer) |
+| `sound.js` | L'ambiance sonore, coupée par défaut : cloche d'ouverture, ville, portes, hall, ascenseur (moteur et carillon d'étage), montée de la musique jusqu'au sommet puis apaisement. Tout est synthétisé dans le navigateur (aucun fichier audio, aucun droit à gérer) |
 | `app.js` | Le pilotage : défilement, ouverture, compteurs, vue rapide, son, animations des sections, dossiers plein écran et visionneuse |
 | `img/` | Les visuels en WebP (700 et 1400 px). `img/ambiance/skyline-*` sert de décor quand la 3D n'est pas disponible |
 
@@ -46,7 +49,11 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 - **Ouverture « Bienvenue à Wall Street »** (environ 6 s) : écran noir, horloge 08:59:57 → 09:00:00, cloche, courbes bleues et jaunes, puis la caméra fonce dans l'avenue jusqu'au nom. Une fois par visite ; « Passer l'introduction », un clic, Échap, la molette ou un glissé l'écourtent.
 - **La rue** : avenue à l'heure bleue, nom KENZO BECKER en lettres lumineuses sur le socle de la tour, « Rien ne m'est dû. » puis « Tout reste à construire. », et l'arrivée devant les portes vitrées qui s'ouvrent.
 - **Le hall** : marbre noir, acier brossé, lumières froides, monogramme KB lumineux, signature ; présentation, motivation, chiffres clés (30 000 €, 500+, 6 000 €, 20, 5) sur des écrans cerclés d'acier et dans des panneaux, vision 2036.
-- **Puis l'envol** autour de la tour pendant les sections suivantes.
+- **Mon ADN et les projets** : la galerie des trois sculptures, puis Times Square et ses quatre écrans géants.
+- **Le parcours en ascenseur** : la caméra entre dans la cabine vitrée, les portes se ferment, la cabine monte ; à chaque étage, une étape (bac, premier emploi, BUT GACO, Flunch, KB Compagny, Scroll-Up, Étoile, puis la banque). Un afficheur d'étage suit la montée.
+- **Le laboratoire créatif** : les portes s'ouvrent sur un étage high-tech ; sept écrans montrent les réalisations. La bande-annonce (19 s) se lance seule quand elle est visible, se met en pause hors de l'écran et ne bloque pas le défilement. Le domaine « contenus vidéo » attend une vraie production.
+- **Le bureau de direction** : neuf compétences en trois postes (le bureau, les écrans, la table de réunion), chacune reliée à une réalisation, sans pourcentage.
+- **Le toit** : la ville entière, le monogramme KB qui s'allume en or, « Rien ne m'est dû. Tout reste à construire. », puis le stage recherché (19 avril → 12 juin 2027) et les contacts.
 - **Vue rapide** (bouton en haut et sur l'accueil) : l'essentiel en une fenêtre pour un recruteur pressé — résumé, stage recherché, chiffres, accès direct aux quatre dossiers, compétences, contact.
 - **Son** : bouton discret dans la barre, coupé par défaut.
 - **Qualité automatique** : la résolution et les effets baissent si l'appareil peine. Paramètre `?q=low`, `?q=mid` ou `?q=high` pour forcer un niveau.
@@ -57,8 +64,9 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 
 - Tous les textes viennent du prototype. Les titres ajoutés pour la mise en scène (« Une courbe qui monte. », « Quatre dossiers. Ouvrez-les. ») ne donnent aucune information nouvelle.
 - KB Compagny : le chiffre d'affaires et le bénéfice sont présentés séparément, avec une note qui rappelle la différence.
-- Flunch : le planning est signalé comme illustration, avec une équipe et des affectations fictives.
-- Les chiffres affichés dans la 3D (écrans du hall, bandeaux) sont des faits du portfolio (30 000 €, 500+ ventes, 6 000 €, 20 → 5, V2, 5 · 15 · 30 min, 2036).
+- Flunch : le planning est signalé comme illustration, avec une équipe et des affectations fictives (y compris dans la bande-annonce et au labo).
+- Étoile : présenté comme une campagne de préparation et de prospection, sans dire que le tournoi a eu lieu.
+- Les chiffres affichés dans la 3D (écrans du hall, bandeaux, écrans du bureau) sont des faits du portfolio (30 000 €, 500+ ventes, 6 000 €, 20 → 5, V2, 5 · 15 · 30 min, 2036).
 - Affaire Classée et Lacoste ne sont plus présentés (absents du prototype). Leurs visuels restent dans `img/` mais ne sont pas utilisés.
 - Le dossier `documents_prives` n'a pas été copié.
 

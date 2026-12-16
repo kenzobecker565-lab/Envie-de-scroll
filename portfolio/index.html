@@ -215,115 +215,89 @@
 
 <div class="tape tape-c" aria-hidden="true"><div class="tape-in" data-tape="c"></div></div>
 
-<!-- PARCOURS -->
-<section class="road" id="parcours" data-t="11.5" aria-labelledby="road-h">
-  <div class="wrap road-head">
-    <p class="kick r"><span class="tag tag-gold">Parcours</span></p>
-    <h2 id="road-h" class="road-h r">Une courbe qui monte.</h2>
-    <p class="road-intro r">Au stand de confiserie, j’ai appris à conseiller un client en face à face. Avec ma micro-entreprise, j’ai dû faire la même chose à distance, parfois en quelques messages. Aujourd’hui, je veux découvrir comment un conseiller bancaire accompagne ses clients dans la durée.</p>
-    <p class="road-cv" id="road-cv"></p>
+<!-- PARCOURS : l'ascenseur panoramique -->
+<section class="lobby lift" id="parcours" aria-labelledby="road-h">
+  <div class="lb-blk lift-intro" data-t="10.32">
+    <div class="panel">
+      <p class="gal-n r">Parcours · L’ascenseur</p>
+      <h2 id="road-h" class="lift-h r">Une courbe <span>qui monte.</span></h2>
+      <p class="gal-t r">Au stand de confiserie, j’ai appris à conseiller un client en face à face. Avec ma micro-entreprise, j’ai dû faire la même chose à distance, parfois en quelques messages. Aujourd’hui, je veux découvrir comment un conseiller bancaire accompagne ses clients dans la durée.</p>
+      <p class="road-cv" id="road-cv"></p>
+    </div>
   </div>
-  <div class="road-pin" id="road-pin">
-    <div class="road-sticky">
-      <div class="road-track" id="road-track">
-        <svg class="road-curve" id="road-curve" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#1E4FFF"/><stop offset=".55" stop-color="#4C7DFF"/><stop offset="1" stop-color="#FFD23F"/></linearGradient><linearGradient id="ra" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4C7DFF" stop-opacity=".22"/><stop offset="1" stop-color="#1E4FFF" stop-opacity="0"/></linearGradient></defs><path id="road-area" class="road-area"/><path id="road-line" class="road-line"/></svg>
-        <ol class="road-list" id="road-list"></ol>
-      </div>
-      <div class="road-axis" aria-hidden="true"><span>2025</span><i><b id="road-prog"></b></i><span>2027</span></div>
+  <div id="lift-floors"></div>
+</section>
+
+<!-- IA : le laboratoire créatif -->
+<section class="lobby lab" id="ia" aria-labelledby="ia-h">
+  <div class="lb-blk lab-intro" data-t="13.04">
+    <div class="panel">
+      <p class="gal-n r">Laboratoire créatif · 56ᵉ étage</p>
+      <h2 id="ia-h" class="lab-h r">L’intelligence <span>artificielle.</span></h2>
+      <p class="gal-t r">Deux ans de pratique en autodidacte. Avec Scroll-Up, je me suis lancé un défi : <strong>jusqu’où pouvais-je aller en créant une application entière avec son aide ?</strong></p>
+      <ul class="tools r" aria-label="Outils">
+        <li>ChatGPT</li><li>Claude</li><li>Claude Code</li><li>ElevenLabs</li>
+      </ul>
+    </div>
+  </div>
+  <div class="lb-blk lab-film" data-t="13.3">
+    <div class="trl-wrap">
+      <p class="gal-n r">Bande-annonce · mes réalisations</p>
+      <div class="trl r" id="trl"></div>
+    </div>
+  </div>
+  <div class="lb-blk lab-next" data-t="13.62">
+    <div class="panel">
+      <p class="gal-n r">Dans ma future carrière</p>
+      <h3 class="lab-h3 r">Éclairer <span>mes décisions.</span></h3>
+      <p class="gal-t r">Je veux utiliser l’IA pour visualiser une idée avant d’y investir du temps, automatiser les tâches répétitives et comparer plusieurs options. Avant de prendre une décision, je veux pouvoir expliquer les hypothèses que j’ai retenues et les limites de mon analyse.</p>
     </div>
   </div>
 </section>
 
-<div class="tape tape-c" aria-hidden="true"><div class="tape-in" data-tape="c"></div></div>
-
-<!-- IA -->
-<section class="sec ia" id="ia" data-t="13.3" aria-labelledby="ia-h">
-  <div class="wrap">
-    <p class="kick r"><span class="tag tag-ghost">Deux ans de pratique en autodidacte</span></p>
-    <h2 id="ia-h" class="ia-h r">L’intelligence <span>artificielle.</span></h2>
-    <div class="ia-grid">
-      <div class="term r" aria-hidden="true">
-        <div class="term-bar"><i></i><i></i><i></i><span>kenzo — essais</span></div>
-        <pre class="term-body" id="term"></pre>
-      </div>
-      <div class="ia-copy">
-        <p class="r">Quand j’ai commencé à utiliser l’IA, je voulais donner une forme à mes idées. Avec Scroll-Up, je me suis lancé un défi plus ambitieux. <strong>Jusqu’où pouvais-je aller en créant une application entière avec son aide ?</strong></p>
-        <ul class="tools r" aria-label="Outils">
-          <li>ChatGPT</li><li>Claude</li><li>Claude Code</li><li>ElevenLabs</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="ia-learn">
-      <p class="kick r"><span class="tag tag-ghost">Ma façon d’apprendre</span></p>
-      <h3 class="ia-h3 r"><span>Essayer,</span> <span>corriger,</span> <span>aller plus loin.</span></h3>
-      <div class="ia-two">
-        <p class="r">Je me forme en pratiquant. Quand je découvre un nouvel outil sur les réseaux sociaux, je cherche ce qu’il pourrait apporter à l’un de mes projets. Je fais un premier essai, j’identifie ce qui manque et je recommence.</p>
-        <p class="r">Au fil de ces essais, j’ai appris à créer des supports de communication, à monter des vidéos, à mettre en page des documents professionnels et à animer des présentations.</p>
-      </div>
-    </div>
-
-    <p class="kick r ia-k3"><span class="tag tag-ghost">Trois applications concrètes</span></p>
-    <div class="uses">
-      <article class="use use-lime r tilt">
-        <p class="use-k">Scroll-Up</p>
-        <h3>Développer Scroll-Up</h3>
-        <p>J’ai réalisé l’ensemble de l’application avec l’aide de l’IA. Pour passer de l’idée aux premiers écrans, j’ai travaillé sur une question concrète. Comment permettre à quelqu’un qui a cinq minutes devant lui de commencer à dessiner en quelques gestes ?</p>
-      </article>
-      <article class="use use-gold r tilt">
-        <p class="use-k">KB Compagny</p>
-        <h3>Présenter un article</h3>
-        <p>Pour KB Compagny, j’utilise l’IA pour suivre les tendances, préparer les visuels de vente et rédiger les annonces. Je cherche à répondre dès la première photo aux questions que se pose l’acheteur sur la coupe du vêtement.</p>
-      </article>
-      <article class="use use-red r tilt">
-        <p class="use-k">Flunch</p>
-        <h3>Préparer un planning</h3>
-        <p>Chez Flunch, j’ai traduit les besoins du restaurant en consignes pour l’IA. Le prototype proposait une répartition des postes que la responsable RH pouvait ajuster.</p>
-      </article>
-    </div>
-
-    <div class="ia-future r">
-      <p class="kick"><span class="tag tag-gold">Dans ma future carrière</span></p>
-      <h3 class="ia-fh">Éclairer mes décisions.</h3>
-      <p>Je veux utiliser l’IA pour visualiser une idée avant d’y investir du temps, automatiser les tâches répétitives et comparer plusieurs options. Avant de prendre une décision, je veux pouvoir expliquer les hypothèses que j’ai retenues et les limites de mon analyse.</p>
+<!-- COMPÉTENCES : le bureau de direction -->
+<section class="lobby office" id="competences" aria-labelledby="skills-h">
+  <div class="lb-blk off-intro" data-t="14.05">
+    <div class="panel">
+      <p class="gal-n r">Compétences · Le bureau de direction</p>
+      <h2 id="skills-h" class="off-h r">Du conseil <span>à la gestion.</span></h2>
+      <p class="gal-t r">Neuf compétences, chacune reliée à ce que j’ai réellement fait.</p>
     </div>
   </div>
+  <div id="off-groups"></div>
 </section>
 
-<!-- COMPÉTENCES -->
-<section class="sec skills" id="competences" data-t="14.1" aria-labelledby="skills-h">
-  <div class="wrap">
-    <p class="kick r"><span class="tag tag-gold">Compétences</span></p>
-    <h2 id="skills-h" class="skills-h r">Du conseil <span>à la gestion.</span></h2>
-    <div class="sk-grid" id="sk-grid"></div>
+<!-- CONTACT : le sommet -->
+<section class="lobby roof" id="contact" aria-labelledby="contact-h">
+  <div class="lb-blk roof-a" data-t="15.34">
+    <p class="roof-k r">Le sommet de Manhattan</p>
   </div>
-</section>
-
-<div class="tape tape-d" aria-hidden="true"><div class="tape-in" data-tape="d"></div></div>
-
-<!-- CONTACT -->
-<section class="sec contact" id="contact" data-t="15.1" aria-labelledby="contact-h">
-  <div class="wrap">
-    <p class="kick r"><span class="tag tag-gold">Ardennes</span></p>
-    <h2 id="contact-h" class="contact-h r"><span>Parlons</span> <span>de la suite.</span></h2>
-    <p class="contact-p r">Je recherche un <strong>stage de huit semaines</strong> pour découvrir le métier de <strong>conseiller en banque et assurances</strong>.</p>
-
-    <div class="board r" aria-label="Du 19 avril au 12 juin 2027">
-      <div class="board-row"><span class="board-l">Départ</span><span class="flap" data-text="19 AVRIL"></span></div>
-      <div class="board-row"><span class="board-l">Arrivée</span><span class="flap" data-text="12 JUIN"></span></div>
-      <div class="board-row"><span class="board-l">Année</span><span class="flap" data-text="2027"></span><span class="board-st">Embarquement</span></div>
+  <div class="lb-blk roof-sig" data-t="15.74">
+    <p class="sig r" aria-label="Rien ne m’est dû. Tout reste à construire."><span>Rien ne m’est dû.</span> <span>Tout reste à construire.</span></p>
+  </div>
+  <div class="lb-blk roof-c" data-t="15.95">
+    <div class="panel">
+      <p class="gal-n r">Ardennes · Stage 2027</p>
+      <h2 id="contact-h" class="contact-h r"><span>Parlons</span> <span>de la suite.</span></h2>
+      <p class="contact-p r">Je recherche un <strong>stage de huit semaines</strong> pour découvrir le métier de <strong>conseiller en banque et assurances</strong>.</p>
+      <div class="board r" aria-label="Du 19 avril au 12 juin 2027">
+        <div class="board-row"><span class="board-l">Départ</span><span class="flap" data-text="19 AVRIL"></span></div>
+        <div class="board-row"><span class="board-l">Arrivée</span><span class="flap" data-text="12 JUIN"></span></div>
+        <div class="board-row"><span class="board-l">Année</span><span class="flap" data-text="2027"></span><span class="board-st">Embarquement</span></div>
+      </div>
+      <ul class="facts r">
+        <li>Rimogne</li><li>Permis B</li><li>Mobile dans les Ardennes</li>
+      </ul>
+      <div class="contact-cta r" id="contact-cta"></div>
+      <a class="up mag" href="#top"><span>Retour en haut</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
     </div>
-
-    <ul class="facts r">
-      <li>Rimogne</li><li>Permis B</li><li>Mobile dans les Ardennes</li>
-    </ul>
-    <div class="contact-cta r" id="contact-cta"></div>
-    <a class="up mag" href="#top"><span>Retour en haut</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
   </div>
   <footer class="foot wrap"><span>Kenzo Becker · Portfolio 2026</span><span>Rien ne m’est dû. Tout reste à construire.</span></footer>
 </section>
 
 </main>
+
+<div class="lift-hud" id="lift-hud" aria-hidden="true"><span class="lh-k">Ascenseur</span><b id="lh-n">12</b><i id="lh-a"></i><span class="lh-bar"><i id="lh-p"></i></span></div>
 
 <!-- Dossier projet -->
 <div class="deal" id="deal" role="dialog" aria-modal="true" aria-labelledby="deal-title" hidden>
@@ -352,6 +326,7 @@
 <script src="ny-tower.js"></script>
 <script src="ny-gallery.js"></script>
 <script src="ny-times.js"></script>
+<script src="ny-sky.js"></script>
 <script src="ny-director.js"></script>
 <script src="sound.js"></script>
 <script src="app.js"></script>

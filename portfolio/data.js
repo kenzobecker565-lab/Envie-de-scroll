@@ -29,11 +29,22 @@ window.SITE = {
       text: 'Coordination d’une équipe de quatre étudiants pour préparer un tournoi de basket 3×3.', kind: 'Projet', lvl: .92, deal: 'etoile' }
   ],
 
+  /* Compétences : neuf, chacune reliée à une réalisation réelle. g : le meuble du bureau où elle apparaît. */
+  skillGroups: [
+    { k: 'Le bureau', h: 'Vendre et entreprendre' },
+    { k: 'Les écrans', h: 'Chiffrer et automatiser' },
+    { k: 'La table de réunion', h: 'Fédérer et convaincre' }
+  ],
   skills: [
-    { name: 'Relation client', text: 'Accueillir un client au comptoir, comprendre une demande par message, négocier un prix et assurer le suivi d’un litige.', proof: 'KB Compagny', color: 'pink' },
-    { name: 'Analyse financière', text: 'Construire un tableau de bord sur Excel, suivre les ventes et les marges, puis décider quels articles racheter.', proof: 'Flunch · KB Compagny', color: 'gold' },
-    { name: 'Gestion de projet', text: 'Coordonner une équipe, présenter une proposition à un partenaire et prospecter des entreprises pour soutenir un projet collectif.', proof: 'Étoile de Charleville', color: 'blue' },
-    { name: 'Création et automatisation', text: 'Concevoir des supports avec Word, PowerPoint et Canva, structurer des données et utiliser l’IA pour préparer une première version exploitable.', proof: 'Mes usages de l’IA', color: 'lime' }
+    { g: 0, name: 'Relation client', text: 'Accueillir un client au comptoir, comprendre une demande par message, négocier un prix et assurer le suivi d’un litige.', proof: 'KB Compagny · stand de confiserie', color: 'pink' },
+    { g: 0, name: 'Gestion commerciale', text: 'Engager plus de 1 000 € sur une saison pour commander plus de 150 articles, puis les revendre : 2 500 € de chiffre d’affaires.', proof: 'KB Compagny', color: 'gold' },
+    { g: 0, name: 'Entrepreneuriat', text: 'Créer ma micro-entreprise sans apport pendant mes études, puis lancer Scroll-Up : étude de marché, modèle économique et première version.', proof: 'KB Compagny · Scroll-Up', color: 'lime' },
+    { g: 1, name: 'Analyse financière', text: 'Construire un tableau de bord sur Excel, suivre les ventes et les marges, puis décider quels articles racheter.', proof: 'Flunch · KB Compagny', color: 'gold' },
+    { g: 1, name: 'Intelligence artificielle', text: 'Réaliser l’ensemble de l’application Scroll-Up avec l’aide de l’IA, après deux ans de pratique en autodidacte.', proof: 'Scroll-Up', color: 'lime' },
+    { g: 1, name: 'Automatisation', text: 'Traduire les besoins d’un restaurant en consignes pour l’IA : mon prototype de planning proposait une répartition des postes que la responsable RH pouvait ajuster.', proof: 'Flunch · prototype', color: 'blue' },
+    { g: 2, name: 'Gestion de projet', text: 'Coordonner une équipe de quatre étudiants pour préparer un tournoi de basket 3×3 avec l’Étoile de Charleville.', proof: 'Étoile de Charleville', color: 'blue' },
+    { g: 2, name: 'Prise de parole', text: 'Présenter notre projet à des entreprises du territoire : 20 entreprises prospectées, 5 partenariats obtenus.', proof: 'Étoile de Charleville', color: 'pink' },
+    { g: 2, name: 'Communication visuelle', text: 'Concevoir des supports avec Word, PowerPoint et Canva : affiches, diapositives de présentation, visuels de vente.', proof: 'Scroll-Up · KB Compagny · Étoile', color: 'lime' }
   ],
 
   /* Les quatre dossiers. Chaque bloc a un type (t) que app.js sait dessiner. */

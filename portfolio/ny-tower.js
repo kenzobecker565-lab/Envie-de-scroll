@@ -129,12 +129,17 @@
     }
     var TIERS = [[68, 48, 7, P.h, 250, 0], [58, 40, 6, 250, 340, 0], [46, 32, 5, 340, 398, 0], [34, 24, 4, 398, 432, 1], [20, 14, 3, 432, 454, 2]];
     var tcx = (T.x0 + T.x1) / 2, tcz = (T.z0 + T.z1) / 2;
+    // ouvertures dans la façade (porte du laboratoire, porte du bureau), actives en phase 3
+    var holes = { a: { value: new THREE.Vector4(0, 0, 0, 0) }, b: { value: new THREE.Vector4(0, 0, 0, 0) }, on: { value: 0 }, lat: { value: 1 } };
+    api.holes = holes;
     var towerMat = new THREE.ShaderMaterial({
-      uniforms: U, extensions: { derivatives: true },
+      uniforms: NY.uni(U, { uHoleA: holes.a, uHoleB: holes.b, uHoleOn: holes.on, uLat: holes.lat }), extensions: { derivatives: true },
       vertexShader: 'attribute float part; varying vec3 vW; varying vec3 vN; varying float vP; void main(){ vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; vN = normalize(mat3(modelMatrix) * normal); vP = part; gl_Position = projectionMatrix * viewMatrix * w; }',
-      fragmentShader: C + '\n' + NY.FACADE + '\nvarying vec3 vW; varying vec3 vN; varying float vP;\n' +
+      fragmentShader: C + '\n' + NY.FACADE + '\nuniform vec4 uHoleA; uniform vec4 uHoleB; uniform float uHoleOn; uniform float uLat; varying vec3 vW; varying vec3 vN; varying float vP;\n' +
+        'bool inHole(vec4 h){ return vW.x > h.x && vW.x < h.y && vW.y > h.z && vW.y < h.w; }\n' +
         'void main(){\n' +
         ' vec3 n = normalize(vN); vec3 V = normalize(vW - cameraPosition); float dist = length(vW - cameraPosition);\n' +
+        ' if (uHoleOn > 0.5 && n.z > 0.5 && ((abs(vW.z - (' + (tcz + 24) + '.0)) < 0.6 && inHole(uHoleA)) || (abs(vW.z - (' + (tcz + 12) + '.0)) < 0.6 && inHole(uHoleB)))) discard;\n' +
         ' vec3 amb = uMid * 0.7 + uTop * 0.5 + uHor * 0.2 * (1.0 - uNight);\n' +
         ' if (n.y > 0.5) { gl_FragColor = vec4(applyFog(vec3(0.02) * amb + vec3(0.002), vW), 1.0); return; }\n' +
         ' if (n.y < -0.5) { gl_FragColor = vec4(applyFog(vec3(0.45, 0.75, 1.0) * 0.6, vW), 1.0); return; }\n' +
@@ -157,9 +162,9 @@
         ' float px = max(fwidth(u) / cw, fwidth(v) / fh);\n' +
         ' vec3 avg = mix(reflCity(R) * 0.6 + vec3(0.45, 0.75, 1.0) * 0.12 * zone, finC, 0.22);\n' +
         ' col = mix(col, avg, smoothstep(0.25, 0.6, px));\n' +
-        ' if (vP > 0.5) { float lat = step(0.55, fract(u / 3.0)) * step(0.3, fract(v / 3.0)); col = mix(col, vec3(0.42, 0.76, 1.0) * (0.35 + 0.9 * uNight), lat * 0.8); }\n' +
-        ' if (vP > 1.5) col = vec3(0.48, 0.78, 1.0) * (0.45 + 0.9 * uNight) * (0.75 + 0.25 * step(0.5, fract(v / 2.0)));\n' +
-        ' col += vec3(0.4, 0.7, 1.0) * 0.9 * exp(-(v - ' + P.h + '.0) / 10.0) * step(' + P.h + '.0, v) * (0.4 + uNight);\n' +
+        ' if (vP > 0.5) { float lat = step(0.55, fract(u / 3.0)) * step(0.3, fract(v / 3.0)); col = mix(col, vec3(0.42, 0.76, 1.0) * (0.35 + 0.9 * uNight) * uLat, lat * 0.8); }\n' +
+        ' if (vP > 1.5) col = vec3(0.48, 0.78, 1.0) * (0.45 + 0.9 * uNight) * (0.75 + 0.25 * step(0.5, fract(v / 2.0))) * mix(1.0, uLat, 0.6);\n' +
+        ' col += vec3(0.4, 0.7, 1.0) * 0.9 * exp(-(v - ' + P.h + '.0) / 10.0) * step(' + P.h + '.0, v) * (0.4 + uNight) * (0.15 + 0.85 * smoothstep(8.0, 60.0, dist));\n' +
         ' gl_FragColor = vec4(applyFog(col, vW), 1.0);\n' +
         '}'
     });
@@ -187,6 +192,7 @@
     [[0, 0, 24 / 2 + .3], [Math.PI, 0, -24 / 2 - .3], [Math.PI / 2, 34 / 2 + .3, 0], [-Math.PI / 2, -34 / 2 - .3, 0]].forEach(function (f) {
       var m = new THREE.Mesh(new THREE.PlaneGeometry(16, 16), monoMat);
       m.position.set(tcx + f[1], 416, tcz + f[2]); m.rotation.y = f[0]; m.renderOrder = 3; scene.add(m);
+      if (!api.monoFront) api.monoFront = m;
     });
 
     /* ================= marquise et entrée ================= */

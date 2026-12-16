@@ -52,51 +52,12 @@
     if (io && !RM) io.observe(el); else { el.classList.add('in'); if (fn) fn(); }
   }
 
-  /* ================= Ouverture : le tableau des départs de la ligne KB ================= */
+  /* ================= Ouverture : « Sous presse », le numéro s'imprime =================
+     Pendant le chargement, la couverture passe sous presse : cyan, magenta, jaune puis noir se calent sur la
+     feuille au rythme de la préparation 3D. « Ouvrir le numéro » : tampon « Bon à tirer », la feuille s'envole
+     et la caméra plonge dans New York. */
   var ws = $('#ws'), introOn = false, introT0 = 0;
   function ready() { document.body.classList.add('ready'); }
-  /* ---- volets : chaque case fait défiler quelques lettres avant de se poser ---- */
-  var FCH = 'ABCDEFGHIJKLMNOPQRSTUVWXYZÉÀ0123456789', flaps = [];
-  function flapCell(c, ch) { c.textContent = ch === ' ' ? ' ' : ch; c._v = ch; }
-  function flap(box, txt, delay, stag, steps) {
-    if (!box) return;
-    var cs = box._c || (box._c = $$('i', box)), n = cs.length, now = performance.now();
-    txt = String(txt).toUpperCase();
-    while (txt.length < n) txt += ' ';
-    cs.forEach(function (c, i) {
-      var ch = txt.charAt(i);
-      if (c._v === undefined) c._v = c.textContent === ' ' ? ' ' : c.textContent;
-      flaps = flaps.filter(function (f) { return f.c !== c; });
-      if (c._v === ch) return;
-      if (RM) { flapCell(c, ch); return; }
-      flaps.push({ c: c, ch: ch, n: (steps == null ? 4 : steps) + Math.floor(Math.random() * 3), at: now + (delay || 0) + i * (stag == null ? 28 : stag) });
-    });
-  }
-  var flapOdd = false;
-  function stepFlaps(now) {
-    if (!flaps.length) return;
-    flapOdd = !flapOdd;
-    flaps = flaps.filter(function (f) {
-      if (now < f.at) return true;
-      var c = f.c;
-      flapCell(c, f.n-- > 0 ? FCH.charAt(Math.floor(Math.random() * FCH.length)) : f.ch);
-      c.classList.remove('f1', 'f2'); c.classList.add(flapOdd ? 'f1' : 'f2');
-      f.at = now + 70;
-      return f.n >= 0;
-    });
-  }
-  var dbK = $('#db-k'), dbClock = $('#db-clock'), dbName = $$('.db-name .sf'), dbRows = $$('#db-rows li'), dbLast = '', dbState = [];
-  function dbTime() {
-    var d = new Date(), t = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
-    if (t !== dbLast) { dbLast = t; flap(dbClock, t, 0, 40, 3); }
-  }
-  function dbStatus(i, st, delay) {
-    if (dbState[i] === st) return;
-    dbState[i] = st;
-    var r = dbRows[i]; if (!r) return;
-    r.setAttribute('data-st', st);
-    flap($('.db-s', r), { a: 'En approche', h: 'À l’heure', e: 'Embarquement' }[st].replace('’', '\''), delay || 0, 30, 3);
-  }
   function endIntro(skip) {
     if (!introOn) return;
     introOn = false;
@@ -105,51 +66,41 @@
     setTimeout(function () { ws.classList.add('done'); }, 900);
     ready();
   }
-  /* ---- écran d'entrée : on prépare New York, puis un clic lance le son et le départ ---- */
   var gateOn = false, gateT0 = 0, gateReady = false, gateP = 0, gateLast = 0;
-  var wgP = $('#wg-p'), wgN = $('#wg-n'), wgT = $('#wg-t');
-  var GSTEPS = [[0, 'Mise en service'], [.25, 'Ouverture des voies'], [.5, 'Signalisation'], [.75, 'Rames en approche'], [.92, 'Derniers contrôles']];
+  var wgP = $('#wg-p'), wgN = $('#wg-n'), wgT = $('#wg-t'), prPl = $$('.pr-pl'), prSw = $$('.pr-bars i');
+  var PASS = [[.08, 'Passe cyan'], [.32, 'Passe magenta'], [.56, 'Passe jaune'], [.8, 'Passe noire']];
   function stepGate(now) {
-    stepFlaps(now);
     if (!gateOn) return;
-    dbTime();
     // jamais plus de 6 s d'attente : sur un appareil lent, la 3D finit pendant l'ouverture
     var target = G && G.progress && now - gateT0 < 6000 ? G.progress() : 1;
     // progression au temps réel (et non par image) : un appareil lent n'allonge pas l'attente
     var gdt = Math.min(.25, Math.max(0, (now - (gateLast || now)) / 1000)); gateLast = now;
     gateP += (target - gateP) * (RM ? 1 : 1 - Math.exp(-gdt * 7));
     if (target >= 1 && gateP > .985) gateP = 1;
-    if (wgP) wgP.style.transform = 'scaleX(' + gateP.toFixed(3) + ')';
-    if (wgN) wgN.textContent = Math.round(gateP * 100) + ' %';
-    if (wgT) { var lab = GSTEPS[0][1]; GSTEPS.forEach(function (g) { if (gateP >= g[0]) lab = g[1]; }); if (gateP >= 1) lab = 'Voie libre'; if (wgT.textContent !== lab) wgT.textContent = lab; }
-    // chaque chapitre passe « à l'heure » quand le chargement le dépasse (le tableau s'allume d'abord)
-    if (now - gateT0 > 700) dbRows.forEach(function (r, i) { if (gateP >= (i + 1) / (dbRows.length + 1) || gateP >= 1) dbStatus(i, 'h'); });
-    if (!gateReady && gateP >= 1 && now - gateT0 > 1500) {
+    // la feuille attend d'être affichée avant la première passe
+    var p = now - gateT0 < 450 ? 0 : gateP;
+    if (wgP) wgP.style.transform = 'scaleX(' + p.toFixed(3) + ')';
+    if (wgN) wgN.textContent = Math.round(p * 100) + ' %';
+    var lab = 'Calage';
+    PASS.forEach(function (g, i) { var on = p >= g[0]; if (on) lab = g[1]; if (prPl[i] && on !== prPl[i].classList.contains('in')) prPl[i].classList.toggle('in', on); });
+    prSw.forEach(function (w, i) { var on = p >= (i + 1) / (prSw.length + 1); if (on !== w.classList.contains('in')) w.classList.toggle('in', on); });
+    if (p >= 1) lab = 'Bon à tirer';
+    if (wgT && wgT.textContent !== lab) wgT.textContent = lab;
+    if (!gateReady && p >= 1 && now - gateT0 > 1500) {
       gateReady = true; ws.classList.add('ready');
-      var b = $('#wg-snd'); if (b && !qv.open) try { b.focus({ preventScroll: true }); } catch (e) {}
+      var b = $('#wg-go'); if (b && !qv.open) try { b.focus({ preventScroll: true }); } catch (e) {}
     }
   }
-  function setSound(on) {
-    if (!window.KBSound || !KBSound.ok) return false;
-    var v = KBSound.set(on);
-    if (snd) { snd.setAttribute('aria-pressed', String(v)); snd.title = v ? 'Couper le son' : 'Activer le son'; snd.classList.toggle('on', v); }
-    try { sessionStorage.setItem('kb-snd', v ? '1' : '0'); } catch (e) {}
-    return v;
-  }
-  function enter(sound) {
+  function enter() {
     if (!gateOn || !gateReady) return;
     gateOn = false;
     try { sessionStorage.setItem('kb-ws', '1'); } catch (e) {}
-    if (sound) { if (window.KBSound) KBSound.quietBell = true; setSound(true); if (window.KBSound) KBSound.quietBell = false; }
     ws.classList.remove('gate', 'ready');
     doc.style.overflow = '';
     if (RM) { ws.classList.add('out'); setTimeout(function () { ws.classList.add('done'); ws.setAttribute('aria-hidden', 'true'); }, 700); ready(); return; }
     ws.setAttribute('aria-hidden', 'true');
-    // départ immédiat : le tableau se met à jour, puis les portes s'ouvrent sur New York
+    // tampon « Bon à tirer », puis la feuille s'envole et la caméra plonge dans New York
     ws.classList.add('dep');
-    flap(dbK, 'Départ immédiat', 0, 26, 3);
-    dbRows.forEach(function (r, i) { dbStatus(i, 'e', 120 + i * 70); });
-    if (window.KBSound && KBSound.flap) KBSound.flap(1.1);
     startIntro();
   }
   function runIntro() {
@@ -159,51 +110,36 @@
     if (!ws || seen || /[?&]nointro=1/.test(location.search) || /^#[\w-]+$/.test(location.hash)) {
       if (ws) { ws.classList.add('done'); ws.setAttribute('aria-hidden', 'true'); }
       requestAnimationFrame(ready);
-      // déjà entré avec le son pendant cette visite : il reprend au premier geste
-      var want = false; try { want = sessionStorage.getItem('kb-snd') === '1'; } catch (e) {}
-      if (want && window.KBSound && KBSound.ok) {
-        var resume = function () { ['pointerdown', 'keydown', 'touchend'].forEach(function (ev) { window.removeEventListener(ev, resume, true); }); if (!KBSound.on) setSound(true); };
-        ['pointerdown', 'keydown', 'touchend'].forEach(function (ev) { window.addEventListener(ev, resume, true); });
-      }
       return;
     }
     gateOn = true; gateT0 = performance.now();
     ws.classList.add('on', 'gate');
     doc.style.overflow = 'hidden';
-    // le tableau s'allume : le nom, puis l'état de chaque départ
-    flap(dbName[0], 'Kenzo', 150, 70, 6);
-    flap(dbName[1], 'Becker', 380, 70, 6);
-    dbRows.forEach(function (r, i) { dbStatus(i, 'a', 500 + i * 60); });
-    dbTime();
-    $('#wg-snd').addEventListener('click', function (e) { e.stopPropagation(); enter(true); });
-    $('#wg-mute').addEventListener('click', function (e) { e.stopPropagation(); enter(false); });
-    if (!window.KBSound || !KBSound.ok) { $('#wg-snd').hidden = true; $('#wg-mute').textContent = 'Embarquer'; }
+    $('#wg-go').addEventListener('click', function (e) { e.stopPropagation(); enter(); });
   }
   function startIntro() {
     introOn = true; introT0 = performance.now();
     if (G) G.intro(true);
     $('#ws-skip').addEventListener('click', function (e) { e.stopPropagation(); endIntro(true); });
     ws.addEventListener('click', function () { endIntro(true); });
-    window.addEventListener('keydown', function k(e) { if (e.key === 'Escape' || e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowDown' || e.key === 'PageDown') { endIntro(true); window.removeEventListener('keydown', k); } });
+    window.addEventListener('keydown', function k(e) { if (e.key === 'Escape' || e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowDown' || e.key === 'PageDown') { endIntro(true); window.removeEventListener('keydown', k); } })
     window.addEventListener('wheel', function w() { endIntro(true); window.removeEventListener('wheel', w); }, { passive: true });
     window.addEventListener('touchmove', function tm() { endIntro(true); window.removeEventListener('touchmove', tm); }, { passive: true });
   }
-  var wsDing = false, wsWhoosh = false;
   function stepIntro(now) {
     if (!introOn) return;
     var k = (now - introT0) / 1000;
     if (G && G.introT != null) k = G.introT;
     ws.style.setProperty('--k', k.toFixed(3));
-    // annonce, le tableau s'efface, les portes s'ouvrent, la 3D prend le relais
-    if (k > .75 && !wsDing) { wsDing = true; if (window.KBSound) KBSound.ding(); }
-    if (k > 1.25) ws.classList.add('open');
-    if (k > 1.45 && !wsWhoosh) { wsWhoosh = true; if (window.KBSound) { KBSound.door(); KBSound.whoosh(2.6, true); } }
+    // la feuille s'envole, le fond s'efface, la 3D prend le relais
+    if (k > 1.1) ws.classList.add('open');
     if (k > 2.6) ws.classList.add('reveal');
     if (k > 4.8) ready();
     if (!G && k > 3.2) endIntro(false);
     if (G && (k > 5.7 || G.introT == null)) endIntro(false);
     if (now - introT0 > 9000) endIntro(false); // appareil lent : la cinématique ne s'éternise jamais
   }
+
 
   /* ================= Accueil ================= */
   var hero = $('#top');
@@ -212,8 +148,7 @@
   var TAPES = {
     a: [['Compétiteur', '▲'], ['Déterminé', '▲'], ['Ambitieux', '▲']],
     b: [['KB Compagny', 'fondateur'], ['Scroll-Up', 'fondateur'], ['Étoile 3×3', 'chef de projet'], ['Flunch', 'stage'], ['BUT GACO', '2ᵉ année']],
-    c: [['Scroll-Up', 'depuis sept. 2026'], ['KB Compagny', 'depuis mars 2026'], ['Étoile 3×3', '2026 – 2027'], ['Flunch', 'janv. – févr. 2026']],
-    d: [['Stage banque et assurances', '8 semaines'], ['19 avril → 12 juin 2027', '▲'], ['Rimogne', 'Permis B'], ['Mobile dans les Ardennes', '●']]
+    c: [['Scroll-Up', 'depuis sept. 2026'], ['KB Compagny', 'depuis mars 2026'], ['Étoile 3×3', '2026 – 2027'], ['Flunch', 'janv. – févr. 2026']]
   };
   var tapes = $$('.tape-in').map(function (el, k) {
     var items = TAPES[el.getAttribute('data-tape')] || [];
@@ -557,23 +492,8 @@
     });
   })();
 
-  /* ================= Contact ================= */
-  var FLAPC = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-  $$('.flap').forEach(function (f) {
-    var txt = f.getAttribute('data-text');
-    f.innerHTML = txt.split('').map(function (c) { return c === ' ' ? '<b class="sp"></b>' : '<b>' + c + '</b>'; }).join('');
-    watch(f, function () {
-      if (RM) return;
-      $$('b:not(.sp)', f).forEach(function (b, k) {
-        var final = b.textContent, end = performance.now() + (8 + k * 3) * 45;
-        var iv = setInterval(function () {
-          var done = performance.now() >= end;
-          b.textContent = done ? final : FLAPC[Math.floor(Math.random() * FLAPC.length)];
-          if (done) clearInterval(iv);
-        }, 45);
-      });
-    });
-  });
+  /* ================= Fin du numéro ================= */
+  (function () { var g = $('#fin-sig'); if (g) watch(g, function () { g.classList.add('on'); }); })();
   (function () {
     var c = S.contact || {}, out = '';
     if (c.email) out += '<a class="btn btn-lime mag" href="mailto:' + esc(c.email) + '"><span>' + esc(c.email) + '</span>' + ARROW + '</a>';
@@ -672,7 +592,7 @@
       var n = 0;
       $$('h2:not(.sr), h3:not(.sr), .lift-h, .lab-h, .off-h, .contact-h, .fl-h, .gal-h', pn).forEach(function (h) { n = words(h, n); });
       // les éléments d'une carte arrivent l'un après l'autre
-      var kids = $$(k === 'fan' ? '.skp-l > li' : k === 'stack' ? '.wc' : '.kpis > li, .gal-proof, .fl-open, .ia-keys li, .ia-sug li, .ia-bar', pn);
+      var kids = $$(k === 'fan' ? '.skp-l > li' : k === 'stack' ? '.wc' : '.kpis > li, .gal-proof, .fl-open, .ia-keys li, .ia-sug li, .ia-bar, .fin-l > li', pn);
       kids.forEach(function (c, i) { c.classList.toggle('r', false); c.classList.add('fx-c'); c.style.setProperty('--j', i); });
       if (RM) { pn.classList.add('fx-in'); return; }
       // on observe le bloc, pas la carte : la carte, encore déplacée ou masquée, ne serait jamais « visible »
@@ -1197,14 +1117,14 @@
   if (qv && qvIn) {
     qvIn.innerHTML =
       '<p class="qv-k">Vue rapide</p><h2 id="qv-h" class="qv-h">Kenzo Becker</h2>' +
-      '<p class="qv-sum">19 ans · Étudiant en deuxième année de BUT GACO · Entrepreneur. Je recherche un <strong>stage de huit semaines en banque et assurances</strong>, du <strong>19 avril au 12 juin 2027</strong>.</p>' +
+      '<p class="qv-sum">19 ans · Étudiant en deuxième année de BUT GACO · Entrepreneur. En ce moment : <strong>Scroll-Up</strong>, <strong>KB Compagny</strong> et le tournoi de l’<strong>Étoile de Charleville 3×3</strong>.</p>' +
       '<ul class="qv-kpis"><li><b>30 000 €</b><span>CA cumulé · KB Compagny</span></li><li><b>500+</b><span>ventes réalisées</span></li><li><b>6 000 €</b><span>meilleur mois</span></li><li><b>20 → 5</b><span>entreprises prospectées, partenariats</span></li></ul>' +
       '<h3 class="qv-t">Les dossiers</h3><div class="qv-deals">' + S.deals.map(function (d) {
         return '<button type="button" class="qv-deal" data-deal="' + esc(d.id) + '" style="--c:' + d.color + ';--k:' + d.ink + '"><b>' + esc(d.name) + '</b><span>' + esc(d.key.v) + ' · ' + esc(d.key.l) + '</span></button>';
       }).join('') + '</div>' +
       '<h3 class="qv-t">Compétences</h3><ul class="qv-sk">' + S.skills.map(function (k) { return '<li><b>' + esc(k.name) + '</b><span>' + esc(k.proof) + '</span></li>'; }).join('') + '</ul>' +
-      '<h3 class="qv-t">Contact</h3><p class="qv-facts">Rimogne · Permis B · Mobile dans les Ardennes</p>' +
-      '<div class="qv-cta">' + (contactLinks('') || '') + '<a class="btn btn-ghost" href="#contact" data-qv-close><span>Aller au contact</span></a></div>';
+      '<h3 class="qv-t">Repères</h3><p class="qv-facts">Rimogne · Permis B · Ardennes</p>' +
+      '<div class="qv-cta">' + (contactLinks('') || '') + '<a class="btn btn-ghost" href="#contact" data-qv-close><span>Lire la fin</span></a></div>';
     // les boutons .qv-deal passent par le gestionnaire [data-deal] global
     $$('[data-qv-close]', qvIn).forEach(function (a) { a.addEventListener('click', function () { qv.close(); }); });
     $('#qv-x').addEventListener('click', function () { qv.close(); });
@@ -1212,13 +1132,6 @@
     $$('[data-qv], #qv-open').forEach(function (b) { b.addEventListener('click', function () { if (introOn) endIntro(true); if (qv.showModal) qv.showModal(); else qv.setAttribute('open', ''); }); });
   }
   (function () { var c = $('#hero-cta'), cv = (S.contact || {}).cv; if (c && cv) c.insertAdjacentHTML('beforeend', '<a class="btn btn-ghost mag" href="' + esc(cv) + '" download><span>Mon CV</span></a>'); })();
-
-  /* ================= Son ================= */
-  var snd = $('#snd');
-  if (snd) {
-    if (!window.KBSound || !KBSound.ok) snd.hidden = true;
-    snd.addEventListener('click', function () { setSound(!KBSound.on); });
-  }
 
   /* ================= Textes qui tiennent dans leur cadre ================= */
   var FIT = '.cv-name, .adn-h > span, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h, .gal-h, .gal-s, .tp-name, .tp-key b, .lift-h, .fl-h, .lab-h, .lab-h3, .off-h, .skp-h, .skp-l b, .tr-big, .sig span';
@@ -1314,21 +1227,6 @@
       G.busy = introOn || now - scrollAt < 350; G.boost = gateOn; G.glide = !!slide;
       if (!RM || !rdy || !glReady || Math.abs(T - lastT) > .002 || glFirst || G.introT != null) { G.frame(now, T, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glFirst = false; lastT = T; }
       glReady = rdy;
-      if (window.KBSound && KBSound.on) {
-        KBSound.scene(G.T, (G.seg === 1 || G.seg === 3 || (G.seg === 4 && G.T < 15.05) || G.tower.inside(G.ctx.cam.position)) ? 1 : 0, now);
-        var door = (G.T > 2.85 && G.T < 3.4) || (G.T > 10.36 && G.T < 10.46) || (G.T > 12.72 && G.T < 12.84) || (G.T > 14.9 && G.T < 15.04) ? 1 : 0; if (door && !lastDoor) KBSound.door(); lastDoor = door;
-        if (G.lift && KBSound.lift) {
-          // élan de la cabine (avec hystérésis : pas de « ding » en rafale)
-          var ls = G.seg === 3 ? (G.liftSpd || 0) : 0, mv = wasMv ? ls > .025 : ls > .07;
-          KBSound.lift(mv, ls);
-          if (mv && !wasMv && now - lastWh > 700) { KBSound.whoosh(.9, true); lastWh = now; }
-          if (!mv && wasMv && G.seg === 3) KBSound.ding();
-          wasMv = mv;
-        }
-        // métro : souffle quand la rame d'en face croise la nôtre
-        if (window.NY && NY.METRO) { var dpz = NY.METRO.zs(1) - NY.METRO.zAt(G.T), pass = G.seg === 3 && dpz > 62 && dpz < 82; if (pass && !wasPass) KBSound.whoosh(1.4, true); wasPass = pass; }
-        var cut = G.seg || 0; if (cut !== wasCut) KBSound.whoosh(1.3, cut > wasCut); wasCut = cut;
-      }
     }
   }
 

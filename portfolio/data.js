@@ -1,13 +1,8 @@
 /* Toutes les données du portfolio, au même endroit.
    Source : le prototype de contenu fourni par Kenzo (décembre 2026).
-   Les textes fixes de l'accueil, de « Qui suis-je », de l'IA et du contact sont dans index.html. */
+   Les textes fixes de l'accueil, de « Qui suis-je », de l'IA et de la fin sont dans index.html. */
 
 window.SITE = {
-  /* Musique du portfolio : dépose le fichier dans portfolio/audio/ et indique son chemin.
-     Elle démarre quand on clique sur « Entrer » (les navigateurs interdisent le son avant un clic).
-     Sans fichier, une ambiance musicale synthétisée prend le relais. */
-  music: { src: '', vol: .6 },   // ex. 'audio/musique.mp3'
-
   /* Coordonnées : laisse vide ce qui n'est pas prêt. Un champ vide n'est pas affiché. */
   contact: {
     email: '',      // ex. 'prenom.nom@exemple.fr'

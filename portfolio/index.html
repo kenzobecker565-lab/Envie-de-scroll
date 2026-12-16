@@ -19,32 +19,24 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 </head>
 <body>
 
-<!-- Ouverture : le tableau des départs de la ligne KB -->
+<!-- Ouverture : « Sous presse », le numéro s'imprime pendant le chargement -->
 <div class="ws gate" id="ws" role="dialog" aria-modal="true" aria-labelledby="wg-h">
-  <div class="wd wd-l" aria-hidden="true"></div><div class="wd wd-r" aria-hidden="true"></div>
-  <div class="ws-gate db" id="ws-gate">
-    <p class="db-top"><span class="db-logo" aria-hidden="true">KB</span><span class="sf db-k" id="db-k" aria-hidden="true"><i>T</i><i>A</i><i>B</i><i>L</i><i>E</i><i>A</i><i>U</i><i>&nbsp;</i><i>D</i><i>E</i><i>S</i><i>&nbsp;</i><i>D</i><i>É</i><i>P</i><i>A</i><i>R</i><i>T</i><i>S</i></span><span class="sf db-clock" id="db-clock" aria-hidden="true"><i>&nbsp;</i><i>&nbsp;</i><i>:</i><i>&nbsp;</i><i>&nbsp;</i></span><span class="db-ed">Portfolio 2026</span></p>
-    <div class="db-l">
-    <p class="db-name" id="wg-h" aria-label="Kenzo Becker"><span class="sf" aria-hidden="true"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><span class="sf" aria-hidden="true"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></p>
-    <p class="db-sub">Étudiant en BUT GACO <b>·</b> Entrepreneur</p>
-    <div class="wg-go">
-      <button class="wg-in" id="wg-snd" type="button"><span>Embarquer avec le son</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-      <button class="wg-mute" id="wg-mute" type="button">Embarquer sans le son</button>
+  <div class="ws-gate pr" id="ws-gate">
+    <p class="pr-top"><span class="pr-logo" aria-hidden="true">KB</span><span>Le portfolio</span><span class="pr-ed">N° 01 · Édition 2026</span></p>
+    <div class="pr-sheet">
+      <i class="pr-crop pr-c1" aria-hidden="true"></i><i class="pr-crop pr-c2" aria-hidden="true"></i><i class="pr-crop pr-c3" aria-hidden="true"></i><i class="pr-crop pr-c4" aria-hidden="true"></i>
+      <i class="pr-tg pr-t1" aria-hidden="true"></i><i class="pr-tg pr-t2" aria-hidden="true"></i>
+      <p class="pr-kick" aria-hidden="true"><span>Portfolio</span><span>N° 01</span></p>
+      <p class="pr-name" id="wg-h" aria-label="Kenzo Becker"><span class="pr-pl pl-c" aria-hidden="true"><span>Kenzo</span><span>Becker</span></span><span class="pr-pl pl-m" aria-hidden="true"><span>Kenzo</span><span>Becker</span></span><span class="pr-pl pl-y" aria-hidden="true"><span>Kenzo</span><span>Becker</span></span><span class="pr-pl pl-k" aria-hidden="true"><span>Kenzo</span><span>Becker</span></span></p>
+      <p class="pr-sub">Étudiant en BUT GACO <b>·</b> Entrepreneur</p>
+      <div class="pr-bars" aria-hidden="true"><i style="--sw:#1E4FFF"></i><i style="--sw:#FF3D8E"></i><i style="--sw:#FFD23F"></i><i style="--sw:#FF4B2B"></i><i style="--sw:#8A5CFF"></i><i style="--sw:#2EE6A6"></i><i style="--sw:#00C2FF"></i><i style="--sw:#08081C"></i><i style="--sw:#5A5870"></i><i style="--sw:#B9B6CC"></i></div>
+      <p class="pr-stamp" aria-hidden="true">Bon à tirer</p>
     </div>
+    <div class="pr-foot">
+      <div class="wg-load" aria-hidden="true"><div class="wg-bar"><i id="wg-p"></i></div><p class="wg-st"><span id="wg-t">Calage</span><b id="wg-n">0 %</b></p></div>
+      <button class="pr-go" id="wg-go" type="button"><span>Ouvrir le numéro</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="wg-hint">Faites défiler pour avancer</p>
     </div>
-    <div class="db-tab" aria-hidden="true">
-      <p class="db-h"><span>N°</span><span>Destination</span><span>État</span></p>
-      <ol class="db-rows" id="db-rows">
-      <li style="--rc:#1E4FFF"><span class="sf db-n"><i>0</i><i>1</i></span><span class="sf db-d"><i>À</i><i>&nbsp;</i><i>P</i><i>R</i><i>O</i><i>P</i><i>O</i><i>S</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
-      <li style="--rc:#FF3D8E"><span class="sf db-n"><i>0</i><i>2</i></span><span class="sf db-d"><i>M</i><i>O</i><i>N</i><i>&nbsp;</i><i>A</i><i>D</i><i>N</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
-      <li style="--rc:#FFD23F"><span class="sf db-n"><i>0</i><i>3</i></span><span class="sf db-d"><i>P</i><i>R</i><i>O</i><i>J</i><i>E</i><i>T</i><i>S</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
-      <li style="--rc:#FF4B2B"><span class="sf db-n"><i>0</i><i>4</i></span><span class="sf db-d"><i>P</i><i>A</i><i>R</i><i>C</i><i>O</i><i>U</i><i>R</i><i>S</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
-      <li style="--rc:#8A5CFF"><span class="sf db-n"><i>0</i><i>5</i></span><span class="sf db-d"><i>L</i><i>A</i><i>B</i><i>O</i><i>&nbsp;</i><i>I</i><i>A</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
-      <li style="--rc:#2EE6A6"><span class="sf db-n"><i>0</i><i>6</i></span><span class="sf db-d"><i>C</i><i>O</i><i>M</i><i>P</i><i>É</i><i>T</i><i>E</i><i>N</i><i>C</i><i>E</i><i>S</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
-      <li style="--rc:#00C2FF"><span class="sf db-n"><i>0</i><i>7</i></span><span class="sf db-d"><i>C</i><i>O</i><i>N</i><i>T</i><i>A</i><i>C</i><i>T</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span><b class="db-v" aria-hidden="true"></b><span class="sf db-s" data-len="12"><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i><i>&nbsp;</i></span></li>
-      </ol>
-    </div>
-    <div class="db-foot"><div class="wg-load" aria-hidden="true"><div class="wg-bar"><i id="wg-p"></i></div><p class="wg-st"><span id="wg-t">Mise en service</span><b id="wg-n">0 %</b></p></div><p class="wg-hint">Casque conseillé · Faites défiler pour avancer</p></div>
   </div>
   <button class="ws-skip" id="ws-skip" type="button">Passer l’introduction</button>
 </div>
@@ -71,11 +63,10 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
     <a href="#parcours">Parcours</a>
     <a href="#ia">IA</a>
     <a href="#competences">Compétences</a>
-    <a href="#contact" class="nav-cta">Contact</a>
+    <a href="#contact" class="nav-cta">À suivre</a>
   </nav>
   <div class="nav-tools">
     <button class="qv-btn" id="qv-open" type="button" aria-haspopup="dialog"><span>Vue rapide</span></button>
-    <button class="snd" id="snd" type="button" aria-pressed="false" title="Activer le son"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i><span class="sr">Son</span></button>
   </div>
   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span class="sr">Menu</span></button>
 </header>
@@ -86,7 +77,7 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
   <a href="#parcours"><span>Parcours</span><b>04</b><i aria-hidden="true"></i></a>
   <a href="#ia"><span>IA</span><b>05</b><i aria-hidden="true"></i></a>
   <a href="#competences"><span>Compétences</span><b>06</b><i aria-hidden="true"></i></a>
-  <a href="#contact"><span>Contact</span><b>07</b><i aria-hidden="true"></i></a>
+  <a href="#contact"><span>À suivre</span><b>07</b><i aria-hidden="true"></i></a>
 </nav>
 <div class="mbar" id="mbar">
   <button class="mb-p" id="mb-p" type="button" aria-label="Chapitre précédent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -258,24 +249,28 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
   <div id="off-groups"></div>
 </section>
 
-<!-- CONTACT : le sommet -->
-<section class="lobby roof" id="contact" aria-labelledby="contact-h">
+<!-- FIN DU NUMÉRO : à suivre -->
+<section class="lobby roof fin" id="contact" aria-labelledby="contact-h">
   <div class="lb-blk roof-c" data-t="15.95">
-    <div class="panel">
-      <p class="ed-mast r"><span>Contact</span><span>Stage 2027</span><span>Chap. 07</span></p>
-      <h2 id="contact-h" class="contact-h r"><span>Parlons</span> <span>de la suite.</span></h2>
-      <p class="ed-stk" aria-hidden="true"><span>Stage</span><b>8 sem.</b></p>
-      <p class="ed-q contact-p r">Je cherche un stage de conseiller en banque et assurances.</p>
-      <div class="board r" aria-label="Du 19 avril au 12 juin 2027">
-        <div class="board-row"><span class="board-l">Départ</span><span class="flap" data-text="19 AVRIL"></span></div>
-        <div class="board-row"><span class="board-l">Arrivée</span><span class="flap" data-text="12 JUIN"></span></div>
-        <div class="board-row"><span class="board-l">Année</span><span class="flap" data-text="2027"></span><span class="board-st">Embarquement</span></div>
-      </div>
-      <ul class="facts r">
-        <li>Rimogne</li><li>Permis B</li><li>Mobile dans les Ardennes</li>
-      </ul>
-      <div class="contact-cta r" id="contact-cta"></div>
-      <a class="up mag" href="#top"><span>Retour en haut</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    <div class="panel fin-p">
+      <p class="ed-mast r"><span>Fin du numéro</span><span>À suivre</span><span>Chap. 07</span></p>
+      <h2 id="contact-h" class="fin-h r"><span>Ce n’est</span> <span>qu’un</span> <span>début.</span></h2>
+      <p class="ed-stk" aria-hidden="true"><span>N° 02</span><b>En cours</b></p>
+      <p class="fin-k">Au prochain numéro</p>
+      <ol class="fin-l">
+        <li style="--c:#8A5CFF"><i>01</i><b>Scroll-Up</b><span>Mon projet phare, de l’étude de marché à la première version.</span><em>En cours</em></li>
+        <li style="--c:#FF4FA3"><i>02</i><b>Étoile 3×3</b><span>Le tournoi de basket que mon équipe prépare avec le club.</span><em>En préparation</em></li>
+        <li style="--c:#FFD23F"><i>03</i><b>KB Compagny</b><span>L’achat-revente lancé sans apport, à côté des études.</span><em>En cours</em></li>
+        <li style="--c:#D7FF3A"><i>04</i><b>BUT GACO</b><span>Deuxième année, à Charleville-Mézières.</span><em>2025 → 2028</em></li>
+      </ol>
+    </div>
+  </div>
+  <div class="fin-end">
+    <p class="fin-sig" id="fin-sig" aria-label="Kenzo Becker"><span aria-hidden="true">Kenzo</span><span aria-hidden="true">Becker</span></p>
+    <div class="fin-row">
+      <p class="fin-tag"><b>La suite s’écrit maintenant.</b><span>Fin du N° 01 · Portfolio 2026</span></p>
+      <div class="contact-cta" id="contact-cta"></div>
+      <a class="up mag" href="#top"><span>Relire depuis la couverture</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
     </div>
   </div>
   <footer class="foot wrap"><span>Kenzo Becker · Portfolio 2026</span><span>Charleville-Mézières · Ardennes</span></footer>
@@ -315,7 +310,6 @@ if(s||/^#[\w-]+$/.test(location.hash)||/[?&]nointro=1/.test(location.search))d.c
 <script src="ny-sky.js"></script>
 <script src="ny-metro.js"></script>
 <script src="ny-director.js"></script>
-<script src="sound.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

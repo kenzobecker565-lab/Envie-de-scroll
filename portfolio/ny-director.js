@@ -347,6 +347,9 @@
         o.l[0] += amp * 3 * Math.sin(t * 19.3 + .4);
         o.f += spd * 9;
       }
+      // secousses propres à certains trajets du métro (rame en sens inverse, virage, express)
+      var shk = (sg === 3 && NY.METRO && Tc < NY.METRO.MT && !opt.rm) ? (o.sh || 0) : 0;
+      if (shk > .001) { o.p[0] += shk * Math.sin(t * 41.3); o.p[1] += shk * .7 * Math.sin(t * 53.1 + 1.1); o.l[0] += shk * 6 * Math.sin(t * 17.9); }
       G.liftSpd = spd; G.liftVel = lv;
 
       // regard qui suit légèrement la souris

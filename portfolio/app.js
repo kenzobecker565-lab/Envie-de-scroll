@@ -1041,7 +1041,7 @@
     measureTapes(); measureMarks();
     if (G) G.resize(W, H);
   }
-  var glFirst = true, glReady = false, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0, wasMv = false, lastWh = 0;
+  var glFirst = true, glReady = false, lastT = -1, scrimV = 0, scrim = $('#scrim'), lastDoor = 0, wasCut = 0, wasMv = false, wasPass = false, lastWh = 0;
   function loop(now) {
     requestAnimationFrame(loop);
     sy = window.scrollY || window.pageYOffset || 0;
@@ -1092,6 +1092,8 @@
           if (!mv && wasMv && G.seg === 3) KBSound.ding();
           wasMv = mv;
         }
+        // métro : souffle quand la rame d'en face croise la nôtre
+        if (window.NY && NY.METRO) { var dpz = NY.METRO.zs(1) - NY.METRO.zAt(G.T), pass = G.seg === 3 && dpz > 62 && dpz < 82; if (pass && !wasPass) KBSound.whoosh(1.4, true); wasPass = pass; }
         var cut = G.seg || 0; if (cut !== wasCut) KBSound.whoosh(1.3, cut > wasCut); wasCut = cut;
       }
     }

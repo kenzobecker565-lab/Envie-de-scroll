@@ -4,7 +4,9 @@ Site de portfolio en français, construit à partir du prototype de contenu de d
 
 Le concept : **« L'ascension »**. Entre maison de luxe, Wall Street et keynote, le portfolio est un seul voyage en 3D dans New York, piloté par le défilement : une avenue de Manhattan à l'heure bleue, l'entrée dans un gratte-ciel par ses portes vitrées, un hall en marbre noir et acier, puis l'envol le long de la tour jusqu'au sommet.
 
-**Phase 1 (cette version)** : l'ouverture « Bienvenue à Wall Street », la rue, l'entrée dans la tour, le hall et la nouvelle identité. Les sections suivantes (ADN, parcours, projets, IA, compétences, contact) gardent leur mise en page actuelle, recolorée, au-dessus d'une vue aérienne de la tour ; elles seront refaites environnement par environnement.
+**Phase 1** : l'ouverture « Bienvenue à Wall Street », la rue, l'entrée dans la tour, le hall et la nouvelle identité.
+
+**Phase 2 (cette version)** : « Mon ADN » devient une galerie sous la tour avec trois sculptures (le roi d'échecs, le diamant qui sort de la roche, l'escalier doré) ; les projets deviennent Times Square, un immeuble et un écran géant par dossier, avec un accès direct aux quatre dossiers. Le parcours, l'IA, les compétences et le contact gardent leur mise en page au-dessus de la vue aérienne ; ils seront refaits en phase 3.
 
 C'est un site **statique**, sans étape de compilation : du HTML, du CSS et du JavaScript, plus les visuels en WebP. La 3D utilise **Three.js r128** (chargé depuis cdnjs). Sans WebGL, ou si le système demande de réduire les animations, le site reste complet et lisible.
 
@@ -32,6 +34,8 @@ Ouvrir `index.html` directement par double-clic marche aussi, mais un serveur lo
 | `ny-core.js` | Moteur de rendu : Three.js, rendu HDR, bloom, profondeur de champ, étalonnage, grain, brouillard, et trois niveaux de qualité qui s'adaptent seuls à la fluidité |
 | `ny-city.js` | La ville : quadrillage de Manhattan, façades vitrées qui reflètent le ciel, bureaux éclairés, chaussée mouillée avec reflets, circulation, feux, lampadaires, vapeur, poussière, panneaux |
 | `ny-tower.js` | La tour KB : socle en granit avec le nom lumineux, marquise en acier, portes vitrées automatiques, hall (marbre noir, laque bleu nuit, acier, monogramme KB, écrans des chiffres clés), et la tour à gradins jusqu'à sa flèche |
+| `ny-gallery.js` | Mon ADN : galerie sombre, sol poli avec reflets, projecteurs, mots en contour au mur, roi d'échecs en acier, diamant taillé dans sa roche, escalier doré en spirale |
+| `ny-times.js` | Times Square : quatre immeubles et leurs écrans géants (visuel, nom, chiffre clé réel, prototype Flunch signalé comme tel), bandeaux défilants, écrans d'ambiance et bandeau des chiffres clés |
 | `ny-director.js` | La mise en scène : trajet de la caméra selon le défilement, cinématique d'ouverture, ouverture des portes, passage jour → nuit, exposition dans le hall |
 | `sound.js` | L'ambiance sonore, coupée par défaut : cloche d'ouverture, ville, portes, hall. Tout est synthétisé dans le navigateur (aucun fichier audio, aucun droit à gérer) |
 | `app.js` | Le pilotage : défilement, ouverture, compteurs, vue rapide, son, animations des sections, dossiers plein écran et visionneuse |

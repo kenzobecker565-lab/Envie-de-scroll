@@ -157,49 +157,6 @@
     setTimeout(function () { $$('.odo-d', odo).forEach(function (d) { d._col.style.transform = 'translateY(' + (-d._n) + 'em)'; }); }, 500);
   });
 
-  /* ================= ADN : prisme ================= */
-  var prism = $('#prism'), stage = $('#prism-stage'), rotY = 0, rotV = 0, drag = null, target = null;
-  var faceBtns = $$('.prism-keys button'), prismIdle = performance.now(), prismVisible = false;
-  function faceOf(a) { return ((Math.round(-a / 120) % 3) + 3) % 3; }
-  if (stage) {
-    stage.setAttribute('data-cur', 'Tourner');
-    stage.addEventListener('pointerdown', function (e) {
-      if (e.target.closest('button')) return;
-      drag = { x: e.clientX, r: rotY, t: performance.now() }; target = null; rotV = 0; prismIdle = 0;
-      try { stage.setPointerCapture(e.pointerId); } catch (err) {}
-    });
-    stage.addEventListener('pointermove', function (e) {
-      if (!drag) return;
-      var nr = drag.r + (e.clientX - drag.x) * .45;
-      rotV = nr - rotY; rotY = nr;
-    });
-    var up = function () { if (!drag) return; drag = null; };
-    stage.addEventListener('pointerup', up); stage.addEventListener('pointercancel', up);
-    faceBtns.forEach(function (b) {
-      b.addEventListener('click', function () {
-        var f = +b.getAttribute('data-face');
-        var base = Math.round(rotY / 360) * 360;
-        var cands = [base - f * 120, base - f * 120 + 360, base - f * 120 - 360];
-        cands.sort(function (a, c) { return Math.abs(a - rotY) - Math.abs(c - rotY); });
-        target = cands[0]; rotV = 0; prismIdle = 0;
-      });
-    });
-  }
-  function stepPrism() {
-    if (!prism) return;
-    if (!drag) {
-      if (target !== null) { rotY = lerp(rotY, target, .12); if (Math.abs(rotY - target) < .05) { rotY = target; target = null; } }
-      else if (Math.abs(rotV) > .02) { rotY += rotV; rotV *= .94; }
-      else if (!RM) {
-        var snap = Math.round(rotY / 120) * 120; rotY = lerp(rotY, snap, .06);
-        if (prismIdle && performance.now() - prismIdle > 2600 && prismVisible) { target = snap - 120; prismIdle = performance.now() + 900; }
-      }
-    }
-    prism.style.transform = 'rotateX(-8deg) rotateY(' + rotY.toFixed(2) + 'deg)';
-    var f = faceOf(rotY);
-    faceBtns.forEach(function (b, k) { b.classList.toggle('on', k === f); });
-  }
-  var adnBg = $$('.adn-bg span'), adn = $('#adn');
 
   /* ================= Parcours ================= */
   var roadPin = $('#road-pin'), roadTrack = $('#road-track'), roadList = $('#road-list'), roadLine = $('#road-line'), roadArea = $('#road-area'), roadSvg = $('#road-curve'), roadProg = $('#road-prog');
@@ -298,6 +255,33 @@
       var pl = $('.plan.anim', c); if (pl) watch(c, function () { pl.classList.add('go'); });
     });
   })();
+  /* ================= Projets : un panneau par écran de Times Square ================= */
+  (function buildTimes() {
+    var box = $('#ts-panels'), jump = $('#ts-jump');
+    if (!box) return;
+    var order = ['scroll-up', 'kb-compagny', 'etoile', 'flunch'], ts = [8.5, 8.85, 9.2, 9.55];
+    var byId = {}; S.deals.forEach(function (d) { byId[d.id] = d; });
+    var list = order.map(function (id) { return byId[id]; }).filter(Boolean);
+    S.deals.forEach(function (d) { if (order.indexOf(d.id) < 0) list.push(d); });
+    box.innerHTML = list.map(function (d, i) {
+      var t = ts[Math.min(i, ts.length - 1)] + (i >= ts.length ? (i - ts.length + 1) * .05 : 0);
+      var thumb = d.cover
+        ? '<img class="tp-img" src="' + img(d.cover[0], 700) + '" alt="' + esc(d.cover[3]) + '" loading="lazy" decoding="async">'
+        : '<div class="tp-img tp-plan">' + planHTML(false) + '</div>';
+      return '<div class="lb-blk tp-blk tp-' + (i % 2 ? 'r' : 'l') + '" data-t="' + t + '">' +
+        '<article class="panel tp" style="--c:' + d.color + ';--k:' + d.ink + '" data-id="' + d.id + '">' + thumb +
+        '<p class="tp-top r"><span class="tp-tag">' + esc(d.kicker) + '</span><span>' + esc(d.when) + '</span></p>' +
+        '<h3 class="tp-name r">' + esc(d.name) + '</h3>' +
+        '<p class="tp-hook r">' + esc(d.hook) + '</p>' +
+        '<p class="tp-key r"><b>' + esc(d.key.v) + '</b><span>' + esc(d.key.l) + '</span></p>' +
+        (d.id === 'flunch' ? '<p class="tp-note r">Prototype · données fictives</p>' : '') +
+        '<button class="btn btn-gold tp-open r" type="button" data-deal="' + d.id + '"><span>Ouvrir le dossier</span>' + ARROW + '</button>' +
+        '</article></div>';
+    }).join('');
+    if (jump) jump.innerHTML = list.map(function (d) {
+      return '<button type="button" data-deal="' + d.id + '" style="--c:' + d.color + '"><i></i>' + esc(d.name) + '</button>';
+    }).join('');
+  })();
   function stepStack() {
     if (RM) return;
     for (var i = 0; i < cards.length; i++) {
@@ -385,7 +369,7 @@
 
   /* ================= Navigation ================= */
   var nav = $('#nav'), links = $$('.nav-links a'), burger = $('#burger'), navLinks = $('#nav-links');
-  var secIds = ['apropos', 'adn', 'parcours', 'projets', 'ia', 'competences', 'contact'];
+  var secIds = ['apropos', 'adn', 'projets', 'parcours', 'ia', 'competences', 'contact'];
   var secs = secIds.map(function (id) { return document.getElementById(id); });
   burger.addEventListener('click', function () {
     var o = burger.getAttribute('aria-expanded') !== 'true';
@@ -742,7 +726,7 @@
   }
 
   /* ================= Textes qui tiennent dans leur cadre ================= */
-  var FIT = '.hero-name, .adn-h > span, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h';
+  var FIT = '.hero-name, .adn-h > span, .st-h > *, .st-in, .drive-h, .kpi-h, .vision-h, .adn-h, .road-h, .deals-h, .dc-name, .ia-h, .ia-h3, .ia-fh, .skills-h, .contact-h, .sk h3, .use h3, .wc-k, .rp-card h3, .road-end p, .pf b, .dl-name, .dl-hook, .blk-h, .ses-name, .win-big, .win h3, .bigv b, .bigv h3, .qt blockquote, .dl-next b, .st b, .pt h4, .dl-role b, .kpis b, .qv-h, .gal-h, .gal-s, .tp-name, .tp-key b';
   function fitW(el, min) {
     el.style.fontSize = '';
     if (!el.clientWidth) return;
@@ -806,13 +790,6 @@
       if (t.w) { if (t.x < -t.w) t.x += t.w; if (t.x > 0) t.x -= t.w; }
       t.el.style.transform = 'translate3d(' + t.x.toFixed(1) + 'px,0,0)';
     });
-    // ADN
-    stepPrism();
-    if (adn) prismVisible = (function () { var b = stage.getBoundingClientRect(); return b.top < H * .8 && b.bottom > H * .2; })();
-    if (!RM && adn) {
-      var ar = adn.getBoundingClientRect();
-      if (ar.bottom > 0 && ar.top < H) adnBg.forEach(function (s, k) { s.style.setProperty('--ax', ((ar.top - H / 2) * (k % 2 ? .4 : -.4)).toFixed(1)); });
-    }
     stepRoad();
     stepStack();
     stepNav(p);
@@ -822,21 +799,20 @@
 
     // voile : absent dans la rue et le hall (les textes ont leur propre verre), présent ensuite
     var vt = G ? G.T : T;
-    var st = clamp((vt - 5.75) * 4, 0, 1) * .66;
-    var pr = $('#projets').getBoundingClientRect(), ct = $('#contact').getBoundingClientRect();
-    if (vt > 5.8 && pr.top < H * .5 && pr.bottom > H * .5) st = .42;
+    var st = clamp((vt - 9.95) * 4, 0, 1) * .66;
+    var ct = $('#contact').getBoundingClientRect();
     if (ct.top < H * .55) st = .46;
     scrimV = lerp(scrimV, st, RM ? 1 : .08);
     scrim.style.opacity = scrimV.toFixed(3);
-    doc.classList.toggle('in-lobby', vt > 3.25 && vt < 5.8);
+    doc.classList.toggle('in-lobby', vt > 3.25 && vt < 9.95);
 
     // 3D : la rue, l'entrée, le hall, puis l'ascension
     if (G && !dealOpen && !document.hidden) {
       if (!RM || Math.abs(T - lastT) > .002 || glFirst || G.introT != null) { G.frame(now, T, RM ? 0 : mouse.nx, RM ? 0 : mouse.ny); glFirst = false; lastT = T; }
       if (window.KBSound && KBSound.on) {
-        KBSound.scene(G.T, G.tower.inside(G.ctx.cam.position) ? 1 : 0, now);
+        KBSound.scene(G.T, (G.seg === 1 || G.tower.inside(G.ctx.cam.position)) ? 1 : 0, now);
         var door = G.T > 2.85 && G.T < 3.4 ? 1 : 0; if (door && !lastDoor) KBSound.door(); lastDoor = door;
-        var cut = G.T > 5.8 ? 1 : 0; if (cut !== wasCut) KBSound.whoosh(1.3, cut === 1); wasCut = cut;
+        var cut = G.seg || 0; if (cut !== wasCut) KBSound.whoosh(1.3, cut > wasCut); wasCut = cut;
       }
     }
   }

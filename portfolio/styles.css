@@ -987,3 +987,49 @@ em, i:not([class]), .hero-claim, .st-in, .who-big, .wc-hot p:last-child, .drive-
 @media (max-width: 720px) { .hero-name { font-size: clamp(60px, 24vw, 130px); } }
 .hero-meta .live, .hero-meta .live b, .live { color: var(--champ); }
 @media (max-width: 720px) { .hero-name { font-size: clamp(54px, 21vw, 112px); } }
+
+/* ================= Phase 2 : galerie « Mon ADN » et Times Square ================= */
+.gal .adn-h { font-size: clamp(46px, min(6.4vw, 10vh), 108px); line-height: 1 !important; margin-bottom: 22px; }
+.gal .panel { max-width: 600px; }
+.gal-intro .panel { max-width: 720px; }
+.gal-p { max-width: 470px !important; }
+.gal-n { margin: 0 0 14px; font: 500 11.5px/1 var(--fm); letter-spacing: .28em; text-transform: uppercase; color: var(--champ); }
+.gal-h { margin: 0; font: 400 clamp(52px, min(6vw, 10vh), 104px)/.88 var(--fd); text-transform: uppercase; color: var(--ink); }
+.gal-s { margin: 10px 0 18px; font: 400 clamp(22px, min(2.2vw, 3.6vh), 34px)/1 var(--fd); text-transform: uppercase; color: transparent; -webkit-text-stroke: max(1.2px, .03em) var(--ink); }
+.gal-t { margin: 0 0 18px; font-size: clamp(15px, 1.15vw, 17px); color: var(--mute); }
+.gal-proof { margin: 0; padding-top: 14px; border-top: 1px solid rgba(76, 125, 255, .26); display: flex; gap: 14px; align-items: baseline; font: 400 clamp(18px, 1.6vw, 24px)/1 var(--fd); text-transform: uppercase; color: var(--ink); }
+.gal-proof span { font: 500 10.5px/1 var(--fm); letter-spacing: .24em; color: var(--metal); }
+.gal-k .panel { margin-left: auto; }
+.gal-d .panel { margin-right: auto; }
+.gal-a .panel, .gal-intro .panel { margin-right: auto; }
+
+.ts .deals-h { font-size: clamp(46px, min(6.4vw, 10vh), 108px); margin-bottom: 18px; }
+.ts .deals-h span { display: block; color: transparent; -webkit-text-fill-color: transparent; -webkit-text-stroke: max(2px, .03em) var(--ink); }
+.ts-intro .panel { max-width: 720px; margin: 0 auto 0 0; }
+.ts-jump { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 24px; }
+.ts-jump button { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 0; background: rgba(4, 10, 31, .6); box-shadow: inset 0 0 0 1px rgba(76, 125, 255, .3); color: var(--ink); font: 400 clamp(17px, 1.5vw, 22px)/1 var(--fd); text-transform: uppercase; letter-spacing: .02em; text-align: left; cursor: pointer; transition: box-shadow .3s, background .3s; }
+.ts-jump button i { flex: none; width: 10px; height: 10px; background: var(--c); box-shadow: 0 0 14px var(--c); }
+.ts-jump button:hover, .ts-jump button:focus-visible { background: rgba(10, 26, 74, .85); box-shadow: inset 0 0 0 1px var(--c); }
+.tp-blk { min-height: 135vh; }
+.tp-r .panel { margin-left: auto; }
+.tp { max-width: 480px; }
+.tp::before, .tp::after { border-color: var(--c); }
+.tp-img { display: none; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 20px; }
+.tp-plan { padding: 14px; background: #FF4B2B; }
+.no-gl .tp-img { display: block; }
+.tp-top { margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font: 500 10.5px/1.2 var(--fm); letter-spacing: .2em; text-transform: uppercase; color: var(--metal); }
+.tp-tag { padding: 6px 9px; background: var(--c); color: var(--k); }
+.tp-name { margin: 0; font: 400 clamp(54px, min(6.4vw, 10.5vh), 108px)/.88 var(--fd); text-transform: uppercase; color: var(--ink); }
+.tp-hook { margin: 12px 0 20px; font-size: clamp(16px, 1.3vw, 19px); font-weight: 700; color: var(--ink); }
+.tp-key { margin: 0 0 20px; padding-top: 16px; border-top: 1px solid rgba(76, 125, 255, .26); display: grid; gap: 6px; }
+.tp-key b { font: 400 clamp(38px, min(4.2vw, 7vh), 66px)/1 var(--fd); color: var(--c); white-space: nowrap; }
+.tp-key span { font-size: 14px; color: var(--mute); }
+.tp-note { margin: -8px 0 18px; font: 500 10.5px/1 var(--fm); letter-spacing: .2em; text-transform: uppercase; color: var(--champ); }
+.tp-open { width: 100%; justify-content: center; }
+@media (max-width: 640px) {
+  .tp-blk { min-height: 0; padding: 46vh 14px 34vh; }
+  .ts-jump { grid-template-columns: 1fr 1fr; }
+  .ts-jump button { padding: 12px; font-size: 16px; }
+  .gal-h { font-size: clamp(44px, 14vw, 64px); }
+  .tp-name { font-size: clamp(44px, 14vw, 66px); }
+}

@@ -14,7 +14,7 @@
   ];
 
   // clés de caméra : [T, position, cible, champ]
-  var EX = 55;
+  var EX = 55, GY = (NY.GAL ? NY.GAL.y : -900);
   NY.KEYS = {
     street: [
       [0.0, [1.5, 3.4, -330], [0, 22, -484], 50],
@@ -29,16 +29,39 @@
       [5.3, [EX + 2, 1.9, -508], [EX - 7, 6.6, -536], 50],
       [5.6, [EX + 1, 2.4, -512], [EX - 4, 7.8, -536], 46]
     ],
+    // galerie « Mon ADN » sous la tour (y = −900) : le roi, le diamant, l'escalier
+    gallery: [
+      [6.0, [0, GY + 5.5, 21], [0, GY + 5, -6], 52],
+      [6.15, [6, GY + 4.8, 18], [-2, GY + 5, -4], 50],
+      [6.55, [-15, GY + 4.2, 9.5], [-21, GY + 5.4, -2], 46],
+      [7.0, [7, GY + 3.6, 8.5], [1.5, GY + 3.4, -2], 44],
+      [7.45, [37, GY + 4.2, 15], [23.5, GY + 7.2, -2], 50],
+      [7.6, [34, GY + 5.4, 11], [24, GY + 12, -2], 50]
+    ],
+    // Times Square : on plonge sur le carrefour, puis on longe les quatre écrans
+    times: [
+      [8.0, [0, 125, -870], [0, 26, -1191], 50],
+      [8.15, [0, 52, -1030], [0, 34, -1191], 50],
+      [8.5, [-8, 8, -1080], [12, 38, -1150], 52],
+      [8.85, [8, 8, -1110], [-12, 38, -1150], 52],
+      [9.2, [-8, 8, -1165], [12, 38, -1232], 52],
+      [9.55, [8, 8, -1195], [-12, 38, -1232], 52],
+      [9.8, [0, 40, -1240], [0, 90, -1400], 52]
+    ],
     sky: [
-      [6.0, [110, 60, -380], [0, 110, -514], 50],
-      [7.0, [170, 130, -470], [0, 180, -514], 48],
-      [8.0, [140, 210, -660], [0, 260, -514], 48],
-      [9.0, [-60, 290, -700], [0, 320, -514], 48],
-      [10.0, [-170, 370, -560], [0, 400, -514], 46],
-      [11.0, [-40, 480, -380], [60, 380, -1900], 52]
+      [10.2, [110, 60, -380], [0, 110, -514], 50],
+      [11.2, [170, 130, -470], [0, 180, -514], 48],
+      [12.2, [140, 210, -660], [0, 260, -514], 48],
+      [13.2, [-60, 290, -700], [0, 320, -514], 48],
+      [14.2, [-170, 370, -560], [0, 400, -514], 46],
+      [15.2, [-40, 480, -380], [60, 380, -1900], 52]
     ]
   };
-  var CUT = 5.8;   // fondu entre le hall et la vue aérienne
+  // fondus entre les décors : hall → galerie → Times Square → vue aérienne
+  var CUTS = [5.8, 7.8, 10.0], CUT = CUTS[0];
+  NY.CUTS = CUTS;
+  function seg(T) { return T < CUTS[0] ? 0 : T < CUTS[1] ? 1 : T < CUTS[2] ? 2 : 3; }
+  NY.seg = seg;
 
   function cr(a, b, c, d, t) {
     var t2 = t * t, t3 = t2 * t;
@@ -61,11 +84,12 @@
   }
   NY.pose = function (T, out) {
     out = out || { p: [0, 0, 0], l: [0, 0, 0], f: 50 };
-    return sample(T < CUT ? NY.KEYS.street : NY.KEYS.sky, T, out);
+    var k = seg(T);
+    return sample(k === 0 ? NY.KEYS.street : k === 1 ? NY.KEYS.gallery : k === 2 ? NY.KEYS.times : NY.KEYS.sky, T, out);
   };
   NY.pathSamples = function () {
     var s = [], o = { p: [0, 0, 0], l: [0, 0, 0], f: 50 };
-    for (var T = 6; T <= 11; T += .02) { NY.pose(T, o); s.push(o.p.slice()); }
+    for (var T = 8; T <= 15.2; T += .02) { if (T >= 9.8 && T < 10.2) continue; NY.pose(T, o); s.push(o.p.slice()); }
     return s;
   };
 
@@ -76,6 +100,11 @@
     var THREE = ctx.THREE, cam = ctx.cam, U = ctx.U;
     var city = NY.city(ctx);
     var tower = NY.tower(ctx, city);
+    var gal = NY.gallery ? NY.gallery(ctx) : null;
+    var times = NY.times ? NY.times(ctx) : null;
+    if (times) times.setVisible(true);
+    // la galerie vit sur son propre calque : la caméra ne voit qu'elle quand on y est
+    if (gal) { gal.setVisible(true); [gal.group, gal.mirror].forEach(function (g) { g.traverse(function (o) { o.layers.set(1); }); }); }
     var updates = city.update.concat(tower.update);
     var S = tower.S;
     ctx.onTier(function (t) { city.setDetail(t); });
@@ -111,8 +140,11 @@
       else Tc += (T - Tc) * (1 - Math.exp(-dt * 5.5));
       // fondu au changement de décor
       var fade = 1, bars = 0;
-      var d = Math.abs(Tc - CUT);
-      if (d < .3) fade = Math.pow(NY.smooth(0, .3, d), .8);
+      for (var ci = 0; ci < CUTS.length; ci++) {
+        var d = Math.abs(Tc - CUTS[ci]);
+        if (d < .3) fade = Math.min(fade, Math.pow(NY.smooth(0, .3, d), .8));
+      }
+      var sg = seg(Tc);
       NY.pose(Tc, o);
 
       if (intro != null) {
@@ -137,6 +169,8 @@
       // écran portrait : le nom monumental remonte au-dessus du texte d'accueil
       var heroK = 1 - NY.smooth(1.2, 2.3, Tc == null ? 0 : Tc);
       var port = NY.clamp((1 - cam.aspect) / .5, 0, 1);
+      // Times Square sur écran portrait : on recentre l'écran (le panneau passe dessous)
+      if (sg === 2 && Tc > 8.3) o.l[0] *= 1 + port * .75;
       lt.set(o.l[0] + px * 2.2, o.l[1] - py * 1.2 - heroK * (5 + port * 31), o.l[2]);
       var right = new THREE.Vector3().subVectors(lt, lp).cross(cam.up).normalize();
       lp.addScaledVector(right, px * .25); lp.y += -py * .12;
@@ -155,16 +189,24 @@
       // adaptation de l'œil : léger éblouissement en entrant
       var target = NY.lerp(1.0, .82, insideK);
       adapt += (target - adapt) * (1 - Math.exp(-dt * 1.6));
-      var night = Tc < CUT ? NY.lerp(.06, .3, NY.smooth(0, 5.5, Tc)) : NY.lerp(.34, 1, NY.smooth(CUT, 10.2, Tc));
+      var night = sg === 0 ? NY.lerp(.06, .3, NY.smooth(0, 5.5, Tc)) : sg === 1 ? .6 : sg === 2 ? .86 : NY.lerp(.4, 1, NY.smooth(10.0, 14.4, Tc));
       ctx.setNight(night);
-      U.uFogD.value = Tc < CUT ? .0016 : NY.lerp(.0011, .00075, NY.smooth(6, 11, Tc));
+      U.uFogD.value = sg === 0 ? .0016 : sg === 1 ? .0004 : sg === 2 ? .0013 : NY.lerp(.0011, .00075, NY.smooth(10.2, 15.2, Tc));
+      cam.layers.set(sg === 1 ? 1 : 0);
 
-      for (var i = 0; i < updates.length; i++) updates[i](dt, t, now);
-      G.T = Tc;
-      ctx.render({
-        thr: NY.lerp(1.1, 1.6, insideK), expo: adapt * (Tc >= CUT ? NY.lerp(1.0, 1.15, night) : 1),
-        bloom: NY.lerp(.85, .55, insideK), dof: Tc >= CUT ? .25 : NY.lerp(.55, .2, insideK),
-        focus: .5, fade: fade, bars: bars, t: t, warm: .25 + insideK * .3, vig: .5
+      if (sg !== 1) for (var i = 0; i < updates.length; i++) updates[i](dt, t, now);
+      if (gal && sg === 1) gal.update(dt, t, NY.clamp((Tc - 6.55) / .45, 0, 2) * (Tc < 6.55 ? 0 : 1));
+      if (times && sg >= 2) times.update(dt, t);
+      G.T = Tc; G.seg = sg;
+      var inK = sg === 0 ? insideK : 0;
+      ctx.render(sg === 1 ? {
+        thr: 1.25, expo: 1.05, bloom: .75, dof: .4, focus: .5, fade: fade, bars: bars, t: t, warm: .2, vig: .62
+      } : sg === 2 ? {
+        thr: 1.05, expo: 1.0, bloom: 1.0, dof: Tc < 8.3 ? .2 : .35, focus: .5, fade: fade, bars: bars, t: t, warm: .15, vig: .55
+      } : {
+        thr: NY.lerp(1.1, 1.6, inK), expo: adapt * (sg === 3 ? NY.lerp(1.0, 1.15, night) : 1),
+        bloom: NY.lerp(.85, .55, inK), dof: sg === 3 ? .25 : NY.lerp(.55, .2, inK),
+        focus: .5, fade: fade, bars: bars, t: t, warm: .25 + inK * .3, vig: .5
       });
     };
     return G;

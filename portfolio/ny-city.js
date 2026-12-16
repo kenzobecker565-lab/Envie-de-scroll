@@ -121,6 +121,7 @@
     var Bx = [], reserved = [], roofs = [], tanks = [];
     var P = L.PODIUM;
     reserved.push([P.x0 - 4, P.x1 + 4, P.z0 - 2, P.z1 + 6]);
+    if (NY.TS) NY.TS.reserve.forEach(function (r) { reserved.push(r); });
     function push(x, y0, z, w, h, d, tone, s, kind, top) { Bx.push([x, y0, z, w, h, d, tone[0], tone[1], tone[2], s, kind, top ? 1 : 0]); }
     function trim(x, y, z, w, d, tone, s, th) { push(x, y, z, w + .9, th || .75, d + .9, [tone[0] * 1.25, tone[1] * 1.25, tone[2] * 1.25], s, 9, 0); }
     function building(x, z, w, d, h, tone, s, kind) {

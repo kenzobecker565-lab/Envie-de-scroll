@@ -44,8 +44,8 @@
   <nav class="nav-links" id="nav-links" aria-label="Sections">
     <a href="#apropos">Le hall</a>
     <a href="#adn">Mon ADN</a>
-    <a href="#parcours">Parcours</a>
     <a href="#projets">Projets</a>
+    <a href="#parcours">Parcours</a>
     <a href="#ia">IA</a>
     <a href="#competences">Compétences</a>
     <a href="#contact">Contact</a>
@@ -161,33 +161,62 @@
   </div>
 </section>
 
-<!-- ADN -->
-<section class="sec adn" id="adn" data-t="6.4" aria-labelledby="adn-h">
-  <div class="adn-bg" aria-hidden="true"><span>Compétiteur</span><span>Déterminé</span><span>Ambitieux</span></div>
-  <div class="wrap adn-in">
-    <div class="adn-copy">
+<!-- ADN : la galerie sous la tour -->
+<section class="lobby gal" id="adn" aria-labelledby="adn-h">
+  <div class="lb-blk gal-intro" data-t="6.15">
+    <div class="panel">
       <p class="kick r"><span class="tag tag-gold">Mon ADN</span></p>
       <h2 id="adn-h" class="adn-h r"><span>Compétiteur.</span> <span>Déterminé.</span> <span>Ambitieux.</span></h2>
       <p class="adn-p r">J’aime me mesurer à des défis qui m’obligent à élever mon niveau.</p>
     </div>
-    <div class="prism-stage r" id="prism-stage">
-      <div class="prism" id="prism" aria-hidden="true">
-        <div class="pf pf-1"><b>Compétiteur</b><i>Le goût du défi</i></div>
-        <div class="pf pf-2"><b>Déterminé</b><i>Continuer après un blocage</i></div>
-        <div class="pf pf-3"><b>Ambitieux</b><i>Toujours un coup d’avance</i></div>
-      </div>
-      <p class="prism-hint">Faites glisser pour tourner</p>
-      <div class="prism-keys">
-        <button type="button" data-face="0">Compétiteur</button>
-        <button type="button" data-face="1">Déterminé</button>
-        <button type="button" data-face="2">Ambitieux</button>
-      </div>
+  </div>
+  <div class="lb-blk gal-k" data-t="6.55">
+    <div class="panel gal-p">
+      <p class="gal-n r">01 · Le roi</p>
+      <h3 class="gal-h r">Compétiteur.</h3>
+      <p class="gal-s r">Le goût du défi.</p>
+      <p class="gal-t r">Depuis aussi longtemps que je m’en souvienne, j’ai toujours aimé la compétition. À la tête d’une équipe de quatre étudiants, j’ai porté notre projet auprès de l’Étoile de Charleville : 20 entreprises prospectées, 5 partenariats obtenus.</p>
+      <p class="gal-proof r"><span>Preuve</span>Étoile de Charleville 3×3</p>
+    </div>
+  </div>
+  <div class="lb-blk gal-d" data-t="7.0">
+    <div class="panel gal-p">
+      <p class="gal-n r">02 · Le diamant</p>
+      <h3 class="gal-h r">Déterminé.</h3>
+      <p class="gal-s r">Continuer après un blocage.</p>
+      <p class="gal-t r">Quand des articles restaient invendus ou qu’une plateforme bloquait mon compte, j’ai plusieurs fois pensé à arrêter. J’ai défendu mes dossiers, appris les règles et revu mes choix de produits.</p>
+      <p class="gal-proof r"><span>Preuve</span>KB Compagny</p>
+    </div>
+  </div>
+  <div class="lb-blk gal-a" data-t="7.45">
+    <div class="panel gal-p">
+      <p class="gal-n r">03 · L’escalier</p>
+      <h3 class="gal-h r">Ambitieux.</h3>
+      <p class="gal-s r">Toujours un coup d’avance.</p>
+      <p class="gal-t r">Avec Scroll-Up, je me suis lancé un défi : jusqu’où aller en créant une application entière avec l’IA ? Dans dix ans, je m’imagine à la tête de ma propre entreprise.</p>
+      <p class="gal-proof r"><span>Preuve</span>Scroll-Up</p>
     </div>
   </div>
 </section>
 
+<!-- PROJETS : Times Square -->
+<section class="lobby ts" id="projets" aria-labelledby="deals-h">
+  <div class="lb-blk ts-intro" data-t="8.15">
+    <div class="panel">
+      <p class="kick r"><span class="tag tag-gold">Projets · Times Square</span></p>
+      <h2 id="deals-h" class="deals-h r">Quatre dossiers. <span>Ouvrez-les.</span></h2>
+      <p class="adn-p r">Un immeuble par projet, un écran par dossier. Avancez dans l’avenue ou ouvrez-les directement.</p>
+      <div class="ts-jump r" id="ts-jump"></div>
+    </div>
+  </div>
+  <div id="ts-panels"></div>
+  <noscript><p class="wrap">Activez JavaScript pour ouvrir les dossiers projets.</p></noscript>
+</section>
+
+<div class="tape tape-c" aria-hidden="true"><div class="tape-in" data-tape="c"></div></div>
+
 <!-- PARCOURS -->
-<section class="road" id="parcours" data-t="7.3" aria-labelledby="road-h">
+<section class="road" id="parcours" data-t="11.5" aria-labelledby="road-h">
   <div class="wrap road-head">
     <p class="kick r"><span class="tag tag-gold">Parcours</span></p>
     <h2 id="road-h" class="road-h r">Une courbe qui monte.</h2>
@@ -207,18 +236,8 @@
 
 <div class="tape tape-c" aria-hidden="true"><div class="tape-in" data-tape="c"></div></div>
 
-<!-- PROJETS -->
-<section class="sec deals" id="projets" data-t="8.3" aria-labelledby="deals-h">
-  <div class="wrap deals-head">
-    <p class="kick r"><span class="tag tag-gold">Projets</span></p>
-    <h2 id="deals-h" class="deals-h r">Quatre dossiers. <span>Ouvrez-les.</span></h2>
-  </div>
-  <div class="stack" id="stack"></div>
-  <noscript><p class="wrap">Activez JavaScript pour ouvrir les dossiers projets.</p></noscript>
-</section>
-
 <!-- IA -->
-<section class="sec ia" id="ia" data-t="9.1" aria-labelledby="ia-h">
+<section class="sec ia" id="ia" data-t="13.3" aria-labelledby="ia-h">
   <div class="wrap">
     <p class="kick r"><span class="tag tag-ghost">Deux ans de pratique en autodidacte</span></p>
     <h2 id="ia-h" class="ia-h r">L’intelligence <span>artificielle.</span></h2>
@@ -272,7 +291,7 @@
 </section>
 
 <!-- COMPÉTENCES -->
-<section class="sec skills" id="competences" data-t="9.9" aria-labelledby="skills-h">
+<section class="sec skills" id="competences" data-t="14.1" aria-labelledby="skills-h">
   <div class="wrap">
     <p class="kick r"><span class="tag tag-gold">Compétences</span></p>
     <h2 id="skills-h" class="skills-h r">Du conseil <span>à la gestion.</span></h2>
@@ -283,7 +302,7 @@
 <div class="tape tape-d" aria-hidden="true"><div class="tape-in" data-tape="d"></div></div>
 
 <!-- CONTACT -->
-<section class="sec contact" id="contact" data-t="10.9" aria-labelledby="contact-h">
+<section class="sec contact" id="contact" data-t="15.1" aria-labelledby="contact-h">
   <div class="wrap">
     <p class="kick r"><span class="tag tag-gold">Ardennes</span></p>
     <h2 id="contact-h" class="contact-h r"><span>Parlons</span> <span>de la suite.</span></h2>
@@ -331,6 +350,8 @@
 <script src="ny-core.js"></script>
 <script src="ny-city.js"></script>
 <script src="ny-tower.js"></script>
+<script src="ny-gallery.js"></script>
+<script src="ny-times.js"></script>
 <script src="ny-director.js"></script>
 <script src="sound.js"></script>
 <script src="app.js"></script>

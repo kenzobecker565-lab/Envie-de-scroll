@@ -94,15 +94,15 @@
     scene.T = T; scene.inside = inside;
     if (!K.on || !ac) return;
     var t = ac.currentTime;
-    var high = Math.max(0, Math.min(1, (T - 5.8) / 5));
+    var high = Math.max(0, Math.min(1, (T - 10) / 5));
     ambF.frequency.setTargetAtTime(inside ? 260 : 700 - high * 420, t, .4);
     ambG.gain.setTargetAtTime(inside ? .12 : .32 * (1 - high * .7), t, .5);
     roomG.gain.setTargetAtTime(inside ? .025 : 0, t, .6);
     padG.gain.setTargetAtTime(.16 + high * .22 + (inside ? .06 : 0), t, 1.2);
     padF.frequency.setTargetAtTime(420 + high * 2400 + (inside ? 300 : 0), t, 1.2);
-    var ci = T < 3 ? 0 : T < 5.8 ? 1 : T < 9 ? 2 : 3;
+    var ci = T < 3 ? 0 : T < 5.8 ? 1 : T < 7.8 ? 2 : T < 10 ? 0 : 3;
     if (ci !== last) { chord(ci); last = ci; }
-    if (!inside && T < 5.8 && now > nextHorn) { horn(); nextHorn = now + 5000 + Math.random() * 9000; }
+    if (!inside && (T < 5.8 || (T > 8.3 && T < 10)) && now > nextHorn) { horn(); nextHorn = now + 5000 + Math.random() * 9000; }
   };
   K.set = function (on) {
     if (!K.ok) return false;

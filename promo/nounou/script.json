@@ -1,0 +1,94 @@
+{
+  "_doc": "« Le maire » (affaire fictive, satire d'une homophobie ridicule). Voix ElevenLabs : Nicolas, Paul K, Ilan.",
+  "voices": {
+    "narrateur": {
+      "name": "narrateur",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "procureur",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "avocate",
+      "file": "media/avocate.wav"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-garde",
+      "who": "narrateur",
+      "text": "Pendant deux ans, une assistante maternelle a gardé un petit garçon deux heures de plus chaque soir. Gratuitement."
+    },
+    {
+      "id": "02-registre",
+      "who": "narrateur",
+      "text": "Sur le registre, elle écrivait « départ dix-huit heures ». Noah, lui, partait à vingt heures."
+    },
+    {
+      "id": "03-christelle",
+      "who": "narrateur",
+      "text": "Elle s'appelle Christelle. Quarante-sept ans. Assistante maternelle depuis dix-neuf ans. Aujourd'hui, elle est jugée pour faux."
+    },
+    {
+      "id": "04-document",
+      "who": "procureur",
+      "text": "Le registre de présence est un document légal. Elle l'a falsifié quatre cent douze fois."
+    },
+    {
+      "id": "05-noah",
+      "who": "avocate",
+      "text": "Cet enfant s'appelle Noah. Trois ans. Sa mère est aide-soignante. Elle finit à dix-neuf heures trente."
+    },
+    {
+      "id": "06-contrat",
+      "who": "procureur",
+      "text": "Il existe un contrat. Un tarif. Il suffisait de déclarer les heures."
+    },
+    {
+      "id": "07-euros",
+      "who": "avocate",
+      "text": "Déclarées, elles coûtaient deux cent quatre-vingt-dix euros par mois. La mère en gagne mille trois cents."
+    },
+    {
+      "id": "08-refuser",
+      "who": "procureur",
+      "text": "Alors il fallait refuser."
+    },
+    {
+      "id": "09-hall",
+      "who": "avocate",
+      "text": "Et laisser un enfant de trois ans dans un hall d'immeuble ?"
+    },
+    {
+      "id": "10-agrement",
+      "who": "procureur",
+      "text": "Deux ans de fausses déclarations. Un agrément maintenu sur des documents faux."
+    },
+    {
+      "id": "11-perdu",
+      "who": "avocate",
+      "text": "Elle n'a pas gagné un euro. Elle en a perdu. Deux heures par soir, pendant deux ans."
+    },
+    {
+      "id": "12-risque",
+      "who": "procureur",
+      "text": "Elle risque trois ans de prison et le retrait définitif de son agrément."
+    },
+    {
+      "id": "13-prenom",
+      "who": "avocate",
+      "text": "Noah a cinq ans. Il sait écrire son prénom. Il l'a appris entre dix-huit heures et vingt heures."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire."
+    },
+    {
+      "id": "15-abonne",
+      "who": "narrateur",
+      "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais."
+    }
+  ]
+}

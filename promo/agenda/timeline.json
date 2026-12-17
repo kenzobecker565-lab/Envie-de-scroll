@@ -1,0 +1,1152 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 67.94,
+ "lines": [
+  {
+   "id": "01-attente",
+   "who": "narrateur",
+   "text": "À l'hôpital, chez le neurologue pour enfants, il fallait attendre huit mois. Une secrétaire a fait passer un petit garçon de cinq ans en quatre jours.",
+   "start": 0.25,
+   "dur": 5.414,
+   "words": [
+    {
+     "w": "À",
+     "t": 0.25
+    },
+    {
+     "w": "l'hôpital,",
+     "t": 0.57
+    },
+    {
+     "w": "chez",
+     "t": 0.89
+    },
+    {
+     "w": "le",
+     "t": 0.95
+    },
+    {
+     "w": "neurologue",
+     "t": 1.05
+    },
+    {
+     "w": "pour",
+     "t": 1.37
+    },
+    {
+     "w": "enfants,",
+     "t": 1.49
+    },
+    {
+     "w": "il",
+     "t": 1.97
+    },
+    {
+     "w": "fallait",
+     "t": 2.01
+    },
+    {
+     "w": "attendre",
+     "t": 2.15
+    },
+    {
+     "w": "huit",
+     "t": 2.43
+    },
+    {
+     "w": "mois.",
+     "t": 2.71
+    },
+    {
+     "w": "Une",
+     "t": 3.05
+    },
+    {
+     "w": "secrétaire",
+     "t": 3.13
+    },
+    {
+     "w": "a",
+     "t": 3.53
+    },
+    {
+     "w": "fait",
+     "t": 3.57
+    },
+    {
+     "w": "passer",
+     "t": 3.63
+    },
+    {
+     "w": "un",
+     "t": 3.81
+    },
+    {
+     "w": "petit",
+     "t": 3.95
+    },
+    {
+     "w": "garçon",
+     "t": 4.09
+    },
+    {
+     "w": "de",
+     "t": 4.37
+    },
+    {
+     "w": "cinq",
+     "t": 4.53
+    },
+    {
+     "w": "ans",
+     "t": 4.69
+    },
+    {
+     "w": "en",
+     "t": 4.85
+    },
+    {
+     "w": "quatre",
+     "t": 5.04
+    },
+    {
+     "w": "jours.",
+     "t": 5.23
+    }
+   ]
+  },
+  {
+   "id": "02-efface",
+   "who": "narrateur",
+   "text": "Sur l'agenda, elle a effacé le nom d'un autre enfant. Et elle a écrit le sien à la place.",
+   "start": 5.914,
+   "dur": 3.54,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 5.914
+    },
+    {
+     "w": "l'agenda,",
+     "t": 6.284
+    },
+    {
+     "w": "elle",
+     "t": 6.654
+    },
+    {
+     "w": "a",
+     "t": 6.754
+    },
+    {
+     "w": "effacé",
+     "t": 6.834
+    },
+    {
+     "w": "le",
+     "t": 7.134
+    },
+    {
+     "w": "nom",
+     "t": 7.194
+    },
+    {
+     "w": "d'un",
+     "t": 7.344
+    },
+    {
+     "w": "autre",
+     "t": 7.494
+    },
+    {
+     "w": "enfant.",
+     "t": 7.654
+    },
+    {
+     "w": "Et",
+     "t": 7.934
+    },
+    {
+     "w": "elle",
+     "t": 8.174
+    },
+    {
+     "w": "a",
+     "t": 8.274
+    },
+    {
+     "w": "écrit",
+     "t": 8.334
+    },
+    {
+     "w": "le",
+     "t": 8.494
+    },
+    {
+     "w": "sien",
+     "t": 8.634
+    },
+    {
+     "w": "à",
+     "t": 8.854
+    },
+    {
+     "w": "la",
+     "t": 8.974
+    },
+    {
+     "w": "place.",
+     "t": 9.014
+    }
+   ]
+  },
+  {
+   "id": "03-florence",
+   "who": "narrateur",
+   "text": "Elle s'appelle Florence. Quarante-sept ans. Secrétaire médicale depuis vingt-deux ans. Jugée pour faux, elle risque trois ans de prison.",
+   "start": 9.704,
+   "dur": 4.878,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 9.704
+    },
+    {
+     "w": "s'appelle",
+     "t": 9.864
+    },
+    {
+     "w": "Florence.",
+     "t": 10.024
+    },
+    {
+     "w": "Quarante-sept",
+     "t": 10.454
+    },
+    {
+     "w": "ans.",
+     "t": 10.884
+    },
+    {
+     "w": "Secrétaire",
+     "t": 11.204
+    },
+    {
+     "w": "médicale",
+     "t": 11.524
+    },
+    {
+     "w": "depuis",
+     "t": 11.844
+    },
+    {
+     "w": "vingt-deux",
+     "t": 12.094
+    },
+    {
+     "w": "ans.",
+     "t": 12.344
+    },
+    {
+     "w": "Jugée",
+     "t": 12.644
+    },
+    {
+     "w": "pour",
+     "t": 12.944
+    },
+    {
+     "w": "faux,",
+     "t": 13.064
+    },
+    {
+     "w": "elle",
+     "t": 13.504
+    },
+    {
+     "w": "risque",
+     "t": 13.544
+    },
+    {
+     "w": "trois",
+     "t": 13.784
+    },
+    {
+     "w": "ans",
+     "t": 14.024
+    },
+    {
+     "w": "de",
+     "t": 14.124
+    },
+    {
+     "w": "prison.",
+     "t": 14.184
+    }
+   ]
+  },
+  {
+   "id": "04-hugo",
+   "who": "procureur",
+   "text": "L'enfant effacé, c'est Hugo. Huit ans, épileptique. Son rendez-vous du douze mars a été repoussé en juin.",
+   "start": 14.832,
+   "dur": 4.91,
+   "words": [
+    {
+     "w": "L'enfant",
+     "t": 15.002
+    },
+    {
+     "w": "effacé,",
+     "t": 15.172
+    },
+    {
+     "w": "c'est",
+     "t": 15.582
+    },
+    {
+     "w": "Hugo.",
+     "t": 15.992
+    },
+    {
+     "w": "Huit",
+     "t": 16.292
+    },
+    {
+     "w": "ans,",
+     "t": 16.592
+    },
+    {
+     "w": "épileptique.",
+     "t": 16.872
+    },
+    {
+     "w": "Son",
+     "t": 17.512
+    },
+    {
+     "w": "rendez-vous",
+     "t": 17.762
+    },
+    {
+     "w": "du",
+     "t": 18.012
+    },
+    {
+     "w": "douze",
+     "t": 18.142
+    },
+    {
+     "w": "mars",
+     "t": 18.272
+    },
+    {
+     "w": "a",
+     "t": 18.572
+    },
+    {
+     "w": "été",
+     "t": 18.752
+    },
+    {
+     "w": "repoussé",
+     "t": 18.872
+    },
+    {
+     "w": "en",
+     "t": 19.292
+    },
+    {
+     "w": "juin.",
+     "t": 19.372
+    }
+   ]
+  },
+  {
+   "id": "05-vomissait",
+   "who": "avocate",
+   "text": "Et Ethan ? Ses parents avaient appelé quatre fois. Il vomissait tous les matins. Il se cognait dans les portes.",
+   "start": 19.992,
+   "dur": 4.23,
+   "words": [
+    {
+     "w": "Et",
+     "t": 19.992
+    },
+    {
+     "w": "Ethan ?",
+     "t": 20.272
+    },
+    {
+     "w": "Ses",
+     "t": 20.552
+    },
+    {
+     "w": "parents",
+     "t": 20.732
+    },
+    {
+     "w": "avaient",
+     "t": 20.932
+    },
+    {
+     "w": "appelé",
+     "t": 21.092
+    },
+    {
+     "w": "quatre",
+     "t": 21.332
+    },
+    {
+     "w": "fois.",
+     "t": 21.512
+    },
+    {
+     "w": "Il",
+     "t": 21.932
+    },
+    {
+     "w": "vomissait",
+     "t": 22.012
+    },
+    {
+     "w": "tous",
+     "t": 22.432
+    },
+    {
+     "w": "les",
+     "t": 22.592
+    },
+    {
+     "w": "matins.",
+     "t": 22.712
+    },
+    {
+     "w": "Il",
+     "t": 23.132
+    },
+    {
+     "w": "se",
+     "t": 23.172
+    },
+    {
+     "w": "cognait",
+     "t": 23.312
+    },
+    {
+     "w": "dans",
+     "t": 23.632
+    },
+    {
+     "w": "les",
+     "t": 23.692
+    },
+    {
+     "w": "portes.",
+     "t": 23.792
+    }
+   ]
+  },
+  {
+   "id": "06-crise",
+   "who": "procureur",
+   "text": "Le deux avril, Hugo fait une crise dans la cour de récréation. Il tombe. Six points de suture et une nuit à l'hôpital.",
+   "start": 24.472,
+   "dur": 5.15,
+   "words": [
+    {
+     "w": "Le",
+     "t": 24.472
+    },
+    {
+     "w": "deux",
+     "t": 24.602
+    },
+    {
+     "w": "avril,",
+     "t": 24.732
+    },
+    {
+     "w": "Hugo",
+     "t": 25.252
+    },
+    {
+     "w": "fait",
+     "t": 25.432
+    },
+    {
+     "w": "une",
+     "t": 25.612
+    },
+    {
+     "w": "crise",
+     "t": 25.752
+    },
+    {
+     "w": "dans",
+     "t": 25.972
+    },
+    {
+     "w": "la",
+     "t": 26.092
+    },
+    {
+     "w": "cour",
+     "t": 26.192
+    },
+    {
+     "w": "de",
+     "t": 26.312
+    },
+    {
+     "w": "récréation.",
+     "t": 26.412
+    },
+    {
+     "w": "Il",
+     "t": 27.052
+    },
+    {
+     "w": "tombe.",
+     "t": 27.112
+    },
+    {
+     "w": "Six",
+     "t": 27.572
+    },
+    {
+     "w": "points",
+     "t": 27.792
+    },
+    {
+     "w": "de",
+     "t": 27.952
+    },
+    {
+     "w": "suture",
+     "t": 28.052
+    },
+    {
+     "w": "et",
+     "t": 28.452
+    },
+    {
+     "w": "une",
+     "t": 28.612
+    },
+    {
+     "w": "nuit",
+     "t": 28.812
+    },
+    {
+     "w": "à",
+     "t": 28.972
+    },
+    {
+     "w": "l'hôpital.",
+     "t": 29.299
+    }
+   ]
+  },
+  {
+   "id": "07-tumeur",
+   "who": "avocate",
+   "text": "Ethan, lui, a passé son IRM le quinze mars. Une tumeur au cerveau. Trois centimètres. Opéré quatre jours plus tard.",
+   "start": 29.872,
+   "dur": 5.05,
+   "words": [
+    {
+     "w": "Ethan,",
+     "t": 30.032
+    },
+    {
+     "w": "lui,",
+     "t": 30.192
+    },
+    {
+     "w": "a",
+     "t": 30.492
+    },
+    {
+     "w": "passé",
+     "t": 30.832
+    },
+    {
+     "w": "son",
+     "t": 31.012
+    },
+    {
+     "w": "IRM",
+     "t": 31.172
+    },
+    {
+     "w": "le",
+     "t": 31.492
+    },
+    {
+     "w": "quinze",
+     "t": 31.602
+    },
+    {
+     "w": "mars.",
+     "t": 31.712
+    },
+    {
+     "w": "Une",
+     "t": 32.172
+    },
+    {
+     "w": "tumeur",
+     "t": 32.272
+    },
+    {
+     "w": "au",
+     "t": 32.572
+    },
+    {
+     "w": "cerveau.",
+     "t": 32.652
+    },
+    {
+     "w": "Trois",
+     "t": 33.005
+    },
+    {
+     "w": "centimètres.",
+     "t": 33.359
+    },
+    {
+     "w": "Opéré",
+     "t": 33.712
+    },
+    {
+     "w": "quatre",
+     "t": 33.962
+    },
+    {
+     "w": "jours",
+     "t": 34.212
+    },
+    {
+     "w": "plus",
+     "t": 34.412
+    },
+    {
+     "w": "tard.",
+     "t": 34.552
+    }
+   ]
+  },
+  {
+   "id": "08-medecin",
+   "who": "procureur",
+   "text": "Elle n'est pas médecin. Elle a choisi seule quel enfant passait avant l'autre. Hugo aussi attendait depuis huit mois.",
+   "start": 35.172,
+   "dur": 4.4,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 35.172
+    },
+    {
+     "w": "n'est",
+     "t": 35.292
+    },
+    {
+     "w": "pas",
+     "t": 35.412
+    },
+    {
+     "w": "médecin.",
+     "t": 35.472
+    },
+    {
+     "w": "Elle",
+     "t": 35.992
+    },
+    {
+     "w": "a",
+     "t": 36.052
+    },
+    {
+     "w": "choisi",
+     "t": 36.132
+    },
+    {
+     "w": "seule",
+     "t": 36.412
+    },
+    {
+     "w": "quel",
+     "t": 36.642
+    },
+    {
+     "w": "enfant",
+     "t": 36.872
+    },
+    {
+     "w": "passait",
+     "t": 37.112
+    },
+    {
+     "w": "avant",
+     "t": 37.432
+    },
+    {
+     "w": "l'autre.",
+     "t": 37.712
+    },
+    {
+     "w": "Hugo",
+     "t": 37.992
+    },
+    {
+     "w": "aussi",
+     "t": 38.152
+    },
+    {
+     "w": "attendait",
+     "t": 38.452
+    },
+    {
+     "w": "depuis",
+     "t": 38.852
+    },
+    {
+     "w": "huit",
+     "t": 38.992
+    },
+    {
+     "w": "mois.",
+     "t": 39.212
+    }
+   ]
+  },
+  {
+   "id": "09-juin",
+   "who": "avocate",
+   "text": "Seule ? Elle a montré le dossier d'Ethan au docteur. Deux fois. Deux fois, il a répondu : « On verra en juin. »",
+   "start": 39.822,
+   "dur": 4.31,
+   "words": [
+    {
+     "w": "Seule ?",
+     "t": 39.822
+    },
+    {
+     "w": "Elle",
+     "t": 40.262
+    },
+    {
+     "w": "a",
+     "t": 40.342
+    },
+    {
+     "w": "montré",
+     "t": 40.402
+    },
+    {
+     "w": "le",
+     "t": 40.662
+    },
+    {
+     "w": "dossier",
+     "t": 40.722
+    },
+    {
+     "w": "d'Ethan",
+     "t": 41.012
+    },
+    {
+     "w": "au",
+     "t": 41.302
+    },
+    {
+     "w": "docteur.",
+     "t": 41.592
+    },
+    {
+     "w": "Deux",
+     "t": 41.882
+    },
+    {
+     "w": "fois.",
+     "t": 42.022
+    },
+    {
+     "w": "Deux",
+     "t": 42.342
+    },
+    {
+     "w": "fois,",
+     "t": 42.522
+    },
+    {
+     "w": "il",
+     "t": 42.802
+    },
+    {
+     "w": "a",
+     "t": 42.862
+    },
+    {
+     "w": "répondu : «",
+     "t": 42.942
+    },
+    {
+     "w": "On",
+     "t": 43.462
+    },
+    {
+     "w": "verra",
+     "t": 43.562
+    },
+    {
+     "w": "en",
+     "t": 43.742
+    },
+    {
+     "w": "juin. »",
+     "t": 43.842
+    }
+   ]
+  },
+  {
+   "id": "10-urgences",
+   "who": "procureur",
+   "text": "Alors on appelle la famille. On l'envoie aux urgences. On n'efface pas un enfant malade d'un agenda.",
+   "start": 44.382,
+   "dur": 3.96,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 44.382
+    },
+    {
+     "w": "on",
+     "t": 44.562
+    },
+    {
+     "w": "appelle",
+     "t": 44.782
+    },
+    {
+     "w": "la",
+     "t": 44.922
+    },
+    {
+     "w": "famille.",
+     "t": 45.102
+    },
+    {
+     "w": "On",
+     "t": 45.582
+    },
+    {
+     "w": "l'envoie",
+     "t": 45.742
+    },
+    {
+     "w": "aux",
+     "t": 45.902
+    },
+    {
+     "w": "urgences.",
+     "t": 45.982
+    },
+    {
+     "w": "On",
+     "t": 46.482
+    },
+    {
+     "w": "n'efface",
+     "t": 46.672
+    },
+    {
+     "w": "pas",
+     "t": 46.862
+    },
+    {
+     "w": "un",
+     "t": 47.102
+    },
+    {
+     "w": "enfant",
+     "t": 47.162
+    },
+    {
+     "w": "malade",
+     "t": 47.362
+    },
+    {
+     "w": "d'un",
+     "t": 47.592
+    },
+    {
+     "w": "agenda.",
+     "t": 47.822
+    }
+   ]
+  },
+  {
+   "id": "11-chirurgien",
+   "who": "avocate",
+   "text": "Le chirurgien l'a écrit dans son rapport : en juin, la tumeur d'Ethan n'était plus opérable.",
+   "start": 48.592,
+   "dur": 3.574,
+   "words": [
+    {
+     "w": "Le",
+     "t": 48.592
+    },
+    {
+     "w": "chirurgien",
+     "t": 48.712
+    },
+    {
+     "w": "l'a",
+     "t": 48.982
+    },
+    {
+     "w": "écrit",
+     "t": 49.252
+    },
+    {
+     "w": "dans",
+     "t": 49.412
+    },
+    {
+     "w": "son",
+     "t": 49.532
+    },
+    {
+     "w": "rapport :",
+     "t": 49.652
+    },
+    {
+     "w": "en",
+     "t": 50.092
+    },
+    {
+     "w": "juin,",
+     "t": 50.172
+    },
+    {
+     "w": "la",
+     "t": 50.612
+    },
+    {
+     "w": "tumeur",
+     "t": 50.692
+    },
+    {
+     "w": "d'Ethan",
+     "t": 50.925
+    },
+    {
+     "w": "n'était",
+     "t": 51.159
+    },
+    {
+     "w": "plus",
+     "t": 51.392
+    },
+    {
+     "w": "opérable.",
+     "t": 51.572
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un enfant épileptique effacé d'un agenda. Je requiers six mois avec sursis.",
+   "start": 52.416,
+   "dur": 3.52,
+   "words": [
+    {
+     "w": "Un",
+     "t": 52.416
+    },
+    {
+     "w": "enfant",
+     "t": 52.556
+    },
+    {
+     "w": "épileptique",
+     "t": 52.906
+    },
+    {
+     "w": "effacé",
+     "t": 53.256
+    },
+    {
+     "w": "d'un",
+     "t": 53.576
+    },
+    {
+     "w": "agenda.",
+     "t": 53.896
+    },
+    {
+     "w": "Je",
+     "t": 54.416
+    },
+    {
+     "w": "requiers",
+     "t": 54.636
+    },
+    {
+     "w": "six",
+     "t": 54.856
+    },
+    {
+     "w": "mois",
+     "t": 55.076
+    },
+    {
+     "w": "avec",
+     "t": 55.236
+    },
+    {
+     "w": "sursis.",
+     "t": 55.436
+    }
+   ]
+  },
+  {
+   "id": "13-centimetres",
+   "who": "avocate",
+   "text": "Six mois avec sursis… pour trois centimètres trouvés à temps.",
+   "start": 56.186,
+   "dur": 3.18,
+   "words": [
+    {
+     "w": "Six",
+     "t": 56.326
+    },
+    {
+     "w": "mois",
+     "t": 56.466
+    },
+    {
+     "w": "avec",
+     "t": 56.626
+    },
+    {
+     "w": "sursis…",
+     "t": 56.806
+    },
+    {
+     "w": "pour",
+     "t": 57.246
+    },
+    {
+     "w": "trois",
+     "t": 57.681
+    },
+    {
+     "w": "centimètres",
+     "t": 58.116
+    },
+    {
+     "w": "trouvés",
+     "t": 58.551
+    },
+    {
+     "w": "à",
+     "t": 58.986
+    },
+    {
+     "w": "temps.",
+     "t": 59.106
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 59.616,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 59.616
+    },
+    {
+     "w": "es",
+     "t": 59.756
+    },
+    {
+     "w": "le",
+     "t": 59.836
+    },
+    {
+     "w": "juré.",
+     "t": 59.916
+    },
+    {
+     "w": "Coupable…",
+     "t": 60.356
+    },
+    {
+     "w": "ou",
+     "t": 60.676
+    },
+    {
+     "w": "non",
+     "t": 61.036
+    },
+    {
+     "w": "coupable ?",
+     "t": 61.216
+    },
+    {
+     "w": "Écris",
+     "t": 61.836
+    },
+    {
+     "w": "ton",
+     "t": 62.016
+    },
+    {
+     "w": "verdict",
+     "t": 62.096
+    },
+    {
+     "w": "en",
+     "t": 62.316
+    },
+    {
+     "w": "commentaire,",
+     "t": 62.476
+    },
+    {
+     "w": "et",
+     "t": 62.976
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 63.326
+    },
+    {
+     "w": "le",
+     "t": 63.676
+    },
+    {
+     "w": "verdict",
+     "t": 63.716
+    },
+    {
+     "w": "tombe",
+     "t": 63.996
+    },
+    {
+     "w": "demain.",
+     "t": 64.396
+    }
+   ]
+  }
+ ]
+}

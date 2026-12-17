@@ -1,0 +1,1270 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 75.02,
+ "lines": [
+  {
+   "id": "01-ville",
+   "who": "narrateur",
+   "text": "Dans cette ville, il y a une école. Et une femme qui la nettoie le soir : Awa.",
+   "start": 0.25,
+   "dur": 3.55,
+   "words": [
+    {
+     "w": "Dans",
+     "t": 0.25
+    },
+    {
+     "w": "cette",
+     "t": 0.37
+    },
+    {
+     "w": "ville,",
+     "t": 0.53
+    },
+    {
+     "w": "il",
+     "t": 1.03
+    },
+    {
+     "w": "y",
+     "t": 1.13
+    },
+    {
+     "w": "a",
+     "t": 1.21
+    },
+    {
+     "w": "une",
+     "t": 1.27
+    },
+    {
+     "w": "école.",
+     "t": 1.37
+    },
+    {
+     "w": "Et",
+     "t": 1.69
+    },
+    {
+     "w": "une",
+     "t": 1.97
+    },
+    {
+     "w": "femme",
+     "t": 2.09
+    },
+    {
+     "w": "qui",
+     "t": 2.33
+    },
+    {
+     "w": "la",
+     "t": 2.517
+    },
+    {
+     "w": "nettoie",
+     "t": 2.703
+    },
+    {
+     "w": "le",
+     "t": 2.89
+    },
+    {
+     "w": "soir :",
+     "t": 2.89
+    },
+    {
+     "w": "Awa.",
+     "t": 3.349
+    }
+   ]
+  },
+  {
+   "id": "02-froid",
+   "who": "narrateur",
+   "text": "Le quatorze janvier, il fait moins neuf. En sortant, Awa voit une mère et ses trois enfants assis contre le portail. Ils dorment dehors depuis trois jours.",
+   "start": 4.05,
+   "dur": 7.01,
+   "words": [
+    {
+     "w": "Le",
+     "t": 4.05
+    },
+    {
+     "w": "quatorze",
+     "t": 4.22
+    },
+    {
+     "w": "janvier,",
+     "t": 4.39
+    },
+    {
+     "w": "il",
+     "t": 5.15
+    },
+    {
+     "w": "fait",
+     "t": 5.25
+    },
+    {
+     "w": "moins",
+     "t": 5.41
+    },
+    {
+     "w": "neuf.",
+     "t": 5.57
+    },
+    {
+     "w": "En",
+     "t": 6.07
+    },
+    {
+     "w": "sortant,",
+     "t": 6.17
+    },
+    {
+     "w": "Awa",
+     "t": 6.57
+    },
+    {
+     "w": "voit",
+     "t": 6.97
+    },
+    {
+     "w": "une",
+     "t": 7.09
+    },
+    {
+     "w": "mère",
+     "t": 7.21
+    },
+    {
+     "w": "et",
+     "t": 7.41
+    },
+    {
+     "w": "ses",
+     "t": 7.55
+    },
+    {
+     "w": "trois",
+     "t": 7.65
+    },
+    {
+     "w": "enfants",
+     "t": 7.85
+    },
+    {
+     "w": "assis",
+     "t": 8.23
+    },
+    {
+     "w": "contre",
+     "t": 8.63
+    },
+    {
+     "w": "le",
+     "t": 8.81
+    },
+    {
+     "w": "portail.",
+     "t": 8.93
+    },
+    {
+     "w": "Ils",
+     "t": 9.53
+    },
+    {
+     "w": "dorment",
+     "t": 9.61
+    },
+    {
+     "w": "dehors",
+     "t": 9.89
+    },
+    {
+     "w": "depuis",
+     "t": 10.17
+    },
+    {
+     "w": "trois",
+     "t": 10.31
+    },
+    {
+     "w": "jours.",
+     "t": 10.63
+    }
+   ]
+  },
+  {
+   "id": "03-cles",
+   "who": "narrateur",
+   "text": "Awa a les clés. Elle les fait entrer, et elle les installe dans le gymnase.",
+   "start": 11.31,
+   "dur": 3.23,
+   "words": [
+    {
+     "w": "Awa",
+     "t": 11.44
+    },
+    {
+     "w": "a",
+     "t": 11.57
+    },
+    {
+     "w": "les",
+     "t": 11.75
+    },
+    {
+     "w": "clés.",
+     "t": 11.83
+    },
+    {
+     "w": "Elle",
+     "t": 12.21
+    },
+    {
+     "w": "les",
+     "t": 12.31
+    },
+    {
+     "w": "fait",
+     "t": 12.43
+    },
+    {
+     "w": "entrer,",
+     "t": 12.53
+    },
+    {
+     "w": "et",
+     "t": 13.03
+    },
+    {
+     "w": "elle",
+     "t": 13.19
+    },
+    {
+     "w": "les",
+     "t": 13.31
+    },
+    {
+     "w": "installe",
+     "t": 13.39
+    },
+    {
+     "w": "dans",
+     "t": 13.81
+    },
+    {
+     "w": "le",
+     "t": 13.87
+    },
+    {
+     "w": "gymnase.",
+     "t": 13.95
+    }
+   ]
+  },
+  {
+   "id": "04-matin",
+   "who": "narrateur",
+   "text": "À six heures du matin, elle les fait sortir. Les élèves arrivent à huit heures. Personne n'a rien vu.",
+   "start": 14.79,
+   "dur": 4.27,
+   "words": [
+    {
+     "w": "À",
+     "t": 14.79
+    },
+    {
+     "w": "six",
+     "t": 14.89
+    },
+    {
+     "w": "heures",
+     "t": 15.03
+    },
+    {
+     "w": "du",
+     "t": 15.19
+    },
+    {
+     "w": "matin,",
+     "t": 15.27
+    },
+    {
+     "w": "elle",
+     "t": 15.83
+    },
+    {
+     "w": "les",
+     "t": 15.93
+    },
+    {
+     "w": "fait",
+     "t": 16.05
+    },
+    {
+     "w": "sortir.",
+     "t": 16.17
+    },
+    {
+     "w": "Les",
+     "t": 16.83
+    },
+    {
+     "w": "élèves",
+     "t": 16.89
+    },
+    {
+     "w": "arrivent",
+     "t": 17.17
+    },
+    {
+     "w": "à",
+     "t": 17.41
+    },
+    {
+     "w": "huit",
+     "t": 17.47
+    },
+    {
+     "w": "heures.",
+     "t": 17.65
+    },
+    {
+     "w": "Personne",
+     "t": 18.17
+    },
+    {
+     "w": "n'a",
+     "t": 18.36
+    },
+    {
+     "w": "rien",
+     "t": 18.55
+    },
+    {
+     "w": "vu.",
+     "t": 18.69
+    }
+   ]
+  },
+  {
+   "id": "05-onze",
+   "who": "narrateur",
+   "text": "Elle recommence le lendemain. Et tous les soirs d'après. Onze nuits.",
+   "start": 19.31,
+   "dur": 2.83,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 19.31
+    },
+    {
+     "w": "recommence",
+     "t": 19.43
+    },
+    {
+     "w": "le",
+     "t": 19.85
+    },
+    {
+     "w": "lendemain.",
+     "t": 20.08
+    },
+    {
+     "w": "Et",
+     "t": 20.31
+    },
+    {
+     "w": "tous",
+     "t": 20.53
+    },
+    {
+     "w": "les",
+     "t": 20.75
+    },
+    {
+     "w": "soirs",
+     "t": 20.89
+    },
+    {
+     "w": "d'après.",
+     "t": 21.2
+    },
+    {
+     "w": "Onze",
+     "t": 21.51
+    },
+    {
+     "w": "nuits.",
+     "t": 21.79
+    }
+   ]
+  },
+  {
+   "id": "06-camera",
+   "who": "narrateur",
+   "text": "La onzième, une caméra les filme en train d'entrer. Trois jours plus tard, les gendarmes l'attendent devant l'école.",
+   "start": 22.39,
+   "dur": 4.9,
+   "words": [
+    {
+     "w": "La",
+     "t": 22.39
+    },
+    {
+     "w": "onzième,",
+     "t": 22.51
+    },
+    {
+     "w": "une",
+     "t": 23.15
+    },
+    {
+     "w": "caméra",
+     "t": 23.25
+    },
+    {
+     "w": "les",
+     "t": 23.477
+    },
+    {
+     "w": "filme",
+     "t": 23.703
+    },
+    {
+     "w": "en",
+     "t": 23.93
+    },
+    {
+     "w": "train",
+     "t": 24.15
+    },
+    {
+     "w": "d'entrer.",
+     "t": 24.47
+    },
+    {
+     "w": "Trois",
+     "t": 24.79
+    },
+    {
+     "w": "jours",
+     "t": 25.05
+    },
+    {
+     "w": "plus",
+     "t": 25.05
+    },
+    {
+     "w": "tard,",
+     "t": 25.21
+    },
+    {
+     "w": "les",
+     "t": 25.71
+    },
+    {
+     "w": "gendarmes",
+     "t": 25.79
+    },
+    {
+     "w": "l'attendent",
+     "t": 26.16
+    },
+    {
+     "w": "devant",
+     "t": 26.53
+    },
+    {
+     "w": "l'école.",
+     "t": 26.912
+    }
+   ]
+  },
+  {
+   "id": "07-juge",
+   "who": "narrateur",
+   "text": "Aujourd'hui, Awa est jugée. Pour avoir fait entrer quatre inconnus, la nuit, dans une école. Elle risque deux ans de prison.",
+   "start": 27.54,
+   "dur": 5.63,
+   "words": [
+    {
+     "w": "Aujourd'hui,",
+     "t": 27.853
+    },
+    {
+     "w": "Awa",
+     "t": 28.167
+    },
+    {
+     "w": "est",
+     "t": 28.48
+    },
+    {
+     "w": "jugée.",
+     "t": 28.66
+    },
+    {
+     "w": "Pour",
+     "t": 29.02
+    },
+    {
+     "w": "avoir",
+     "t": 29.22
+    },
+    {
+     "w": "fait",
+     "t": 29.36
+    },
+    {
+     "w": "entrer",
+     "t": 29.54
+    },
+    {
+     "w": "quatre",
+     "t": 29.76
+    },
+    {
+     "w": "inconnus,",
+     "t": 29.98
+    },
+    {
+     "w": "la",
+     "t": 30.5
+    },
+    {
+     "w": "nuit,",
+     "t": 30.74
+    },
+    {
+     "w": "dans",
+     "t": 30.92
+    },
+    {
+     "w": "une",
+     "t": 31.32
+    },
+    {
+     "w": "école.",
+     "t": 31.46
+    },
+    {
+     "w": "Elle",
+     "t": 31.9
+    },
+    {
+     "w": "risque",
+     "t": 32.02
+    },
+    {
+     "w": "deux",
+     "t": 32.29
+    },
+    {
+     "w": "ans",
+     "t": 32.56
+    },
+    {
+     "w": "de",
+     "t": 32.7
+    },
+    {
+     "w": "prison.",
+     "t": 32.74
+    }
+   ]
+  },
+  {
+   "id": "08-jure",
+   "who": "narrateur",
+   "text": "Et moi, je suis juré numéro sept.",
+   "start": 33.42,
+   "dur": 1.938,
+   "words": [
+    {
+     "w": "Et",
+     "t": 33.42
+    },
+    {
+     "w": "moi,",
+     "t": 33.56
+    },
+    {
+     "w": "je",
+     "t": 33.68
+    },
+    {
+     "w": "suis",
+     "t": 34.04
+    },
+    {
+     "w": "juré",
+     "t": 34.24
+    },
+    {
+     "w": "numéro",
+     "t": 34.58
+    },
+    {
+     "w": "sept.",
+     "t": 34.969
+    }
+   ]
+  },
+  {
+   "id": "09-connaissiez",
+   "who": "procureur",
+   "text": "Madame, cette femme, vous la connaissiez ?",
+   "start": 35.608,
+   "dur": 2.15,
+   "words": [
+    {
+     "w": "Madame,",
+     "t": 35.608
+    },
+    {
+     "w": "cette",
+     "t": 36.208
+    },
+    {
+     "w": "femme,",
+     "t": 36.388
+    },
+    {
+     "w": "vous",
+     "t": 36.948
+    },
+    {
+     "w": "la",
+     "t": 37.068
+    },
+    {
+     "w": "connaissiez ?",
+     "t": 37.188
+    }
+   ]
+  },
+  {
+   "id": "10-non",
+   "who": "awa",
+   "text": "Non.",
+   "start": 38.008,
+   "dur": 0.5,
+   "words": [
+    {
+     "w": "Non.",
+     "t": 38.008
+    }
+   ]
+  },
+  {
+   "id": "11-onzenuits",
+   "who": "procureur",
+   "text": "Vous l'avez fait dormir dans une école. Onze nuits. Sans prévenir personne.",
+   "start": 38.758,
+   "dur": 3.6,
+   "words": [
+    {
+     "w": "Vous",
+     "t": 38.758
+    },
+    {
+     "w": "l'avez",
+     "t": 38.918
+    },
+    {
+     "w": "fait",
+     "t": 39.078
+    },
+    {
+     "w": "dormir",
+     "t": 39.238
+    },
+    {
+     "w": "dans",
+     "t": 39.478
+    },
+    {
+     "w": "une",
+     "t": 39.738
+    },
+    {
+     "w": "école.",
+     "t": 39.918
+    },
+    {
+     "w": "Onze",
+     "t": 40.288
+    },
+    {
+     "w": "nuits.",
+     "t": 40.658
+    },
+    {
+     "w": "Sans",
+     "t": 41.178
+    },
+    {
+     "w": "prévenir",
+     "t": 41.338
+    },
+    {
+     "w": "personne.",
+     "t": 41.678
+    }
+   ]
+  },
+  {
+   "id": "12-cent-quinze",
+   "who": "avocat",
+   "text": "Elle a prévenu. Elle a appelé le cent quinze, le numéro d'urgence pour les gens à la rue. Onze fois. Onze fois, pas de place.",
+   "start": 42.608,
+   "dur": 5.47,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 42.608
+    },
+    {
+     "w": "a",
+     "t": 42.728
+    },
+    {
+     "w": "prévenu.",
+     "t": 42.848
+    },
+    {
+     "w": "Elle",
+     "t": 43.388
+    },
+    {
+     "w": "a",
+     "t": 43.488
+    },
+    {
+     "w": "appelé",
+     "t": 43.588
+    },
+    {
+     "w": "le",
+     "t": 43.788
+    },
+    {
+     "w": "cent",
+     "t": 44.055
+    },
+    {
+     "w": "quinze,",
+     "t": 44.321
+    },
+    {
+     "w": "le",
+     "t": 44.588
+    },
+    {
+     "w": "numéro",
+     "t": 44.608
+    },
+    {
+     "w": "d'urgence",
+     "t": 44.928
+    },
+    {
+     "w": "pour",
+     "t": 45.248
+    },
+    {
+     "w": "les",
+     "t": 45.468
+    },
+    {
+     "w": "gens",
+     "t": 45.608
+    },
+    {
+     "w": "à",
+     "t": 45.728
+    },
+    {
+     "w": "la",
+     "t": 45.828
+    },
+    {
+     "w": "rue.",
+     "t": 45.888
+    },
+    {
+     "w": "Onze",
+     "t": 46.138
+    },
+    {
+     "w": "fois.",
+     "t": 46.388
+    },
+    {
+     "w": "Onze",
+     "t": 46.658
+    },
+    {
+     "w": "fois,",
+     "t": 46.928
+    },
+    {
+     "w": "pas",
+     "t": 47.408
+    },
+    {
+     "w": "de",
+     "t": 47.508
+    },
+    {
+     "w": "place.",
+     "t": 47.588
+    }
+   ]
+  },
+  {
+   "id": "13-ecoledesautres",
+   "who": "procureur",
+   "text": "Et quand il n'y a pas de place, on ouvre l'école des autres ?",
+   "start": 48.328,
+   "dur": 2.54,
+   "words": [
+    {
+     "w": "Et",
+     "t": 48.328
+    },
+    {
+     "w": "quand",
+     "t": 48.488
+    },
+    {
+     "w": "il",
+     "t": 48.688
+    },
+    {
+     "w": "n'y",
+     "t": 48.808
+    },
+    {
+     "w": "a",
+     "t": 48.928
+    },
+    {
+     "w": "pas",
+     "t": 48.968
+    },
+    {
+     "w": "de",
+     "t": 49.068
+    },
+    {
+     "w": "place,",
+     "t": 49.128
+    },
+    {
+     "w": "on",
+     "t": 49.688
+    },
+    {
+     "w": "ouvre",
+     "t": 49.788
+    },
+    {
+     "w": "l'école",
+     "t": 50.028
+    },
+    {
+     "w": "des",
+     "t": 50.268
+    },
+    {
+     "w": "autres ?",
+     "t": 50.428
+    }
+   ]
+  },
+  {
+   "id": "14-moinsneuf",
+   "who": "avocat",
+   "text": "Il faisait moins neuf. Le plus petit avait deux ans.",
+   "start": 51.118,
+   "dur": 2.59,
+   "words": [
+    {
+     "w": "Il",
+     "t": 51.118
+    },
+    {
+     "w": "faisait",
+     "t": 51.238
+    },
+    {
+     "w": "moins",
+     "t": 51.498
+    },
+    {
+     "w": "neuf.",
+     "t": 51.738
+    },
+    {
+     "w": "Le",
+     "t": 52.298
+    },
+    {
+     "w": "plus",
+     "t": 52.378
+    },
+    {
+     "w": "petit",
+     "t": 52.558
+    },
+    {
+     "w": "avait",
+     "t": 52.838
+    },
+    {
+     "w": "deux",
+     "t": 53.158
+    },
+    {
+     "w": "ans.",
+     "t": 53.418
+    }
+   ]
+  },
+  {
+   "id": "15-casier",
+   "who": "procureur",
+   "text": "Et si l'un de ces adultes avait un casier ? Vous l'auriez su, vous ?",
+   "start": 53.958,
+   "dur": 3.22,
+   "words": [
+    {
+     "w": "Et",
+     "t": 53.958
+    },
+    {
+     "w": "si",
+     "t": 54.118
+    },
+    {
+     "w": "l'un",
+     "t": 54.298
+    },
+    {
+     "w": "de",
+     "t": 54.478
+    },
+    {
+     "w": "ces",
+     "t": 54.558
+    },
+    {
+     "w": "adultes",
+     "t": 54.718
+    },
+    {
+     "w": "avait",
+     "t": 55.178
+    },
+    {
+     "w": "un",
+     "t": 55.258
+    },
+    {
+     "w": "casier ?",
+     "t": 55.438
+    },
+    {
+     "w": "Vous",
+     "t": 56.058
+    },
+    {
+     "w": "l'auriez",
+     "t": 56.248
+    },
+    {
+     "w": "su,",
+     "t": 56.438
+    },
+    {
+     "w": "vous ?",
+     "t": 56.838
+    }
+   ]
+  },
+  {
+   "id": "16-nonsec",
+   "who": "avocat",
+   "text": "Non.",
+   "start": 57.428,
+   "dur": 0.473,
+   "words": [
+    {
+     "w": "Non.",
+     "t": 57.428
+    }
+   ]
+  },
+  {
+   "id": "17-troiscents",
+   "who": "procureur",
+   "text": "C'est l'école de trois cents enfants. Personne ne leur a demandé leur avis.",
+   "start": 58.151,
+   "dur": 3.25,
+   "words": [
+    {
+     "w": "C'est",
+     "t": 58.311
+    },
+    {
+     "w": "l'école",
+     "t": 58.471
+    },
+    {
+     "w": "de",
+     "t": 58.631
+    },
+    {
+     "w": "trois",
+     "t": 58.798
+    },
+    {
+     "w": "cents",
+     "t": 58.964
+    },
+    {
+     "w": "enfants.",
+     "t": 59.131
+    },
+    {
+     "w": "Personne",
+     "t": 59.911
+    },
+    {
+     "w": "ne",
+     "t": 60.251
+    },
+    {
+     "w": "leur",
+     "t": 60.331
+    },
+    {
+     "w": "a",
+     "t": 60.451
+    },
+    {
+     "w": "demandé",
+     "t": 60.531
+    },
+    {
+     "w": "leur",
+     "t": 60.831
+    },
+    {
+     "w": "avis.",
+     "t": 60.991
+    }
+   ]
+  },
+  {
+   "id": "18-avis",
+   "who": "narrateur",
+   "text": "Là, j'ai changé d'avis deux fois en trente secondes.",
+   "start": 61.651,
+   "dur": 2.43,
+   "words": [
+    {
+     "w": "Là,",
+     "t": 61.651
+    },
+    {
+     "w": "j'ai",
+     "t": 61.931
+    },
+    {
+     "w": "changé",
+     "t": 62.211
+    },
+    {
+     "w": "d'avis",
+     "t": 62.431
+    },
+    {
+     "w": "deux",
+     "t": 62.651
+    },
+    {
+     "w": "fois",
+     "t": 62.931
+    },
+    {
+     "w": "en",
+     "t": 63.131
+    },
+    {
+     "w": "trente",
+     "t": 63.321
+    },
+    {
+     "w": "secondes.",
+     "t": 63.511
+    }
+   ]
+  },
+  {
+   "id": "19-urne",
+   "who": "narrateur",
+   "text": "On a voté. J'ai mis mon papier dans l'urne, je peux plus le reprendre. Je te dirai pas ce que j'ai écrit.",
+   "start": 64.331,
+   "dur": 4.05,
+   "words": [
+    {
+     "w": "On",
+     "t": 64.331
+    },
+    {
+     "w": "a",
+     "t": 64.431
+    },
+    {
+     "w": "voté.",
+     "t": 64.551
+    },
+    {
+     "w": "J'ai",
+     "t": 64.811
+    },
+    {
+     "w": "mis",
+     "t": 65.071
+    },
+    {
+     "w": "mon",
+     "t": 65.331
+    },
+    {
+     "w": "papier",
+     "t": 65.471
+    },
+    {
+     "w": "dans",
+     "t": 65.691
+    },
+    {
+     "w": "l'urne,",
+     "t": 66.021
+    },
+    {
+     "w": "je",
+     "t": 66.351
+    },
+    {
+     "w": "peux",
+     "t": 66.391
+    },
+    {
+     "w": "plus",
+     "t": 66.491
+    },
+    {
+     "w": "le",
+     "t": 66.631
+    },
+    {
+     "w": "reprendre.",
+     "t": 66.711
+    },
+    {
+     "w": "Je",
+     "t": 67.211
+    },
+    {
+     "w": "te",
+     "t": 67.311
+    },
+    {
+     "w": "dirai",
+     "t": 67.371
+    },
+    {
+     "w": "pas",
+     "t": 67.611
+    },
+    {
+     "w": "ce",
+     "t": 67.711
+    },
+    {
+     "w": "que",
+     "t": 67.791
+    },
+    {
+     "w": "j'ai",
+     "t": 67.901
+    },
+    {
+     "w": "écrit.",
+     "t": 68.011
+    }
+   ]
+  },
+  {
+   "id": "20-toi",
+   "who": "narrateur",
+   "text": "Toi, tu es le juré numéro huit. Coupable, ou non coupable ?",
+   "start": 68.631,
+   "dur": 3.186,
+   "words": [
+    {
+     "w": "Toi,",
+     "t": 68.631
+    },
+    {
+     "w": "tu",
+     "t": 69.091
+    },
+    {
+     "w": "es",
+     "t": 69.171
+    },
+    {
+     "w": "le",
+     "t": 69.231
+    },
+    {
+     "w": "juré",
+     "t": 69.331
+    },
+    {
+     "w": "numéro",
+     "t": 69.591
+    },
+    {
+     "w": "huit.",
+     "t": 69.941
+    },
+    {
+     "w": "Coupable,",
+     "t": 70.291
+    },
+    {
+     "w": "ou",
+     "t": 70.691
+    },
+    {
+     "w": "non",
+     "t": 71.031
+    },
+    {
+     "w": "coupable ?",
+     "t": 71.231
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1172 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 69.95,
+ "lines": [
+  {
+   "id": "01-cartable",
+   "who": "narrateur",
+   "text": "Dans une école, chaque vendredi, une cuisinière glissait un repas dans le cartable de quatre enfants. Chez eux, du vendredi au lundi, il n'y avait rien à manger.",
+   "start": 0.25,
+   "dur": 6.14,
+   "words": [
+    {
+     "w": "Dans",
+     "t": 0.25
+    },
+    {
+     "w": "une",
+     "t": 0.39
+    },
+    {
+     "w": "école,",
+     "t": 0.53
+    },
+    {
+     "w": "chaque",
+     "t": 1.07
+    },
+    {
+     "w": "vendredi,",
+     "t": 1.15
+    },
+    {
+     "w": "une",
+     "t": 1.71
+    },
+    {
+     "w": "cuisinière",
+     "t": 1.79
+    },
+    {
+     "w": "glissait",
+     "t": 2.25
+    },
+    {
+     "w": "un",
+     "t": 2.51
+    },
+    {
+     "w": "repas",
+     "t": 2.59
+    },
+    {
+     "w": "dans",
+     "t": 2.85
+    },
+    {
+     "w": "le",
+     "t": 2.93
+    },
+    {
+     "w": "cartable",
+     "t": 3.01
+    },
+    {
+     "w": "de",
+     "t": 3.33
+    },
+    {
+     "w": "quatre",
+     "t": 3.49
+    },
+    {
+     "w": "enfants.",
+     "t": 3.65
+    },
+    {
+     "w": "Chez",
+     "t": 4.05
+    },
+    {
+     "w": "eux,",
+     "t": 4.25
+    },
+    {
+     "w": "du",
+     "t": 4.57
+    },
+    {
+     "w": "vendredi",
+     "t": 4.61
+    },
+    {
+     "w": "au",
+     "t": 4.95
+    },
+    {
+     "w": "lundi,",
+     "t": 5.01
+    },
+    {
+     "w": "il",
+     "t": 5.49
+    },
+    {
+     "w": "n'y",
+     "t": 5.57
+    },
+    {
+     "w": "avait",
+     "t": 5.65
+    },
+    {
+     "w": "rien",
+     "t": 5.67
+    },
+    {
+     "w": "à",
+     "t": 5.91
+    },
+    {
+     "w": "manger.",
+     "t": 6.01
+    }
+   ]
+  },
+  {
+   "id": "02-stocks",
+   "who": "narrateur",
+   "text": "Sur le cahier des stocks, elle écrivait : « périmé, jeté ». En un an : deux mille quatre cents barquettes.",
+   "start": 6.64,
+   "dur": 4.11,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 6.64
+    },
+    {
+     "w": "le",
+     "t": 6.76
+    },
+    {
+     "w": "cahier",
+     "t": 6.86
+    },
+    {
+     "w": "des",
+     "t": 7.06
+    },
+    {
+     "w": "stocks,",
+     "t": 7.12
+    },
+    {
+     "w": "elle",
+     "t": 7.5
+    },
+    {
+     "w": "écrivait : «",
+     "t": 7.6
+    },
+    {
+     "w": "périmé,",
+     "t": 8.14
+    },
+    {
+     "w": "jeté ».",
+     "t": 8.62
+    },
+    {
+     "w": "En",
+     "t": 9.0
+    },
+    {
+     "w": "un",
+     "t": 9.08
+    },
+    {
+     "w": "an :",
+     "t": 9.22
+    },
+    {
+     "w": "deux",
+     "t": 9.424
+    },
+    {
+     "w": "mille",
+     "t": 9.628
+    },
+    {
+     "w": "quatre",
+     "t": 9.832
+    },
+    {
+     "w": "cents",
+     "t": 10.036
+    },
+    {
+     "w": "barquettes.",
+     "t": 10.24
+    }
+   ]
+  },
+  {
+   "id": "03-fatou",
+   "who": "narrateur",
+   "text": "Elle s'appelle Fatou. Quarante-sept ans. Cuisinière à la cantine depuis vingt et un ans. Jugée pour vol, elle risque trois ans de prison.",
+   "start": 11.0,
+   "dur": 4.73,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.0
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.16
+    },
+    {
+     "w": "Fatou.",
+     "t": 11.32
+    },
+    {
+     "w": "Quarante-sept",
+     "t": 11.69
+    },
+    {
+     "w": "ans.",
+     "t": 12.06
+    },
+    {
+     "w": "Cuisinière",
+     "t": 12.34
+    },
+    {
+     "w": "à",
+     "t": 12.68
+    },
+    {
+     "w": "la",
+     "t": 12.74
+    },
+    {
+     "w": "cantine",
+     "t": 12.78
+    },
+    {
+     "w": "depuis",
+     "t": 13.08
+    },
+    {
+     "w": "vingt",
+     "t": 13.2
+    },
+    {
+     "w": "et",
+     "t": 13.32
+    },
+    {
+     "w": "un",
+     "t": 13.44
+    },
+    {
+     "w": "ans.",
+     "t": 13.56
+    },
+    {
+     "w": "Jugée",
+     "t": 13.9
+    },
+    {
+     "w": "pour",
+     "t": 14.16
+    },
+    {
+     "w": "vol,",
+     "t": 14.26
+    },
+    {
+     "w": "elle",
+     "t": 14.66
+    },
+    {
+     "w": "risque",
+     "t": 14.7
+    },
+    {
+     "w": "trois",
+     "t": 14.93
+    },
+    {
+     "w": "ans",
+     "t": 15.16
+    },
+    {
+     "w": "de",
+     "t": 15.28
+    },
+    {
+     "w": "prison.",
+     "t": 15.34
+    }
+   ]
+  },
+  {
+   "id": "04-mairie",
+   "who": "procureur",
+   "text": "Deux mille quatre cents barquettes. Sept mille huit cents euros, payés par la mairie. Donc par toutes les familles de l'école.",
+   "start": 15.98,
+   "dur": 4.95,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 16.164
+    },
+    {
+     "w": "mille",
+     "t": 16.348
+    },
+    {
+     "w": "quatre",
+     "t": 16.532
+    },
+    {
+     "w": "cents",
+     "t": 16.716
+    },
+    {
+     "w": "barquettes.",
+     "t": 16.9
+    },
+    {
+     "w": "Sept",
+     "t": 17.116
+    },
+    {
+     "w": "mille",
+     "t": 17.332
+    },
+    {
+     "w": "huit",
+     "t": 17.548
+    },
+    {
+     "w": "cents",
+     "t": 17.764
+    },
+    {
+     "w": "euros,",
+     "t": 17.98
+    },
+    {
+     "w": "payés",
+     "t": 18.35
+    },
+    {
+     "w": "par",
+     "t": 18.72
+    },
+    {
+     "w": "la",
+     "t": 18.84
+    },
+    {
+     "w": "mairie.",
+     "t": 18.94
+    },
+    {
+     "w": "Donc",
+     "t": 19.36
+    },
+    {
+     "w": "par",
+     "t": 19.48
+    },
+    {
+     "w": "toutes",
+     "t": 19.76
+    },
+    {
+     "w": "les",
+     "t": 19.96
+    },
+    {
+     "w": "familles",
+     "t": 20.12
+    },
+    {
+     "w": "de",
+     "t": 20.36
+    },
+    {
+     "w": "l'école.",
+     "t": 20.658
+    }
+   ]
+  },
+  {
+   "id": "05-carnet",
+   "who": "avocate",
+   "text": "Le lundi, la maîtresse les voyait arriver. Enzo, sept ans, reprenait trois fois de la soupe. Elle l'a noté dans son carnet, le quatorze octobre.",
+   "start": 21.18,
+   "dur": 5.64,
+   "words": [
+    {
+     "w": "Le",
+     "t": 21.18
+    },
+    {
+     "w": "lundi,",
+     "t": 21.28
+    },
+    {
+     "w": "la",
+     "t": 21.78
+    },
+    {
+     "w": "maîtresse",
+     "t": 21.86
+    },
+    {
+     "w": "les",
+     "t": 22.12
+    },
+    {
+     "w": "voyait",
+     "t": 22.24
+    },
+    {
+     "w": "arriver.",
+     "t": 22.46
+    },
+    {
+     "w": "Enzo,",
+     "t": 22.82
+    },
+    {
+     "w": "sept",
+     "t": 23.13
+    },
+    {
+     "w": "ans,",
+     "t": 23.44
+    },
+    {
+     "w": "reprenait",
+     "t": 23.78
+    },
+    {
+     "w": "trois",
+     "t": 24.1
+    },
+    {
+     "w": "fois",
+     "t": 24.28
+    },
+    {
+     "w": "de",
+     "t": 24.48
+    },
+    {
+     "w": "la",
+     "t": 24.58
+    },
+    {
+     "w": "soupe.",
+     "t": 24.66
+    },
+    {
+     "w": "Elle",
+     "t": 25.0
+    },
+    {
+     "w": "l'a",
+     "t": 25.09
+    },
+    {
+     "w": "noté",
+     "t": 25.18
+    },
+    {
+     "w": "dans",
+     "t": 25.38
+    },
+    {
+     "w": "son",
+     "t": 25.46
+    },
+    {
+     "w": "carnet,",
+     "t": 25.56
+    },
+    {
+     "w": "le",
+     "t": 25.84
+    },
+    {
+     "w": "quatorze",
+     "t": 26.07
+    },
+    {
+     "w": "octobre.",
+     "t": 26.3
+    }
+   ]
+  },
+  {
+   "id": "06-sabrina",
+   "who": "procureur",
+   "text": "En mars, la mairie compte les stocks. Il en manque. On accuse sa collègue, Sabrina, vingt-six ans. Elle est renvoyée.",
+   "start": 27.07,
+   "dur": 5.27,
+   "words": [
+    {
+     "w": "En",
+     "t": 27.07
+    },
+    {
+     "w": "mars,",
+     "t": 27.21
+    },
+    {
+     "w": "la",
+     "t": 27.73
+    },
+    {
+     "w": "mairie",
+     "t": 27.83
+    },
+    {
+     "w": "compte",
+     "t": 28.05
+    },
+    {
+     "w": "les",
+     "t": 28.25
+    },
+    {
+     "w": "stocks.",
+     "t": 28.41
+    },
+    {
+     "w": "Il",
+     "t": 28.93
+    },
+    {
+     "w": "en",
+     "t": 28.95
+    },
+    {
+     "w": "manque.",
+     "t": 29.05
+    },
+    {
+     "w": "On",
+     "t": 29.45
+    },
+    {
+     "w": "accuse",
+     "t": 29.53
+    },
+    {
+     "w": "sa",
+     "t": 29.77
+    },
+    {
+     "w": "collègue,",
+     "t": 29.97
+    },
+    {
+     "w": "Sabrina,",
+     "t": 30.47
+    },
+    {
+     "w": "vingt-six",
+     "t": 30.91
+    },
+    {
+     "w": "ans.",
+     "t": 31.35
+    },
+    {
+     "w": "Elle",
+     "t": 31.67
+    },
+    {
+     "w": "est",
+     "t": 31.75
+    },
+    {
+     "w": "renvoyée.",
+     "t": 31.79
+    }
+   ]
+  },
+  {
+   "id": "07-aveu",
+   "who": "avocate",
+   "text": "Renvoyée ? Et qui est allée tout avouer au maire, par écrit ? Fatou.",
+   "start": 32.59,
+   "dur": 2.86,
+   "words": [
+    {
+     "w": "Renvoyée ?",
+     "t": 32.82
+    },
+    {
+     "w": "Et",
+     "t": 33.05
+    },
+    {
+     "w": "qui",
+     "t": 33.25
+    },
+    {
+     "w": "est",
+     "t": 33.41
+    },
+    {
+     "w": "allée",
+     "t": 33.54
+    },
+    {
+     "w": "tout",
+     "t": 33.67
+    },
+    {
+     "w": "avouer",
+     "t": 33.84
+    },
+    {
+     "w": "au",
+     "t": 34.01
+    },
+    {
+     "w": "maire,",
+     "t": 34.13
+    },
+    {
+     "w": "par",
+     "t": 34.37
+    },
+    {
+     "w": "écrit ?",
+     "t": 34.59
+    },
+    {
+     "w": "Fatou.",
+     "t": 34.77
+    }
+   ]
+  },
+  {
+   "id": "08-dixneuf",
+   "who": "procureur",
+   "text": "Dix-neuf jours après. Dix-neuf jours où Sabrina cherchait du travail avec « faute grave » sur son dossier.",
+   "start": 35.7,
+   "dur": 5.08,
+   "words": [
+    {
+     "w": "Dix-neuf",
+     "t": 35.89
+    },
+    {
+     "w": "jours",
+     "t": 36.08
+    },
+    {
+     "w": "après.",
+     "t": 36.28
+    },
+    {
+     "w": "Dix-neuf",
+     "t": 36.64
+    },
+    {
+     "w": "jours",
+     "t": 37.0
+    },
+    {
+     "w": "où",
+     "t": 37.4
+    },
+    {
+     "w": "Sabrina",
+     "t": 37.64
+    },
+    {
+     "w": "cherchait",
+     "t": 37.94
+    },
+    {
+     "w": "du",
+     "t": 38.36
+    },
+    {
+     "w": "travail",
+     "t": 38.46
+    },
+    {
+     "w": "avec «",
+     "t": 38.74
+    },
+    {
+     "w": "faute",
+     "t": 39.0
+    },
+    {
+     "w": "grave »",
+     "t": 39.5
+    },
+    {
+     "w": "sur",
+     "t": 39.8
+    },
+    {
+     "w": "son",
+     "t": 40.16
+    },
+    {
+     "w": "dossier.",
+     "t": 40.32
+    }
+   ]
+  },
+  {
+   "id": "09-signalements",
+   "who": "avocate",
+   "text": "Ces enfants, quelqu'un d'autre les aidait ? Elle a fait deux signalements à l'assistante sociale. Réponse : « dossier en attente ».",
+   "start": 41.03,
+   "dur": 4.67,
+   "words": [
+    {
+     "w": "Ces",
+     "t": 41.03
+    },
+    {
+     "w": "enfants,",
+     "t": 41.19
+    },
+    {
+     "w": "quelqu'un",
+     "t": 41.463
+    },
+    {
+     "w": "d'autre",
+     "t": 41.737
+    },
+    {
+     "w": "les",
+     "t": 42.01
+    },
+    {
+     "w": "aidait ?",
+     "t": 42.15
+    },
+    {
+     "w": "Elle",
+     "t": 42.47
+    },
+    {
+     "w": "a",
+     "t": 42.53
+    },
+    {
+     "w": "fait",
+     "t": 42.63
+    },
+    {
+     "w": "deux",
+     "t": 42.73
+    },
+    {
+     "w": "signalements",
+     "t": 42.91
+    },
+    {
+     "w": "à",
+     "t": 43.31
+    },
+    {
+     "w": "l'assistante",
+     "t": 43.51
+    },
+    {
+     "w": "sociale.",
+     "t": 43.71
+    },
+    {
+     "w": "Réponse : «",
+     "t": 44.27
+    },
+    {
+     "w": "dossier",
+     "t": 44.73
+    },
+    {
+     "w": "en",
+     "t": 45.11
+    },
+    {
+     "w": "attente ».",
+     "t": 45.25
+    }
+   ]
+  },
+  {
+   "id": "10-reserve",
+   "who": "procureur",
+   "text": "Alors on attend, et on alerte encore. On ne se sert pas dans la réserve.",
+   "start": 45.95,
+   "dur": 3.2,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 45.95
+    },
+    {
+     "w": "on",
+     "t": 46.15
+    },
+    {
+     "w": "attend,",
+     "t": 46.35
+    },
+    {
+     "w": "et",
+     "t": 46.57
+    },
+    {
+     "w": "on",
+     "t": 46.87
+    },
+    {
+     "w": "alerte",
+     "t": 46.99
+    },
+    {
+     "w": "encore.",
+     "t": 47.57
+    },
+    {
+     "w": "On",
+     "t": 47.79
+    },
+    {
+     "w": "ne",
+     "t": 47.87
+    },
+    {
+     "w": "se",
+     "t": 47.95
+    },
+    {
+     "w": "sert",
+     "t": 48.05
+    },
+    {
+     "w": "pas",
+     "t": 48.21
+    },
+    {
+     "w": "dans",
+     "t": 48.39
+    },
+    {
+     "w": "la",
+     "t": 48.51
+    },
+    {
+     "w": "réserve.",
+     "t": 48.59
+    }
+   ]
+  },
+  {
+   "id": "11-rembourse",
+   "who": "avocate",
+   "text": "La réserve ? Elle rembourse la mairie. Cent euros par mois, sur un salaire de mille quatre cents.",
+   "start": 49.4,
+   "dur": 3.55,
+   "words": [
+    {
+     "w": "La",
+     "t": 49.4
+    },
+    {
+     "w": "réserve ?",
+     "t": 49.52
+    },
+    {
+     "w": "Elle",
+     "t": 49.96
+    },
+    {
+     "w": "rembourse",
+     "t": 50.1
+    },
+    {
+     "w": "la",
+     "t": 50.38
+    },
+    {
+     "w": "mairie.",
+     "t": 50.52
+    },
+    {
+     "w": "Cent",
+     "t": 50.753
+    },
+    {
+     "w": "euros",
+     "t": 50.987
+    },
+    {
+     "w": "par",
+     "t": 51.22
+    },
+    {
+     "w": "mois,",
+     "t": 51.4
+    },
+    {
+     "w": "sur",
+     "t": 51.58
+    },
+    {
+     "w": "un",
+     "t": 51.86
+    },
+    {
+     "w": "salaire",
+     "t": 51.96
+    },
+    {
+     "w": "de",
+     "t": 52.2
+    },
+    {
+     "w": "mille",
+     "t": 52.391
+    },
+    {
+     "w": "quatre",
+     "t": 52.582
+    },
+    {
+     "w": "cents.",
+     "t": 52.772
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Une collègue renvoyée à sa place. Dix-neuf jours de silence. Je requiers un an avec sursis.",
+   "start": 53.2,
+   "dur": 4.29,
+   "words": [
+    {
+     "w": "Une",
+     "t": 53.2
+    },
+    {
+     "w": "collègue",
+     "t": 53.34
+    },
+    {
+     "w": "renvoyée",
+     "t": 53.68
+    },
+    {
+     "w": "à",
+     "t": 54.06
+    },
+    {
+     "w": "sa",
+     "t": 54.1
+    },
+    {
+     "w": "place.",
+     "t": 54.2
+    },
+    {
+     "w": "Dix-neuf",
+     "t": 54.6
+    },
+    {
+     "w": "jours",
+     "t": 55.0
+    },
+    {
+     "w": "de",
+     "t": 55.24
+    },
+    {
+     "w": "silence.",
+     "t": 55.36
+    },
+    {
+     "w": "Je",
+     "t": 55.92
+    },
+    {
+     "w": "requiers",
+     "t": 56.15
+    },
+    {
+     "w": "un",
+     "t": 56.38
+    },
+    {
+     "w": "an",
+     "t": 56.6
+    },
+    {
+     "w": "avec",
+     "t": 56.78
+    },
+    {
+     "w": "sursis.",
+     "t": 56.98
+    }
+   ]
+  },
+  {
+   "id": "13-weekend",
+   "who": "avocate",
+   "text": "Un an avec sursis… pour quatre enfants qui ont mangé tous les week-ends.",
+   "start": 57.74,
+   "dur": 3.63,
+   "words": [
+    {
+     "w": "Un",
+     "t": 57.74
+    },
+    {
+     "w": "an",
+     "t": 57.92
+    },
+    {
+     "w": "avec",
+     "t": 58.1
+    },
+    {
+     "w": "sursis…",
+     "t": 58.26
+    },
+    {
+     "w": "pour",
+     "t": 58.76
+    },
+    {
+     "w": "quatre",
+     "t": 59.26
+    },
+    {
+     "w": "enfants",
+     "t": 59.52
+    },
+    {
+     "w": "qui",
+     "t": 59.86
+    },
+    {
+     "w": "ont",
+     "t": 60.04
+    },
+    {
+     "w": "mangé",
+     "t": 60.14
+    },
+    {
+     "w": "tous",
+     "t": 60.48
+    },
+    {
+     "w": "les",
+     "t": 60.66
+    },
+    {
+     "w": "week-ends.",
+     "t": 61.041
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 61.62,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 61.62
+    },
+    {
+     "w": "es",
+     "t": 61.76
+    },
+    {
+     "w": "le",
+     "t": 61.84
+    },
+    {
+     "w": "juré.",
+     "t": 61.92
+    },
+    {
+     "w": "Coupable…",
+     "t": 62.36
+    },
+    {
+     "w": "ou",
+     "t": 62.68
+    },
+    {
+     "w": "non",
+     "t": 63.04
+    },
+    {
+     "w": "coupable ?",
+     "t": 63.22
+    },
+    {
+     "w": "Écris",
+     "t": 63.84
+    },
+    {
+     "w": "ton",
+     "t": 64.02
+    },
+    {
+     "w": "verdict",
+     "t": 64.1
+    },
+    {
+     "w": "en",
+     "t": 64.32
+    },
+    {
+     "w": "commentaire,",
+     "t": 64.48
+    },
+    {
+     "w": "et",
+     "t": 64.98
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 65.33
+    },
+    {
+     "w": "le",
+     "t": 65.68
+    },
+    {
+     "w": "verdict",
+     "t": 65.72
+    },
+    {
+     "w": "tombe",
+     "t": 66.0
+    },
+    {
+     "w": "demain.",
+     "t": 66.4
+    }
+   ]
+  }
+ ]
+}

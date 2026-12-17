@@ -1,0 +1,1268 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 75.11,
+ "lines": [
+  {
+   "id": "01-coursive",
+   "who": "narrateur",
+   "text": "En mars, un détenu a passé un appel de trois minutes. Pas au parloir : avec le portable d'un surveillant.",
+   "start": 0.25,
+   "dur": 4.52,
+   "words": [
+    {
+     "w": "En",
+     "t": 0.25
+    },
+    {
+     "w": "mars,",
+     "t": 0.35
+    },
+    {
+     "w": "un",
+     "t": 0.87
+    },
+    {
+     "w": "détenu",
+     "t": 0.97
+    },
+    {
+     "w": "a",
+     "t": 1.27
+    },
+    {
+     "w": "passé",
+     "t": 1.35
+    },
+    {
+     "w": "un",
+     "t": 1.55
+    },
+    {
+     "w": "appel",
+     "t": 1.67
+    },
+    {
+     "w": "de",
+     "t": 1.87
+    },
+    {
+     "w": "trois",
+     "t": 2.05
+    },
+    {
+     "w": "minutes.",
+     "t": 2.23
+    },
+    {
+     "w": "Pas",
+     "t": 2.73
+    },
+    {
+     "w": "au",
+     "t": 2.81
+    },
+    {
+     "w": "parloir :",
+     "t": 2.91
+    },
+    {
+     "w": "avec",
+     "t": 3.45
+    },
+    {
+     "w": "le",
+     "t": 3.59
+    },
+    {
+     "w": "portable",
+     "t": 3.75
+    },
+    {
+     "w": "d'un",
+     "t": 4.0
+    },
+    {
+     "w": "surveillant.",
+     "t": 4.25
+    }
+   ]
+  },
+  {
+   "id": "02-quatorze",
+   "who": "narrateur",
+   "text": "Puis tous les dimanches. Quatorze appels en six mois, toujours au même numéro : un foyer de l'enfance.",
+   "start": 5.07,
+   "dur": 4.273,
+   "words": [
+    {
+     "w": "Puis",
+     "t": 5.07
+    },
+    {
+     "w": "tous",
+     "t": 5.23
+    },
+    {
+     "w": "les",
+     "t": 5.49
+    },
+    {
+     "w": "dimanches.",
+     "t": 5.59
+    },
+    {
+     "w": "Quatorze",
+     "t": 5.98
+    },
+    {
+     "w": "appels",
+     "t": 6.37
+    },
+    {
+     "w": "en",
+     "t": 6.73
+    },
+    {
+     "w": "six",
+     "t": 6.86
+    },
+    {
+     "w": "mois,",
+     "t": 6.99
+    },
+    {
+     "w": "toujours",
+     "t": 7.33
+    },
+    {
+     "w": "au",
+     "t": 7.53
+    },
+    {
+     "w": "même",
+     "t": 7.7
+    },
+    {
+     "w": "numéro :",
+     "t": 7.87
+    },
+    {
+     "w": "un",
+     "t": 8.35
+    },
+    {
+     "w": "foyer",
+     "t": 8.43
+    },
+    {
+     "w": "de",
+     "t": 8.71
+    },
+    {
+     "w": "l'enfance.",
+     "t": 9.026
+    }
+   ]
+  },
+  {
+   "id": "03-fabrice",
+   "who": "narrateur",
+   "text": "Il s'appelle Fabrice. Trente-huit ans. Onze ans de maison d'arrêt. Aujourd'hui, il est jugé pour remise illicite d'objet à un détenu.",
+   "start": 9.893,
+   "dur": 5.47,
+   "words": [
+    {
+     "w": "Il",
+     "t": 9.893
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.083
+    },
+    {
+     "w": "Fabrice.",
+     "t": 10.273
+    },
+    {
+     "w": "Trente-huit",
+     "t": 10.723
+    },
+    {
+     "w": "ans.",
+     "t": 11.173
+    },
+    {
+     "w": "Onze",
+     "t": 11.433
+    },
+    {
+     "w": "ans",
+     "t": 11.693
+    },
+    {
+     "w": "de",
+     "t": 11.833
+    },
+    {
+     "w": "maison",
+     "t": 11.913
+    },
+    {
+     "w": "d'arrêt.",
+     "t": 12.32
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 12.726
+    },
+    {
+     "w": "il",
+     "t": 13.133
+    },
+    {
+     "w": "est",
+     "t": 13.213
+    },
+    {
+     "w": "jugé",
+     "t": 13.293
+    },
+    {
+     "w": "pour",
+     "t": 13.533
+    },
+    {
+     "w": "remise",
+     "t": 13.818
+    },
+    {
+     "w": "illicite",
+     "t": 14.103
+    },
+    {
+     "w": "d'objet",
+     "t": 14.388
+    },
+    {
+     "w": "à",
+     "t": 14.673
+    },
+    {
+     "w": "un",
+     "t": 14.813
+    },
+    {
+     "w": "détenu.",
+     "t": 14.893
+    }
+   ]
+  },
+  {
+   "id": "04-porte",
+   "who": "procureur",
+   "text": "Un portable en détention, ce n'est pas un portable. C'est une porte. Et celui qui l'ouvre ne choisit pas ce qui passe derrière.",
+   "start": 15.963,
+   "dur": 4.79,
+   "words": [
+    {
+     "w": "Un",
+     "t": 15.963
+    },
+    {
+     "w": "portable",
+     "t": 16.083
+    },
+    {
+     "w": "en",
+     "t": 16.343
+    },
+    {
+     "w": "détention,",
+     "t": 16.463
+    },
+    {
+     "w": "ce",
+     "t": 16.863
+    },
+    {
+     "w": "n'est",
+     "t": 17.083
+    },
+    {
+     "w": "pas",
+     "t": 17.303
+    },
+    {
+     "w": "un",
+     "t": 17.383
+    },
+    {
+     "w": "portable.",
+     "t": 17.523
+    },
+    {
+     "w": "C'est",
+     "t": 17.813
+    },
+    {
+     "w": "une",
+     "t": 18.103
+    },
+    {
+     "w": "porte.",
+     "t": 18.223
+    },
+    {
+     "w": "Et",
+     "t": 18.483
+    },
+    {
+     "w": "celui",
+     "t": 18.703
+    },
+    {
+     "w": "qui",
+     "t": 18.883
+    },
+    {
+     "w": "l'ouvre",
+     "t": 19.133
+    },
+    {
+     "w": "ne",
+     "t": 19.383
+    },
+    {
+     "w": "choisit",
+     "t": 19.523
+    },
+    {
+     "w": "pas",
+     "t": 19.863
+    },
+    {
+     "w": "ce",
+     "t": 19.963
+    },
+    {
+     "w": "qui",
+     "t": 20.043
+    },
+    {
+     "w": "passe",
+     "t": 20.123
+    },
+    {
+     "w": "derrière.",
+     "t": 20.263
+    }
+   ]
+  },
+  {
+   "id": "05-ayoub",
+   "who": "avocate",
+   "text": "À l'autre bout du fil, un garçon de neuf ans. Son petit frère. Placé. Quatre mois sans adresser la parole à qui que ce soit.",
+   "start": 21.103,
+   "dur": 5.06,
+   "words": [
+    {
+     "w": "À",
+     "t": 21.103
+    },
+    {
+     "w": "l'autre",
+     "t": 21.223
+    },
+    {
+     "w": "bout",
+     "t": 21.343
+    },
+    {
+     "w": "du",
+     "t": 21.503
+    },
+    {
+     "w": "fil,",
+     "t": 21.603
+    },
+    {
+     "w": "un",
+     "t": 22.103
+    },
+    {
+     "w": "garçon",
+     "t": 22.183
+    },
+    {
+     "w": "de",
+     "t": 22.443
+    },
+    {
+     "w": "neuf",
+     "t": 22.583
+    },
+    {
+     "w": "ans.",
+     "t": 22.723
+    },
+    {
+     "w": "Son",
+     "t": 22.983
+    },
+    {
+     "w": "petit",
+     "t": 23.063
+    },
+    {
+     "w": "frère.",
+     "t": 23.203
+    },
+    {
+     "w": "Placé.",
+     "t": 23.563
+    },
+    {
+     "w": "Quatre",
+     "t": 23.803
+    },
+    {
+     "w": "mois",
+     "t": 24.043
+    },
+    {
+     "w": "sans",
+     "t": 24.343
+    },
+    {
+     "w": "adresser",
+     "t": 24.603
+    },
+    {
+     "w": "la",
+     "t": 24.943
+    },
+    {
+     "w": "parole",
+     "t": 25.083
+    },
+    {
+     "w": "à",
+     "t": 25.343
+    },
+    {
+     "w": "qui",
+     "t": 25.523
+    },
+    {
+     "w": "que",
+     "t": 25.663
+    },
+    {
+     "w": "ce",
+     "t": 25.743
+    },
+    {
+     "w": "soit.",
+     "t": 25.863
+    }
+   ]
+  },
+  {
+   "id": "06-adresse",
+   "who": "procureur",
+   "text": "Au quatorzième appel, une adresse est sortie de cette cellule. Celle du témoin qui avait fait condamner ce détenu.",
+   "start": 26.513,
+   "dur": 4.25,
+   "words": [
+    {
+     "w": "Au",
+     "t": 26.513
+    },
+    {
+     "w": "quatorzième",
+     "t": 26.753
+    },
+    {
+     "w": "appel,",
+     "t": 27.003
+    },
+    {
+     "w": "une",
+     "t": 27.503
+    },
+    {
+     "w": "adresse",
+     "t": 27.623
+    },
+    {
+     "w": "est",
+     "t": 27.883
+    },
+    {
+     "w": "sortie",
+     "t": 27.963
+    },
+    {
+     "w": "de",
+     "t": 28.223
+    },
+    {
+     "w": "cette",
+     "t": 28.343
+    },
+    {
+     "w": "cellule.",
+     "t": 28.463
+    },
+    {
+     "w": "Celle",
+     "t": 28.963
+    },
+    {
+     "w": "du",
+     "t": 29.103
+    },
+    {
+     "w": "témoin",
+     "t": 29.243
+    },
+    {
+     "w": "qui",
+     "t": 29.643
+    },
+    {
+     "w": "avait",
+     "t": 29.723
+    },
+    {
+     "w": "fait",
+     "t": 29.843
+    },
+    {
+     "w": "condamner",
+     "t": 29.983
+    },
+    {
+     "w": "ce",
+     "t": 30.323
+    },
+    {
+     "w": "détenu.",
+     "t": 30.403
+    }
+   ]
+  },
+  {
+   "id": "07-touche",
+   "who": "avocate",
+   "text": "Ce témoin n'a pas reçu un coup. Pas une vitre cassée. Pas une lettre.",
+   "start": 31.113,
+   "dur": 3.02,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 31.113
+    },
+    {
+     "w": "témoin",
+     "t": 31.253
+    },
+    {
+     "w": "n'a",
+     "t": 31.473
+    },
+    {
+     "w": "pas",
+     "t": 31.693
+    },
+    {
+     "w": "reçu",
+     "t": 31.813
+    },
+    {
+     "w": "un",
+     "t": 32.093
+    },
+    {
+     "w": "coup.",
+     "t": 32.193
+    },
+    {
+     "w": "Pas",
+     "t": 32.493
+    },
+    {
+     "w": "une",
+     "t": 32.593
+    },
+    {
+     "w": "vitre",
+     "t": 32.773
+    },
+    {
+     "w": "cassée.",
+     "t": 33.033
+    },
+    {
+     "w": "Pas",
+     "t": 33.473
+    },
+    {
+     "w": "une",
+     "t": 33.573
+    },
+    {
+     "w": "lettre.",
+     "t": 33.713
+    }
+   ]
+  },
+  {
+   "id": "08-poche",
+   "who": "procureur",
+   "text": "Monsieur, ce téléphone, vous l'avez sorti de votre poche en connaissance de cause.",
+   "start": 34.583,
+   "dur": 3.27,
+   "words": [
+    {
+     "w": "Monsieur,",
+     "t": 34.583
+    },
+    {
+     "w": "ce",
+     "t": 35.083
+    },
+    {
+     "w": "téléphone,",
+     "t": 35.223
+    },
+    {
+     "w": "vous",
+     "t": 35.883
+    },
+    {
+     "w": "l'avez",
+     "t": 36.013
+    },
+    {
+     "w": "sorti",
+     "t": 36.143
+    },
+    {
+     "w": "de",
+     "t": 36.383
+    },
+    {
+     "w": "votre",
+     "t": 36.403
+    },
+    {
+     "w": "poche",
+     "t": 36.523
+    },
+    {
+     "w": "en",
+     "t": 36.863
+    },
+    {
+     "w": "connaissance",
+     "t": 36.923
+    },
+    {
+     "w": "de",
+     "t": 37.263
+    },
+    {
+     "w": "cause.",
+     "t": 37.383
+    }
+   ]
+  },
+  {
+   "id": "09-oui",
+   "who": "accusee",
+   "text": "Oui.",
+   "start": 38.153,
+   "dur": 0.619,
+   "words": [
+    {
+     "w": "Oui.",
+     "t": 38.153
+    }
+   ]
+  },
+  {
+   "id": "10-minutes",
+   "who": "procureur",
+   "text": "Et vous saviez ce qu'un détenu peut faire de trois minutes.",
+   "start": 39.072,
+   "dur": 2.124,
+   "words": [
+    {
+     "w": "Et",
+     "t": 39.072
+    },
+    {
+     "w": "vous",
+     "t": 39.152
+    },
+    {
+     "w": "saviez",
+     "t": 39.232
+    },
+    {
+     "w": "ce",
+     "t": 39.492
+    },
+    {
+     "w": "qu'un",
+     "t": 39.632
+    },
+    {
+     "w": "détenu",
+     "t": 39.772
+    },
+    {
+     "w": "peut",
+     "t": 40.092
+    },
+    {
+     "w": "faire",
+     "t": 40.212
+    },
+    {
+     "w": "de",
+     "t": 40.392
+    },
+    {
+     "w": "trois",
+     "t": 40.492
+    },
+    {
+     "w": "minutes.",
+     "t": 40.692
+    }
+   ]
+  },
+  {
+   "id": "11-aussi",
+   "who": "accusee",
+   "text": "Ça aussi.",
+   "start": 41.496,
+   "dur": 0.729,
+   "words": [
+    {
+     "w": "Ça",
+     "t": 41.496
+    },
+    {
+     "w": "aussi.",
+     "t": 41.716
+    }
+   ]
+  },
+  {
+   "id": "12-parloir",
+   "who": "procureur",
+   "text": "Alors pourquoi ne pas être passé par un parloir exceptionnel ?",
+   "start": 42.575,
+   "dur": 2.725,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 42.575
+    },
+    {
+     "w": "pourquoi",
+     "t": 42.735
+    },
+    {
+     "w": "ne",
+     "t": 43.175
+    },
+    {
+     "w": "pas",
+     "t": 43.335
+    },
+    {
+     "w": "être",
+     "t": 43.455
+    },
+    {
+     "w": "passé",
+     "t": 43.595
+    },
+    {
+     "w": "par",
+     "t": 43.875
+    },
+    {
+     "w": "un",
+     "t": 44.075
+    },
+    {
+     "w": "parloir",
+     "t": 44.175
+    },
+    {
+     "w": "exceptionnel ?",
+     "t": 44.515
+    }
+   ]
+  },
+  {
+   "id": "13-delai",
+   "who": "accusee",
+   "text": "J'ai monté le dossier. On m'a dit qu'il fallait l'accord du juge d'application des peines. Qu'il y en avait pour quatre mois.",
+   "start": 45.6,
+   "dur": 5.18,
+   "words": [
+    {
+     "w": "J'ai",
+     "t": 45.7
+    },
+    {
+     "w": "monté",
+     "t": 45.8
+    },
+    {
+     "w": "le",
+     "t": 46.04
+    },
+    {
+     "w": "dossier.",
+     "t": 46.1
+    },
+    {
+     "w": "On",
+     "t": 46.8
+    },
+    {
+     "w": "m'a",
+     "t": 46.92
+    },
+    {
+     "w": "dit",
+     "t": 47.04
+    },
+    {
+     "w": "qu'il",
+     "t": 47.17
+    },
+    {
+     "w": "fallait",
+     "t": 47.3
+    },
+    {
+     "w": "l'accord",
+     "t": 47.54
+    },
+    {
+     "w": "du",
+     "t": 47.78
+    },
+    {
+     "w": "juge",
+     "t": 48.0
+    },
+    {
+     "w": "d'application",
+     "t": 48.38
+    },
+    {
+     "w": "des",
+     "t": 48.76
+    },
+    {
+     "w": "peines.",
+     "t": 48.88
+    },
+    {
+     "w": "Qu'il",
+     "t": 49.28
+    },
+    {
+     "w": "y",
+     "t": 49.68
+    },
+    {
+     "w": "en",
+     "t": 49.76
+    },
+    {
+     "w": "avait",
+     "t": 49.78
+    },
+    {
+     "w": "pour",
+     "t": 49.96
+    },
+    {
+     "w": "quatre",
+     "t": 50.1
+    },
+    {
+     "w": "mois.",
+     "t": 50.32
+    }
+   ]
+  },
+  {
+   "id": "14-famille",
+   "who": "procureur",
+   "text": "Et cette famille qui a déménagé en trois semaines ? Qui a décidé à leur place ?",
+   "start": 51.23,
+   "dur": 2.891,
+   "words": [
+    {
+     "w": "Et",
+     "t": 51.23
+    },
+    {
+     "w": "cette",
+     "t": 51.33
+    },
+    {
+     "w": "famille",
+     "t": 51.47
+    },
+    {
+     "w": "qui",
+     "t": 51.73
+    },
+    {
+     "w": "a",
+     "t": 51.95
+    },
+    {
+     "w": "déménagé",
+     "t": 52.05
+    },
+    {
+     "w": "en",
+     "t": 52.41
+    },
+    {
+     "w": "trois",
+     "t": 52.47
+    },
+    {
+     "w": "semaines ?",
+     "t": 52.59
+    },
+    {
+     "w": "Qui",
+     "t": 53.07
+    },
+    {
+     "w": "a",
+     "t": 53.15
+    },
+    {
+     "w": "décidé",
+     "t": 53.25
+    },
+    {
+     "w": "à",
+     "t": 53.47
+    },
+    {
+     "w": "leur",
+     "t": 53.61
+    },
+    {
+     "w": "place ?",
+     "t": 53.67
+    }
+   ]
+  },
+  {
+   "id": "15-moi",
+   "who": "accusee",
+   "text": "Pas eux. Moi.",
+   "start": 54.471,
+   "dur": 1.278,
+   "words": [
+    {
+     "w": "Pas",
+     "t": 54.471
+    },
+    {
+     "w": "eux.",
+     "t": 54.631
+    },
+    {
+     "w": "Moi.",
+     "t": 55.211
+    }
+   ]
+  },
+  {
+   "id": "16-peine",
+   "who": "procureur",
+   "text": "Le code ne prévoit pas d'exception pour les bonnes intentions. Trois ans. Quarante-cinq mille euros. Et la révocation.",
+   "start": 56.249,
+   "dur": 4.22,
+   "words": [
+    {
+     "w": "Le",
+     "t": 56.249
+    },
+    {
+     "w": "code",
+     "t": 56.349
+    },
+    {
+     "w": "ne",
+     "t": 56.569
+    },
+    {
+     "w": "prévoit",
+     "t": 56.749
+    },
+    {
+     "w": "pas",
+     "t": 57.049
+    },
+    {
+     "w": "d'exception",
+     "t": 57.279
+    },
+    {
+     "w": "pour",
+     "t": 57.509
+    },
+    {
+     "w": "les",
+     "t": 57.669
+    },
+    {
+     "w": "bonnes",
+     "t": 57.769
+    },
+    {
+     "w": "intentions.",
+     "t": 57.949
+    },
+    {
+     "w": "Trois",
+     "t": 58.289
+    },
+    {
+     "w": "ans.",
+     "t": 58.629
+    },
+    {
+     "w": "Quarante-cinq",
+     "t": 58.889
+    },
+    {
+     "w": "mille",
+     "t": 59.149
+    },
+    {
+     "w": "euros.",
+     "t": 59.409
+    },
+    {
+     "w": "Et",
+     "t": 59.569
+    },
+    {
+     "w": "la",
+     "t": 59.789
+    },
+    {
+     "w": "révocation.",
+     "t": 59.849
+    }
+   ]
+  },
+  {
+   "id": "17-fugues",
+   "who": "avocate",
+   "text": "De novembre à février, Ayoub a fugué quatre fois de son foyer. Depuis le premier appel : plus une seule.",
+   "start": 60.869,
+   "dur": 4.71,
+   "words": [
+    {
+     "w": "De",
+     "t": 60.869
+    },
+    {
+     "w": "novembre",
+     "t": 61.009
+    },
+    {
+     "w": "à",
+     "t": 61.369
+    },
+    {
+     "w": "février,",
+     "t": 61.429
+    },
+    {
+     "w": "Ayoub",
+     "t": 61.729
+    },
+    {
+     "w": "a",
+     "t": 62.029
+    },
+    {
+     "w": "fugué",
+     "t": 62.329
+    },
+    {
+     "w": "quatre",
+     "t": 62.629
+    },
+    {
+     "w": "fois",
+     "t": 62.829
+    },
+    {
+     "w": "de",
+     "t": 63.109
+    },
+    {
+     "w": "son",
+     "t": 63.209
+    },
+    {
+     "w": "foyer.",
+     "t": 63.309
+    },
+    {
+     "w": "Depuis",
+     "t": 63.729
+    },
+    {
+     "w": "le",
+     "t": 63.909
+    },
+    {
+     "w": "premier",
+     "t": 64.049
+    },
+    {
+     "w": "appel :",
+     "t": 64.249
+    },
+    {
+     "w": "plus",
+     "t": 64.749
+    },
+    {
+     "w": "une",
+     "t": 64.929
+    },
+    {
+     "w": "seule.",
+     "t": 65.149
+    }
+   ]
+  },
+  {
+   "id": "18-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi : une nouvelle affaire chaque jour à midi trente.",
+   "start": 66.179,
+   "dur": 6.33,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 66.179
+    },
+    {
+     "w": "es",
+     "t": 66.339
+    },
+    {
+     "w": "le",
+     "t": 66.419
+    },
+    {
+     "w": "juré.",
+     "t": 66.499
+    },
+    {
+     "w": "Coupable…",
+     "t": 66.959
+    },
+    {
+     "w": "ou",
+     "t": 67.319
+    },
+    {
+     "w": "non",
+     "t": 67.699
+    },
+    {
+     "w": "coupable ?",
+     "t": 67.899
+    },
+    {
+     "w": "Écris",
+     "t": 68.479
+    },
+    {
+     "w": "ton",
+     "t": 68.699
+    },
+    {
+     "w": "verdict",
+     "t": 68.799
+    },
+    {
+     "w": "en",
+     "t": 68.999
+    },
+    {
+     "w": "commentaire.",
+     "t": 69.179
+    },
+    {
+     "w": "Et",
+     "t": 69.659
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 70.029
+    },
+    {
+     "w": "une",
+     "t": 70.399
+    },
+    {
+     "w": "nouvelle",
+     "t": 70.479
+    },
+    {
+     "w": "affaire",
+     "t": 70.659
+    },
+    {
+     "w": "chaque",
+     "t": 71.099
+    },
+    {
+     "w": "jour",
+     "t": 71.359
+    },
+    {
+     "w": "à",
+     "t": 71.639
+    },
+    {
+     "w": "midi",
+     "t": 71.859
+    },
+    {
+     "w": "trente.",
+     "t": 72.2
+    }
+   ]
+  }
+ ]
+}

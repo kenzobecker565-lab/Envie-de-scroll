@@ -1,0 +1,92 @@
+{
+  "_doc": "« Le dépôt » (affaire fictive). Tout un hiver, une conductrice de bus a fait dormir une sans-abri de 71 ans dans son bus, au dépôt, chauffage allumé, en écrivant « bus vide » sur sa feuille de service. Écrite pour être comprise dès la première phrase. Le procureur a un innocent nommé : M. Tessier, le gardien de nuit, accusé du vol de gasoil et mis à pied trois semaines sans salaire.",
+  "voices": {
+    "narrateur": {
+      "name": "Nicolas - Narrator",
+      "voice_id": "aQROLel5sQbj1vuIVi6B",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "Paul K — Deep French Narrator",
+      "voice_id": "5l4ttmr4SKNgi0HnOelT",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "Ilan - Amical et professionnel",
+      "voice_id": "ozVFcYMzEYF561D1IKA0",
+      "file": "media/avocate.wav"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-hiver",
+      "who": "narrateur",
+      "text": "Tout un hiver, une conductrice de bus a fait dormir une sans-abri dans son bus. Au dépôt. Chauffage allumé."
+    },
+    {
+      "id": "02-feuille",
+      "who": "narrateur",
+      "text": "Le soir, sur sa feuille de service, elle écrivait : bus vide. Au fond, sous une couverture, dormait une femme de soixante et onze ans."
+    },
+    {
+      "id": "03-valerie",
+      "who": "narrateur",
+      "text": "Elle s'appelle Valérie. Quarante-sept ans. Conductrice depuis dix-neuf ans. Jugée pour vol de carburant, elle risque trois ans de prison."
+    },
+    {
+      "id": "04-gasoil",
+      "who": "procureur",
+      "text": "Quatre-vingt-dix nuits, moteur allumé pour chauffer. Mille huit cents litres de gasoil. Payés par la ville."
+    },
+    {
+      "id": "05-banc",
+      "who": "avocate",
+      "text": "Payés par la ville ? Cet hiver-là, il a fait moins six. Avant le bus, cette femme, Madame Perrin, dormait sur le banc de l'arrêt."
+    },
+    {
+      "id": "06-gardien",
+      "who": "procureur",
+      "text": "Et quand le gasoil a disparu, on a accusé le gardien de nuit. Monsieur Tessier. Trois semaines de mise à pied. Sans salaire."
+    },
+    {
+      "id": "07-aveu",
+      "who": "avocate",
+      "text": "Le jour où Valérie l'a appris, elle est allée tout avouer à son chef. Dès le lendemain matin."
+    },
+    {
+      "id": "08-portes",
+      "who": "procureur",
+      "text": "Moteur allumé, portes fermées, toute la nuit. Une fuite d'échappement, et cette femme ne se réveillait pas."
+    },
+    {
+      "id": "09-detecteur",
+      "who": "avocate",
+      "text": "Un détecteur de gaz, acheté avec son propre argent, était accroché au-dessus de la banquette. Il n'a jamais sonné."
+    },
+    {
+      "id": "10-pasteur",
+      "who": "procureur",
+      "text": "Il y a un foyer rue Pasteur, à quatre kilomètres. Elle pouvait l'y conduire. Elle a préféré voler."
+    },
+    {
+      "id": "11-complet",
+      "who": "avocate",
+      "text": "Le foyer de la rue Pasteur ? Elles y sont allées ensemble, le premier soir. Complet. Tout l'hiver."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Mille huit cents litres. Un innocent puni à sa place. Je requiers huit mois avec sursis."
+    },
+    {
+      "id": "13-froid",
+      "who": "avocate",
+      "text": "Huit mois avec sursis… pour une femme qui n'est pas morte de froid."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire."
+    }
+  ]
+}

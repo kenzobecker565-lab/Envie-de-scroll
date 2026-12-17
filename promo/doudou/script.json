@@ -1,0 +1,95 @@
+{
+ "_doc": "« Le micro dans le doudou » (affaire fictive, recette v2). Voix ElevenLabs : Nicolas, Paul K, Ilan.",
+ "voices": {
+  "narrateur": {
+   "name": "narrateur",
+   "file": "media/narrateur.wav"
+  },
+  "procureur": {
+   "name": "procureur",
+   "file": "media/procureur.wav"
+  },
+  "avocate": {
+   "name": "avocate",
+   "file": "media/avocate.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "01-micro",
+   "who": "narrateur",
+   "text": "Pendant trois semaines, une mère a espionné la crèche de son fils. Elle avait cousu un micro dans son doudou. Et ce qu'elle a entendu… Aujourd'hui, c'est elle qu'on juge.",
+   "gap": 0
+  },
+  {
+   "id": "02-enregistrement",
+   "who": "narrateur",
+   "text": "Sur l'enregistrement, une voix d'adulte : « Tu pues. Personne ne veut jouer avec toi. » Puis une porte qui se ferme… et un petit garçon qui pleure dans le noir."
+  },
+  {
+   "id": "03-aurelie",
+   "who": "narrateur",
+   "text": "Elle s'appelle Aurélie. Trente et un ans. Maman de Noé, trois ans. Jamais un problème avec la crèche. Aujourd'hui, elle est jugée pour atteinte à la vie privée."
+  },
+  {
+   "id": "04-onze",
+   "who": "procureur",
+   "text": "Elle a enregistré des adultes, et onze autres enfants, sans l'accord de personne. Pendant trois semaines."
+  },
+  {
+   "id": "05-invente",
+   "who": "avocate",
+   "text": "Elle avait prévenu la directrice. Deux fois. On lui a répondu qu'un enfant de trois ans, ça invente."
+  },
+  {
+   "id": "06-mouchard",
+   "who": "procureur",
+   "text": "Alors on porte plainte. On ne transforme pas un doudou en mouchard."
+  },
+  {
+   "id": "07-preuve",
+   "who": "avocate",
+   "text": "Porter plainte avec quoi ? La parole d'un enfant de trois ans contre celle d'une professionnelle ? Ce micro, c'était sa seule preuve."
+  },
+  {
+   "id": "08-facebook",
+   "who": "procureur",
+   "text": "Et ensuite ? Elle a posté l'enregistrement sur le groupe des parents. Deux mille membres."
+  },
+  {
+   "id": "09-suspendue",
+   "who": "avocate",
+   "text": "Parce que la crèche refusait toujours d'agir. Quarante-huit heures plus tard, l'auxiliaire était suspendue."
+  },
+  {
+   "id": "10-menacee",
+   "who": "procureur",
+   "text": "Suspendue… et menacée de mort. Son adresse a circulé. Elle a dû déménager. Sans aucun procès."
+  },
+  {
+   "id": "11-familles",
+   "who": "avocate",
+   "text": "Après ça, quatre autres familles ont témoigné. Quatre autres enfants qui pleuraient chaque matin."
+  },
+  {
+   "id": "12-amende",
+   "who": "procureur",
+   "text": "Elle risque deux ans de prison et quarante-cinq mille euros d'amende."
+  },
+  {
+   "id": "13-ecoute",
+   "who": "avocate",
+   "text": "Deux ans… pour avoir écouté son fils. Quand personne d'autre ne voulait l'entendre."
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Un : relaxe. Deux : coupable, sans prison. Trois : prison. Écris ton chiffre en commentaire."
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais."
+  }
+ ]
+}

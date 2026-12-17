@@ -1,0 +1,1324 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 75.72,
+ "lines": [
+  {
+   "id": "01-urgences",
+   "who": "narrateur",
+   "text": "Aux urgences, une infirmière a mis un bracelet rouge au poignet d'une petite fille de six ans. Rouge, c'est l'urgence vitale : elle est passée devant quarante personnes.",
+   "start": 0.25,
+   "dur": 6.034,
+   "words": [
+    {
+     "w": "Aux",
+     "t": 0.25
+    },
+    {
+     "w": "urgences,",
+     "t": 0.41
+    },
+    {
+     "w": "une",
+     "t": 0.91
+    },
+    {
+     "w": "infirmière",
+     "t": 1.01
+    },
+    {
+     "w": "a",
+     "t": 1.41
+    },
+    {
+     "w": "mis",
+     "t": 1.49
+    },
+    {
+     "w": "un",
+     "t": 1.53
+    },
+    {
+     "w": "bracelet",
+     "t": 1.63
+    },
+    {
+     "w": "rouge",
+     "t": 1.83
+    },
+    {
+     "w": "au",
+     "t": 2.15
+    },
+    {
+     "w": "poignet",
+     "t": 2.29
+    },
+    {
+     "w": "d'une",
+     "t": 2.47
+    },
+    {
+     "w": "petite",
+     "t": 2.65
+    },
+    {
+     "w": "fille",
+     "t": 2.83
+    },
+    {
+     "w": "de",
+     "t": 3.03
+    },
+    {
+     "w": "six",
+     "t": 3.18
+    },
+    {
+     "w": "ans.",
+     "t": 3.33
+    },
+    {
+     "w": "Rouge,",
+     "t": 3.59
+    },
+    {
+     "w": "c'est",
+     "t": 3.857
+    },
+    {
+     "w": "l'urgence",
+     "t": 4.123
+    },
+    {
+     "w": "vitale :",
+     "t": 4.39
+    },
+    {
+     "w": "elle",
+     "t": 4.93
+    },
+    {
+     "w": "est",
+     "t": 5.01
+    },
+    {
+     "w": "passée",
+     "t": 5.09
+    },
+    {
+     "w": "devant",
+     "t": 5.31
+    },
+    {
+     "w": "quarante",
+     "t": 5.51
+    },
+    {
+     "w": "personnes.",
+     "t": 5.71
+    }
+   ]
+  },
+  {
+   "id": "02-vert",
+   "who": "narrateur",
+   "text": "Sauf que l'ordinateur l'avait classée en vert : « peut attendre ». L'infirmière a changé la couleur à la main, sans l'accord d'un médecin.",
+   "start": 6.534,
+   "dur": 4.44,
+   "words": [
+    {
+     "w": "Sauf",
+     "t": 6.534
+    },
+    {
+     "w": "que",
+     "t": 6.714
+    },
+    {
+     "w": "l'ordinateur",
+     "t": 6.954
+    },
+    {
+     "w": "l'avait",
+     "t": 7.194
+    },
+    {
+     "w": "classée",
+     "t": 7.434
+    },
+    {
+     "w": "en",
+     "t": 7.674
+    },
+    {
+     "w": "vert : «",
+     "t": 7.904
+    },
+    {
+     "w": "peut",
+     "t": 8.134
+    },
+    {
+     "w": "attendre ».",
+     "t": 8.214
+    },
+    {
+     "w": "L'infirmière",
+     "t": 8.644
+    },
+    {
+     "w": "a",
+     "t": 9.074
+    },
+    {
+     "w": "changé",
+     "t": 9.134
+    },
+    {
+     "w": "la",
+     "t": 9.374
+    },
+    {
+     "w": "couleur",
+     "t": 9.454
+    },
+    {
+     "w": "à",
+     "t": 9.614
+    },
+    {
+     "w": "la",
+     "t": 9.754
+    },
+    {
+     "w": "main,",
+     "t": 9.794
+    },
+    {
+     "w": "sans",
+     "t": 9.954
+    },
+    {
+     "w": "l'accord",
+     "t": 10.167
+    },
+    {
+     "w": "d'un",
+     "t": 10.381
+    },
+    {
+     "w": "médecin.",
+     "t": 10.594
+    }
+   ]
+  },
+  {
+   "id": "03-laetitia",
+   "who": "narrateur",
+   "text": "Elle s'appelle Laetitia. Quarante-quatre ans. Infirmière aux urgences depuis seize ans. Jugée pour faux en écriture, elle risque trois ans de prison.",
+   "start": 11.224,
+   "dur": 5.37,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.224
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.544
+    },
+    {
+     "w": "Laetitia.",
+     "t": 11.864
+    },
+    {
+     "w": "Quarante-quatre",
+     "t": 12.184
+    },
+    {
+     "w": "ans.",
+     "t": 12.504
+    },
+    {
+     "w": "Infirmière",
+     "t": 12.844
+    },
+    {
+     "w": "aux",
+     "t": 13.184
+    },
+    {
+     "w": "urgences",
+     "t": 13.284
+    },
+    {
+     "w": "depuis",
+     "t": 13.604
+    },
+    {
+     "w": "seize",
+     "t": 13.804
+    },
+    {
+     "w": "ans.",
+     "t": 14.004
+    },
+    {
+     "w": "Jugée",
+     "t": 14.264
+    },
+    {
+     "w": "pour",
+     "t": 14.524
+    },
+    {
+     "w": "faux",
+     "t": 14.644
+    },
+    {
+     "w": "en",
+     "t": 14.784
+    },
+    {
+     "w": "écriture,",
+     "t": 14.904
+    },
+    {
+     "w": "elle",
+     "t": 15.464
+    },
+    {
+     "w": "risque",
+     "t": 15.524
+    },
+    {
+     "w": "trois",
+     "t": 15.764
+    },
+    {
+     "w": "ans",
+     "t": 16.004
+    },
+    {
+     "w": "de",
+     "t": 16.104
+    },
+    {
+     "w": "prison.",
+     "t": 16.184
+    }
+   ]
+  },
+  {
+   "id": "04-garnier",
+   "who": "procureur",
+   "text": "Quarante personnes doublées. Parmi elles, Monsieur Garnier, cinquante-deux ans, une douleur dans le bras gauche. Il attendait depuis quatre heures.",
+   "start": 16.844,
+   "dur": 5.54,
+   "words": [
+    {
+     "w": "Quarante",
+     "t": 16.964
+    },
+    {
+     "w": "personnes",
+     "t": 17.094
+    },
+    {
+     "w": "doublées.",
+     "t": 17.474
+    },
+    {
+     "w": "Parmi",
+     "t": 17.954
+    },
+    {
+     "w": "elles,",
+     "t": 18.174
+    },
+    {
+     "w": "Monsieur",
+     "t": 18.474
+    },
+    {
+     "w": "Garnier,",
+     "t": 18.774
+    },
+    {
+     "w": "cinquante-deux",
+     "t": 19.174
+    },
+    {
+     "w": "ans,",
+     "t": 19.574
+    },
+    {
+     "w": "une",
+     "t": 20.034
+    },
+    {
+     "w": "douleur",
+     "t": 20.134
+    },
+    {
+     "w": "dans",
+     "t": 20.414
+    },
+    {
+     "w": "le",
+     "t": 20.514
+    },
+    {
+     "w": "bras",
+     "t": 20.594
+    },
+    {
+     "w": "gauche.",
+     "t": 20.714
+    },
+    {
+     "w": "Il",
+     "t": 21.154
+    },
+    {
+     "w": "attendait",
+     "t": 21.234
+    },
+    {
+     "w": "depuis",
+     "t": 21.554
+    },
+    {
+     "w": "quatre",
+     "t": 21.774
+    },
+    {
+     "w": "heures.",
+     "t": 21.994
+    }
+   ]
+  },
+  {
+   "id": "05-oxygene",
+   "who": "avocate",
+   "text": "Quatre heures ? La petite, elle, respirait de plus en plus mal. Sur la machine de l'accueil, son oxygène était tombé à quatre-vingt-neuf pour cent.",
+   "start": 22.634,
+   "dur": 5.52,
+   "words": [
+    {
+     "w": "Quatre",
+     "t": 22.724
+    },
+    {
+     "w": "heures ?",
+     "t": 22.814
+    },
+    {
+     "w": "La",
+     "t": 23.194
+    },
+    {
+     "w": "petite,",
+     "t": 23.274
+    },
+    {
+     "w": "elle,",
+     "t": 23.714
+    },
+    {
+     "w": "respirait",
+     "t": 24.094
+    },
+    {
+     "w": "de",
+     "t": 24.434
+    },
+    {
+     "w": "plus",
+     "t": 24.494
+    },
+    {
+     "w": "en",
+     "t": 24.714
+    },
+    {
+     "w": "plus",
+     "t": 24.834
+    },
+    {
+     "w": "mal.",
+     "t": 24.954
+    },
+    {
+     "w": "Sur",
+     "t": 25.274
+    },
+    {
+     "w": "la",
+     "t": 25.414
+    },
+    {
+     "w": "machine",
+     "t": 25.494
+    },
+    {
+     "w": "de",
+     "t": 25.694
+    },
+    {
+     "w": "l'accueil,",
+     "t": 25.964
+    },
+    {
+     "w": "son",
+     "t": 26.234
+    },
+    {
+     "w": "oxygène",
+     "t": 26.354
+    },
+    {
+     "w": "était",
+     "t": 26.734
+    },
+    {
+     "w": "tombé",
+     "t": 26.834
+    },
+    {
+     "w": "à",
+     "t": 27.114
+    },
+    {
+     "w": "quatre-vingt-neuf",
+     "t": 27.385
+    },
+    {
+     "w": "pour",
+     "t": 27.655
+    },
+    {
+     "w": "cent.",
+     "t": 27.926
+    }
+   ]
+  },
+  {
+   "id": "06-infarctus",
+   "who": "procureur",
+   "text": "À vingt-deux heures dix, Monsieur Garnier s'est effondré dans la salle d'attente. Un infarctus. Le seul médecin était avec la petite.",
+   "start": 28.404,
+   "dur": 5.27,
+   "words": [
+    {
+     "w": "À",
+     "t": 28.404
+    },
+    {
+     "w": "vingt-deux",
+     "t": 28.654
+    },
+    {
+     "w": "heures",
+     "t": 28.914
+    },
+    {
+     "w": "dix,",
+     "t": 29.174
+    },
+    {
+     "w": "Monsieur",
+     "t": 29.434
+    },
+    {
+     "w": "Garnier",
+     "t": 29.694
+    },
+    {
+     "w": "s'est",
+     "t": 29.924
+    },
+    {
+     "w": "effondré",
+     "t": 30.154
+    },
+    {
+     "w": "dans",
+     "t": 30.554
+    },
+    {
+     "w": "la",
+     "t": 30.654
+    },
+    {
+     "w": "salle",
+     "t": 30.754
+    },
+    {
+     "w": "d'attente.",
+     "t": 31.074
+    },
+    {
+     "w": "Un",
+     "t": 31.394
+    },
+    {
+     "w": "infarctus.",
+     "t": 31.494
+    },
+    {
+     "w": "Le",
+     "t": 32.174
+    },
+    {
+     "w": "seul",
+     "t": 32.254
+    },
+    {
+     "w": "médecin",
+     "t": 32.414
+    },
+    {
+     "w": "était",
+     "t": 32.734
+    },
+    {
+     "w": "avec",
+     "t": 32.854
+    },
+    {
+     "w": "la",
+     "t": 33.074
+    },
+    {
+     "w": "petite.",
+     "t": 33.194
+    }
+   ]
+  },
+  {
+   "id": "07-rapport",
+   "who": "avocate",
+   "text": "Et ce médecin a écrit dans son rapport : crise d'asthme grave. Une heure de plus sans soins, et elle partait en réanimation.",
+   "start": 33.924,
+   "dur": 4.6,
+   "words": [
+    {
+     "w": "Et",
+     "t": 33.924
+    },
+    {
+     "w": "ce",
+     "t": 34.024
+    },
+    {
+     "w": "médecin",
+     "t": 34.144
+    },
+    {
+     "w": "a",
+     "t": 34.424
+    },
+    {
+     "w": "écrit",
+     "t": 34.524
+    },
+    {
+     "w": "dans",
+     "t": 34.684
+    },
+    {
+     "w": "son",
+     "t": 34.804
+    },
+    {
+     "w": "rapport :",
+     "t": 34.904
+    },
+    {
+     "w": "crise",
+     "t": 35.424
+    },
+    {
+     "w": "d'asthme",
+     "t": 35.694
+    },
+    {
+     "w": "grave.",
+     "t": 35.964
+    },
+    {
+     "w": "Une",
+     "t": 36.424
+    },
+    {
+     "w": "heure",
+     "t": 36.544
+    },
+    {
+     "w": "de",
+     "t": 36.644
+    },
+    {
+     "w": "plus",
+     "t": 36.724
+    },
+    {
+     "w": "sans",
+     "t": 36.884
+    },
+    {
+     "w": "soins,",
+     "t": 37.144
+    },
+    {
+     "w": "et",
+     "t": 37.404
+    },
+    {
+     "w": "elle",
+     "t": 37.544
+    },
+    {
+     "w": "partait",
+     "t": 37.624
+    },
+    {
+     "w": "en",
+     "t": 37.864
+    },
+    {
+     "w": "réanimation.",
+     "t": 37.924
+    }
+   ]
+  },
+  {
+   "id": "08-couvreur",
+   "who": "procureur",
+   "text": "Monsieur Garnier a survécu. Mais son cœur est abîmé pour toujours. Couvreur depuis trente ans, il ne remontera plus jamais sur un toit.",
+   "start": 38.774,
+   "dur": 5.69,
+   "words": [
+    {
+     "w": "Monsieur",
+     "t": 38.914
+    },
+    {
+     "w": "Garnier",
+     "t": 39.054
+    },
+    {
+     "w": "a",
+     "t": 39.414
+    },
+    {
+     "w": "survécu.",
+     "t": 39.574
+    },
+    {
+     "w": "Mais",
+     "t": 40.174
+    },
+    {
+     "w": "son",
+     "t": 40.254
+    },
+    {
+     "w": "cœur",
+     "t": 40.394
+    },
+    {
+     "w": "est",
+     "t": 40.594
+    },
+    {
+     "w": "abîmé",
+     "t": 40.774
+    },
+    {
+     "w": "pour",
+     "t": 41.094
+    },
+    {
+     "w": "toujours.",
+     "t": 41.234
+    },
+    {
+     "w": "Couvreur",
+     "t": 41.754
+    },
+    {
+     "w": "depuis",
+     "t": 42.074
+    },
+    {
+     "w": "trente",
+     "t": 42.314
+    },
+    {
+     "w": "ans,",
+     "t": 42.554
+    },
+    {
+     "w": "il",
+     "t": 42.854
+    },
+    {
+     "w": "ne",
+     "t": 42.934
+    },
+    {
+     "w": "remontera",
+     "t": 43.154
+    },
+    {
+     "w": "plus",
+     "t": 43.374
+    },
+    {
+     "w": "jamais",
+     "t": 43.554
+    },
+    {
+     "w": "sur",
+     "t": 43.794
+    },
+    {
+     "w": "un",
+     "t": 44.054
+    },
+    {
+     "w": "toit.",
+     "t": 44.134
+    }
+   ]
+  },
+  {
+   "id": "09-soixante",
+   "who": "avocate",
+   "text": "Et c'est la faute de Laetitia ? Ce soir-là, il y avait un seul médecin pour soixante patients. Ce n'est pas elle qui a fait le planning.",
+   "start": 44.714,
+   "dur": 4.59,
+   "words": [
+    {
+     "w": "Et",
+     "t": 44.714
+    },
+    {
+     "w": "c'est",
+     "t": 44.854
+    },
+    {
+     "w": "la",
+     "t": 44.994
+    },
+    {
+     "w": "faute",
+     "t": 45.074
+    },
+    {
+     "w": "de",
+     "t": 45.194
+    },
+    {
+     "w": "Laetitia ?",
+     "t": 45.274
+    },
+    {
+     "w": "Ce",
+     "t": 45.714
+    },
+    {
+     "w": "soir-là,",
+     "t": 46.014
+    },
+    {
+     "w": "il",
+     "t": 46.314
+    },
+    {
+     "w": "y",
+     "t": 46.394
+    },
+    {
+     "w": "avait",
+     "t": 46.454
+    },
+    {
+     "w": "un",
+     "t": 46.594
+    },
+    {
+     "w": "seul",
+     "t": 46.794
+    },
+    {
+     "w": "médecin",
+     "t": 46.954
+    },
+    {
+     "w": "pour",
+     "t": 47.254
+    },
+    {
+     "w": "soixante",
+     "t": 47.494
+    },
+    {
+     "w": "patients.",
+     "t": 47.734
+    },
+    {
+     "w": "Ce",
+     "t": 48.214
+    },
+    {
+     "w": "n'est",
+     "t": 48.284
+    },
+    {
+     "w": "pas",
+     "t": 48.354
+    },
+    {
+     "w": "elle",
+     "t": 48.434
+    },
+    {
+     "w": "qui",
+     "t": 48.594
+    },
+    {
+     "w": "a",
+     "t": 48.694
+    },
+    {
+     "w": "fait",
+     "t": 48.774
+    },
+    {
+     "w": "le",
+     "t": 48.834
+    },
+    {
+     "w": "planning.",
+     "t": 48.874
+    }
+   ]
+  },
+  {
+   "id": "10-regle",
+   "who": "procureur",
+   "text": "Si elle croyait la petite en danger, elle appelait le médecin. C'est la règle. Une minute au téléphone.",
+   "start": 49.554,
+   "dur": 4.21,
+   "words": [
+    {
+     "w": "Si",
+     "t": 49.554
+    },
+    {
+     "w": "elle",
+     "t": 49.714
+    },
+    {
+     "w": "croyait",
+     "t": 49.794
+    },
+    {
+     "w": "la",
+     "t": 50.094
+    },
+    {
+     "w": "petite",
+     "t": 50.154
+    },
+    {
+     "w": "en",
+     "t": 50.354
+    },
+    {
+     "w": "danger,",
+     "t": 50.534
+    },
+    {
+     "w": "elle",
+     "t": 51.094
+    },
+    {
+     "w": "appelait",
+     "t": 51.154
+    },
+    {
+     "w": "le",
+     "t": 51.414
+    },
+    {
+     "w": "médecin.",
+     "t": 51.454
+    },
+    {
+     "w": "C'est",
+     "t": 51.774
+    },
+    {
+     "w": "la",
+     "t": 52.094
+    },
+    {
+     "w": "règle.",
+     "t": 52.174
+    },
+    {
+     "w": "Une",
+     "t": 52.614
+    },
+    {
+     "w": "minute",
+     "t": 52.714
+    },
+    {
+     "w": "au",
+     "t": 52.994
+    },
+    {
+     "w": "téléphone.",
+     "t": 53.174
+    }
+   ]
+  },
+  {
+   "id": "11-trois",
+   "who": "avocate",
+   "text": "Une minute ? Elle l'a appelé trois fois. Trois fois, il était en réanimation. Le relevé des appels le prouve.",
+   "start": 54.014,
+   "dur": 4.18,
+   "words": [
+    {
+     "w": "Une",
+     "t": 54.014
+    },
+    {
+     "w": "minute ?",
+     "t": 54.134
+    },
+    {
+     "w": "Elle",
+     "t": 54.554
+    },
+    {
+     "w": "l'a",
+     "t": 54.674
+    },
+    {
+     "w": "appelé",
+     "t": 54.794
+    },
+    {
+     "w": "trois",
+     "t": 54.974
+    },
+    {
+     "w": "fois.",
+     "t": 55.174
+    },
+    {
+     "w": "Trois",
+     "t": 55.614
+    },
+    {
+     "w": "fois,",
+     "t": 55.834
+    },
+    {
+     "w": "il",
+     "t": 56.154
+    },
+    {
+     "w": "était",
+     "t": 56.194
+    },
+    {
+     "w": "en",
+     "t": 56.334
+    },
+    {
+     "w": "réanimation.",
+     "t": 56.474
+    },
+    {
+     "w": "Le",
+     "t": 57.054
+    },
+    {
+     "w": "relevé",
+     "t": 57.134
+    },
+    {
+     "w": "des",
+     "t": 57.394
+    },
+    {
+     "w": "appels",
+     "t": 57.474
+    },
+    {
+     "w": "le",
+     "t": 57.714
+    },
+    {
+     "w": "prouve.",
+     "t": 57.794
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Une couleur changée à la main. Un homme qui le paie à vie. Je requiers un an avec sursis.",
+   "start": 58.444,
+   "dur": 3.97,
+   "words": [
+    {
+     "w": "Une",
+     "t": 58.444
+    },
+    {
+     "w": "couleur",
+     "t": 58.564
+    },
+    {
+     "w": "changée",
+     "t": 58.844
+    },
+    {
+     "w": "à",
+     "t": 59.244
+    },
+    {
+     "w": "la",
+     "t": 59.304
+    },
+    {
+     "w": "main.",
+     "t": 59.364
+    },
+    {
+     "w": "Un",
+     "t": 59.664
+    },
+    {
+     "w": "homme",
+     "t": 59.764
+    },
+    {
+     "w": "qui",
+     "t": 59.984
+    },
+    {
+     "w": "le",
+     "t": 60.104
+    },
+    {
+     "w": "paie",
+     "t": 60.244
+    },
+    {
+     "w": "à",
+     "t": 60.464
+    },
+    {
+     "w": "vie.",
+     "t": 60.564
+    },
+    {
+     "w": "Je",
+     "t": 60.924
+    },
+    {
+     "w": "requiers",
+     "t": 61.134
+    },
+    {
+     "w": "un",
+     "t": 61.344
+    },
+    {
+     "w": "an",
+     "t": 61.524
+    },
+    {
+     "w": "avec",
+     "t": 61.684
+    },
+    {
+     "w": "sursis.",
+     "t": 61.904
+    }
+   ]
+  },
+  {
+   "id": "13-maison",
+   "who": "avocate",
+   "text": "Un an avec sursis… pour une petite fille de six ans qui respire, ce soir, chez elle.",
+   "start": 62.664,
+   "dur": 4.48,
+   "words": [
+    {
+     "w": "Un",
+     "t": 62.664
+    },
+    {
+     "w": "an",
+     "t": 62.844
+    },
+    {
+     "w": "avec",
+     "t": 63.004
+    },
+    {
+     "w": "sursis…",
+     "t": 63.334
+    },
+    {
+     "w": "pour",
+     "t": 63.664
+    },
+    {
+     "w": "une",
+     "t": 64.064
+    },
+    {
+     "w": "petite",
+     "t": 64.204
+    },
+    {
+     "w": "fille",
+     "t": 64.384
+    },
+    {
+     "w": "de",
+     "t": 64.604
+    },
+    {
+     "w": "six",
+     "t": 64.784
+    },
+    {
+     "w": "ans",
+     "t": 64.964
+    },
+    {
+     "w": "qui",
+     "t": 65.144
+    },
+    {
+     "w": "respire,",
+     "t": 65.324
+    },
+    {
+     "w": "ce",
+     "t": 65.844
+    },
+    {
+     "w": "soir,",
+     "t": 66.104
+    },
+    {
+     "w": "chez",
+     "t": 66.404
+    },
+    {
+     "w": "elle.",
+     "t": 66.744
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 67.394,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 67.394
+    },
+    {
+     "w": "es",
+     "t": 67.534
+    },
+    {
+     "w": "le",
+     "t": 67.614
+    },
+    {
+     "w": "juré.",
+     "t": 67.694
+    },
+    {
+     "w": "Coupable…",
+     "t": 68.134
+    },
+    {
+     "w": "ou",
+     "t": 68.454
+    },
+    {
+     "w": "non",
+     "t": 68.814
+    },
+    {
+     "w": "coupable ?",
+     "t": 68.994
+    },
+    {
+     "w": "Écris",
+     "t": 69.614
+    },
+    {
+     "w": "ton",
+     "t": 69.794
+    },
+    {
+     "w": "verdict",
+     "t": 69.874
+    },
+    {
+     "w": "en",
+     "t": 70.094
+    },
+    {
+     "w": "commentaire,",
+     "t": 70.254
+    },
+    {
+     "w": "et",
+     "t": 70.754
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 71.104
+    },
+    {
+     "w": "le",
+     "t": 71.454
+    },
+    {
+     "w": "verdict",
+     "t": 71.494
+    },
+    {
+     "w": "tombe",
+     "t": 71.774
+    },
+    {
+     "w": "demain.",
+     "t": 72.174
+    }
+   ]
+  }
+ ]
+}

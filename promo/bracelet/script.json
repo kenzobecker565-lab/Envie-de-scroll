@@ -1,0 +1,80 @@
+{
+  "_doc": "« Le bracelet rouge » : une infirmière d'accueil des urgences passe une fillette asthmatique en rouge à la main ; un homme qui attendait fait un infarctus.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-urgences",
+      "who": "narrateur",
+      "text": "Aux urgences, une infirmière a mis un bracelet rouge au poignet d'une petite fille de six ans. Rouge, c'est l'urgence vitale : elle est passée devant quarante personnes."
+    },
+    {
+      "id": "02-vert",
+      "who": "narrateur",
+      "text": "Sauf que l'ordinateur l'avait classée en vert : « peut attendre ». L'infirmière a changé la couleur à la main, sans l'accord d'un médecin."
+    },
+    {
+      "id": "03-laetitia",
+      "who": "narrateur",
+      "text": "Elle s'appelle Laetitia. Quarante-quatre ans. Infirmière aux urgences depuis seize ans. Jugée pour faux en écriture, elle risque trois ans de prison."
+    },
+    {
+      "id": "04-garnier",
+      "who": "procureur",
+      "text": "Quarante personnes doublées. Parmi elles, Monsieur Garnier, cinquante-deux ans, une douleur dans le bras gauche. Il attendait depuis quatre heures."
+    },
+    {
+      "id": "05-oxygene",
+      "who": "avocate",
+      "text": "Quatre heures ? La petite, elle, respirait de plus en plus mal. Sur la machine de l'accueil, son oxygène était tombé à quatre-vingt-neuf pour cent."
+    },
+    {
+      "id": "06-infarctus",
+      "who": "procureur",
+      "text": "À vingt-deux heures dix, Monsieur Garnier s'est effondré dans la salle d'attente. Un infarctus. Le seul médecin était avec la petite."
+    },
+    {
+      "id": "07-rapport",
+      "who": "avocate",
+      "text": "Et ce médecin a écrit dans son rapport : crise d'asthme grave. Une heure de plus sans soins, et elle partait en réanimation."
+    },
+    {
+      "id": "08-couvreur",
+      "who": "procureur",
+      "text": "Monsieur Garnier a survécu. Mais son cœur est abîmé pour toujours. Couvreur depuis trente ans, il ne remontera plus jamais sur un toit."
+    },
+    {
+      "id": "09-soixante",
+      "who": "avocate",
+      "text": "Et c'est la faute de Laetitia ? Ce soir-là, il y avait un seul médecin pour soixante patients. Ce n'est pas elle qui a fait le planning."
+    },
+    {
+      "id": "10-regle",
+      "who": "procureur",
+      "text": "Si elle croyait la petite en danger, elle appelait le médecin. C'est la règle. Une minute au téléphone."
+    },
+    {
+      "id": "11-trois",
+      "who": "avocate",
+      "text": "Une minute ? Elle l'a appelé trois fois. Trois fois, il était en réanimation. Le relevé des appels le prouve."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Une couleur changée à la main. Un homme qui le paie à vie. Je requiers un an avec sursis."
+    },
+    {
+      "id": "13-maison",
+      "who": "avocate",
+      "text": "Un an avec sursis… pour une petite fille de six ans qui respire, ce soir, chez elle."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

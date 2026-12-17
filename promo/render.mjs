@@ -75,6 +75,8 @@ const ADS = {
   bracelet: { page: 'promo/bracelet/index.html', audio: './bracelet/audio.mjs', build: 'build/bracelet', out: 'bracelet.mp4' },
   vendredi: { page: 'promo/vendredi/index.html', audio: './vendredi/audio.mjs', build: 'build/vendredi', out: 'vendredi.mp4' },
   stylo: { page: 'promo/stylo/index.html', audio: './stylo/audio.mjs', build: 'build/stylo', out: 'stylo.mp4' },
+  plateau: { page: 'promo/plateau/index.html', audio: './plateau/audio.mjs', build: 'build/plateau', out: 'plateau.mp4' },
+  thermometre: { page: 'promo/thermometre/index.html', audio: './thermometre/audio.mjs', build: 'build/thermometre', out: 'thermometre.mp4' },
   'verdict-cantiniere': { page: 'promo/verdict-cantiniere/index.html', audio: './verdict-cantiniere/audio.mjs', build: 'build/verdict-cantiniere', out: 'verdict-cantiniere.mp4' },
   'verdict-sophie': { page: 'promo/verdict-sophie/index.html', audio: './verdict-sophie/audio.mjs', build: 'build/verdict-sophie', out: 'verdict-sophie.mp4' },
   gardienne: { page: 'promo/gardienne/index.html', audio: './gardienne/audio.mjs', build: 'build/gardienne', out: 'gardienne.mp4' },

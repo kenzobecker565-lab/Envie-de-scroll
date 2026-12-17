@@ -1,0 +1,80 @@
+{
+  "_doc": "« Le thermomètre » : une auxiliaire de crèche garde un bébé fiévreux et écrit 36,8 pour que sa mère ne soit pas licenciée ; un bébé prématuré attrape la bronchiolite.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-fievre",
+      "who": "narrateur",
+      "text": "Dans une crèche, un bébé avait trente-neuf de fièvre. La règle : on appelle sa mère, il rentre. Une auxiliaire l'a gardé toute la journée."
+    },
+    {
+      "id": "02-cahier",
+      "who": "narrateur",
+      "text": "Sur le cahier, elle a écrit : « trente-six huit ». Parce que sa mère, un jour d'absence de plus, et elle perdait son travail."
+    },
+    {
+      "id": "03-stephanie",
+      "who": "narrateur",
+      "text": "Elle s'appelle Stéphanie. Trente-huit ans. Auxiliaire en crèche depuis quatorze ans. Jugée pour blessures involontaires, elle risque deux ans de prison."
+    },
+    {
+      "id": "04-lou",
+      "who": "procureur",
+      "text": "Ce jour-là, dans la même salle, il y avait Lou. Quatre mois. Née prématurée."
+    },
+    {
+      "id": "05-caissiere",
+      "who": "avocate",
+      "text": "Et la mère d'Adam ? Caissière, seule avec deux enfants. Trois avertissements en un mois. Trois fièvres."
+    },
+    {
+      "id": "06-oxygene",
+      "who": "procureur",
+      "text": "Adam avait une bronchiolite. Trois jours plus tard, Lou aussi. Six jours à l'hôpital, sous oxygène."
+    },
+    {
+      "id": "07-soeur",
+      "who": "avocate",
+      "text": "En octobre, la crèche avait renvoyé Adam chez lui. Sa mère n'avait personne. Elle l'a laissé à sa grande sœur. Onze ans."
+    },
+    {
+      "id": "08-confiance",
+      "who": "procureur",
+      "text": "Les parents de Lou avaient signé le règlement : au-dessus de trente-huit cinq, l'enfant rentre. Ils lui faisaient confiance."
+    },
+    {
+      "id": "09-pediatre",
+      "who": "avocate",
+      "text": "Le pédiatre l'a écrit : la bronchiolite se transmet deux jours avant la fièvre. Lou a pu l'attraper la veille."
+    },
+    {
+      "id": "10-faux",
+      "who": "procureur",
+      "text": "A pu. Mais le cahier, lui, est faux. Les parents de Lou l'ont lu le soir même : « journée calme, trente-six huit »."
+    },
+    {
+      "id": "11-avoue",
+      "who": "avocate",
+      "text": "Faux ? Oui. Et elle l'a avoué elle-même à la directrice, le lendemain matin. Avant que Lou tombe malade."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Un bébé prématuré sous oxygène. Un cahier falsifié. Je requiers quatre mois avec sursis."
+    },
+    {
+      "id": "13-salaire",
+      "who": "avocate",
+      "text": "Quatre mois avec sursis… pour qu'une mère ne perde pas le seul salaire de la maison."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

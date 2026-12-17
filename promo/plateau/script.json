@@ -1,0 +1,80 @@
+{
+  "_doc": "« Le plateau » : une aide-soignante nourrit la mère d'un enfant hospitalisé avec un plateau commandé au nom d'une chambre vide ; un enfant diabétique installé dans cette chambre n'est pas servi.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-mere",
+      "who": "narrateur",
+      "text": "À l'hôpital, une aide-soignante a nourri en cachette la mère d'un petit garçon opéré du cœur. Elle dormait sur une chaise, et elle ne mangeait plus."
+    },
+    {
+      "id": "02-douze",
+      "who": "narrateur",
+      "text": "Chaque soir, elle commandait un plateau-repas de trop. Au nom d'une chambre vide : la douze."
+    },
+    {
+      "id": "03-patricia",
+      "who": "narrateur",
+      "text": "Elle s'appelle Patricia. Cinquante-deux ans. Aide-soignante en pédiatrie depuis dix-neuf ans. Jugée pour vol et faux, elle risque deux ans de prison."
+    },
+    {
+      "id": "04-trentehuit",
+      "who": "procureur",
+      "text": "Trente-huit plateaux en cinq semaines, au nom de la chambre douze. Une chambre vide… jusqu'au trois mars."
+    },
+    {
+      "id": "05-evanouie",
+      "who": "avocate",
+      "text": "Et la mère de Timéo ? Sept kilos perdus. Le vingt février, on l'a retrouvée évanouie dans le couloir."
+    },
+    {
+      "id": "06-leon",
+      "who": "procureur",
+      "text": "Le trois mars, on installe Léon à la douze. Sept ans, diabétique. Dans l'ordinateur, son plateau est déjà « servi ». Il ne le reçoit jamais."
+    },
+    {
+      "id": "07-repos",
+      "who": "avocate",
+      "text": "Servi ? Ce soir-là, Patricia était de repos. C'est l'équipe de nuit qui n'a rien vérifié."
+    },
+    {
+      "id": "08-convulse",
+      "who": "procureur",
+      "text": "À vingt-deux heures, Léon fait une hypoglycémie. Il convulse dans son lit. Une nuit en soins intensifs."
+    },
+    {
+      "id": "09-onze",
+      "who": "avocate",
+      "text": "À l'hôpital, les parents n'ont droit à aucun repas. Aucun. La mère de Timéo avait onze euros sur son compte."
+    },
+    {
+      "id": "10-demande",
+      "who": "procureur",
+      "text": "Alors on demande. Il y a une assistante sociale à l'étage, des tickets repas, une cafétéria. Patricia n'a rien demandé à personne."
+    },
+    {
+      "id": "11-budget",
+      "who": "avocate",
+      "text": "À personne ? Elle a écrit deux fois à la direction, en janvier. Réponse : « Pas de budget pour les accompagnants »."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Un enfant diabétique privé de repas. Je requiers huit mois avec sursis."
+    },
+    {
+      "id": "13-debout",
+      "who": "avocate",
+      "text": "Huit mois avec sursis… pour avoir nourri une mère qui ne tenait plus debout."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

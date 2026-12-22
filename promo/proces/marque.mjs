@@ -58,13 +58,14 @@ async function video(dir) {
   const { makeCues } = await import(path.join(ep, 'cues.js'))
   const C = makeCues(JSON.parse(fs.readFileSync(path.join(ep, 'timeline.json'), 'utf8')))
   const vote = C.signature ?? C.sections.find((s) => s.id === 'vote').t0 + 0.6
+  // C.signatureY : décalage vertical du tampon, pour ne pas couvrir un visage.
   const src = path.join(here, '..', 'build', dir, `${dir}.mp4`)
   const dst = path.join(here, '..', 'build', dir, `${dir}-marque.mp4`)
   // Le bandeau s'efface pendant la signature de fin (le tampon passe en grand).
   const filter =
     `[1:v]format=rgba,fade=t=out:st=${vote.toFixed(2)}:d=0.3:alpha=1[b];` +
     `[2:v]format=rgba,fade=t=in:st=${vote.toFixed(2)}:d=0.4:alpha=1[f];` +
-    `[0:v][b]overlay=0:0[v1];[v1][f]overlay=0:0,format=yuv420p[v]`
+    `[0:v][b]overlay=0:0[v1];[v1][f]overlay=0:${C.signatureY ?? 0},format=yuv420p[v]`
   const args = [
     '-y', '-hide_banner', '-loglevel', 'error',
     '-i', src,

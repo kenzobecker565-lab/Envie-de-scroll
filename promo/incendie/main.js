@@ -260,12 +260,11 @@ duel('11', [[null, 'APPELÉ 2 FOIS', 'pill', 82], ['deja', 'DÉJÀ EN LIGNE', 'w
 duel('12', [[null, 'LES SECOURS DES UNS…', 'pill', 60], ['donner', '…DONNÉS AUX AUTRES', 'white', 66], ['requiers', 'LE PROCUREUR REQUIERT', 'stamp', 54]])
 duel('13', [[null, '1 AN AVEC SURSIS', 'pill', 72], ['bebe', 'POUR UN BÉBÉ', 'white', 90], ['premiere', 'QUI A EU 1 AN', 'stamp', 80]])
 
-const big = tag('TU ES LE JURÉ', 'big white', { t0: Wd('14', 'jure') - 0.15, y: 320, from: 1.4, dur: 0.5 })
+const big = tag('TU ES LE JURÉ', 'big white', { t0: Wd('14', 'jure') - 0.15, y: 276, from: 1.4, dur: 0.5 })
 big.el.style.fontSize = '116px'
-tag('COUPABLE', 'vote red', { t0: Wd('14', 'coupable') - 0.1, y: 498, rot: -3 })
-tag('NON COUPABLE', 'vote blue', { t0: Wd('14', 'coupable', 1) - 0.1, y: 706, rot: 2 })
-tag('<span class="plus">+</span> ABONNE-TOI', 'subscribe', { t0: Wd('14', 'abonne') - 0.1, y: 1190 })
-tag('LE VERDICT DEMAIN · 20 H', 'pill yellow', { t0: Wd('14', 'tombe') - 0.1, y: 1320 }).el.style.fontSize = '50px'
+tag('COUPABLE', 'vote red', { t0: Wd('14', 'coupable') - 0.1, y: 434, rot: -3 })
+tag('NON COUPABLE', 'vote blue', { t0: Wd('14', 'coupable', 1) - 0.1, y: 628, rot: 2 })
+tag('<span class="plus">+</span> ABONNE-TOI', 'subscribe', { t0: Wd('14', 'abonne') - 0.1, y: 1306 })
 
 const rec = tag('<i></i> REC · POSTE 04', 'rec', { t0: SEC.ecran.t0, t1: SEC.ecran.t1 - 0.15, x: 540, y: 1236, from: 1, dur: 0.2 })
 const who = document.createElement('div')
@@ -536,7 +535,7 @@ function seek(t) {
   if (cur === 'vote') {
     const u = t - SEC.vote.t0
     frame(gVote, 540, 960, 1.0 + 0.012 * u, 540 + sx, 960 + sy)
-    VO.sol.update(t, { x: 540, y: 1108, scale: 0.8, brows: 'worried', look: [0.15 * Math.sin(t), 0], lids: 0.05, tilt: 2 * Math.sin(t * 0.8), turn: 0.1 * Math.sin(t * 0.7), seed: 2.6, breathe: 1.4 })
+    VO.sol.update(t, { x: 540, y: 1012, scale: 0.8, brows: 'worried', look: [0.15 * Math.sin(t), 0], lids: 0.05, tilt: 2 * Math.sin(t * 0.8), turn: 0.1 * Math.sin(t * 0.7), seed: 2.6, breathe: 1.4 })
     VO.bars.setAttribute('transform', `translate(${(sx * 0.6).toFixed(1)} 0)`)
     VO.beam.setAttribute('opacity', (0.9 + 0.1 * Math.sin(t * 1.7)).toFixed(3))
     for (const d of VO.dust) {
@@ -559,15 +558,15 @@ function seek(t) {
   if (t >= T_BOUG && t < T_BOUG + 0.25) f = Math.max(f, 0.3 * (1 - (t - T_BOUG) / 0.25))
   flash.setAttribute('opacity', f.toFixed(3))
   let sw = null
-  for (const s of SWEEPS) if (Math.abs(t - s[0]) < 0.24) sw = s
+  for (const s of SWEEPS) if (Math.abs(t - s[0]) < 0.17) sw = s
   show(slabG, !!sw)
   if (sw) {
-    const q = (t - sw[0]) / 0.22
+    const q = (t - sw[0]) / 0.15
     slabs.forEach((e, i) => {
       const o = [1, 0, 2][i]
       const p = q + (1 - o) * 0.05
       // Au milieu, la dalle couvre tout l'écran : la coupe se fait dessous.
-      const x = p < 0 ? lerp(740, 2900, ease.in2(clamp(-p))) : lerp(740, -1500, ease.in2(clamp(p)))
+      const x = p < 0 ? lerp(740, 2900, clamp(-p) ** 1.15) : lerp(740, -1500, clamp(p) ** 1.15)
       e.setAttribute('fill', [sw[1][1], sw[1][2], sw[1][0]][i])
       e.setAttribute('transform', `translate(${x.toFixed(1)} 0)`)
     })

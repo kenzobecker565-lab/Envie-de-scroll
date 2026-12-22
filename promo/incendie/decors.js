@@ -698,7 +698,7 @@ export function mapScene(p) {
     return q
   }
   const c1 = chip(-290, -120, 'CAMION', '4 MIN', '#d8232e')
-  const c2 = chip(215, -190, 'AMBULANCE', '40 MIN', '#2566c4')
+  const c2 = chip(215, -132, 'AMBULANCE', '40 MIN', '#2566c4')
   return {
     g,
     update(t, { t0, a, b }) {

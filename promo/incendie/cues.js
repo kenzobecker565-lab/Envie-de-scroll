@@ -46,5 +46,6 @@ export function makeCues(tl) {
   ]
   // Signature de la marque (proces/marque.mjs) : après « Coupable… ou non coupable ? ».
   const signature = W('14', 'coupable', 1) + 0.4
-  return { S, E, W, has, line, sections, signature, duration: tl.duration, lines: tl.lines }
+  const signatureY = 150
+  return { S, E, W, has, line, sections, signature, signatureY, duration: tl.duration, lines: tl.lines }
 }

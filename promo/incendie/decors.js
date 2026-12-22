@@ -995,8 +995,8 @@ export function court(p, kind) {
   const actor = svg('g', {}, g)
   glow(actor, 540, 1080, 620, C.beam, 0.32)
   const who = makePerson(actor, P
-    ? { robe: '#c22f2a', gown: true, jabot: true, hair: 'slick', hairColor: '#241812', skin: '#f2c4a0', iris: '#2f4a7a', rim: '#a9c0ff' }
-    : { robe: '#23252f', gown: true, jabot: true, hair: 'short', hairColor: '#2c1a10', beard: true, skin: '#d99c74', iris: '#4a2c14', rim: '#ffb070' })
+    ? { qui: 'applique', rim: '#a9c0ff' }
+    : { qui: 'nounours', rim: '#ffb070' })
   return {
     g, far, wood, actor, who,
     update(t) {

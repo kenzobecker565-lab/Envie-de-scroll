@@ -474,7 +474,7 @@ function seek(t) {
     const pull = prog(t, 0.5, 2.0, ease.io3)
     const k = prog(t, T_TEL - 0.25, 0.6, ease.io4)
     const cx = lerp(lerp(400, 540, pull), 520, k)
-    const cy = lerp(lerp(1130, 960, pull), 985, k)
+    const cy = lerp(lerp(1050, 960, pull), 985, k)
     const z = lerp(lerp(1.75, 1.04, pull) * (1 + 0.012 * t), 0.87 * (1 + 0.012 * (t - T_TEL)), k)
     frame(NUR.g, cx, cy, z, 540 + sx, lerp(960, 640, k) + sy, lerp(-1.6, 0, pull))
     NUR.update(t)

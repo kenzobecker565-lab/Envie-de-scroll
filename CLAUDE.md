@@ -122,17 +122,25 @@ photo, PRÉNOM, ÂGE, métier, « 0 INCIDENT », tampon rouge « JUGÉE pour …
 
 ## Le rendu : 2D vectoriel
 
-**C'est le style officiel de la chaîne.** Références à recopier : `promo/cantiniere/`
-et `promo/preparatrice/` (les deux succès), puis `promo/auxiliaire/`.
+**C'est le style officiel de la chaîne.** Référence visuelle à recopier :
+**`promo/incendie/`** (décors lumineux et animés, personnages en caricature simple).
+`promo/cantiniere/` et `promo/preparatrice/` (les deux succès) restent la référence
+pour l'écriture et le récit.
 
 Ce qui est en place et qu'on garde :
 
 - Bandeau **« AFFAIRE CLASSÉE ? »** en haut, sur toute la durée.
 - **Sous-titres mot à mot**, gros, blancs à contour épais, **surlignage jaune sur le mot
   clé** de la phrase.
-- **Procureur** : robe rouge, rabat blanc, fond bleu nuit avec fenêtre. **Défense** :
-  robe noire, rabat blanc, fond bordeaux avec bokeh. Pastille sous le menton :
-  `LE PROCUREUR` / `L'AVOCAT DE LA DÉFENSE`.
+- **Les personnages récurrents, choisis par l'utilisateur**, en **costume trois pièces**
+  et jamais en robe d'audience. Ils sont dans `promo/incendie/personnage.js`, option `qui` :
+  - `applique`, **le procureur** : lunettes rondes, costume gris, cravate rouge ;
+    fond bleu avec fenêtres ;
+  - `nounours`, **l'avocat de la défense** : barbe et boucles brunes, costume bleu,
+    cravate or ; fond bordeaux avec bokeh ;
+  - `souriant`, **le second avocat** : roux, costume vert, cravate orange. Pour varier
+    d'une affaire à l'autre, jamais dans le même épisode que le nounours sans raison.
+  Pastille sous le menton : `LE PROCUREUR` / `L'AVOCAT DE LA DÉFENSE`.
 - **Un encart graphique au-dessus de la tête, à chaque réplique, sans exception.**
   Chiffre géant, calendrier, balance, polaroid, enveloppes, panneau SORTIE, horloge,
   thermomètre, barreaux avec la peine en rouge, billets, fiole. C'est ce seul élément
@@ -140,8 +148,13 @@ Ce qui est en place et qu'on garde :
   réplique ratée.**
 - Sortie sur les barreaux : `TU ES LE JURÉ`, `COUPABLE` (rouge) / `NON COUPABLE` (bleu),
   tampon `AFFAIRE CLASSÉE ?`, `@affaireclassee0`, `ABONNE-TOI`, et le rappel du verdict.
-- Visages : grosses têtes, grands yeux ovales avec un reflet, sourcils épais, rougeurs
-  aux joues.
+- Visages : têtes rondes ou géométriques, petits yeux noirs avec un reflet, sourcils
+  épais, joues roses, dessin simple. **Attitude douce et gentille, même chez le
+  procureur** : pas de sourcils froncés ni de regard dur. Les sourcils passent devant
+  les cheveux et la frange laisse le front dégagé, sinon l'inquiétude se lit comme de
+  la colère.
+- **Refusés par l'utilisateur, ne pas y revenir** : les avocats « film noir » ou
+  gangster, les visages réalistes et anguleux, les coupes de cheveux en casque.
 
 ## Interdits
 

@@ -141,6 +141,20 @@ function nose(F, c, skin) {
   } else if (k === 'tri') {
     svg('path', { d: 'M -8 -176 L 46 -46 C 46 -34 30 -30 12 -32 L -10 -36 Z', fill: dark(skin, 0.2) }, g)
     svg('path', { d: 'M -8 -176 L 16 -34 L -10 -36 Z', fill: lite(skin, 0.18) }, g)
+  } else if (k === 'hook') {
+    svg('path', { d: 'M -10 -178 C 14 -160 66 -104 58 -52 C 54 -26 34 -22 24 -2 C 16 -24 -6 -26 -14 -42 Z', fill: dark(skin, 0.24) }, g)
+    svg('path', { d: 'M -10 -178 C 8 -150 34 -100 32 -58 C 30 -36 20 -28 14 -26 C 6 -30 -8 -32 -14 -42 Z', fill: lite(mix(skin, '#ff8a6a', 0.1), 0.12) }, g)
+  } else if (k === 'coin') {
+    svg('path', { d: 'M -12 -158 H 14 L 40 -86 C 44 -66 -36 -66 -34 -86 Z', fill: dark(skin, 0.24) }, g)
+    svg('path', { d: 'M -12 -158 H 4 L 14 -72 C -10 -70 -36 -70 -34 -86 Z', fill: lite(skin, 0.14) }, g)
+  } else if (k === 'trompe') {
+    svg('path', { d: 'M -12 -176 C 14 -150 52 -76 48 -38 C 42 0 -24 2 -32 -34 C -36 -76 -18 -124 -12 -176 Z', fill: dark(skin, 0.24) }, g)
+    svg('path', { d: 'M -12 -176 C 4 -140 30 -80 28 -42 C 22 -10 -24 -6 -32 -34 C -36 -76 -18 -124 -12 -176 Z', fill: mix(skin, '#ff7a5a', 0.2) }, g)
+    svg('circle', { cx: -8, cy: -52, r: 8, fill: '#fff', opacity: 0.6 }, g)
+  } else if (k === 'large') {
+    svg('path', { d: 'M -4 -134 C 10 -116 52 -88 46 -64 C 40 -42 -40 -42 -44 -64 C -48 -86 -14 -108 -4 -134 Z', fill: dark(skin, 0.26) }, g)
+    svg('path', { d: 'M -4 -134 C 4 -110 32 -88 28 -68 C 20 -50 -40 -48 -44 -64 C -48 -86 -14 -108 -4 -134 Z', fill: lite(mix(skin, '#ff7a4a', 0.16), 0.1) }, g)
+    svg('circle', { cx: -12, cy: -82, r: 7, fill: '#fff', opacity: 0.45 }, g)
   } else if (k === 'ball') {
     svg('circle', { cx: 4, cy: -86, r: 42, fill: dark(skin, 0.24) }, g)
     svg('circle', { cx: -3, cy: -92, r: 36, fill: mix(skin, '#ff6a4a', 0.32) }, g)
@@ -195,15 +209,68 @@ function hand(parent, skin, side) {
   return { root, pose: (n) => Object.entries(out).forEach(([k, g]) => g.setAttribute('display', k === n ? 'inline' : 'none')) }
 }
 
+// ------------------------------------------ les deux personnages récurrents
+// Style C : quatre propositions chacun (?n=1 à 4).
+const blob = (cx, cy, rx, ry, n, r) => Array.from({ length: n }, (_, i) => ring(cx + Math.cos((i / n) * 6.283) * rx, cy + Math.sin((i / n) * 6.283) * ry, r * (1 + 0.12 * (i % 3)))).join(' ')
+const LOOKS = {
+  proc: {
+    // La Lame : tout en pointe.
+    1: { ...CAST.C.proc, brow: 27, cleft: true },
+    // Le Vautour : crâne nu, bec, demi-lunes au bout du nez.
+    2: {
+      d: 'M 0 -326 C 92 -326 124 -258 116 -176 C 108 -90 66 -24 48 34 C 36 72 -36 72 -48 34 C -66 -24 -108 -90 -116 -176 C -124 -258 -92 -326 0 -326 Z', w: 114, top: -322, ear: 0.8, eye: [38, -170, 13, 18], nose: 'hook', my: 14, neck: 24, sh: 226, brow: 30, by: -214, mw: 0.74, bodyY: 34, body: 'tri', wrinkles: true,
+      skin: '#eec3a6', hairColor: '#b9bcd6', browColor: '#8f93b4', glasses: 'demi', temples: false,
+      hair: () => ({ back: 'M -92 -226 C -150 -262 -204 -214 -186 -156 C -206 -120 -170 -66 -92 -70 Z M 92 -226 C 150 -262 204 -214 186 -156 C 206 -120 170 -66 92 -70 Z', front: '', lines: [], stray: ['M -96 -236 C -70 -330 40 -352 100 -262', 'M -104 -218 C -60 -306 50 -322 106 -238'] }),
+    },
+    // Le Bloc : mâchoire d'enclume, coupe en brosse.
+    3: {
+      d: 'M -80 -280 H 80 C 94 -280 100 -268 102 -254 L 142 -14 C 150 42 112 72 72 72 H -72 C -112 72 -150 42 -142 -14 L -102 -254 C -100 -268 -94 -280 -80 -280 Z', w: 112, top: -280, ear: 0.98, eye: [36, -166, 12, 16], nose: 'coin', my: 8, neck: 86, sh: 306, brow: 34, by: -204, mw: 1.05, body: 'bloc', cleft: true, stubble: true,
+      skin: '#eab892', hairColor: '#75625c', browColor: '#4a3a3a', temples: false,
+      hair: () => ({ front: 'M -108 -178 L -118 -296 C -120 -328 -106 -338 -86 -338 H 88 C 108 -338 122 -328 120 -296 L 108 -178 L 94 -244 H -94 Z', lines: [-78, -46, -14, 18, 50, 82].map((x) => `M ${x} -326 L ${x - 6} -282`) }),
+    },
+    // Le Dandy : crinière d'argent, moustache en croc, monocle.
+    4: {
+      d: skull(110, -304, 66, 54, -36), w: 110, top: -304, eye: [42, -148, 13, 19], nose: 'tri', my: 10, neck: 34, sh: 226, brow: 17, by: -204, mw: 0.62, body: 'tri', moustache: 'croc', goatee: true, glasses: 'monocle',
+      skin: '#f4cdb0', hairColor: '#cfd2ea', browColor: '#6b6e92', faceHair: '#8b8fb2', temples: false,
+      hair: (w, t) => ({ ...HAIR.slick(w, t + 12), temples: false }),
+    },
+  },
+  avo: {
+    // L'Ours : carré, barbe en bloc, gros nez.
+    1: { ...CAST.C.avo, beard: true, by: -190, eye: [50, -146, 14, 20], noseY: 6 },
+    // Le Bon Vivant : tout rond, moustache en balai.
+    2: {
+      d: ring(0, -120, 162), w: 158, top: -282, eye: [48, -170, 14, 20], nose: 'ball', noseY: -26, my: 0, neck: 66, sh: 300, brow: 24, by: -234, mw: 0.9, body: 'rond', moustache: 'balai', glasses: 'rondes', tilt: -4,
+      skin: '#f0b893', hairColor: '#b5602c', faceHair: '#a5521f', browColor: '#8a4318', temples: false,
+      hair: () => ({ back: `${blob(-150, -150, 26, 44, 6, 32)} ${blob(150, -150, 26, 44, 6, 32)}`, front: 'M -62 -262 C -66 -318 -26 -350 6 -330 C 30 -356 78 -336 64 -298 C 92 -300 92 -262 60 -256 C 20 -276 -20 -278 -62 -262 Z', lines: ['M -30 -276 C -34 -310 -6 -322 4 -306', 'M 18 -278 C 16 -310 50 -318 52 -294'] }),
+    },
+    // Le Fougueux : grande tignasse, montures rouges, barbichette.
+    3: {
+      d: skull(120, -270, 88, 58, -30), w: 120, top: -270, eye: [48, -146, 14, 20], nose: 'large', noseY: -10, my: -14, neck: 50, sh: 244, brow: 25, by: -196, body: 'rond', glasses: 'carrees', goatee: true, smile: true,
+      skin: '#9a5f3e', hairColor: '#2a1a24', faceHair: '#2a1a24', browColor: '#1c1018', temples: false,
+      hair: () => ({ back: `${blob(0, -216, 140, 74, 15, 56)} M -170 -216 a 170 100 0 1 0 340 0 a 170 100 0 1 0 -340 0 Z`, front: `${blob(0, -266, 104, 26, 13, 34)} M -118 -262 h 236 v -40 h -236 Z`, lines: [[-96, -290], [-52, -304], [-8, -298], [38, -306], [84, -288], [-30, -272], [58, -272]].map(([x, y]) => `M ${x - 13} ${y + 5} C ${x - 12} ${y - 16} ${x + 16} ${y - 14} ${x + 12} ${y + 4}`) }),
+    },
+    // Le Rêveur : long visage, grandes oreilles, nez qui tombe.
+    4: {
+      d: 'M -70 -300 C -40 -310 40 -310 70 -300 C 112 -288 118 -210 114 -120 C 112 -20 102 70 0 70 C -102 70 -112 -20 -114 -120 C -118 -210 -112 -288 -70 -300 Z', w: 112, top: -300, ear: 0.98, earK: 1.5, eye: [44, -162, 14, 20], nose: 'trompe', my: 26, neck: 40, sh: 232, brow: 24, by: -216, body: 'rond', stubble: true, bags: true, tilt: -11,
+      skin: '#eebd98', hairColor: '#7d4a34', browColor: '#5e3424', temples: false,
+      hair: () => ({ front: 'M -112 -92 C -158 -122 -122 -162 -150 -208 C -170 -296 -92 -346 -8 -330 C 92 -352 172 -300 150 -210 C 122 -164 158 -122 112 -92 C 104 -130 118 -184 90 -232 C 44 -222 -22 -234 -52 -272 C -62 -234 -92 -222 -96 -192 C -110 -146 -104 -122 -112 -92 Z', lines: ['M -50 -270 C -20 -312 60 -318 128 -262', 'M -40 -264 C 0 -290 70 -288 128 -222', 'M -60 -270 C -92 -290 -126 -262 -134 -216', 'M 100 -218 C 118 -190 128 -160 126 -128'] }),
+    },
+  },
+}
+const NUM = new URL(import.meta.url).searchParams.get('n') ?? '1'
+
 // ----------------------------------------------------------- le personnage
 export function makePerson(parent, o = {}) {
-  const { skin = '#f1c6a0', robe = '#c0392b', gown = false, jabot = false, hair = 'slick', hairColor = '#3b2416', beard = false, iris = '#5a3a1e', female = false, rim = '#8fb4ff', headset = false, shirt = null, coat = false } = o
   const role = ROLE(o)
-  const c = CAST[ST][role]
+  const c = (ST === 'C' && LOOKS[role]?.[NUM]) || CAST[ST][role]
+  if (c.skin) o = { ...o, skin: c.skin, hairColor: c.hairColor }
+  const { skin = '#f1c6a0', robe = '#c0392b', gown = false, jabot = false, hair = 'slick', hairColor = '#3b2416', beard: beard0 = false, iris = '#5a3a1e', female = false, rim = '#8fb4ff', headset = false, shirt = null, coat = false } = o
   const [ex, ey, erx, ery] = c.eye
+  const beard = beard0 && (!LOOKS[role]?.[NUM] || ST !== 'C' || !!c.beard)
   const root = svg('g', {}, parent)
-  const H = (HAIR[hair] ?? HAIR.short)(c.w, c.top)
-  const hc = female ? hairColor : mix(hairColor, '#5a3a4a', 0.18)
+  const H = (c.hair ?? HAIR[hair] ?? HAIR.short)(c.w, c.top)
+  const hc = female || c.hair ? hairColor : mix(hairColor, '#5a3a4a', 0.18)
   const strands = (q, list, w = 7) => list.forEach((d, i) => svg('path', { d, fill: 'none', stroke: i % 2 ? dark(hc, 0.35) : lite(hc, 0.26), 'stroke-width': w, 'stroke-linecap': 'round', opacity: 0.85 }, q))
 
   const backHair = svg('g', {}, root)
@@ -213,11 +280,11 @@ export function makePerson(parent, o = {}) {
     if (hair === 'bun') strands(b.q, [`M ${-c.w * 0.4} ${c.top - 70} C ${-c.w * 0.1} ${c.top - 150} ${c.w * 0.5} ${c.top - 120} ${c.w * 0.3} ${c.top - 60}`, `M ${-c.w * 0.2} ${c.top - 60} C 0 ${c.top - 110} ${c.w * 0.3} ${c.top - 90} ${c.w * 0.12} ${c.top - 50}`], 8)
   }
   const bodyO = svg('g', {}, root)
-  const body = svg('g', { transform: `translate(0 ${S.body < 1 ? 16 : 0}) scale(${S.body})` }, bodyO)
+  const body = svg('g', { transform: `translate(0 ${S.body < 1 ? 16 : c.bodyY ?? 0}) scale(${S.body})` }, bodyO)
   const sw = c.sh
   const n = c.neck
   const BD = ST === 'C'
-    ? (gown && role === 'proc' ? `M ${-n - 20} 40 L ${-sw * 0.62} 110 L ${-sw * 1.12} 1400 L ${sw * 1.12} 1400 L ${sw * 0.62} 110 L ${n + 20} 40 Z` : `M ${-sw + 60} 84 C ${-sw} 84 ${-sw} 140 ${-sw} 180 L ${-sw * 1.02} 1400 L ${sw * 1.02} 1400 L ${sw} 180 C ${sw} 140 ${sw} 84 ${sw - 60} 84 Z`)
+    ? (c.body === 'rond' ? `M ${-sw * 1.2} 1400 C ${-sw * 1.22} 700 ${-sw * 1.24} 300 ${-sw * 0.84} 140 C ${-sw * 0.6} 74 ${-n - 20} 64 ${-n} 36 L ${n} 36 C ${n + 20} 64 ${sw * 0.6} 74 ${sw * 0.84} 140 C ${sw * 1.24} 300 ${sw * 1.22} 700 ${sw * 1.2} 1400 Z` : gown && role === 'proc' && c.body !== 'bloc' ? `M ${-n - 20} 40 L ${-sw * 0.62} 110 L ${-sw * 1.12} 1400 L ${sw * 1.12} 1400 L ${sw * 0.62} 110 L ${n + 20} 40 Z` : `M ${-sw + 60} 84 C ${-sw} 84 ${-sw} 140 ${-sw} 180 L ${-sw * 1.02} 1400 L ${sw * 1.02} 1400 L ${sw} 180 C ${sw} 140 ${sw} 84 ${sw - 60} 84 Z`)
     : `M ${-sw * 1.1} 1400 L ${-sw * 0.98} 460 C ${-sw * 1.08} 260 ${-sw * 1.0} 150 ${-sw * 0.62} 104 C ${-sw * 0.4} 82 ${-n - 10} 70 ${-n} 30 L ${n} 30 C ${n + 10} 70 ${sw * 0.4} 82 ${sw * 0.62} 104 C ${sw * 1.0} 150 ${sw * 1.08} 260 ${sw * 0.98} 460 L ${sw * 1.1} 1400 Z`
   const torso = svg('g', {}, body)
   const bd = part(torso, BD, robe, { rim, dx: 64, dy: 0 })
@@ -239,7 +306,7 @@ export function makePerson(parent, o = {}) {
     svg('path', { d: `M ${-n - 24} 44 L -24 270 L -18 1400 L 18 1400 L 24 270 L ${n + 24} 44 Z`, fill: '#4fb2c6' }, bd.q)
     for (const s of [-1, 1]) svg('path', { d: `M ${s * (n + 22)} 50 L ${s * (n + 70)} 150 L ${s * (n + 34)} 168 L ${s * 24} 284 Z`, fill: s < 0 ? '#fff' : dark(robe, 0.2) }, bd.q)
   }
-  part(torso, `M ${-n} -70 L ${-n - 2} 50 C ${-n * 0.5} 84 ${n * 0.5} 84 ${n + 2} 50 L ${n} -70 Z`, dark(skin, 0.24), { sh: 0.2, dx: 14 })
+  part(torso, `M ${-n} ${-70 - (c.bodyY ?? 0)} L ${-n - 2} 50 C ${-n * 0.5} 84 ${n * 0.5} 84 ${n + 2} 50 L ${n} -70 Z`, dark(skin, 0.24), { sh: 0.2, dx: 14 })
   if (shirt) for (const s of [-1, 1]) part(torso, `M ${s * n} 30 L ${s * (n + 40)} 66 L ${s * (n * 0.6 + 14)} 132 L ${s * 2} 82 Z`, '#ffffff', { dx: 8, sh: 0.16 })
   if (jabot) {
     for (const s of [-1, 1]) part(torso, `M ${s * 4} 78 L ${s * n} 26 L ${s * (n + 26)} 54 L ${s * (n * 0.5 + 24)} 112 Z`, '#ffffff', { dx: 8, sh: 0.18 })
@@ -269,7 +336,7 @@ export function makePerson(parent, o = {}) {
   const ears = [-1, 1].map((s) => {
     const g = svg('g', {}, head)
     const w = c.w * (c.ear ?? 0.96)
-    const y = -96
+    const y = 0
     part(g, `M ${s * w * 0.9} ${y - 42} C ${s * (w + 42)} ${y - 66} ${s * (w + 48)} ${y + 34} ${s * w * 0.88} ${y + 42} Z`, s > 0 ? mix(skin, '#3a185c', 0.12) : skin, { rim: s > 0 ? rim : null, dx: 6, dy: 0 })
     svg('path', { d: `M ${s * (w + 6)} ${y - 22} C ${s * (w + 28)} ${y - 22} ${s * (w + 22)} ${y + 12} ${s * (w + 6)} ${y + 14}`, fill: 'none', stroke: dark(skin, 0.42), 'stroke-width': 6, 'stroke-linecap': 'round' }, g)
     return g
@@ -282,6 +349,10 @@ export function makePerson(parent, o = {}) {
   for (const s of [-1, 1]) svg('ellipse', { cx: s * (ex + erx * 0.5 + (ST === 'C' ? 22 : 6)), cy: cheekY, rx: 30, ry: 19, fill: ST === 'A' ? '#ff7a6a' : rg([[0, '#ff5a5a', 0.7], [1, '#ff5a5a', 0]]), opacity: ST === 'A' ? 0.4 : 0.8 }, F0)
   if (c.freckles) for (const s of [-1, 1]) for (const [a, b] of [[-14, -4], [2, 4], [16, -5]]) svg('circle', { cx: s * (ex + 6) + a, cy: cheekY - 4 + b, r: 4.2, fill: dark(mix(skin, '#c85a2a', 0.45), 0.1) }, F0)
   if (c.bags) for (const s of [-1, 1]) svg('path', { d: `M ${s * (ex - 26)} ${ey + ery + 10} Q ${s * ex} ${ey + ery + 24} ${s * (ex + 28)} ${ey + ery + 8}`, fill: 'none', stroke: dark(skin, 0.36), 'stroke-width': 6, 'stroke-linecap': 'round' }, F0)
+  if (c.stubble) svg('path', { d: `M -200 -76 C -120 -40 -70 -48 0 -44 C 70 -48 120 -40 200 -76 V 120 H -200 Z`, fill: dark(skin, 0.26), opacity: 0.75 }, F0)
+  if (c.cleft) svg('path', { d: 'M 0 44 Q 5 54 0 66', fill: 'none', stroke: dark(skin, 0.45), 'stroke-width': 8, 'stroke-linecap': 'round' }, F0)
+  if (c.wrinkles) for (const y of [-262, -238]) svg('path', { d: `M -44 ${y} Q 0 ${y - 12} 44 ${y}`, fill: 'none', stroke: dark(skin, 0.25), 'stroke-width': 6, 'stroke-linecap': 'round' }, F0)
+  if (c.wrinkles) svg('ellipse', { cx: -44, cy: -284, rx: 34, ry: 15, fill: '#fff', opacity: 0.4, transform: 'rotate(-24 -44 -284)' }, F0)
   if (role === 'proc' && ST !== 'D') for (const s of [-1, 1]) svg('path', { d: `M ${s * 52} -52 C ${s * 62} -30 ${s * 56} -4 ${s * 44} 10`, fill: 'none', stroke: dark(skin, 0.34), 'stroke-width': 7, 'stroke-linecap': 'round' }, F0)
 
   if (beard) {
@@ -303,6 +374,18 @@ export function makePerson(parent, o = {}) {
   const teeth = svg('path', { fill: '#fff' }, inM)
   const mLine = svg('path', { fill: 'none', stroke: beard ? lite(skin, 0.1) : female ? '#c23a4e' : S.line ? S.ink : dark(skin, 0.6), 'stroke-width': 9, 'stroke-linecap': 'round' }, M)
   const under = svg('path', { d: 'M -14 30 Q 0 36 14 30', fill: 'none', stroke: beard ? lite(hc, 0.2) : dark(skin, 0.34), 'stroke-width': 6, 'stroke-linecap': 'round', opacity: 0.8 }, M)
+
+  const fc = c.faceHair ?? hc
+  const mo = svg('g', {}, F)
+  if (c.moustache) {
+    const half = c.moustache === 'balai'
+      ? [[0, -34], 'C 44 -64 104 -34 118 24 C 88 8 66 26 42 22 C 24 20 10 14 0 4', 'C -10 14 -24 20 -42 22 C -66 26 -88 8 -118 24 C -104 -34 -44 -64 0 -34 Z']
+      : [[0, -24], 'C 26 -40 54 -24 78 -16 C 98 -12 108 -28 98 -50 C 126 -30 114 14 78 10 C 44 8 20 -4 0 -8', 'C -20 -4 -44 8 -78 10 C -114 14 -126 -30 -98 -50 C -108 -28 -98 -12 -78 -16 C -54 -24 -26 -40 0 -24 Z']
+    const mp = part(mo, `M 0 ${half[0][1]} ${half[1]} ${half[2]}`, fc, { dx: 10, dy: 6, sh: 0.3 })
+    if (c.moustache === 'balai') strands(mp.q, ['M -22 -34 C -50 -30 -80 -10 -96 8', 'M 22 -34 C 50 -30 80 -10 96 8', 'M -12 -20 C -30 -12 -46 0 -56 12', 'M 12 -20 C 30 -12 46 0 56 12'], 6)
+  }
+  const gt = svg('g', {}, F)
+  if (c.goatee) part(gt, c.moustache ? 'M -24 0 C -8 -8 8 -8 24 0 C 24 34 10 62 0 76 C -10 62 -24 34 -24 0 Z' : 'M -46 4 C -20 -10 20 -10 46 4 C 52 34 26 56 0 56 C -26 56 -52 34 -46 4 Z', fc, { dx: 9, dy: 3 })
 
   // Yeux.
   const kind = S.eye
@@ -363,12 +446,34 @@ export function makePerson(parent, o = {}) {
     }
     svg('path', { d: `M ${-dxg + r} ${ey - 6} Q 0 ${ey - 22} ${dxg - r} ${ey - 6}`, fill: 'none', stroke: '#c98a2c', 'stroke-width': 10 }, glasses)
   }
+  if (c.glasses === 'demi') {
+    for (const s of [-1, 1]) {
+      svg('path', { d: `M ${s * 44 - 34} -124 H ${s * 44 + 34} C ${s * 44 + 32} -78 ${s * 44 - 32} -78 ${s * 44 - 34} -124 Z`, fill: '#dff2ff', 'fill-opacity': 0.4, stroke: '#d49a34', 'stroke-width': 8, 'stroke-linejoin': 'round' }, glasses)
+      svg('path', { d: `M ${s * 78} -122 L ${s * 104} -142`, stroke: '#d49a34', 'stroke-width': 7, 'stroke-linecap': 'round' }, glasses)
+    }
+    svg('path', { d: 'M -10 -122 Q 0 -132 10 -122', fill: 'none', stroke: '#d49a34', 'stroke-width': 8 }, glasses)
+  }
+  if (c.glasses === 'rondes' || c.glasses === 'carrees') {
+    const q = c.glasses === 'carrees'
+    const col = q ? '#f0503c' : '#e0a63a'
+    for (const s of [-1, 1]) {
+      svg('rect', { x: s * (ex + 4) - (q ? 44 : 42), y: ey - (q ? 34 : 42), width: q ? 88 : 84, height: q ? 70 : 84, rx: q ? 20 : 42, fill: '#e8f6ff', 'fill-opacity': 0.2, stroke: col, 'stroke-width': q ? 13 : 10 }, glasses)
+      svg('path', { d: `M ${s * (ex + 4) - 26} ${ey - 4} L ${s * (ex + 4) - 8} ${ey - 24}`, stroke: '#fff', 'stroke-width': 6, 'stroke-linecap': 'round', opacity: 0.8 }, glasses)
+      svg('path', { d: `M ${s * (ex + 48)} ${ey - 6} L ${s * (c.w + 4)} ${ey - 12}`, stroke: dark(col, 0.25), 'stroke-width': 10 }, glasses)
+    }
+    svg('path', { d: `M ${-ex + 40} ${ey - 4} Q 0 ${ey - 16} ${ex - 40} ${ey - 4}`, fill: 'none', stroke: col, 'stroke-width': 11 }, glasses)
+  }
+  if (c.glasses === 'monocle') {
+    svg('path', { d: `M ${ex + 34} ${ey + 14} C ${ex + 74} ${ey + 90} ${ex + 20} ${ey + 180} ${ex + 44} ${ey + 262}`, fill: 'none', stroke: '#e0a63a', 'stroke-width': 5, 'stroke-dasharray': '9 6' }, glasses)
+    svg('circle', { cx: ex + 2, cy: ey, r: 37, fill: '#e8f6ff', 'fill-opacity': 0.32, stroke: '#e0a63a', 'stroke-width': 10 }, glasses)
+    svg('path', { d: `M ${ex - 20} ${ey - 4} L ${ex - 4} ${ey - 22}`, stroke: '#fff', 'stroke-width': 7, 'stroke-linecap': 'round' }, glasses)
+  }
   const tear = svg('path', { d: 'M 0 -6 C 16 18 17 34 0 38 C -17 34 -16 18 0 -6 Z', fill: '#7ed0ff', stroke: '#e8f8ff', 'stroke-width': 4, opacity: 0 }, F)
 
   const fh = svg('g', {}, head)
   const fr = part(fh, H.front, hc, { rim, dx: 16, dy: 4 })
   strands(fr.q, H.lines, 8)
-  if (H.temples && role === 'proc') for (const s of [-1, 1]) svg('path', { d: `M ${s * c.w * 1.3} -90 V ${c.top + 96} L ${s * c.w * 0.72} ${c.top + 128} L ${s * c.w * 0.98} -90 Z`, fill: '#a9a6ba' }, fr.q)
+  if (H.temples && c.temples !== false && role === 'proc') for (const s of [-1, 1]) svg('path', { d: `M ${s * c.w * 1.3} -90 V ${c.top + 96} L ${s * c.w * 0.72} ${c.top + 128} L ${s * c.w * 0.98} -90 Z`, fill: '#a9a6ba' }, fr.q)
   if (S.grad) svg('path', { d: `M ${-c.w * 0.72} ${c.top + 42} C ${-c.w * 0.4} ${c.top - 16} ${c.w * 0.3} ${c.top - 26} ${c.w * 0.62} ${c.top + 10} C ${c.w * 0.2} ${c.top - 2} ${-c.w * 0.3} ${c.top + 6} ${-c.w * 0.72} ${c.top + 42} Z`, fill: '#fff', opacity: 0.3 }, fr.q)
   if (H.stray) for (const d of H.stray) {
     if (S.line) svg('path', { d, fill: 'none', stroke: S.ink, 'stroke-width': 24, 'stroke-linecap': 'round' }, fh)
@@ -376,7 +481,7 @@ export function makePerson(parent, o = {}) {
   }
   // Les sourcils passent devant les cheveux, comme dans les dessins animés.
   const FB = svg('g', {}, head)
-  const brows = [-1, 1].map(() => svg('path', { fill: female ? dark(hc, 0.42) : dark(hc, 0.3), stroke: S.line ? S.ink : 'none', 'stroke-width': S.line ? 5 : 0, 'stroke-linejoin': 'round' }, FB))
+  const brows = [-1, 1].map(() => svg('path', { fill: c.browColor ?? (female ? dark(hc, 0.42) : dark(hc, 0.3)), stroke: S.line ? S.ink : 'none', 'stroke-width': S.line ? 5 : 0, 'stroke-linejoin': 'round' }, FB))
   if (headset) {
     const w = c.w * 1.12
     const t = c.top - 60
@@ -401,10 +506,10 @@ export function makePerson(parent, o = {}) {
     F.setAttribute('transform', ft)
     F0.setAttribute('transform', ft)
     FB.setAttribute('transform', ft)
-    N.setAttribute('transform', `translate(${f1(turn * 22)} ${f1(nod * 6)})`)
+    N.setAttribute('transform', `translate(${f1(turn * 22)} ${f1(nod * 6 + (c.noseY ?? 0))})`)
     fh.setAttribute('transform', `translate(${f1(turn * 7)} ${f1(nod * 5)})`)
     hairShadow.setAttribute('transform', `translate(${f1(turn * 7 + 7)} ${f1(17 + nod * 5)})`)
-    ears.forEach((e, i) => e.setAttribute('transform', `translate(${f1(-turn * 14 + (i ? -1 : 1) * Math.max(0, i ? turn : -turn) * 18)} 0)`))
+    ears.forEach((e, i) => e.setAttribute('transform', `translate(${f1(-turn * 14 + (i ? -1 : 1) * Math.max(0, i ? turn : -turn) * 18 + (i ? 1 : -1) * c.w * (c.ear ?? 0.96) * (1 - (c.earK ?? 1)))} -96) scale(${c.earK ?? 1})`))
     for (const [A, P, pose, wr] of [[armL, aL, handL, wristL], [armR, aR, handR, wristR]]) {
       A.g.setAttribute('display', P ? 'inline' : 'none')
       if (!P) continue
@@ -421,7 +526,9 @@ export function makePerson(parent, o = {}) {
       A.h.pose(pose)
     }
     // Une femme déterminée garde le regard doux : c'est elle qu'on défend.
-    const [bh, ba] = female && bw === 'determined' ? [0, -4] : BROWS[bw] ?? BROWS.neutral
+    const [bh, ba] = female && bw === 'determined' ? [0, -4] : [(BROWS[bw] ?? BROWS.neutral)[0], (BROWS[bw] ?? BROWS.neutral)[1] + (c.tilt ?? 0)]
+    mo.setAttribute('transform', `translate(0 ${f1(c.my - mouth * 7)}) rotate(${f1(2 * Math.sin(t * 9) * mouth)})`)
+    gt.setAttribute('transform', `translate(0 ${f1(c.my + (c.moustache ? 34 : 30) + mouth * 26)})`)
     const bl = Math.max(erx, 26) + 16
     brows.forEach((b, i) => {
       const s = i ? 1 : -1
@@ -454,7 +561,7 @@ export function makePerson(parent, o = {}) {
     const m = Math.max(0, Math.min(1, mouth))
     const w = (33 + 18 * Math.max(0, wide) - 13 * Math.max(0, -wide) * m + smile * 13) * (ST === 'A' ? 1.15 : ST === 'D' ? 0.9 : 1)
     const h = m * (62 - 20 * Math.max(0, wide)) * (ST === 'D' ? 0.8 : 1)
-    const cur = smile * 13 - (bw === 'sad' || bw === 'worried' ? 9 : bw === 'angry' ? 7 : 0)
+    const cur = (smile + (c.smile ? 0.5 : 0)) * 13 - (bw === 'sad' || bw === 'worried' ? 9 : bw === 'angry' ? 7 : 0)
     under.setAttribute('transform', `translate(0 ${f1(h * 0.9 - 6)})`)
     if (m < 0.06) {
       mLine.setAttribute('d', `M ${f1(-w)} ${-cur} Q 0 ${cur + 3} ${f1(w)} ${-cur}`)

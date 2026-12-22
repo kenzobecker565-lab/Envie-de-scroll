@@ -27,7 +27,7 @@ async function open(style) {
   const p = await br.newPage({ viewport: { width: 1080, height: 1920 } })
   p.on('pageerror', (e) => console.log(style, 'erreur', e.message))
   const js = (body) => ({ contentType: 'text/javascript', body })
-  await p.route('**/incendie/personnage.js', (r) => r.fulfill(js(`export { makePerson } from './proto.js?style=${style}'; export { makeBaby } from './avant.js'`)))
+  await p.route('**/incendie/personnage.js', (r) => r.fulfill(js(`export { makePerson } from './proto.js?style=${style[0]}&n=${style[1] ?? 1}'; export { makeBaby } from './avant.js'`)))
   await p.route('**/incendie/proto.js*', (r) => r.fulfill(js(fs.readFileSync(path.join(here, 'perso.js'), 'utf8'))))
   await p.route('**/incendie/avant.js', (r) => r.fulfill(js(fs.readFileSync(path.join(here, '../../incendie/personnage.js'), 'utf8'))))
   await p.goto(`${base}incendie/index.html?render`)
@@ -40,7 +40,18 @@ async function open(style) {
   }
   return { p, br, shot }
 }
-if (mode === 'planche') {
+/** Retire la fenêtre illustrée du tribunal, qui cache le haut des têtes. */
+const nu = (p) => p.evaluate(() => [...document.querySelectorAll('#stage > svg > g')[3].children].slice(3).forEach((e) => (e.style.visibility = 'hidden')))
+if (mode === 'duo') {
+  await Promise.all(list.split(',').map(async (s) => {
+    const { p, br, shot } = await open(s)
+    await p.addStyleTag({ content: '#ui{display:none!important}' })
+    await nu(p)
+    let i = 0
+    for (const t of [22.7, 20.4, 32.35, 30.1, 47.5, 50.5]) await shot(t, `${out}/${s}-${i++}.png`)
+    await br.close()
+  }))
+} else if (mode === 'planche') {
   await Promise.all(list.split(',').map(async (s) => {
     const { p, br, shot } = await open(s)
     await p.addStyleTag({ content: '#ui{display:none!important}' })
@@ -61,7 +72,8 @@ if (mode === 'planche') {
   let k = 0
   fs.mkdirSync(`${out}/clip-${list}`, { recursive: true })
   await Promise.all([0, 1].map(async () => {
-    const { br, shot } = await open(list)
+    const { p, br, shot } = await open(list)
+    if (list[1]) { await nu(p); await p.addStyleTag({ content: '.tag:not(.who){display:none!important}' }) }
     while (k < T0.length) { const i = k++; await shot(T0[i], `${out}/clip-${list}/${String(i).padStart(4, '0')}.png`) }
     await br.close()
   }))

@@ -71,7 +71,7 @@ const COUPES = {
   },
 }
 
-export function coiffer({ arriere, tete, devant, coupe, W, hc, skin, rim }) {
+export function coiffer({ arriere, tete, devant, coupe, W, hc, skin, rim, simple = false }) {
   const C = COUPES[coupe]
   const k = W / 100
   const sombre = mix(hc, '#160a2a', 0.45)
@@ -101,7 +101,7 @@ export function coiffer({ arriere, tete, devant, coupe, W, hc, skin, rim }) {
   const c = clip([['path', { d: C.d }]])
   const q = svg('g', { 'clip-path': c.url }, g)
   svg('path', { d: C.d, fill: lg([[0, mix(hc, clair, 0.35)], [1, mix(hc, sombre, 0.35)]], [0, 0, 0, 1]) }, q)
-  for (const m of C.clair) svg('path', { d: feuille(m), fill: clair }, q)
+  for (const m of simple ? C.clair.slice(0, 2) : C.clair) svg('path', { d: feuille(m), fill: clair }, q)
   if (coupe === 'boucles') for (let i = 0; i < 46; i++) {
     const x = -90 + (i % 9) * 22 + 12 * alea(i)
     const y = -250 - Math.floor(i / 9) * 17 - 9 * alea(i + 60)
@@ -110,7 +110,7 @@ export function coiffer({ arriere, tete, devant, coupe, W, hc, skin, rim }) {
   }
   // Côté à l'ombre, puis les creux entre les masses.
   svg('path', { d: 'M 66 -400 C 40 -330 62 -280 56 -170 L 160 -170 L 160 -400 Z', fill: sombre, opacity: 0.55 }, q)
-  for (const m of C.creux) svg('path', { d: feuille(m), fill: sombre }, q)
+  for (const m of simple ? C.creux.slice(0, 2) : C.creux) svg('path', { d: feuille(m), fill: sombre }, q)
   if (C.libre) {
     svg('path', { d: feuille(C.libre), fill: mix(skin, '#160a2a', 0.3), transform: 'translate(5 5)' }, g)
     svg('path', { d: feuille(C.libre), fill: hc }, g)

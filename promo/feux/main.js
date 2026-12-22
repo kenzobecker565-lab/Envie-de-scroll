@@ -727,7 +727,10 @@ function seek(t) {
   let f = 0
   for (const s of [...C.sections.filter((x) => x.cut === 'flash'), { t0: T_VERT }, { t0: T_SAISIE }, { t0: E('06') - 0.02 }]) if (t >= s.t0 && t < s.t0 + 0.28) f = Math.max(f, 0.95 * (1 - (t - s.t0) / 0.28) ** 2)
   for (const [t0, a] of IMPACTS) if (a >= 12 && t >= t0 && t < t0 + 0.12) f = Math.max(f, (a / 60) * (1 - (t - t0) / 0.12))
-  flash.setAttribute('opacity', f.toFixed(3))
+  // Le bouton : un éclair vert, plus doux que les autres.
+  const vert = t >= T_VERT && t < T_VERT + 0.28
+  flash.setAttribute('fill', vert ? '#7dffb8' : '#fff')
+  flash.setAttribute('opacity', (f * (vert ? 0.45 : 1)).toFixed(3))
   updateTags(t)
   const w = C.lines.find((l) => t >= l.start - 0.05 && t < l.start + l.dur && l.who !== 'narrateur')
   who.textContent = w ? (w.who === 'procureur' ? 'LE PROCUREUR' : 'L’AVOCAT DE LA DÉFENSE') : ''

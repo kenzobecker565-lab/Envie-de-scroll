@@ -36,6 +36,8 @@ TEMPO_NARRATEUR = 1.2  # la mise en place doit tenir en 14 s
 LINE_TEMPO = {
     # Tempo plafonné à 1,4 : on doit comprendre chaque mot.
     "01-feux": 1.25, "02-convoi": 1.28, "03-estelle": 1.32,
+    "04-menti": 1.22, "05-guepe": 1.18, "06-theo": 1.30, "07-camion": 1.18, "08-orange": 1.25,
+    "09-minutes": 1.25, "10-image": 1.22, "11-camera": 1.22, "12-requiers": 1.28, "13-prison": 1.18,
     "14-jury": 1.30,
 }
 DEFAULT_GAP = 0.25

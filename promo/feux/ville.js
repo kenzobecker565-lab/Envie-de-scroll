@@ -69,7 +69,7 @@ export function camion(p, color = '#2f7fd6') {
   const L = svg('g', {}, g)
   for (const s of [-1, 1]) {
     svg('circle', { cx: s * 86, cy: -98, r: 21, fill: '#fffbe0' }, L)
-    glow(L, s * 86, -98, 230, '#fff0b0', 1)
+    glow(L, s * 86, -98, 130, '#fff0b0', 0.9)
   }
   return { g, lum: L, warn: svg('g', {}, g) }
 }

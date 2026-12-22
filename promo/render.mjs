@@ -79,6 +79,7 @@ const ADS = {
   thermometre: { page: 'promo/thermometre/index.html', audio: './thermometre/audio.mjs', build: 'build/thermometre', out: 'thermometre.mp4' },
   agenda: { page: 'promo/agenda/index.html', audio: './agenda/audio.mjs', build: 'build/agenda', out: 'agenda.mp4' },
   colis: { page: 'promo/colis/index.html', audio: './colis/audio.mjs', build: 'build/colis', out: 'colis.mp4' },
+  incendie: { page: 'promo/incendie/index.html', audio: './incendie/audio.mjs', build: 'build/incendie', out: 'incendie.mp4' },
   'verdict-cantiniere': { page: 'promo/verdict-cantiniere/index.html', audio: './verdict-cantiniere/audio.mjs', build: 'build/verdict-cantiniere', out: 'verdict-cantiniere.mp4' },
   'verdict-sophie': { page: 'promo/verdict-sophie/index.html', audio: './verdict-sophie/audio.mjs', build: 'build/verdict-sophie', out: 'verdict-sophie.mp4' },
   gardienne: { page: 'promo/gardienne/index.html', audio: './gardienne/audio.mjs', build: 'build/gardienne', out: 'gardienne.mp4' },
@@ -207,19 +208,26 @@ async function openPages(count = 1) {
   const server = await serve()
   // CHROMIUM : chemin d'un Chromium déjà installé (sinon celui de Playwright).
   // WebGL (pub en 3D) : rendu logiciel SwiftShader, identique sur toutes les machines.
-  const browser = await chromium.launch({
-    executablePath: process.env.CHROMIUM || undefined,
-    args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'],
-  })
+  // Un navigateur par onglet : c'est lui qui encode les captures, à la file.
+  // Partagé, il bride tous les onglets à un seul cœur.
+  const browsers = []
+  const launch = async () => {
+    const b = await chromium.launch({
+      executablePath: process.env.CHROMIUM || undefined,
+      args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'],
+    })
+    browsers.push(b)
+    return b
+  }
   const errors = []
   const close = async () => {
-    await browser.close()
+    await Promise.all(browsers.map((b) => b.close()))
     server.close()
   }
   const shots = []
   let meta = {}
   for (let k = 0; k < count; k++) {
-    const page = await browser.newPage({ viewport: { width: WIDTH, height: HEIGHT }, deviceScaleFactor: 1 })
+    const page = await (await launch()).newPage({ viewport: { width: WIDTH, height: HEIGHT }, deviceScaleFactor: 1 })
     page.on('pageerror', (e) => errors.push(e.message))
     page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
     await page.goto(`http://127.0.0.1:${server.address().port}/${AD.page}?render`)
@@ -230,9 +238,15 @@ async function openPages(count = 1) {
     } catch (error) {
       errors.push(error.message)
     }
+    // PNG sans perte, compressé vite : ffmpeg le relit aussitôt.
+    const cdp = await page.context().newCDPSession(page)
     shots.push(async (t) => {
-      await page.evaluate((time) => window.__promo.seek(time), t)
-      return page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: WIDTH, height: HEIGHT }, timeout: 300000 })
+      await page.evaluate((time) => {
+        window.__promo.seek(time)
+        return new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok)))
+      }, t)
+      const { data } = await cdp.send('Page.captureScreenshot', { format: 'png', optimizeForSpeed: true })
+      return Buffer.from(data, 'base64')
     })
   }
   if (errors.length) {

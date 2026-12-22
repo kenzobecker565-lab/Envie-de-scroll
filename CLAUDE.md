@@ -270,6 +270,9 @@ reproposer : ce sont des décisions prises, pas des pistes ouvertes.
   remplace la phrase, les gens n'expliquent plus, le débat s'éteint. On veut des verdicts
   argumentés. *(À noter : `strategie-10k.md` se contredit sur ce point — l'enseignement
   n° 3 dit l'inverse de la recette v2, point 5. C'est la recette v2 qui fait foi.)*
+- **Changer de style graphique** (`promo/styles/`, quatre extraits animés ; `promo/panel/`,
+  neuf planches fixes). Tout a été montré, l'utilisateur garde le style actuel, celui de
+  `promo/incendie/` et `promo/veterinaire/`.
 - **Les affaires réelles et violentes** (`promo/thiais/`, `promo/prank/`, `promo/blocage/`).
 
 ## Questions ouvertes

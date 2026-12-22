@@ -80,6 +80,7 @@ const ADS = {
   agenda: { page: 'promo/agenda/index.html', audio: './agenda/audio.mjs', build: 'build/agenda', out: 'agenda.mp4' },
   colis: { page: 'promo/colis/index.html', audio: './colis/audio.mjs', build: 'build/colis', out: 'colis.mp4' },
   incendie: { page: 'promo/incendie/index.html', audio: './incendie/audio.mjs', build: 'build/incendie', out: 'incendie.mp4' },
+  styles: { page: 'promo/styles/index.html', audio: './incendie/audio.mjs', build: 'build/styles', out: 'styles.mp4' }, // essais de styles : rendre avec --from=0, son monté à part
   veterinaire: { page: 'promo/veterinaire/index.html', audio: './veterinaire/audio.mjs', build: 'build/veterinaire', out: 'veterinaire.mp4' },
   'verdict-cantiniere': { page: 'promo/verdict-cantiniere/index.html', audio: './verdict-cantiniere/audio.mjs', build: 'build/verdict-cantiniere', out: 'verdict-cantiniere.mp4' },
   'verdict-sophie': { page: 'promo/verdict-sophie/index.html', audio: './verdict-sophie/audio.mjs', build: 'build/verdict-sophie', out: 'verdict-sophie.mp4' },

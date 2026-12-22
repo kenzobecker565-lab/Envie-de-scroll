@@ -1,5 +1,5 @@
 /**
- * Le procureur et l'avocat, version film noir : traits durs, trois-pièces.
+ * Le procureur et l'avocat, élégants, en costume trois-pièces.
  * Trois propositions chacun (?n=1 à 3). Même interface que personnage.js ;
  * les autres rôles restent dans perso.js.
  */
@@ -17,31 +17,31 @@ const INK = '#120a1c'
 
 const CAST = {
   proc: {
-    1: { // Le Parrain
-      skin: '#dfae88', hc: '#c3c6d6', brow: '#6f7084', W: 104, jaw: 88, chin: 42, cy: 44, hair: 'arriere', beard: 0.96, bc: '#a4a7ba', age: 2, iris: '#7fa0b8',
-      suit: '#262a3c', stripe: '#8d93b4', vest: '#1c1f2e', shirt: '#f4f1f4', tie: '#a3142a', square: '#c01f36', coat: '#11131f', lining: '#a3142a', chain: true, lid: 0.3,
+    1: { // Le Magistrat
+      skin: '#e2b28c', hc: '#c9ccda', brow: '#777a8e', W: 104, jaw: 86, chin: 42, cy: 44, hair: 'arriere', beard: 0.96, bc: '#b3b6c6', age: 2, iris: '#7fa0b8',
+      suit: '#3a4058', vest: '#323750', shirt: '#f6f4f6', tie: '#a3203a', square: '#f6f4f6', lid: 0.2,
     },
-    2: { // La Balafre
-      skin: '#e6b48e', hc: '#1c1620', brow: '#1c1620', W: 100, jaw: 74, chin: 34, cy: 46, hair: 'arriere', stubble: 0.3, age: 1, iris: '#8fb6c9', scar: true,
-      suit: '#5a1220', vest: '#26080f', shirt: '#15121c', tie: '#0c0a12', square: '#f1ece8', pin: true, chain: true, lid: 0.24,
+    2: { // Le Stratège
+      skin: '#e8b993', hc: '#241c22', brow: '#241c22', W: 100, jaw: 76, chin: 36, cy: 44, hair: 'arriere', age: 0, iris: '#7f9fb4',
+      suit: '#6b7288', vest: '#5f667c', shirt: '#f6f4f6', tie: '#7d1830', square: '#f6f4f6', lid: 0.16,
     },
-    3: { // Le Borsalino
-      skin: '#d9a57e', hc: '#2a2024', brow: '#2a2024', W: 104, jaw: 92, chin: 46, cy: 42, hair: 'court', hat: 'fedora', hatC: '#23202e', band: '#a3142a', stubble: 0.42, age: 1, iris: '#9a7446',
-      suit: '#3a3f52', stripe: '#c9cee4', vest: '#2a2e3f', shirt: '#f4f1f4', tie: '#8e1226', square: '#f4f1f4', coat: '#1a1824', lining: '#4a4660', lid: 0.26, gloves: true,
+    3: { // L'Intransigeant
+      skin: '#deaa82', hc: '#5a4a48', brow: '#4a3a38', W: 102, jaw: 86, chin: 42, cy: 42, hair: 'volume', age: 1, iris: '#7a5a3a', lunettes: '#1f2233',
+      suit: '#5e2030', vest: '#521a2a', shirt: '#f6f4f6', tie: '#2a2f48', square: '#f6f4f6', lid: 0.16,
     },
   },
   avo: {
     1: { // Le Charmeur
-      skin: '#e3ad83', hc: '#2c1a16', brow: '#23140f', W: 100, jaw: 80, chin: 38, cy: 42, hair: 'volume', stubble: 0.38, age: 0, iris: '#4f8a6a', smirk: 1,
-      suit: '#1f3a68', vest: '#1a3059', shirt: '#f7f4f0', tie: '#d29a35', square: '#f7f4f0', chain: true, pin: true, lid: 0.2,
+      skin: '#e6b28a', hc: '#3a231c', brow: '#2c1a14', W: 100, jaw: 80, chin: 38, cy: 42, hair: 'volume', stubble: 0.26, age: 0, iris: '#4f8a6a', smirk: 1,
+      suit: '#24447a', vest: '#1f3b6c', shirt: '#f9f6f2', tie: '#d29a35', square: '#f9f6f2', lid: 0.14,
     },
-    2: { // Le Boss
-      skin: '#7d4a30', hc: '#17100f', brow: '#17100f', W: 106, jaw: 94, chin: 46, cy: 46, hair: 'fondu', beard: 1, bc: '#17100f', age: 1, iris: '#4a2a18', smirk: 0.6,
-      suit: '#c89a63', vest: '#b98a54', shirt: '#17131c', tie: '#2a1c22', square: '#17131c', chain: true, pin: true, earring: true, lid: 0.26,
+    2: { // Le Ténor
+      skin: '#8a553a', hc: '#1c1413', brow: '#1c1413', W: 104, jaw: 90, chin: 44, cy: 46, hair: 'fondu', beard: 1, bc: '#1c1413', age: 1, iris: '#4a2a18', smirk: 0.7,
+      suit: '#c69a66', vest: '#b98c58', shirt: '#fbf8f3', tie: '#1f4a5c', square: '#fbf8f3', lid: 0.16,
     },
-    3: { // Le Gavroche
-      skin: '#e2ab86', hc: '#6b3a22', brow: '#4e2815', W: 100, jaw: 78, chin: 36, cy: 44, hair: 'court', hat: 'casquette', hatC: '#5d5a5c', beard: 0.9, bc: '#7a4427', age: 1, iris: '#5f9ac0', smirk: 0.5,
-      suit: '#5b5653', tweed: true, vest: '#494543', shirt: '#efe8dc', tie: '#7c1f2a', square: '#d29a35', coat: '#1b1a24', lining: '#3d3240', chain: true, lid: 0.24,
+    3: { // L'Idéaliste
+      skin: '#eab795', hc: '#8a4a28', brow: '#6a371c', W: 100, jaw: 78, chin: 36, cy: 44, hair: 'arriere', beard: 0.92, bc: '#94532f', age: 0, iris: '#5f9ac0', smirk: 0.7,
+      suit: '#3d6560', vest: '#355a55', shirt: '#fbf8f3', tie: '#c8733a', square: '#fbf8f3', lid: 0.14,
     },
   },
 }
@@ -80,8 +80,8 @@ function limb(p0, p1, p2, w0, w1, w2) {
   return poly([...L, ...R])
 }
 
-/** Main d'homme : cinq doigts, paume large, chevalière. */
-function hand(parent, skin, side, glove) {
+/** Main d'homme : cinq doigts, paume large. */
+function hand(parent, skin, side) {
   const root = svg('g', {}, parent)
   const out = {}
   const edge = dark(skin, 0.5)
@@ -96,7 +96,6 @@ function hand(parent, skin, side, glove) {
     line(g, `M ${-22 * side} -14 C ${-2 * side} -20 ${8 * side} -6 ${10 * side} 14`, dark(skin, 0.42), 4)
     fin(front, 25, edge)
     fin(front, 19, skin)
-    if (ring && !glove) line(g, `M ${(ring[0] - 9) * side} ${ring[1]} L ${(ring[0] + 9) * side} ${ring[1]}`, GOLD, 9)
     return g
   }
   out.open = make([[-24, -56, -30, -88, -34, -116], [-7, -60, -9, -100, -9, -136], [11, -60, 13, -98, 15, -130], [26, -54, 32, -82, 37, -106], [-30, -4, -52, -26, -66, -56]], [], [-31, -88])
@@ -138,7 +137,7 @@ export function makePerson(parent, o = {}) {
   line(V.q, 'M 0 372 L 0 1400', dark(c.vest, 0.6), 4)
   for (let k = 0; k < 6; k++) {
     svg('circle', { cx: 13, cy: 414 + k * 74, r: 8.5, fill: dark(c.vest, 0.7) }, V.q)
-    svg('circle', { cx: 11, cy: 411 + k * 74, r: 6, fill: c.chain ? GOLD : lite(c.vest, 0.4) }, V.q)
+    svg('circle', { cx: 11, cy: 411 + k * 74, r: 6, fill: lite(c.vest, 0.35) }, V.q)
   }
   const tie = part(body, 'M -22 104 L 22 104 L 40 330 L 0 420 L -40 330 Z', c.tie, { dx: 22, sh: 0.45 })
   for (let y = 120; y < 400; y += 34) line(tie.q, `M -50 ${y + 34} L 50 ${y}`, lite(c.tie, 0.4), 4, 0.28)
@@ -166,33 +165,19 @@ export function makePerson(parent, o = {}) {
   fill(body, 'M 166 318 L 172 280 Q 188 258 200 284 Q 214 250 234 274 L 238 324 Z', c.square)
   fill(body, 'M 200 284 Q 214 250 234 274 L 238 324 L 206 322 Z', dark(c.square, 0.3))
   line(body, 'M 162 320 L 240 326', dark(c.suit, 0.7), 8)
-  // Chaîne de montre.
-  if (c.chain) {
-    line(body, 'M 12 492 C -20 552 -74 552 -106 506', dark(GOLD, 0.45), 9)
-    svg('path', { d: 'M 12 490 C -20 548 -74 548 -106 502', fill: 'none', stroke: GOLD, 'stroke-width': 6, 'stroke-dasharray': '8 5', 'stroke-linecap': 'round' }, body)
-  }
-
-  // Le pardessus posé sur les épaules.
-  if (c.coat) for (const s of [-1, 1]) {
-    fill(body, poly([[74, 22], [176, 100], [216, 220], [206, 1400], [286, 1400], [300, 200]].map(([x, y]) => [x * s, y])), c.lining)
-    part(body, `M ${s * 72} 14 C ${s * 130} 62 ${s * 230} 80 ${s * 292} 108 C ${s * 356} 136 ${s * 372} 210 ${s * 380} 330 L ${s * 420} 1400 L ${s * 262} 1400 L ${s * 246} 380 C ${s * 240} 230 ${s * 190} 130 ${s * 72} 14 Z`, s > 0 ? dark(c.coat, 0.15) : lite(c.coat, 0.06), { rim: s > 0 ? rim : null, dx: 40 })
-    // Col relevé.
-    part(body, poly([[60, -34], [92, -22], [186, 92], [290, 142], [262, 300], [236, 260], [150, 112], [74, 26]].map(([x, y]) => [x * s, y])), s > 0 ? dark(lite(c.coat, 0.12), 0.2) : lite(c.coat, 0.14), { dx: 12, sh: 0.4 })
-  }
 
   // ------------------------------------------------------------ les bras
-  const handC = c.gloves ? '#1d1822' : skin
   const arm = (s) => {
-    const g = svg('g', {}, c.coat ? body : sous)
+    const g = svg('g', {}, sous)
     const col = s > 0 ? dark(c.suit, 0.12) : c.suit
     const v = part(g, 'M 0 0', col, { rim: s > 0 ? rim : null, dx: 22, dy: 6 })
     const cap = svg('g', {}, g)
     svg('circle', { cx: s * 234, cy: 206, r: 69, fill: col }, cap)
     const str = c.stripe ? [0.1, 0.36].map(() => svg('path', { fill: 'none', stroke: c.stripe, 'stroke-width': 2.4, opacity: 0.42 }, g)) : []
     const end = svg('g', {}, g)
-    part(end, 'M -38 6 L -36 -30 L 36 -30 L 38 6 Z', c.shirt === '#15121c' ? '#e9e4ea' : c.shirt === '#17131c' ? '#efe6da' : c.shirt, { dx: 14, sh: 0.3 })
+    part(end, 'M -38 6 L -36 -30 L 36 -30 L 38 6 Z', c.shirt, { dx: 14, sh: 0.3 })
     svg('circle', { cx: -22 * s, cy: -12, r: 6, fill: GOLD }, end)
-    const h = hand(svg('g', { transform: 'translate(0 -48) scale(1.02)' }, end), handC, s, c.gloves)
+    const h = hand(svg('g', { transform: 'translate(0 -48) scale(1.02)' }, end), skin, s)
     return { g, v, end, h, s, str }
   }
   const armL = arm(-1)
@@ -205,14 +190,13 @@ export function makePerson(parent, o = {}) {
     const g = svg('g', {}, head)
     part(g, `M ${s * (W - 6)} -166 C ${s * (W + 22)} -184 ${s * (W + 26)} -140 ${s * (W + 18)} -112 C ${s * (W + 14)} -88 ${s * (W + 2)} -78 ${s * (W - 10)} -84 Z`, s > 0 ? dark(skin, 0.3) : skin, { rim: s > 0 ? rim : null, dx: 5, rw: 4 })
     line(g, `M ${s * (W + 4)} -152 C ${s * (W + 16)} -148 ${s * (W + 12)} -118 ${s * (W + 4)} -106`, dark(skin, 0.5), 5)
-    if (c.earring && s < 0) svg('circle', { cx: s * (W + 8), cy: -84, r: 6, fill: GOLD }, g)
     return g
   })
   const hd = part(head, face, skin, { rim, dx: 10, sh: 0.42 })
   const F0 = svg('g', {}, hd.q)
-  const s1 = dark(skin, 0.2)
-  const s2 = dark(skin, 0.38)
-  const s3 = dark(skin, 0.56)
+  const s1 = dark(skin, 0.1)
+  const s2 = dark(skin, 0.23)
+  const s3 = dark(skin, 0.37)
   // Le côté à l'ombre, taillé en facettes.
   fill(F0, 'M 66 -320 L 54 -186 L 80 -160 L 76 -118 L 62 -96 L 74 -62 L 48 -30 L 44 10 L 30 60 L 180 60 L 180 -320 Z', s2)
   // Pommettes, joues creusées, tempes.
@@ -282,7 +266,6 @@ export function makePerson(parent, o = {}) {
     return { s, p, lid }
   })
   const brows = [-1, 1].map((s) => svg('path', { fill: s > 0 ? dark(c.brow, 0.25) : c.brow }, F))
-  if (c.scar) { line(F, 'M -66 -214 L -54 -176 L -60 -150 M -62 -120 L -72 -82', lite(skin, 0.42), 7); line(F, 'M -62 -212 L -50 -176 L -56 -150 M -58 -120 L -68 -82', s2, 3) }
 
   // -------------------------------------------------------- les cheveux
   const fh = svg('g', {}, head)
@@ -305,24 +288,15 @@ export function makePerson(parent, o = {}) {
       ? ['M -78 -240 C -96 -300 -60 -346 -10 -356', 'M -56 -250 C -64 -300 -20 -350 40 -362', 'M -30 -254 C -30 -300 20 -340 80 -342', 'M 0 -252 C 10 -290 54 -318 104 -310', 'M 34 -258 C 50 -280 80 -290 110 -276', 'M -88 -226 C -112 -290 -84 -340 -40 -362']
       : ['M -84 -224 C -98 -290 -60 -338 -20 -350', 'M -64 -248 C -70 -300 -40 -336 0 -350', 'M -42 -256 C -44 -300 -16 -334 14 -350', 'M -18 -248 C -18 -296 4 -330 30 -348', 'M 6 -236 C 10 -290 30 -326 54 -340', 'M 30 -252 C 38 -294 60 -316 82 -326', 'M 56 -258 C 70 -290 88 -300 102 -300'], 5.5)
   }
-  // Ombre du chapeau, puis le chapeau.
-  if (c.hat === 'fedora') {
-    fill(hd.q, 'M -160 -330 H 160 V -160 L 60 -150 L -60 -166 L -160 -176 Z', INK, 0.5)
-    const H = svg('g', { transform: 'rotate(-5 0 -230)' }, fh)
-    part(H, 'M -196 -214 C -150 -262 150 -262 206 -226 C 214 -206 130 -196 6 -198 C -110 -196 -200 -196 -196 -214 Z', dark(c.hatC, 0.3), { rim, dx: 0, dy: 8, rw: 4 })
-    const k = part(H, 'M -116 -232 C -122 -300 -106 -372 -64 -388 C -36 -396 -14 -372 8 -374 C 34 -378 60 -398 86 -380 C 116 -356 124 -300 120 -232 C 60 -216 -60 -216 -116 -232 Z', c.hatC, { rim, dx: 34 })
-    fill(k.q, 'M -30 -392 L 6 -330 L 34 -392 L 8 -376 Z', dark(c.hatC, 0.5))
-    fill(k.q, 'M -130 -272 C -60 -254 60 -254 130 -272 V -210 H -130 Z', c.band)
-    fill(k.q, 'M 40 -262 L 130 -272 V -210 H 40 Z', dark(c.band, 0.45))
-    line(H, 'M -190 -212 C -110 -200 130 -198 202 -222', lite(c.hatC, 0.3), 4)
-  } else if (c.hat === 'casquette') {
-    fill(hd.q, 'M -160 -330 H 160 V -176 L 60 -168 L -60 -174 L -160 -186 Z', INK, 0.42)
-    const H = svg('g', { transform: 'rotate(-4 0 -230)' }, fh)
-    const k = part(H, 'M -122 -222 C -164 -262 -156 -330 -92 -346 C -30 -368 60 -366 112 -340 C 166 -318 160 -254 124 -220 C 60 -236 -60 -238 -122 -222 Z', c.hatC, { rim, dx: 36 })
-    for (let x = -260; x < 260; x += 26) { line(k.q, `M ${x} -380 L ${x + 90} -200`, '#8d8885', 2.4, 0.4); line(k.q, `M ${x + 90} -380 L ${x} -200`, '#2b2829', 2.4, 0.45) }
-    for (const d of ['M 0 -362 C -12 -310 -12 -270 -8 -232', 'M 0 -362 C -60 -340 -96 -290 -104 -228', 'M 0 -362 C 60 -340 92 -290 100 -228']) line(k.q, d, dark(c.hatC, 0.55), 5)
-    svg('ellipse', { cx: 0, cy: -362, rx: 13, ry: 7, fill: dark(c.hatC, 0.35) }, H)
-    part(H, 'M -126 -228 C -60 -256 60 -256 128 -226 C 112 -196 60 -186 0 -186 C -60 -186 -112 -198 -126 -228 Z', dark(c.hatC, 0.3), { rim, dx: 0, dy: 8, rw: 3 })
+  // Lunettes fines.
+  if (c.lunettes) {
+    const L = svg('g', {}, F)
+    for (const k of [-1, 1]) {
+      svg('rect', { x: k * 47 - 35, y: -161, width: 70, height: 45, rx: 13, fill: '#dff0ff', 'fill-opacity': 0.14, stroke: c.lunettes, 'stroke-width': 7 }, L)
+      line(L, `M ${k * 83} -146 L ${k * (W + 2)} -150`, c.lunettes, 7)
+      line(L, `M ${k * 47 - 20} -132 L ${k * 47 - 6} -150`, '#fff', 4, 0.6)
+    }
+    line(L, 'M -12 -144 Q 0 -151 12 -144', c.lunettes, 7)
   }
 
   function update(t, st = {}) {

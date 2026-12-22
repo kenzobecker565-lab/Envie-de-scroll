@@ -140,6 +140,11 @@ Ce qui est en place et qu'on garde :
     cravate or ; fond bordeaux avec bokeh ;
   - `souriant`, **le second avocat** : roux, costume vert, cravate orange. Pour varier
     d'une affaire à l'autre, jamais dans le même épisode que le nounours sans raison.
+  **Leurs voix** (ElevenLabs, `eleven_v4`), à garder d'un épisode à l'autre :
+  narrateur Nicolas `aQROLel5sQbj1vuIVi6B` ; `applique` Honoré `L1V0RmZWRGWzz9B82YSO`,
+  monté de 2,5 demi-tons ; `nounours` Bass `wQjKP9DkO6pDLKdaqFn6`, baissé de 3. Ce décalage
+  est fait par `promo/veterinaire/preparer.sh` : sans lui, les trois voix tombent à la même
+  hauteur et on ne sait plus qui parle.
   Pastille sous le menton : `LE PROCUREUR` / `L'AVOCAT DE LA DÉFENSE`.
 - **Un encart graphique au-dessus de la tête, à chaque réplique, sans exception.**
   Chiffre géant, calendrier, balance, polaroid, enveloppes, panneau SORTIE, horloge,

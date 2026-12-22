@@ -30,6 +30,7 @@ async function open(style) {
   await p.route('**/incendie/personnage.js', (r) => r.fulfill(js(`export { makePerson } from './${style[0] === 'G' ? 'costume' : 'proto'}.js?style=${style[0]}&n=${style[1] ?? 1}'; export { makeBaby } from './avant.js'`)))
   await p.route('**/incendie/proto.js*', (r) => r.fulfill(js(fs.readFileSync(path.join(here, 'perso.js'), 'utf8'))))
   await p.route('**/incendie/costume.js*', (r) => r.fulfill(js(fs.readFileSync(path.join(here, 'costume.js'), 'utf8'))))
+  await p.route('**/incendie/coiffures.js', (r) => r.fulfill(js(fs.readFileSync(path.join(here, 'coiffures.js'), 'utf8'))))
   await p.route('**/incendie/avant.js', (r) => r.fulfill(js(fs.readFileSync(path.join(here, '../../incendie/personnage.js'), 'utf8'))))
   await p.goto(`${base}incendie/index.html?render`)
   await p.waitForFunction(() => window.__promo, null, { timeout: 30000 })

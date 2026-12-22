@@ -3,6 +3,7 @@
  * Trois propositions chacun (?n=1 à 3). Même interface que personnage.js ;
  * les autres rôles restent dans perso.js.
  */
+import { coiffer } from './coiffures.js'
 import { clip, lg, svg } from './kit.js'
 import { makePerson as autre } from './proto.js?style=C'
 
@@ -18,29 +19,29 @@ const INK = '#120a1c'
 const CAST = {
   proc: {
     1: { // Le Magistrat
-      skin: '#e2b28c', hc: '#c9ccda', brow: '#777a8e', W: 104, jaw: 86, chin: 42, cy: 44, hair: 'arriere', beard: 0.96, bc: '#b3b6c6', age: 2, iris: '#7fa0b8',
+      skin: '#e2b28c', hc: '#c9ccda', brow: '#777a8e', W: 104, jaw: 86, chin: 42, cy: 44, hair: 'raie', beard: 0.96, bc: '#b3b6c6', age: 2, iris: '#7fa0b8',
       suit: '#3a4058', vest: '#323750', shirt: '#f6f4f6', tie: '#a3203a', square: '#f6f4f6', lid: 0.2,
     },
     2: { // Le Stratège
-      skin: '#e8b993', hc: '#241c22', brow: '#241c22', W: 100, jaw: 76, chin: 36, cy: 44, hair: 'arriere', age: 0, iris: '#7f9fb4',
+      skin: '#e8b993', hc: '#241c22', brow: '#241c22', W: 100, jaw: 76, chin: 36, cy: 44, hair: 'volume', age: 0, iris: '#7f9fb4',
       suit: '#6b7288', vest: '#5f667c', shirt: '#f6f4f6', tie: '#7d1830', square: '#f6f4f6', lid: 0.16,
     },
     3: { // L'Intransigeant
-      skin: '#deaa82', hc: '#5a4a48', brow: '#4a3a38', W: 102, jaw: 86, chin: 42, cy: 42, hair: 'volume', age: 1, iris: '#7a5a3a', lunettes: '#1f2233',
+      skin: '#deaa82', hc: '#5a4a48', brow: '#4a3a38', W: 102, jaw: 86, chin: 42, cy: 42, hair: 'frange', age: 1, iris: '#7a5a3a', lunettes: '#1f2233',
       suit: '#5e2030', vest: '#521a2a', shirt: '#f6f4f6', tie: '#2a2f48', square: '#f6f4f6', lid: 0.16,
     },
   },
   avo: {
     1: { // Le Charmeur
-      skin: '#e6b28a', hc: '#3a231c', brow: '#2c1a14', W: 100, jaw: 80, chin: 38, cy: 42, hair: 'volume', stubble: 0.26, age: 0, iris: '#4f8a6a', smirk: 1,
+      skin: '#e6b28a', hc: '#3a231c', brow: '#2c1a14', W: 100, jaw: 80, chin: 38, cy: 42, hair: 'ondulee', stubble: 0.26, age: 0, iris: '#4f8a6a', smirk: 1,
       suit: '#24447a', vest: '#1f3b6c', shirt: '#f9f6f2', tie: '#d29a35', square: '#f9f6f2', lid: 0.14,
     },
     2: { // Le Ténor
-      skin: '#8a553a', hc: '#1c1413', brow: '#1c1413', W: 104, jaw: 90, chin: 44, cy: 46, hair: 'fondu', beard: 1, bc: '#1c1413', age: 1, iris: '#4a2a18', smirk: 0.7,
+      skin: '#8a553a', hc: '#1c1413', brow: '#1c1413', W: 104, jaw: 90, chin: 44, cy: 46, hair: 'boucles', beard: 1, bc: '#1c1413', age: 1, iris: '#4a2a18', smirk: 0.7,
       suit: '#c69a66', vest: '#b98c58', shirt: '#fbf8f3', tie: '#1f4a5c', square: '#fbf8f3', lid: 0.16,
     },
     3: { // L'Idéaliste
-      skin: '#eab795', hc: '#8a4a28', brow: '#6a371c', W: 100, jaw: 78, chin: 36, cy: 44, hair: 'arriere', beard: 0.92, bc: '#94532f', age: 0, iris: '#5f9ac0', smirk: 0.7,
+      skin: '#eab795', hc: '#8a4a28', brow: '#6a371c', W: 100, jaw: 78, chin: 36, cy: 44, hair: 'longue', beard: 0.92, bc: '#94532f', age: 0, iris: '#5f9ac0', smirk: 0.7,
       suit: '#3d6560', vest: '#355a55', shirt: '#fbf8f3', tie: '#c8733a', square: '#fbf8f3', lid: 0.14,
     },
   },
@@ -111,6 +112,7 @@ export function makePerson(parent, o = {}) {
   const { W, jaw, chin, cy, skin, hc } = c
   const bw0 = o.beard ? 1 : 1
   const root = svg('g', {}, parent)
+  const dosCheveux = svg('g', {}, root)
   const body = svg('g', {}, root)
 
   // --------------------------------------------------------- le costume
@@ -226,7 +228,7 @@ export function makePerson(parent, o = {}) {
   if (c.stubble) fill(F0, beardD(), dark(mix(skin, c.hc, 0.5), 0.3), c.stubble)
   let bq = null
   if (c.beard) {
-    const b = part(head, beardD(3), c.bc, { rim, dx: 46, sh: 0.42, rw: 5 })
+    const b = part(head, beardD(3), c.bc, { dx: 46, sh: 0.42, rw: 5 })
     b.g.setAttribute('opacity', c.beard)
     bq = b.q
     for (let i = 0; i < 11; i++) { const x = -78 + i * 15.6; line(b.q, `M ${x} ${-34 + Math.abs(x) * -0.3 + 40} l ${x * 0.04} 22`, i % 2 ? lite(c.bc, 0.22) : dark(c.bc, 0.4), 4, 0.55) }
@@ -269,25 +271,7 @@ export function makePerson(parent, o = {}) {
 
   // -------------------------------------------------------- les cheveux
   const fh = svg('g', {}, head)
-  const locks = (q, list, w = 6) => list.forEach((d, i) => line(q, d, i % 2 ? dark(hc, 0.5) : lite(hc, 0.3), w, 0.75))
-  if (c.hair === 'fondu') {
-    fill(hd.q, `M ${-W - 9} -150 L ${-W + 6} -168 L ${-W + 12} -226 L -72 -250 L 72 -250 L ${W - 12} -226 L ${W - 6} -168 L ${W + 9} -150 V -330 H ${-W - 9} Z`, mix(skin, hc, 0.6))
-    const h = part(fh, `M ${-W + 2} -212 C ${-W - 2} -300 -60 -330 0 -330 C 60 -330 ${W + 2} -300 ${W - 2} -212 L 76 -246 L -76 -246 Z`, hc, { rim, dx: 20, rw: 5 })
-    for (let i = 0; i < 40; i++) svg('circle', { cx: -88 + (i % 10) * 19 + (i % 3) * 4, cy: -258 - Math.floor(i / 10) * 18, r: 3.2, fill: lite(hc, 0.32), opacity: 0.6 }, h.q)
-  } else if (c.hair === 'court') {
-    part(fh, `M ${-W - 4} -138 L ${-W - 7} -210 C ${-W - 8} -300 -60 -326 0 -326 C 60 -326 ${W + 8} -300 ${W + 7} -210 L ${W + 4} -138 L ${W - 12} -160 L ${W - 16} -226 L 60 -246 L -60 -246 L ${-W + 16} -226 L ${-W + 12} -160 Z`, hc, { rim, dx: 20, rw: 5 })
-  } else {
-    const vol = c.hair === 'volume'
-    // Côtés courts, dessus long et gominé.
-    for (const s of [-1, 1]) part(fh, `M ${s * (W + 3)} -134 L ${s * (W + 7)} -210 L ${s * (W - 2)} -290 L ${s * (W - 34)} -270 L ${s * (W - 18)} -206 L ${s * (W - 12)} -160 Z`, dark(hc, 0.25), { rim: s > 0 ? rim : null, dx: 8, rw: 5 })
-    const d = vol
-      ? `M ${-W + 6} -216 C ${-W - 34} -290 ${-W + 4} -366 -34 -372 C -10 -402 78 -398 ${W + 6} -344 C ${W + 34} -306 ${W + 16} -250 ${W - 2} -212 C ${W - 12} -248 66 -262 38 -262 C -6 -250 -30 -262 -52 -252 C -74 -244 -84 -234 ${-W + 6} -216 Z`
-      : `M ${-W + 4} -206 C ${-W - 26} -286 ${-W + 14} -352 -10 -356 C 62 -362 ${W + 26} -316 ${W + 6} -206 C ${W - 6} -240 70 -262 44 -258 C 22 -254 12 -244 2 -230 C -10 -246 -26 -256 -46 -258 C -72 -260 ${-W + 14} -240 ${-W + 4} -206 Z`
-    const h = part(fh, d, hc, { rim, dx: 24, dy: 0, rw: 6 })
-    locks(h.q, vol
-      ? ['M -78 -240 C -96 -300 -60 -346 -10 -356', 'M -56 -250 C -64 -300 -20 -350 40 -362', 'M -30 -254 C -30 -300 20 -340 80 -342', 'M 0 -252 C 10 -290 54 -318 104 -310', 'M 34 -258 C 50 -280 80 -290 110 -276', 'M -88 -226 C -112 -290 -84 -340 -40 -362']
-      : ['M -84 -224 C -98 -290 -60 -338 -20 -350', 'M -64 -248 C -70 -300 -40 -336 0 -350', 'M -42 -256 C -44 -300 -16 -334 14 -350', 'M -18 -248 C -18 -296 4 -330 30 -348', 'M 6 -236 C 10 -290 30 -326 54 -340', 'M 30 -252 C 38 -294 60 -316 82 -326', 'M 56 -258 C 70 -290 88 -300 102 -300'], 5.5)
-  }
+  coiffer({ arriere: dosCheveux, tete: hd.q, devant: fh, coupe: c.hair, W, hc, skin, rim })
   // Lunettes fines.
   if (c.lunettes) {
     const L = svg('g', {}, F)
@@ -305,6 +289,7 @@ export function makePerson(parent, o = {}) {
     root.setAttribute('transform', `translate(${x} ${y}) rotate(${lean}) scale(${scale})`)
     body.setAttribute('transform', `translate(0 ${f1(-br * 2.2)}) scale(${(1 + br * 0.003).toFixed(4)} 1)`)
     head.setAttribute('transform', `translate(${f1(tilt * 1.2 + turn * 10)} ${f1(-br * 3 + nod * 20)}) rotate(${f1(tilt * 0.9 + Math.sin(t * 0.9 + seed) * 0.8)})`)
+    dosCheveux.setAttribute('transform', head.getAttribute('transform'))
     const ft = `translate(${f1(turn * 20)} ${f1(nod * 10)})`
     F.setAttribute('transform', ft)
     F0.setAttribute('transform', ft)

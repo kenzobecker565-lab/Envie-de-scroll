@@ -35,10 +35,10 @@ TEMPO_NARRATEUR = 1.2  # la mise en place doit tenir en 14 s
 # pour que la mise en place tienne et que le duel accélère vraiment.
 LINE_TEMPO = {
     # Tempo plafonné à 1,4 : on doit comprendre chaque mot.
-    "01-bebe": 1.35, "02-incendie": 1.35, "03-solene": 1.40,
-    "04-camion": 1.30, "05-quatre": 1.25, "06-lilas": 1.40, "07-levres": 1.30,
-    "08-mains": 1.40, "09-logiciel": 1.40, "10-medecin": 1.30, "11-appele": 1.30,
-    "12-requiers": 1.40, "13-bougie": 1.25, "14-jury": 1.30,
+    "01-enfant": 1.25, "02-labrador": 1.25, "03-elsa": 1.30,
+    "04-chien": 1.18, "05-armoire": 1.20, "06-oslo": 1.28, "07-mains": 1.20,
+    "08-attente": 1.25, "09-route": 1.25, "10-appel": 1.20, "11-mere": 1.25,
+    "12-requiers": 1.30, "13-kilos": 1.20, "14-jury": 1.30,
 }
 DEFAULT_GAP = 0.25
 

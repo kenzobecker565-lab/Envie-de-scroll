@@ -222,6 +222,11 @@ prototype/ ancien prototype web ; graphify-out/ graphe du dépôt
 
 **Story Instagram de 10 s « Top chrono »** : sauvegardée dans `promo/story-10s/` (MP4, template, script de rendu).
 
+**Pub complète de 53 s** (22/12) : `promo/pub-complete/` (MP4, animation, voix, bruitages, README). À savoir :
+- La voix vient d'ElevenLabs en compte gratuit : pas d'usage commercial, mention obligatoire. À régénérer avec un abonnement ou à réenregistrer avant toute pub payante.
+- Elle montre le design de `develop`. Le bot des testeurs (`v1-test`) n'a pas encore ces écrans : la diffuser largement plutôt après la fusion.
+- Sprites de tenues réutilisables dans `promo/pub-complete/assets/` (`o_*.webp`, `sp_*.webp`).
+
 **Documents Word** envoyés à Kenzo le 16/10. Ils ne sont pas dans le dépôt : « le projet en entier » (01/10), « avant / après » (03/10) et le dossier marketing de cours (14/10).
 
 ---
@@ -291,6 +296,7 @@ Autres travaux de cours ou perso dans les artifacts, sans lien avec Scroll-up : 
 - **15/10** : avis sur la refonte ChatGPT de `develop` ; site web en trois versions (V3 actuelle, fidèle à la V1).
 - **16/10** : création de ce fichier.
 - **27/10** : premier Short YouTube avec Minuton, « le chat farceur » (voir section 12).
+- **22/12** : pub complète en motion design, 53 s, avec voix, musique et bruitages (`promo/pub-complete/`).
 
 ---
 

@@ -1,0 +1,1144 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 67.78,
+ "lines": [
+  {
+   "id": "01-colis",
+   "who": "narrateur",
+   "text": "Dans une banque alimentaire, chaque famille a droit à un colis par semaine. Une employée en donnait deux à une mère de jumeaux.",
+   "start": 0.25,
+   "dur": 4.75,
+   "words": [
+    {
+     "w": "Dans",
+     "t": 0.25
+    },
+    {
+     "w": "une",
+     "t": 0.38
+    },
+    {
+     "w": "banque",
+     "t": 0.5
+    },
+    {
+     "w": "alimentaire,",
+     "t": 0.7
+    },
+    {
+     "w": "chaque",
+     "t": 1.38
+    },
+    {
+     "w": "famille",
+     "t": 1.48
+    },
+    {
+     "w": "a",
+     "t": 1.76
+    },
+    {
+     "w": "droit",
+     "t": 1.92
+    },
+    {
+     "w": "à",
+     "t": 2.1
+    },
+    {
+     "w": "un",
+     "t": 2.26
+    },
+    {
+     "w": "colis",
+     "t": 2.42
+    },
+    {
+     "w": "par",
+     "t": 2.64
+    },
+    {
+     "w": "semaine.",
+     "t": 2.74
+    },
+    {
+     "w": "Une",
+     "t": 3.2
+    },
+    {
+     "w": "employée",
+     "t": 3.26
+    },
+    {
+     "w": "en",
+     "t": 3.62
+    },
+    {
+     "w": "donnait",
+     "t": 3.72
+    },
+    {
+     "w": "deux",
+     "t": 3.96
+    },
+    {
+     "w": "à",
+     "t": 4.12
+    },
+    {
+     "w": "une",
+     "t": 4.3
+    },
+    {
+     "w": "mère",
+     "t": 4.4
+    },
+    {
+     "w": "de",
+     "t": 4.52
+    },
+    {
+     "w": "jumeaux.",
+     "t": 4.764
+    }
+   ]
+  },
+  {
+   "id": "02-martin",
+   "who": "narrateur",
+   "text": "Le deuxième, elle l'inscrivait au nom d'une famille qui n'existe pas : la famille Martin.",
+   "start": 5.25,
+   "dur": 3.4,
+   "words": [
+    {
+     "w": "Le",
+     "t": 5.25
+    },
+    {
+     "w": "deuxième,",
+     "t": 5.35
+    },
+    {
+     "w": "elle",
+     "t": 5.89
+    },
+    {
+     "w": "l'inscrivait",
+     "t": 6.14
+    },
+    {
+     "w": "au",
+     "t": 6.39
+    },
+    {
+     "w": "nom",
+     "t": 6.45
+    },
+    {
+     "w": "d'une",
+     "t": 6.57
+    },
+    {
+     "w": "famille",
+     "t": 6.69
+    },
+    {
+     "w": "qui",
+     "t": 6.95
+    },
+    {
+     "w": "n'existe",
+     "t": 7.18
+    },
+    {
+     "w": "pas :",
+     "t": 7.41
+    },
+    {
+     "w": "la",
+     "t": 7.77
+    },
+    {
+     "w": "famille",
+     "t": 7.87
+    },
+    {
+     "w": "Martin.",
+     "t": 8.11
+    }
+   ]
+  },
+  {
+   "id": "03-mireille",
+   "who": "narrateur",
+   "text": "Elle s'appelle Mireille. Cinquante-deux ans. Employée de la banque alimentaire depuis quatorze ans. Jugée pour fraude, elle risque cinq ans de prison.",
+   "start": 8.9,
+   "dur": 5.14,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 8.9
+    },
+    {
+     "w": "s'appelle",
+     "t": 9.06
+    },
+    {
+     "w": "Mireille.",
+     "t": 9.22
+    },
+    {
+     "w": "Cinquante-deux",
+     "t": 9.65
+    },
+    {
+     "w": "ans.",
+     "t": 10.08
+    },
+    {
+     "w": "Employée",
+     "t": 10.46
+    },
+    {
+     "w": "de",
+     "t": 10.74
+    },
+    {
+     "w": "la",
+     "t": 10.8
+    },
+    {
+     "w": "banque",
+     "t": 10.88
+    },
+    {
+     "w": "alimentaire",
+     "t": 11.04
+    },
+    {
+     "w": "depuis",
+     "t": 11.42
+    },
+    {
+     "w": "quatorze",
+     "t": 11.65
+    },
+    {
+     "w": "ans.",
+     "t": 11.88
+    },
+    {
+     "w": "Jugée",
+     "t": 12.16
+    },
+    {
+     "w": "pour",
+     "t": 12.44
+    },
+    {
+     "w": "fraude,",
+     "t": 12.54
+    },
+    {
+     "w": "elle",
+     "t": 12.96
+    },
+    {
+     "w": "risque",
+     "t": 13.04
+    },
+    {
+     "w": "cinq",
+     "t": 13.27
+    },
+    {
+     "w": "ans",
+     "t": 13.5
+    },
+    {
+     "w": "de",
+     "t": 13.6
+    },
+    {
+     "w": "prison.",
+     "t": 13.66
+    }
+   ]
+  },
+  {
+   "id": "04-stock",
+   "who": "procureur",
+   "text": "Vingt-six semaines. Vingt-six colis en trop. Des pâtes, du lait, des couches. Pris dans le stock de tout le monde.",
+   "start": 14.29,
+   "dur": 4.97,
+   "words": [
+    {
+     "w": "Vingt-six",
+     "t": 14.45
+    },
+    {
+     "w": "semaines.",
+     "t": 14.61
+    },
+    {
+     "w": "Vingt-six",
+     "t": 15.043
+    },
+    {
+     "w": "colis",
+     "t": 15.477
+    },
+    {
+     "w": "en",
+     "t": 15.91
+    },
+    {
+     "w": "trop.",
+     "t": 16.01
+    },
+    {
+     "w": "Des",
+     "t": 16.35
+    },
+    {
+     "w": "pâtes,",
+     "t": 16.43
+    },
+    {
+     "w": "du",
+     "t": 16.95
+    },
+    {
+     "w": "lait,",
+     "t": 17.01
+    },
+    {
+     "w": "des",
+     "t": 17.43
+    },
+    {
+     "w": "couches.",
+     "t": 17.49
+    },
+    {
+     "w": "Pris",
+     "t": 17.95
+    },
+    {
+     "w": "dans",
+     "t": 18.11
+    },
+    {
+     "w": "le",
+     "t": 18.23
+    },
+    {
+     "w": "stock",
+     "t": 18.33
+    },
+    {
+     "w": "de",
+     "t": 18.53
+    },
+    {
+     "w": "tout",
+     "t": 18.65
+    },
+    {
+     "w": "le",
+     "t": 18.79
+    },
+    {
+     "w": "monde.",
+     "t": 18.87
+    }
+   ]
+  },
+  {
+   "id": "05-bras",
+   "who": "avocate",
+   "text": "En trop ? Sur le papier, cette mère avait un enfant. Dans ses bras, elle en avait deux. La CAF a mis cinq mois à enregistrer le deuxième.",
+   "start": 19.51,
+   "dur": 5.428,
+   "words": [
+    {
+     "w": "En",
+     "t": 19.67
+    },
+    {
+     "w": "trop ?",
+     "t": 19.83
+    },
+    {
+     "w": "Sur",
+     "t": 19.99
+    },
+    {
+     "w": "le",
+     "t": 20.07
+    },
+    {
+     "w": "papier,",
+     "t": 20.15
+    },
+    {
+     "w": "cette",
+     "t": 20.67
+    },
+    {
+     "w": "mère",
+     "t": 20.77
+    },
+    {
+     "w": "avait",
+     "t": 20.97
+    },
+    {
+     "w": "un",
+     "t": 21.11
+    },
+    {
+     "w": "enfant.",
+     "t": 21.25
+    },
+    {
+     "w": "Dans",
+     "t": 21.69
+    },
+    {
+     "w": "ses",
+     "t": 21.75
+    },
+    {
+     "w": "bras,",
+     "t": 21.89
+    },
+    {
+     "w": "elle",
+     "t": 22.27
+    },
+    {
+     "w": "en",
+     "t": 22.33
+    },
+    {
+     "w": "avait",
+     "t": 22.39
+    },
+    {
+     "w": "deux.",
+     "t": 22.57
+    },
+    {
+     "w": "La",
+     "t": 22.95
+    },
+    {
+     "w": "CAF",
+     "t": 23.03
+    },
+    {
+     "w": "a",
+     "t": 23.25
+    },
+    {
+     "w": "mis",
+     "t": 23.31
+    },
+    {
+     "w": "cinq",
+     "t": 23.37
+    },
+    {
+     "w": "mois",
+     "t": 23.61
+    },
+    {
+     "w": "à",
+     "t": 23.81
+    },
+    {
+     "w": "enregistrer",
+     "t": 23.99
+    },
+    {
+     "w": "le",
+     "t": 24.41
+    },
+    {
+     "w": "deuxième.",
+     "t": 24.47
+    }
+   ]
+  },
+  {
+   "id": "06-vendredis",
+   "who": "procureur",
+   "text": "En mars, le stock a manqué quatre vendredis. Quatre familles sont reparties les mains vides. Dont les Petit, avec trois enfants.",
+   "start": 25.188,
+   "dur": 5.28,
+   "words": [
+    {
+     "w": "En",
+     "t": 25.188
+    },
+    {
+     "w": "mars,",
+     "t": 25.348
+    },
+    {
+     "w": "le",
+     "t": 25.828
+    },
+    {
+     "w": "stock",
+     "t": 25.888
+    },
+    {
+     "w": "a",
+     "t": 26.108
+    },
+    {
+     "w": "manqué",
+     "t": 26.228
+    },
+    {
+     "w": "quatre",
+     "t": 26.448
+    },
+    {
+     "w": "vendredis.",
+     "t": 26.688
+    },
+    {
+     "w": "Quatre",
+     "t": 27.308
+    },
+    {
+     "w": "familles",
+     "t": 27.508
+    },
+    {
+     "w": "sont",
+     "t": 27.828
+    },
+    {
+     "w": "reparties",
+     "t": 27.968
+    },
+    {
+     "w": "les",
+     "t": 28.348
+    },
+    {
+     "w": "mains",
+     "t": 28.428
+    },
+    {
+     "w": "vides.",
+     "t": 28.548
+    },
+    {
+     "w": "Dont",
+     "t": 28.988
+    },
+    {
+     "w": "les",
+     "t": 29.088
+    },
+    {
+     "w": "Petit,",
+     "t": 29.368
+    },
+    {
+     "w": "avec",
+     "t": 29.648
+    },
+    {
+     "w": "trois",
+     "t": 29.768
+    },
+    {
+     "w": "enfants.",
+     "t": 30.008
+    }
+   ]
+  },
+  {
+   "id": "07-ticket",
+   "who": "avocate",
+   "text": "Les Petit, Mireille leur a apporté ses propres courses le soir même. Le ticket est au dossier : quarante-deux euros.",
+   "start": 30.718,
+   "dur": 4.2,
+   "words": [
+    {
+     "w": "Les",
+     "t": 30.718
+    },
+    {
+     "w": "Petit,",
+     "t": 31.038
+    },
+    {
+     "w": "Mireille",
+     "t": 31.358
+    },
+    {
+     "w": "leur",
+     "t": 31.618
+    },
+    {
+     "w": "a",
+     "t": 31.718
+    },
+    {
+     "w": "apporté",
+     "t": 31.798
+    },
+    {
+     "w": "ses",
+     "t": 32.118
+    },
+    {
+     "w": "propres",
+     "t": 32.198
+    },
+    {
+     "w": "courses",
+     "t": 32.478
+    },
+    {
+     "w": "le",
+     "t": 32.698
+    },
+    {
+     "w": "soir",
+     "t": 32.838
+    },
+    {
+     "w": "même.",
+     "t": 32.958
+    },
+    {
+     "w": "Le",
+     "t": 33.338
+    },
+    {
+     "w": "ticket",
+     "t": 33.438
+    },
+    {
+     "w": "est",
+     "t": 33.638
+    },
+    {
+     "w": "au",
+     "t": 33.778
+    },
+    {
+     "w": "dossier :",
+     "t": 33.858
+    },
+    {
+     "w": "quarante-deux",
+     "t": 34.188
+    },
+    {
+     "w": "euros.",
+     "t": 34.518
+    }
+   ]
+  },
+  {
+   "id": "08-choisi",
+   "who": "procureur",
+   "text": "Et les trois autres familles ? Personne ne leur a rien apporté. Elle a choisi qui mangeait.",
+   "start": 35.168,
+   "dur": 3.53,
+   "words": [
+    {
+     "w": "Et",
+     "t": 35.168
+    },
+    {
+     "w": "les",
+     "t": 35.278
+    },
+    {
+     "w": "trois",
+     "t": 35.378
+    },
+    {
+     "w": "autres",
+     "t": 35.518
+    },
+    {
+     "w": "familles ?",
+     "t": 35.718
+    },
+    {
+     "w": "Personne",
+     "t": 36.258
+    },
+    {
+     "w": "ne",
+     "t": 36.498
+    },
+    {
+     "w": "leur",
+     "t": 36.718
+    },
+    {
+     "w": "a",
+     "t": 36.818
+    },
+    {
+     "w": "rien",
+     "t": 36.878
+    },
+    {
+     "w": "apporté.",
+     "t": 37.078
+    },
+    {
+     "w": "Elle",
+     "t": 37.678
+    },
+    {
+     "w": "a",
+     "t": 37.738
+    },
+    {
+     "w": "choisi",
+     "t": 37.798
+    },
+    {
+     "w": "qui",
+     "t": 38.138
+    },
+    {
+     "w": "mangeait.",
+     "t": 38.258
+    }
+   ]
+  },
+  {
+   "id": "09-pediatre",
+   "who": "avocate",
+   "text": "Les jumeaux sont nés à un kilo six. En janvier, le pédiatre a écrit : perte de poids, alimentation insuffisante.",
+   "start": 38.948,
+   "dur": 4.99,
+   "words": [
+    {
+     "w": "Les",
+     "t": 38.948
+    },
+    {
+     "w": "jumeaux",
+     "t": 39.088
+    },
+    {
+     "w": "sont",
+     "t": 39.348
+    },
+    {
+     "w": "nés",
+     "t": 39.468
+    },
+    {
+     "w": "à",
+     "t": 39.648
+    },
+    {
+     "w": "un",
+     "t": 39.858
+    },
+    {
+     "w": "kilo",
+     "t": 40.068
+    },
+    {
+     "w": "six.",
+     "t": 40.278
+    },
+    {
+     "w": "En",
+     "t": 40.488
+    },
+    {
+     "w": "janvier,",
+     "t": 40.608
+    },
+    {
+     "w": "le",
+     "t": 41.128
+    },
+    {
+     "w": "pédiatre",
+     "t": 41.208
+    },
+    {
+     "w": "a",
+     "t": 41.528
+    },
+    {
+     "w": "écrit :",
+     "t": 41.608
+    },
+    {
+     "w": "perte",
+     "t": 42.008
+    },
+    {
+     "w": "de",
+     "t": 42.208
+    },
+    {
+     "w": "poids,",
+     "t": 42.308
+    },
+    {
+     "w": "alimentation",
+     "t": 42.748
+    },
+    {
+     "w": "insuffisante.",
+     "t": 43.188
+    }
+   ]
+  },
+  {
+   "id": "10-formulaire",
+   "who": "procureur",
+   "text": "Il existe un formulaire d'urgence. Une seule page. Elle a préféré inventer les Martin.",
+   "start": 44.188,
+   "dur": 3.92,
+   "words": [
+    {
+     "w": "Il",
+     "t": 44.188
+    },
+    {
+     "w": "existe",
+     "t": 44.328
+    },
+    {
+     "w": "un",
+     "t": 44.608
+    },
+    {
+     "w": "formulaire",
+     "t": 44.748
+    },
+    {
+     "w": "d'urgence.",
+     "t": 45.238
+    },
+    {
+     "w": "Une",
+     "t": 45.728
+    },
+    {
+     "w": "seule",
+     "t": 45.868
+    },
+    {
+     "w": "page.",
+     "t": 46.048
+    },
+    {
+     "w": "Elle",
+     "t": 46.528
+    },
+    {
+     "w": "a",
+     "t": 46.588
+    },
+    {
+     "w": "préféré",
+     "t": 46.708
+    },
+    {
+     "w": "inventer",
+     "t": 47.028
+    },
+    {
+     "w": "les",
+     "t": 47.548
+    },
+    {
+     "w": "Martin.",
+     "t": 47.855
+    }
+   ]
+  },
+  {
+   "id": "11-renvoye",
+   "who": "avocate",
+   "text": "Ce formulaire, elle l'a envoyé deux fois. Deux fois, il est revenu : pièce manquante.",
+   "start": 48.358,
+   "dur": 3.57,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 48.358
+    },
+    {
+     "w": "formulaire,",
+     "t": 48.498
+    },
+    {
+     "w": "elle",
+     "t": 49.058
+    },
+    {
+     "w": "l'a",
+     "t": 49.198
+    },
+    {
+     "w": "envoyé",
+     "t": 49.338
+    },
+    {
+     "w": "deux",
+     "t": 49.618
+    },
+    {
+     "w": "fois.",
+     "t": 49.798
+    },
+    {
+     "w": "Deux",
+     "t": 50.218
+    },
+    {
+     "w": "fois,",
+     "t": 50.418
+    },
+    {
+     "w": "il",
+     "t": 50.738
+    },
+    {
+     "w": "est",
+     "t": 50.778
+    },
+    {
+     "w": "revenu :",
+     "t": 50.858
+    },
+    {
+     "w": "pièce",
+     "t": 51.238
+    },
+    {
+     "w": "manquante.",
+     "t": 51.438
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Quatre familles sans colis, une famille inventée. Je requiers huit mois avec sursis.",
+   "start": 52.178,
+   "dur": 3.56,
+   "words": [
+    {
+     "w": "Quatre",
+     "t": 52.248
+    },
+    {
+     "w": "familles",
+     "t": 52.318
+    },
+    {
+     "w": "sans",
+     "t": 52.698
+    },
+    {
+     "w": "colis,",
+     "t": 52.838
+    },
+    {
+     "w": "une",
+     "t": 53.358
+    },
+    {
+     "w": "famille",
+     "t": 53.418
+    },
+    {
+     "w": "inventée.",
+     "t": 53.678
+    },
+    {
+     "w": "Je",
+     "t": 54.218
+    },
+    {
+     "w": "requiers",
+     "t": 54.411
+    },
+    {
+     "w": "huit",
+     "t": 54.605
+    },
+    {
+     "w": "mois",
+     "t": 54.798
+    },
+    {
+     "w": "avec",
+     "t": 54.978
+    },
+    {
+     "w": "sursis.",
+     "t": 55.198
+    }
+   ]
+  },
+  {
+   "id": "13-poids",
+   "who": "avocate",
+   "text": "Huit mois avec sursis… pour deux bébés qui ont repris du poids.",
+   "start": 55.988,
+   "dur": 3.21,
+   "words": [
+    {
+     "w": "Huit",
+     "t": 55.988
+    },
+    {
+     "w": "mois",
+     "t": 56.248
+    },
+    {
+     "w": "avec",
+     "t": 56.408
+    },
+    {
+     "w": "sursis…",
+     "t": 56.568
+    },
+    {
+     "w": "pour",
+     "t": 57.008
+    },
+    {
+     "w": "deux",
+     "t": 57.488
+    },
+    {
+     "w": "bébés",
+     "t": 57.748
+    },
+    {
+     "w": "qui",
+     "t": 58.148
+    },
+    {
+     "w": "ont",
+     "t": 58.288
+    },
+    {
+     "w": "repris",
+     "t": 58.408
+    },
+    {
+     "w": "du",
+     "t": 58.708
+    },
+    {
+     "w": "poids.",
+     "t": 58.788
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 59.448,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 59.448
+    },
+    {
+     "w": "es",
+     "t": 59.588
+    },
+    {
+     "w": "le",
+     "t": 59.668
+    },
+    {
+     "w": "juré.",
+     "t": 59.748
+    },
+    {
+     "w": "Coupable…",
+     "t": 60.188
+    },
+    {
+     "w": "ou",
+     "t": 60.508
+    },
+    {
+     "w": "non",
+     "t": 60.868
+    },
+    {
+     "w": "coupable ?",
+     "t": 61.048
+    },
+    {
+     "w": "Écris",
+     "t": 61.668
+    },
+    {
+     "w": "ton",
+     "t": 61.848
+    },
+    {
+     "w": "verdict",
+     "t": 61.928
+    },
+    {
+     "w": "en",
+     "t": 62.148
+    },
+    {
+     "w": "commentaire,",
+     "t": 62.308
+    },
+    {
+     "w": "et",
+     "t": 62.808
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 63.158
+    },
+    {
+     "w": "le",
+     "t": 63.508
+    },
+    {
+     "w": "verdict",
+     "t": 63.548
+    },
+    {
+     "w": "tombe",
+     "t": 63.828
+    },
+    {
+     "w": "demain.",
+     "t": 64.228
+    }
+   ]
+  }
+ ]
+}

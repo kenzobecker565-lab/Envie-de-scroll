@@ -1,0 +1,80 @@
+{
+  "_doc": "Le colis : une employée de banque alimentaire invente une famille pour donner un second colis à une mère de jumeaux.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-colis",
+      "who": "narrateur",
+      "text": "Dans une banque alimentaire, chaque famille a droit à un colis par semaine. Une employée en donnait deux à une mère de jumeaux."
+    },
+    {
+      "id": "02-martin",
+      "who": "narrateur",
+      "text": "Le deuxième, elle l'inscrivait au nom d'une famille qui n'existe pas : la famille Martin."
+    },
+    {
+      "id": "03-mireille",
+      "who": "narrateur",
+      "text": "Elle s'appelle Mireille. Cinquante-deux ans. Employée de la banque alimentaire depuis quatorze ans. Jugée pour fraude, elle risque cinq ans de prison."
+    },
+    {
+      "id": "04-stock",
+      "who": "procureur",
+      "text": "Vingt-six semaines. Vingt-six colis en trop. Des pâtes, du lait, des couches. Pris dans le stock de tout le monde."
+    },
+    {
+      "id": "05-bras",
+      "who": "avocate",
+      "text": "En trop ? Sur le papier, cette mère avait un enfant. Dans ses bras, elle en avait deux. La CAF a mis cinq mois à enregistrer le deuxième."
+    },
+    {
+      "id": "06-vendredis",
+      "who": "procureur",
+      "text": "En mars, le stock a manqué quatre vendredis. Quatre familles sont reparties les mains vides. Dont les Petit, avec trois enfants."
+    },
+    {
+      "id": "07-ticket",
+      "who": "avocate",
+      "text": "Les Petit, Mireille leur a apporté ses propres courses le soir même. Le ticket est au dossier : quarante-deux euros."
+    },
+    {
+      "id": "08-choisi",
+      "who": "procureur",
+      "text": "Et les trois autres familles ? Personne ne leur a rien apporté. Elle a choisi qui mangeait."
+    },
+    {
+      "id": "09-pediatre",
+      "who": "avocate",
+      "text": "Les jumeaux sont nés à un kilo six. En janvier, le pédiatre a écrit : perte de poids, alimentation insuffisante."
+    },
+    {
+      "id": "10-formulaire",
+      "who": "procureur",
+      "text": "Il existe un formulaire d'urgence. Une seule page. Elle a préféré inventer les Martin."
+    },
+    {
+      "id": "11-renvoye",
+      "who": "avocate",
+      "text": "Ce formulaire, elle l'a envoyé deux fois. Deux fois, il est revenu : pièce manquante."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Quatre familles sans colis, une famille inventée. Je requiers huit mois avec sursis."
+    },
+    {
+      "id": "13-poids",
+      "who": "avocate",
+      "text": "Huit mois avec sursis… pour deux bébés qui ont repris du poids."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

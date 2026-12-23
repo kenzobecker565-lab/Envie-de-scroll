@@ -1,0 +1,1104 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 63.88,
+ "lines": [
+  {
+   "id": "01-echelle",
+   "who": "narrateur",
+   "text": "Un immeuble brûle. Au douzième étage, il y a deux enfants. Et l'échelle des pompiers s'arrête au huitième.",
+   "start": 0.25,
+   "dur": 4.13,
+   "words": [
+    {
+     "w": "Un",
+     "t": 0.25
+    },
+    {
+     "w": "immeuble",
+     "t": 0.39
+    },
+    {
+     "w": "brûle.",
+     "t": 0.67
+    },
+    {
+     "w": "Au",
+     "t": 1.15
+    },
+    {
+     "w": "douzième",
+     "t": 1.33
+    },
+    {
+     "w": "étage,",
+     "t": 1.51
+    },
+    {
+     "w": "il",
+     "t": 1.85
+    },
+    {
+     "w": "y",
+     "t": 2.01
+    },
+    {
+     "w": "a",
+     "t": 2.11
+    },
+    {
+     "w": "deux",
+     "t": 2.13
+    },
+    {
+     "w": "enfants.",
+     "t": 2.29
+    },
+    {
+     "w": "Et",
+     "t": 2.55
+    },
+    {
+     "w": "l'échelle",
+     "t": 2.77
+    },
+    {
+     "w": "des",
+     "t": 2.99
+    },
+    {
+     "w": "pompiers",
+     "t": 3.07
+    },
+    {
+     "w": "s'arrête",
+     "t": 3.42
+    },
+    {
+     "w": "au",
+     "t": 3.77
+    },
+    {
+     "w": "huitième.",
+     "t": 4.216
+    }
+   ]
+  },
+  {
+   "id": "02-elastique",
+   "who": "narrateur",
+   "text": "En face, sur un chantier, une femme leur a envoyé une benne avec sa grue. Il y avait trop de vent, l'alarme bloquait tout. Elle l'a coincée avec son élastique à cheveux.",
+   "start": 4.63,
+   "dur": 6.14,
+   "words": [
+    {
+     "w": "En",
+     "t": 4.63
+    },
+    {
+     "w": "face,",
+     "t": 4.76
+    },
+    {
+     "w": "sur",
+     "t": 5.18
+    },
+    {
+     "w": "un",
+     "t": 5.24
+    },
+    {
+     "w": "chantier,",
+     "t": 5.34
+    },
+    {
+     "w": "une",
+     "t": 5.88
+    },
+    {
+     "w": "femme",
+     "t": 5.98
+    },
+    {
+     "w": "leur",
+     "t": 6.14
+    },
+    {
+     "w": "a",
+     "t": 6.26
+    },
+    {
+     "w": "envoyé",
+     "t": 6.34
+    },
+    {
+     "w": "une",
+     "t": 6.64
+    },
+    {
+     "w": "benne",
+     "t": 6.8
+    },
+    {
+     "w": "avec",
+     "t": 6.96
+    },
+    {
+     "w": "sa",
+     "t": 7.08
+    },
+    {
+     "w": "grue.",
+     "t": 7.24
+    },
+    {
+     "w": "Il",
+     "t": 7.6
+    },
+    {
+     "w": "y",
+     "t": 7.68
+    },
+    {
+     "w": "avait",
+     "t": 7.74
+    },
+    {
+     "w": "trop",
+     "t": 7.82
+    },
+    {
+     "w": "de",
+     "t": 7.98
+    },
+    {
+     "w": "vent,",
+     "t": 8.08
+    },
+    {
+     "w": "l'alarme",
+     "t": 8.39
+    },
+    {
+     "w": "bloquait",
+     "t": 8.7
+    },
+    {
+     "w": "tout.",
+     "t": 9.04
+    },
+    {
+     "w": "Elle",
+     "t": 9.28
+    },
+    {
+     "w": "l'a",
+     "t": 9.39
+    },
+    {
+     "w": "coincée",
+     "t": 9.5
+    },
+    {
+     "w": "avec",
+     "t": 9.76
+    },
+    {
+     "w": "son",
+     "t": 9.84
+    },
+    {
+     "w": "élastique",
+     "t": 9.98
+    },
+    {
+     "w": "à",
+     "t": 10.36
+    },
+    {
+     "w": "cheveux.",
+     "t": 10.44
+    }
+   ]
+  },
+  {
+   "id": "03-judith",
+   "who": "narrateur",
+   "text": "Elle s'appelle Judith. Quarante et un ans. Grutière depuis seize ans. Jugée pour blessures involontaires, elle risque trois ans de prison.",
+   "start": 11.02,
+   "dur": 5.22,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.02
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.02
+    },
+    {
+     "w": "Judith.",
+     "t": 11.37
+    },
+    {
+     "w": "Quarante",
+     "t": 11.57
+    },
+    {
+     "w": "et",
+     "t": 11.77
+    },
+    {
+     "w": "un",
+     "t": 11.97
+    },
+    {
+     "w": "ans.",
+     "t": 12.17
+    },
+    {
+     "w": "Grutière",
+     "t": 12.59
+    },
+    {
+     "w": "depuis",
+     "t": 12.95
+    },
+    {
+     "w": "seize",
+     "t": 13.21
+    },
+    {
+     "w": "ans.",
+     "t": 13.47
+    },
+    {
+     "w": "Jugée",
+     "t": 13.73
+    },
+    {
+     "w": "pour",
+     "t": 14.01
+    },
+    {
+     "w": "blessures",
+     "t": 14.13
+    },
+    {
+     "w": "involontaires,",
+     "t": 14.45
+    },
+    {
+     "w": "elle",
+     "t": 15.17
+    },
+    {
+     "w": "risque",
+     "t": 15.21
+    },
+    {
+     "w": "trois",
+     "t": 15.46
+    },
+    {
+     "w": "ans",
+     "t": 15.71
+    },
+    {
+     "w": "de",
+     "t": 15.83
+    },
+    {
+     "w": "prison.",
+     "t": 15.85
+    }
+   ]
+  },
+  {
+   "id": "04-vent",
+   "who": "procureur",
+   "text": "Quatre-vingt-dix kilomètres-heure de vent. À soixante-douze, une grue doit s'arrêter. C'est écrit dans la cabine.",
+   "start": 16.49,
+   "dur": 4.64,
+   "words": [
+    {
+     "w": "Quatre-vingt-dix",
+     "t": 16.522
+    },
+    {
+     "w": "kilomètres-heure",
+     "t": 16.894
+    },
+    {
+     "w": "de",
+     "t": 17.266
+    },
+    {
+     "w": "vent.",
+     "t": 17.638
+    },
+    {
+     "w": "À",
+     "t": 18.01
+    },
+    {
+     "w": "soixante-douze,",
+     "t": 18.46
+    },
+    {
+     "w": "une",
+     "t": 18.91
+    },
+    {
+     "w": "grue",
+     "t": 19.05
+    },
+    {
+     "w": "doit",
+     "t": 19.29
+    },
+    {
+     "w": "s'arrêter.",
+     "t": 19.597
+    },
+    {
+     "w": "C'est",
+     "t": 19.903
+    },
+    {
+     "w": "écrit",
+     "t": 20.21
+    },
+    {
+     "w": "dans",
+     "t": 20.43
+    },
+    {
+     "w": "la",
+     "t": 20.57
+    },
+    {
+     "w": "cabine.",
+     "t": 20.65
+    }
+   ]
+  },
+  {
+   "id": "05-porte",
+   "who": "avocate",
+   "text": "Et le feu, il s'arrête à combien ? Derrière leur porte, il faisait six cents degrés.",
+   "start": 21.38,
+   "dur": 3.47,
+   "words": [
+    {
+     "w": "Et",
+     "t": 21.38
+    },
+    {
+     "w": "le",
+     "t": 21.49
+    },
+    {
+     "w": "feu,",
+     "t": 21.57
+    },
+    {
+     "w": "il",
+     "t": 21.93
+    },
+    {
+     "w": "s'arrête",
+     "t": 22.13
+    },
+    {
+     "w": "à",
+     "t": 22.33
+    },
+    {
+     "w": "combien ?",
+     "t": 22.39
+    },
+    {
+     "w": "Derrière",
+     "t": 22.83
+    },
+    {
+     "w": "leur",
+     "t": 23.13
+    },
+    {
+     "w": "porte,",
+     "t": 23.23
+    },
+    {
+     "w": "il",
+     "t": 23.71
+    },
+    {
+     "w": "faisait",
+     "t": 23.77
+    },
+    {
+     "w": "six",
+     "t": 23.963
+    },
+    {
+     "w": "cents",
+     "t": 24.157
+    },
+    {
+     "w": "degrés.",
+     "t": 24.35
+    }
+   ]
+  },
+  {
+   "id": "06-benne",
+   "who": "procureur",
+   "text": "Une benne, c'est fait pour du béton. Pas pour des enfants, à trente-cinq mètres du sol.",
+   "start": 25.1,
+   "dur": 3.7,
+   "words": [
+    {
+     "w": "Une",
+     "t": 25.1
+    },
+    {
+     "w": "benne,",
+     "t": 25.14
+    },
+    {
+     "w": "c'est",
+     "t": 25.52
+    },
+    {
+     "w": "fait",
+     "t": 25.9
+    },
+    {
+     "w": "pour",
+     "t": 26.0
+    },
+    {
+     "w": "du",
+     "t": 26.16
+    },
+    {
+     "w": "béton.",
+     "t": 26.28
+    },
+    {
+     "w": "Pas",
+     "t": 26.7
+    },
+    {
+     "w": "pour",
+     "t": 26.82
+    },
+    {
+     "w": "des",
+     "t": 27.0
+    },
+    {
+     "w": "enfants,",
+     "t": 27.14
+    },
+    {
+     "w": "à",
+     "t": 27.58
+    },
+    {
+     "w": "trente-cinq",
+     "t": 27.76
+    },
+    {
+     "w": "mètres",
+     "t": 27.94
+    },
+    {
+     "w": "du",
+     "t": 28.28
+    },
+    {
+     "w": "sol.",
+     "t": 28.42
+    }
+   ]
+  },
+  {
+   "id": "07-grand",
+   "who": "avocate",
+   "text": "Le grand a neuf ans. Il a mis sa petite sœur dedans, et il a attendu le deuxième tour.",
+   "start": 29.05,
+   "dur": 3.47,
+   "words": [
+    {
+     "w": "Le",
+     "t": 29.05
+    },
+    {
+     "w": "grand",
+     "t": 29.22
+    },
+    {
+     "w": "a",
+     "t": 29.42
+    },
+    {
+     "w": "neuf",
+     "t": 29.62
+    },
+    {
+     "w": "ans.",
+     "t": 29.82
+    },
+    {
+     "w": "Il",
+     "t": 30.08
+    },
+    {
+     "w": "a",
+     "t": 30.12
+    },
+    {
+     "w": "mis",
+     "t": 30.2
+    },
+    {
+     "w": "sa",
+     "t": 30.28
+    },
+    {
+     "w": "petite",
+     "t": 30.4
+    },
+    {
+     "w": "sœur",
+     "t": 30.58
+    },
+    {
+     "w": "dedans,",
+     "t": 30.88
+    },
+    {
+     "w": "et",
+     "t": 31.02
+    },
+    {
+     "w": "il",
+     "t": 31.34
+    },
+    {
+     "w": "a",
+     "t": 31.42
+    },
+    {
+     "w": "attendu",
+     "t": 31.5
+    },
+    {
+     "w": "le",
+     "t": 31.8
+    },
+    {
+     "w": "deuxième",
+     "t": 31.9
+    },
+    {
+     "w": "tour.",
+     "t": 32.1
+    }
+   ]
+  },
+  {
+   "id": "08-rafale",
+   "who": "procureur",
+   "text": "Au deuxième tour, une rafale. La benne a fauché l'échafaudage. Et en dessous, il y avait Corentin, vingt ans.",
+   "start": 32.77,
+   "dur": 5.01,
+   "words": [
+    {
+     "w": "Au",
+     "t": 32.77
+    },
+    {
+     "w": "deuxième",
+     "t": 32.91
+    },
+    {
+     "w": "tour,",
+     "t": 33.11
+    },
+    {
+     "w": "une",
+     "t": 33.59
+    },
+    {
+     "w": "rafale.",
+     "t": 33.69
+    },
+    {
+     "w": "La",
+     "t": 33.99
+    },
+    {
+     "w": "benne",
+     "t": 34.29
+    },
+    {
+     "w": "a",
+     "t": 34.59
+    },
+    {
+     "w": "fauché",
+     "t": 34.67
+    },
+    {
+     "w": "l'échafaudage.",
+     "t": 35.24
+    },
+    {
+     "w": "Et",
+     "t": 35.81
+    },
+    {
+     "w": "en",
+     "t": 35.83
+    },
+    {
+     "w": "dessous,",
+     "t": 35.91
+    },
+    {
+     "w": "il",
+     "t": 36.39
+    },
+    {
+     "w": "y",
+     "t": 36.45
+    },
+    {
+     "w": "avait",
+     "t": 36.55
+    },
+    {
+     "w": "Corentin,",
+     "t": 36.863
+    },
+    {
+     "w": "vingt",
+     "t": 37.177
+    },
+    {
+     "w": "ans.",
+     "t": 37.49
+    }
+   ]
+  },
+  {
+   "id": "09-chef",
+   "who": "avocate",
+   "text": "Le chantier devait être évacué depuis une heure. C'est son chef qui l'avait laissé là !",
+   "start": 38.03,
+   "dur": 3.15,
+   "words": [
+    {
+     "w": "Le",
+     "t": 38.03
+    },
+    {
+     "w": "chantier",
+     "t": 38.15
+    },
+    {
+     "w": "devait",
+     "t": 38.47
+    },
+    {
+     "w": "être",
+     "t": 38.65
+    },
+    {
+     "w": "évacué",
+     "t": 38.79
+    },
+    {
+     "w": "depuis",
+     "t": 39.15
+    },
+    {
+     "w": "une",
+     "t": 39.31
+    },
+    {
+     "w": "heure.",
+     "t": 39.61
+    },
+    {
+     "w": "C'est",
+     "t": 39.85
+    },
+    {
+     "w": "son",
+     "t": 40.09
+    },
+    {
+     "w": "chef",
+     "t": 40.19
+    },
+    {
+     "w": "qui",
+     "t": 40.41
+    },
+    {
+     "w": "l'avait",
+     "t": 40.55
+    },
+    {
+     "w": "laissé",
+     "t": 40.69
+    },
+    {
+     "w": "là !",
+     "t": 40.95
+    }
+   ]
+  },
+  {
+   "id": "10-bras",
+   "who": "procureur",
+   "text": "Corentin était apprenti menuisier. Il a perdu son bras droit.",
+   "start": 41.43,
+   "dur": 2.72,
+   "words": [
+    {
+     "w": "Corentin",
+     "t": 41.43
+    },
+    {
+     "w": "était",
+     "t": 41.77
+    },
+    {
+     "w": "apprenti",
+     "t": 41.99
+    },
+    {
+     "w": "menuisier.",
+     "t": 42.43
+    },
+    {
+     "w": "Il",
+     "t": 43.13
+    },
+    {
+     "w": "a",
+     "t": 43.13
+    },
+    {
+     "w": "perdu",
+     "t": 43.23
+    },
+    {
+     "w": "son",
+     "t": 43.43
+    },
+    {
+     "w": "bras",
+     "t": 43.63
+    },
+    {
+     "w": "droit.",
+     "t": 43.75
+    }
+   ]
+  },
+  {
+   "id": "11-trois",
+   "who": "avocate",
+   "text": "Les pompiers l'ont écrit : sans la grue, les enfants étaient morts trois minutes plus tard.",
+   "start": 44.4,
+   "dur": 3.13,
+   "words": [
+    {
+     "w": "Les",
+     "t": 44.4
+    },
+    {
+     "w": "pompiers",
+     "t": 44.53
+    },
+    {
+     "w": "l'ont",
+     "t": 44.72
+    },
+    {
+     "w": "écrit :",
+     "t": 44.91
+    },
+    {
+     "w": "sans",
+     "t": 45.33
+    },
+    {
+     "w": "la",
+     "t": 45.523
+    },
+    {
+     "w": "grue,",
+     "t": 45.717
+    },
+    {
+     "w": "les",
+     "t": 45.91
+    },
+    {
+     "w": "enfants",
+     "t": 46.03
+    },
+    {
+     "w": "étaient",
+     "t": 46.23
+    },
+    {
+     "w": "morts",
+     "t": 46.39
+    },
+    {
+     "w": "trois",
+     "t": 46.62
+    },
+    {
+     "w": "minutes",
+     "t": 46.85
+    },
+    {
+     "w": "plus",
+     "t": 47.01
+    },
+    {
+     "w": "tard.",
+     "t": 47.19
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Cette alarme protégeait ceux d'en bas. Elle l'a fait taire. Je requiers dix-huit mois avec sursis.",
+   "start": 47.78,
+   "dur": 3.99,
+   "words": [
+    {
+     "w": "Cette",
+     "t": 47.78
+    },
+    {
+     "w": "alarme",
+     "t": 47.95
+    },
+    {
+     "w": "protégeait",
+     "t": 48.29
+    },
+    {
+     "w": "ceux",
+     "t": 48.75
+    },
+    {
+     "w": "d'en",
+     "t": 48.9
+    },
+    {
+     "w": "bas.",
+     "t": 49.05
+    },
+    {
+     "w": "Elle",
+     "t": 49.39
+    },
+    {
+     "w": "l'a",
+     "t": 49.48
+    },
+    {
+     "w": "fait",
+     "t": 49.57
+    },
+    {
+     "w": "taire.",
+     "t": 49.71
+    },
+    {
+     "w": "Je",
+     "t": 50.15
+    },
+    {
+     "w": "requiers",
+     "t": 50.403
+    },
+    {
+     "w": "dix-huit",
+     "t": 50.657
+    },
+    {
+     "w": "mois",
+     "t": 50.91
+    },
+    {
+     "w": "avec",
+     "t": 51.03
+    },
+    {
+     "w": "sursis.",
+     "t": 51.27
+    }
+   ]
+  },
+  {
+   "id": "13-crime",
+   "who": "avocate",
+   "text": "Deux enfants vivants, et un élastique à cheveux. C'est ça, l'arme du crime ?",
+   "start": 52.02,
+   "dur": 2.95,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 52.02
+    },
+    {
+     "w": "enfants",
+     "t": 52.31
+    },
+    {
+     "w": "vivants,",
+     "t": 52.47
+    },
+    {
+     "w": "et",
+     "t": 52.85
+    },
+    {
+     "w": "un",
+     "t": 53.05
+    },
+    {
+     "w": "élastique",
+     "t": 53.15
+    },
+    {
+     "w": "à",
+     "t": 53.53
+    },
+    {
+     "w": "cheveux.",
+     "t": 53.59
+    },
+    {
+     "w": "C'est",
+     "t": 53.83
+    },
+    {
+     "w": "ça,",
+     "t": 54.07
+    },
+    {
+     "w": "l'arme",
+     "t": 54.26
+    },
+    {
+     "w": "du",
+     "t": 54.45
+    },
+    {
+     "w": "crime ?",
+     "t": 54.61
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 55.62,
+   "dur": 5.056,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 55.62
+    },
+    {
+     "w": "es",
+     "t": 55.76
+    },
+    {
+     "w": "le",
+     "t": 55.84
+    },
+    {
+     "w": "juré.",
+     "t": 55.92
+    },
+    {
+     "w": "Coupable…",
+     "t": 56.34
+    },
+    {
+     "w": "ou",
+     "t": 56.66
+    },
+    {
+     "w": "non",
+     "t": 57.0
+    },
+    {
+     "w": "coupable ?",
+     "t": 57.2
+    },
+    {
+     "w": "Écris",
+     "t": 57.8
+    },
+    {
+     "w": "ton",
+     "t": 57.98
+    },
+    {
+     "w": "verdict",
+     "t": 58.08
+    },
+    {
+     "w": "en",
+     "t": 58.28
+    },
+    {
+     "w": "commentaire,",
+     "t": 58.44
+    },
+    {
+     "w": "et",
+     "t": 58.94
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 59.29
+    },
+    {
+     "w": "le",
+     "t": 59.64
+    },
+    {
+     "w": "verdict",
+     "t": 59.68
+    },
+    {
+     "w": "tombe",
+     "t": 59.94
+    },
+    {
+     "w": "demain.",
+     "t": 60.32
+    }
+   ]
+  }
+ ]
+}

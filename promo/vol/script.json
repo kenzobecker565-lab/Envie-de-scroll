@@ -1,0 +1,81 @@
+{
+  "_doc": "Trois mots : une hôtesse de l'air écrit « bombe à bord » pour faire atterrir l'avion où une petite fille meurt. Innocent : Achille, 9 ans, dont le rein à greffer était dans la soute.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-soute",
+      "who": "narrateur",
+      "text": "À dix mille mètres d'altitude, une petite fille perd connaissance. Son insuline est dans la soute, sous ses pieds."
+    },
+    {
+      "id": "02-mots",
+      "who": "narrateur",
+      "text": "Le commandant refuse de se poser. Alors l'hôtesse a laissé trois mots dans les toilettes : bombe à bord. Il n'y avait aucune bombe."
+    },
+    {
+      "id": "03-clara",
+      "who": "narrateur",
+      "text": "Elle s'appelle Clara. Trente-quatre ans. Hôtesse de l'air depuis onze ans. Jugée pour fausse alerte à la bombe, elle risque deux ans de prison."
+    },
+    {
+      "id": "04-adieu",
+      "who": "procureur",
+      "text": "Cent quatre-vingts passagers ont cru mourir. Un homme a écrit à ses enfants pour leur dire adieu."
+    },
+    {
+      "id": "05-lison",
+      "who": "avocate",
+      "text": "Ils ont cru mourir. Lison, elle, mourait vraiment. Huit ans. Au rang douze."
+    },
+    {
+      "id": "06-medecin",
+      "who": "procureur",
+      "text": "Le commandant avait un médecin à la radio. Sa réponse : elle peut tenir une heure."
+    },
+    {
+      "id": "07-non",
+      "who": "avocate",
+      "text": "Un médecin qui ne l'a jamais vue ! Clara a demandé trois fois d'atterrir. Trois fois, non."
+    },
+    {
+      "id": "08-rein",
+      "who": "procureur",
+      "text": "Dans la même soute, il y avait un rein. Pour Achille, neuf ans. Il attendait sa greffe depuis trois ans."
+    },
+    {
+      "id": "09-tu",
+      "who": "avocate",
+      "text": "Ça, personne ne l'a dit à Clara. Le commandant le savait. Il s'est tu."
+    },
+    {
+      "id": "10-fouille",
+      "who": "procureur",
+      "text": "La police a fouillé l'avion toute la nuit. Le rein était perdu. Achille attend toujours."
+    },
+    {
+      "id": "11-onze",
+      "who": "avocate",
+      "text": "L'avion s'est posé en onze minutes. À l'hôpital, on a dit : dix de plus, et Lison était morte."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Elle a sauvé un enfant, et c'est un autre qui paie. Je requiers un an avec sursis."
+    },
+    {
+      "id": "13-partir",
+      "who": "avocate",
+      "text": "Trois mots pour sauver une petite fille. Elle devait faire quoi… la regarder partir ?"
+    },
+    {
+      "id": "14-jury",
+      "gap": 0.65,
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

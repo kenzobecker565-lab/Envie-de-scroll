@@ -197,6 +197,10 @@ casse une règle ci-dessus, avec la raison, avant de la construire.
 
 ## Fabrication d'un épisode
 
+**Partir de `promo/grue/`** (ou `vol/`, `barrage/`) : `regie.js` (tribunal, filé, fiche, vote, cartons,
+sous-titres) et `commun.js` se recopient tels quels ; seuls `script.json`, `decors.js`, `main.js` et
+la fonction `score()` d'`audio.mjs` s'écrivent pour l'affaire.
+
 Un dossier par affaire : `promo/<nom>/` (script.json, voix.py, timeline.json, cues.js,
 main.js, personnage.js, audio.mjs, style.css, index.html, levres.json, media/). Les
 fichiers sont **recopiés depuis l'épisode précédent** — il n'y a pas de gabarit partagé,

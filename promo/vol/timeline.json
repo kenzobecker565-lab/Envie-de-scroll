@@ -1,0 +1,1108 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 64.55,
+ "lines": [
+  {
+   "id": "01-soute",
+   "who": "narrateur",
+   "text": "À dix mille mètres d'altitude, une petite fille perd connaissance. Son insuline est dans la soute, sous ses pieds.",
+   "start": 0.25,
+   "dur": 4.35,
+   "words": [
+    {
+     "w": "À",
+     "t": 0.25
+    },
+    {
+     "w": "dix",
+     "t": 0.357
+    },
+    {
+     "w": "mille",
+     "t": 0.463
+    },
+    {
+     "w": "mètres",
+     "t": 0.57
+    },
+    {
+     "w": "d'altitude,",
+     "t": 1.0
+    },
+    {
+     "w": "une",
+     "t": 1.43
+    },
+    {
+     "w": "petite",
+     "t": 1.55
+    },
+    {
+     "w": "fille",
+     "t": 1.73
+    },
+    {
+     "w": "perd",
+     "t": 1.95
+    },
+    {
+     "w": "connaissance.",
+     "t": 2.13
+    },
+    {
+     "w": "Son",
+     "t": 2.85
+    },
+    {
+     "w": "insuline",
+     "t": 2.91
+    },
+    {
+     "w": "est",
+     "t": 3.35
+    },
+    {
+     "w": "dans",
+     "t": 3.45
+    },
+    {
+     "w": "la",
+     "t": 3.55
+    },
+    {
+     "w": "soute,",
+     "t": 3.63
+    },
+    {
+     "w": "sous",
+     "t": 4.01
+    },
+    {
+     "w": "ses",
+     "t": 4.15
+    },
+    {
+     "w": "pieds.",
+     "t": 4.29
+    }
+   ]
+  },
+  {
+   "id": "02-mots",
+   "who": "narrateur",
+   "text": "Le commandant refuse de se poser. Alors l'hôtesse a laissé trois mots dans les toilettes : bombe à bord. Il n'y avait aucune bombe.",
+   "start": 4.85,
+   "dur": 5.04,
+   "words": [
+    {
+     "w": "Le",
+     "t": 4.85
+    },
+    {
+     "w": "commandant",
+     "t": 4.95
+    },
+    {
+     "w": "refuse",
+     "t": 5.29
+    },
+    {
+     "w": "de",
+     "t": 5.55
+    },
+    {
+     "w": "se",
+     "t": 5.73
+    },
+    {
+     "w": "poser.",
+     "t": 5.83
+    },
+    {
+     "w": "Alors",
+     "t": 6.07
+    },
+    {
+     "w": "l'hôtesse",
+     "t": 6.44
+    },
+    {
+     "w": "a",
+     "t": 6.81
+    },
+    {
+     "w": "laissé",
+     "t": 6.87
+    },
+    {
+     "w": "trois",
+     "t": 7.07
+    },
+    {
+     "w": "mots",
+     "t": 7.25
+    },
+    {
+     "w": "dans",
+     "t": 7.39
+    },
+    {
+     "w": "les",
+     "t": 7.49
+    },
+    {
+     "w": "toilettes :",
+     "t": 7.57
+    },
+    {
+     "w": "bombe",
+     "t": 7.99
+    },
+    {
+     "w": "à",
+     "t": 8.41
+    },
+    {
+     "w": "bord.",
+     "t": 8.53
+    },
+    {
+     "w": "Il",
+     "t": 8.77
+    },
+    {
+     "w": "n'y",
+     "t": 8.94
+    },
+    {
+     "w": "avait",
+     "t": 9.11
+    },
+    {
+     "w": "aucune",
+     "t": 9.19
+    },
+    {
+     "w": "bombe.",
+     "t": 9.45
+    }
+   ]
+  },
+  {
+   "id": "03-clara",
+   "who": "narrateur",
+   "text": "Elle s'appelle Clara. Trente-quatre ans. Hôtesse de l'air depuis onze ans. Jugée pour fausse alerte à la bombe, elle risque deux ans de prison.",
+   "start": 10.14,
+   "dur": 5.14,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.14
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.14
+    },
+    {
+     "w": "Clara.",
+     "t": 10.51
+    },
+    {
+     "w": "Trente-quatre",
+     "t": 10.86
+    },
+    {
+     "w": "ans.",
+     "t": 11.21
+    },
+    {
+     "w": "Hôtesse",
+     "t": 11.59
+    },
+    {
+     "w": "de",
+     "t": 11.83
+    },
+    {
+     "w": "l'air",
+     "t": 11.92
+    },
+    {
+     "w": "depuis",
+     "t": 12.01
+    },
+    {
+     "w": "onze",
+     "t": 12.26
+    },
+    {
+     "w": "ans.",
+     "t": 12.51
+    },
+    {
+     "w": "Jugée",
+     "t": 12.81
+    },
+    {
+     "w": "pour",
+     "t": 13.09
+    },
+    {
+     "w": "fausse",
+     "t": 13.27
+    },
+    {
+     "w": "alerte",
+     "t": 13.45
+    },
+    {
+     "w": "à",
+     "t": 13.63
+    },
+    {
+     "w": "la",
+     "t": 13.71
+    },
+    {
+     "w": "bombe,",
+     "t": 13.77
+    },
+    {
+     "w": "elle",
+     "t": 14.19
+    },
+    {
+     "w": "risque",
+     "t": 14.25
+    },
+    {
+     "w": "deux",
+     "t": 14.47
+    },
+    {
+     "w": "ans",
+     "t": 14.75
+    },
+    {
+     "w": "de",
+     "t": 14.85
+    },
+    {
+     "w": "prison.",
+     "t": 14.89
+    }
+   ]
+  },
+  {
+   "id": "04-adieu",
+   "who": "procureur",
+   "text": "Cent quatre-vingts passagers ont cru mourir. Un homme a écrit à ses enfants pour leur dire adieu.",
+   "start": 15.53,
+   "dur": 4.21,
+   "words": [
+    {
+     "w": "Cent",
+     "t": 15.637
+    },
+    {
+     "w": "quatre-vingts",
+     "t": 15.743
+    },
+    {
+     "w": "passagers",
+     "t": 15.85
+    },
+    {
+     "w": "ont",
+     "t": 16.55
+    },
+    {
+     "w": "cru",
+     "t": 16.75
+    },
+    {
+     "w": "mourir.",
+     "t": 16.91
+    },
+    {
+     "w": "Un",
+     "t": 17.53
+    },
+    {
+     "w": "homme",
+     "t": 17.63
+    },
+    {
+     "w": "a",
+     "t": 17.83
+    },
+    {
+     "w": "écrit",
+     "t": 17.91
+    },
+    {
+     "w": "à",
+     "t": 18.09
+    },
+    {
+     "w": "ses",
+     "t": 18.25
+    },
+    {
+     "w": "enfants",
+     "t": 18.35
+    },
+    {
+     "w": "pour",
+     "t": 18.69
+    },
+    {
+     "w": "leur",
+     "t": 18.99
+    },
+    {
+     "w": "dire",
+     "t": 19.13
+    },
+    {
+     "w": "adieu.",
+     "t": 19.29
+    }
+   ]
+  },
+  {
+   "id": "05-lison",
+   "who": "avocate",
+   "text": "Ils ont cru mourir. Lison, elle, mourait vraiment. Huit ans. Au rang douze.",
+   "start": 19.99,
+   "dur": 3.75,
+   "words": [
+    {
+     "w": "Ils",
+     "t": 19.99
+    },
+    {
+     "w": "ont",
+     "t": 20.13
+    },
+    {
+     "w": "cru",
+     "t": 20.25
+    },
+    {
+     "w": "mourir.",
+     "t": 20.41
+    },
+    {
+     "w": "Lison,",
+     "t": 20.925
+    },
+    {
+     "w": "elle,",
+     "t": 21.44
+    },
+    {
+     "w": "mourait",
+     "t": 21.955
+    },
+    {
+     "w": "vraiment.",
+     "t": 22.47
+    },
+    {
+     "w": "Huit",
+     "t": 22.57
+    },
+    {
+     "w": "ans.",
+     "t": 22.81
+    },
+    {
+     "w": "Au",
+     "t": 23.05
+    },
+    {
+     "w": "rang",
+     "t": 23.15
+    },
+    {
+     "w": "douze.",
+     "t": 23.23
+    }
+   ]
+  },
+  {
+   "id": "06-medecin",
+   "who": "procureur",
+   "text": "Le commandant avait un médecin à la radio. Sa réponse : elle peut tenir une heure.",
+   "start": 23.99,
+   "dur": 3.52,
+   "words": [
+    {
+     "w": "Le",
+     "t": 23.99
+    },
+    {
+     "w": "commandant",
+     "t": 24.11
+    },
+    {
+     "w": "avait",
+     "t": 24.49
+    },
+    {
+     "w": "un",
+     "t": 24.63
+    },
+    {
+     "w": "médecin",
+     "t": 24.81
+    },
+    {
+     "w": "à",
+     "t": 25.17
+    },
+    {
+     "w": "la",
+     "t": 25.25
+    },
+    {
+     "w": "radio.",
+     "t": 25.33
+    },
+    {
+     "w": "Sa",
+     "t": 25.75
+    },
+    {
+     "w": "réponse :",
+     "t": 25.83
+    },
+    {
+     "w": "elle",
+     "t": 26.39
+    },
+    {
+     "w": "peut",
+     "t": 26.49
+    },
+    {
+     "w": "tenir",
+     "t": 26.63
+    },
+    {
+     "w": "une",
+     "t": 26.87
+    },
+    {
+     "w": "heure.",
+     "t": 27.17
+    }
+   ]
+  },
+  {
+   "id": "07-non",
+   "who": "avocate",
+   "text": "Un médecin qui ne l'a jamais vue ! Clara a demandé trois fois d'atterrir. Trois fois, non.",
+   "start": 27.76,
+   "dur": 4.22,
+   "words": [
+    {
+     "w": "Un",
+     "t": 27.76
+    },
+    {
+     "w": "médecin",
+     "t": 27.89
+    },
+    {
+     "w": "qui",
+     "t": 28.27
+    },
+    {
+     "w": "ne",
+     "t": 28.39
+    },
+    {
+     "w": "l'a",
+     "t": 28.5
+    },
+    {
+     "w": "jamais",
+     "t": 28.61
+    },
+    {
+     "w": "vue !",
+     "t": 28.88
+    },
+    {
+     "w": "Clara",
+     "t": 29.15
+    },
+    {
+     "w": "a",
+     "t": 29.51
+    },
+    {
+     "w": "demandé",
+     "t": 29.75
+    },
+    {
+     "w": "trois",
+     "t": 29.97
+    },
+    {
+     "w": "fois",
+     "t": 30.27
+    },
+    {
+     "w": "d'atterrir.",
+     "t": 30.59
+    },
+    {
+     "w": "Trois",
+     "t": 30.91
+    },
+    {
+     "w": "fois,",
+     "t": 31.17
+    },
+    {
+     "w": "non.",
+     "t": 31.47
+    }
+   ]
+  },
+  {
+   "id": "08-rein",
+   "who": "procureur",
+   "text": "Dans la même soute, il y avait un rein. Pour Achille, neuf ans. Il attendait sa greffe depuis trois ans.",
+   "start": 32.23,
+   "dur": 4.35,
+   "words": [
+    {
+     "w": "Dans",
+     "t": 32.23
+    },
+    {
+     "w": "la",
+     "t": 32.37
+    },
+    {
+     "w": "même",
+     "t": 32.47
+    },
+    {
+     "w": "soute,",
+     "t": 32.57
+    },
+    {
+     "w": "il",
+     "t": 33.09
+    },
+    {
+     "w": "y",
+     "t": 33.15
+    },
+    {
+     "w": "avait",
+     "t": 33.25
+    },
+    {
+     "w": "un",
+     "t": 33.33
+    },
+    {
+     "w": "rein.",
+     "t": 33.51
+    },
+    {
+     "w": "Pour",
+     "t": 33.77
+    },
+    {
+     "w": "Achille,",
+     "t": 33.99
+    },
+    {
+     "w": "neuf",
+     "t": 34.37
+    },
+    {
+     "w": "ans.",
+     "t": 34.75
+    },
+    {
+     "w": "Il",
+     "t": 35.03
+    },
+    {
+     "w": "attendait",
+     "t": 35.09
+    },
+    {
+     "w": "sa",
+     "t": 35.41
+    },
+    {
+     "w": "greffe",
+     "t": 35.51
+    },
+    {
+     "w": "depuis",
+     "t": 35.81
+    },
+    {
+     "w": "trois",
+     "t": 36.05
+    },
+    {
+     "w": "ans.",
+     "t": 36.29
+    }
+   ]
+  },
+  {
+   "id": "09-tu",
+   "who": "avocate",
+   "text": "Ça, personne ne l'a dit à Clara. Le commandant le savait. Il s'est tu.",
+   "start": 36.83,
+   "dur": 2.94,
+   "words": [
+    {
+     "w": "Ça,",
+     "t": 37.01
+    },
+    {
+     "w": "personne",
+     "t": 37.25
+    },
+    {
+     "w": "ne",
+     "t": 37.49
+    },
+    {
+     "w": "l'a",
+     "t": 37.64
+    },
+    {
+     "w": "dit",
+     "t": 37.79
+    },
+    {
+     "w": "à",
+     "t": 37.89
+    },
+    {
+     "w": "Clara.",
+     "t": 37.95
+    },
+    {
+     "w": "Le",
+     "t": 38.37
+    },
+    {
+     "w": "commandant",
+     "t": 38.41
+    },
+    {
+     "w": "le",
+     "t": 38.73
+    },
+    {
+     "w": "savait.",
+     "t": 38.79
+    },
+    {
+     "w": "Il",
+     "t": 39.19
+    },
+    {
+     "w": "s'est",
+     "t": 39.473
+    },
+    {
+     "w": "tu.",
+     "t": 39.756
+    }
+   ]
+  },
+  {
+   "id": "10-fouille",
+   "who": "procureur",
+   "text": "La police a fouillé l'avion toute la nuit. Le rein était perdu. Achille attend toujours.",
+   "start": 40.02,
+   "dur": 3.85,
+   "words": [
+    {
+     "w": "La",
+     "t": 40.02
+    },
+    {
+     "w": "police",
+     "t": 40.15
+    },
+    {
+     "w": "a",
+     "t": 40.33
+    },
+    {
+     "w": "fouillé",
+     "t": 40.51
+    },
+    {
+     "w": "l'avion",
+     "t": 40.76
+    },
+    {
+     "w": "toute",
+     "t": 41.01
+    },
+    {
+     "w": "la",
+     "t": 41.17
+    },
+    {
+     "w": "nuit.",
+     "t": 41.35
+    },
+    {
+     "w": "Le",
+     "t": 41.73
+    },
+    {
+     "w": "rein",
+     "t": 41.85
+    },
+    {
+     "w": "était",
+     "t": 41.97
+    },
+    {
+     "w": "perdu.",
+     "t": 42.15
+    },
+    {
+     "w": "Achille",
+     "t": 42.57
+    },
+    {
+     "w": "attend",
+     "t": 42.99
+    },
+    {
+     "w": "toujours.",
+     "t": 43.29
+    }
+   ]
+  },
+  {
+   "id": "11-onze",
+   "who": "avocate",
+   "text": "L'avion s'est posé en onze minutes. À l'hôpital, on a dit : dix de plus, et Lison était morte.",
+   "start": 44.12,
+   "dur": 4.2,
+   "words": [
+    {
+     "w": "L'avion",
+     "t": 44.12
+    },
+    {
+     "w": "s'est",
+     "t": 44.283
+    },
+    {
+     "w": "posé",
+     "t": 44.55
+    },
+    {
+     "w": "en",
+     "t": 44.81
+    },
+    {
+     "w": "onze",
+     "t": 44.98
+    },
+    {
+     "w": "minutes.",
+     "t": 45.15
+    },
+    {
+     "w": "À",
+     "t": 45.57
+    },
+    {
+     "w": "l'hôpital,",
+     "t": 45.88
+    },
+    {
+     "w": "on",
+     "t": 46.19
+    },
+    {
+     "w": "a",
+     "t": 46.25
+    },
+    {
+     "w": "dit :",
+     "t": 46.37
+    },
+    {
+     "w": "dix",
+     "t": 46.64
+    },
+    {
+     "w": "de",
+     "t": 46.91
+    },
+    {
+     "w": "plus,",
+     "t": 47.01
+    },
+    {
+     "w": "et",
+     "t": 47.51
+    },
+    {
+     "w": "Lison",
+     "t": 47.57
+    },
+    {
+     "w": "était",
+     "t": 47.75
+    },
+    {
+     "w": "morte.",
+     "t": 47.87
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Elle a sauvé un enfant, et c'est un autre qui paie. Je requiers un an avec sursis.",
+   "start": 48.57,
+   "dur": 3.62,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 48.57
+    },
+    {
+     "w": "a",
+     "t": 48.7
+    },
+    {
+     "w": "sauvé",
+     "t": 48.78
+    },
+    {
+     "w": "un",
+     "t": 49.04
+    },
+    {
+     "w": "enfant,",
+     "t": 49.14
+    },
+    {
+     "w": "et",
+     "t": 49.42
+    },
+    {
+     "w": "c'est",
+     "t": 49.61
+    },
+    {
+     "w": "un",
+     "t": 49.8
+    },
+    {
+     "w": "autre",
+     "t": 49.94
+    },
+    {
+     "w": "qui",
+     "t": 50.16
+    },
+    {
+     "w": "paie.",
+     "t": 50.34
+    },
+    {
+     "w": "Je",
+     "t": 50.72
+    },
+    {
+     "w": "requiers",
+     "t": 50.93
+    },
+    {
+     "w": "un",
+     "t": 51.14
+    },
+    {
+     "w": "an",
+     "t": 51.34
+    },
+    {
+     "w": "avec",
+     "t": 51.5
+    },
+    {
+     "w": "sursis.",
+     "t": 51.68
+    }
+   ]
+  },
+  {
+   "id": "13-partir",
+   "who": "avocate",
+   "text": "Trois mots pour sauver une petite fille. Elle devait faire quoi… la regarder partir ?",
+   "start": 52.44,
+   "dur": 3.2,
+   "words": [
+    {
+     "w": "Trois",
+     "t": 52.44
+    },
+    {
+     "w": "mots",
+     "t": 52.74
+    },
+    {
+     "w": "pour",
+     "t": 52.84
+    },
+    {
+     "w": "sauver",
+     "t": 53.02
+    },
+    {
+     "w": "une",
+     "t": 53.3
+    },
+    {
+     "w": "petite",
+     "t": 53.38
+    },
+    {
+     "w": "fille.",
+     "t": 53.54
+    },
+    {
+     "w": "Elle",
+     "t": 53.96
+    },
+    {
+     "w": "devait",
+     "t": 54.04
+    },
+    {
+     "w": "faire",
+     "t": 54.26
+    },
+    {
+     "w": "quoi…",
+     "t": 54.38
+    },
+    {
+     "w": "la",
+     "t": 54.78
+    },
+    {
+     "w": "regarder",
+     "t": 54.86
+    },
+    {
+     "w": "partir ?",
+     "t": 55.08
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 56.29,
+   "dur": 5.056,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 56.29
+    },
+    {
+     "w": "es",
+     "t": 56.43
+    },
+    {
+     "w": "le",
+     "t": 56.51
+    },
+    {
+     "w": "juré.",
+     "t": 56.59
+    },
+    {
+     "w": "Coupable…",
+     "t": 57.01
+    },
+    {
+     "w": "ou",
+     "t": 57.33
+    },
+    {
+     "w": "non",
+     "t": 57.67
+    },
+    {
+     "w": "coupable ?",
+     "t": 57.87
+    },
+    {
+     "w": "Écris",
+     "t": 58.47
+    },
+    {
+     "w": "ton",
+     "t": 58.65
+    },
+    {
+     "w": "verdict",
+     "t": 58.75
+    },
+    {
+     "w": "en",
+     "t": 58.95
+    },
+    {
+     "w": "commentaire,",
+     "t": 59.11
+    },
+    {
+     "w": "et",
+     "t": 59.61
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 59.96
+    },
+    {
+     "w": "le",
+     "t": 60.31
+    },
+    {
+     "w": "verdict",
+     "t": 60.35
+    },
+    {
+     "w": "tombe",
+     "t": 60.61
+    },
+    {
+     "w": "demain.",
+     "t": 60.99
+    }
+   ]
+  }
+ ]
+}

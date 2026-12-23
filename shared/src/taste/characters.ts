@@ -1,5 +1,8 @@
+import { MORE, TAG_LETTERS } from './moreCharacters.ts'
+
 /**
- * La base de personnages à dessiner.
+ * La base de personnages à dessiner. Ici, ceux qui ont leurs trois repères ;
+ * les autres (nom seul, « Voir un modèle » suffit) sont dans moreCharacters.ts.
  *
  * Une ligne = « Nom | difficulté 1 à 3 | repère ; repère ; repère | couleur,couleur | étiquettes ».
  * Les repères sont ce qu'il faut absolument dessiner pour qu'on reconnaisse le
@@ -16,7 +19,7 @@ export const CHARACTER_TAGS = {
 export type CharacterTag = keyof typeof CHARACTER_TAGS
 
 export interface Universe { id: string; name: string; kind: UniverseKind; /** 1 à 5 : sert seulement quand on ne sait encore rien des goûts. */ fame: number }
-export interface Character { id: string; name: string; universe: string; level: 1 | 2 | 3; signs: readonly string[]; colors: readonly [string, string]; tags: readonly CharacterTag[] }
+export interface Character { id: string; name: string; universe: string; /** L'œuvre, quand l'univers en réunit plusieurs. */ work?: string; level: 1 | 2 | 3; /** Trois repères à dessiner, ou aucun. */ signs: readonly string[]; colors: readonly [string, string]; tags: readonly CharacterTag[] }
 
 type Block = [id: string, name: string, kind: UniverseKind, fame: number, lines: string]
 const BLOCKS: readonly Block[] = [
@@ -183,7 +186,6 @@ Princesse Zelda|3|diadème ; oreilles pointues ; robe à motifs|F3E3C3,7B4FA3|ro
 Ganondorf|3|front large ; barbe ; bijoux dorés|2B2A33,E4703A|mechant guerrier royal
 Un Korogu|1|masque en feuille ; petites mains ; hochet|7AB648,A5763F|mignon nature simple`],
 ['jeux-cultes','Héros de jeux vidéo','jeu',5,`
-Sonic|2|pics vers l’arrière ; yeux qui se rejoignent ; baskets|2C5FD5,D9303E|heros animal classique
 Pac-Man|1|cercle sans part ; quatre fantômes ; points|F9DC2B,2C3FA3|simple classique
 Kirby|1|boule ; joues roses ; gros pieds|F7A8C4,D9303E|mignon simple
 Crash Bandicoot|2|sourire énorme ; mèche ; gants|F2842B,2C5FAE|drole animal
@@ -201,9 +203,7 @@ Chun-Li|3|deux chignons ; bracelets à pointes ; robe bleue|3A7BD5,F2C94C|guerri
 Scorpion|3|masque ; yeux blancs ; chaîne à dard|F2B632,1E1E22|guerrier sombre
 Cloud Strife|3|cheveux en pointes ; épée géante ; épaulière|F2D16B,3B3A5C|heros guerrier
 Kratos|3|tatouage rouge ; barbe ; hache|E3DDD3,B3202A|guerrier sombre
-Geralt de Riv|3|cheveux blancs ; deux épées ; médaillon de loup|D9DCE1,3B3F46|guerrier sombre magie
-Jinx d’Arcane|3|deux tresses immenses ; tatouages de nuages ; yeux roses|3AA6D0,E85B9C|mechant drole
-Vi d’Arcane|3|cheveux rasés d’un côté ; gants géants ; tatouage à la joue|E85B7A,3A4A7A|heros guerrier`],
+Geralt de Riv|3|cheveux blancs ; deux épées ; médaillon de loup|D9DCE1,3B3F46|guerrier sombre magie`],
 ['star-wars','Star Wars','film',5,`
 Dark Vador|2|casque évasé ; grille ; cape|1B1C22,D9303E|mechant classique sombre
 Grogu|1|oreilles immenses ; grand manteau ; yeux noirs|8FB573,C8B48C|mignon creature simple
@@ -297,20 +297,66 @@ Un lion|3|crinière ; museau large ; regard|D99A3A,7A4A23|animal royal
 Un manchot|1|ventre blanc ; ailerons ; bec|23262F,F2A33A|animal mignon simple
 Un T-rex|2|petits bras ; énorme tête ; longue queue|5B8A4A,B3452E|creature animal
 Un tricératops|2|trois cornes ; collerette ; bec|7A8F5A,D9A441|creature animal`],
+['sonic','Sonic','jeu',4,`
+Sonic|2|pics vers l’arrière ; yeux qui se rejoignent ; baskets|2C5FD5,D9303E|heros animal classique`],
+['lol','League of Legends et Arcane','jeu',5,`
+Jinx|3|deux tresses immenses ; tatouages de nuages ; yeux roses|3AA6D0,E85B9C|mechant drole
+Vi|3|cheveux rasés d’un côté ; gants géants ; tatouage à la joue|E85B7A,3A4A7A|heros guerrier`],
 ]
 
 const slug = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/['’]/g, '-').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
-export const UNIVERSES: readonly Universe[] = BLOCKS.map(([id, name, kind, fame]) => ({ id, name, kind, fame }))
-export const CHARACTERS: readonly Character[] = BLOCKS.flatMap(([universe, , , , lines]) =>
-  lines.trim().split('\n').map((line) => {
+/** Sans couleurs relevées, la carte prend une teinte qui va avec l'ambiance. */
+const MOODS: readonly [CharacterTag | undefined, readonly (readonly [string, string])[]][] = [
+  ['sombre', [['#2B2440', '#B48AE0'], ['#1F2A3D', '#E4703A'], ['#3A1F2B', '#F2A07B']]],
+  ['nature', [['#3E8E5A', '#F2C94C'], ['#2F6D7A', '#A8D08D']]],
+  ['mignon', [['#F7B6CC', '#7B5EA7'], ['#FBD38D', '#E4703A'], ['#A9DCE3', '#F48FB1']]],
+  ['magie', [['#5B3FA0', '#F2C94C'], ['#3A5CA8', '#F48FB1']]],
+  ['mechant', [['#7A1F2B', '#F2C94C'], ['#4A2C5E', '#7AB648']]],
+  ['robot', [['#4A6076', '#6BD0E8'], ['#8D99A6', '#E4572E']]],
+  ['drole', [['#F9C846', '#D93A2B'], ['#F58A1F', '#2C5FAE']]],
+  ['guerrier', [['#B5432E', '#F4E3B5'], ['#2C4FA3', '#F2C94C'], ['#2F6B4F', '#F2A33A']]],
+  [undefined, [['#2F6D9A', '#F2C94C'], ['#E4703A', '#FBE3C0'], ['#3C8D7A', '#F7B6CC']]],
+]
+const moodColors = (id: string, tags: readonly CharacterTag[]) => {
+  const pairs = MOODS.find(([tag]) => !tag || tags.includes(tag))![1]
+  return pairs[[...id].reduce((sum, letter) => sum + letter.charCodeAt(0), 0) % pairs.length]!
+}
+
+interface Named { universe: string; name: string; work?: string; level: 1 | 2 | 3; tags: CharacterTag[] }
+const universes = new Map<string, Universe>(BLOCKS.map(([id, name, kind, fame]) => [id, { id, name, kind, fame }]))
+const named = MORE.trim().split('\n').flatMap((line): Named[] => {
+  const [universe, title, kind, fame, entries] = line.split('|') as [string, string, string, string, string]
+  const known = universes.get(universe)
+  universes.set(universe, known ? { ...known, name: title || known.name } : { id: universe, name: title, kind: kind as UniverseKind, fame: Number(fame) })
+  let work: string | undefined
+  // « , » sépare les personnages ; un titre d'œuvre peut donc contenir tout le reste.
+  return entries.split(', ').flatMap((entry) => {
+    if (entry.startsWith('@')) { work = entry.slice(1); return [] }
+    const [, name, own, level, letters] = /^(.+?)(?: \(([^)]+)\))?:([123])([a-z]*)$/.exec(entry)!
+    const from = own ?? work
+    return [{ universe, name: name!, ...(from ? { work: from } : {}), level: Number(level) as 1 | 2 | 3, tags: [...letters!].map((letter) => TAG_LETTERS[letter]!) }]
+  })
+})
+
+export const UNIVERSES: readonly Universe[] = [...universes.values()]
+export const CHARACTERS: readonly Character[] = [
+  ...BLOCKS.flatMap(([universe, , , , lines]) => lines.trim().split('\n').map((line): Character => {
     const [name, level, signs, colors, tags] = line.split('|').map((part) => part.trim()) as [string, string, string, string, string]
     const [first, second] = colors.split(',').map((color) => `#${color}`) as [string, string]
-    return { id: `${universe}.${slug(name)}`, name, universe, level: Number(level) as 1 | 2 | 3, signs: signs.split(' ; '), colors: [first, second] as const, tags: tags.split(' ') as CharacterTag[] }
+    return { id: `${universe}.${slug(name)}`, name, universe, level: Number(level) as 1 | 2 | 3, signs: signs.split(' ; '), colors: [first, second], tags: tags.split(' ') as CharacterTag[] }
+  })),
+  ...named.map((character): Character => {
+    const id = `${character.universe}.${slug(character.name)}`
+    return { id, ...character, signs: [], colors: moodColors(id, character.tags) }
   }),
-)
+]
 
 const BY_ID = new Map(CHARACTERS.map((character) => [character.id, character]))
 const UNIVERSE_BY_ID = new Map(UNIVERSES.map((universe) => [universe.id, universe]))
-export const getCharacter = (id: string): Character | undefined => BY_ID.get(id)
+/** Rangés ailleurs depuis : les dessins déjà faits gardent leur nom. */
+const MOVED: Readonly<Record<string, string>> = { 'jeux-cultes.sonic': 'sonic.sonic', 'combat.jinx-d-arcane': 'lol.jinx', 'combat.vi-d-arcane': 'lol.vi' }
+export const getCharacter = (id: string): Character | undefined => BY_ID.get(MOVED[id] ?? id)
 export const getUniverse = (id: string): Universe => UNIVERSE_BY_ID.get(id)!
+/** D'où il vient : l'œuvre exacte si on la connaît, sinon l'univers. */
+export const originOf = (character: Character): string => character.work ?? getUniverse(character.universe).name

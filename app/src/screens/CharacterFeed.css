@@ -27,6 +27,8 @@
 .character-colors i{width:32px;height:32px;border-radius:50%;border:3px solid #fffaf4;box-shadow:0 0 0 1px #24133326;background:var(--c)}
 .character-colors i+i{margin-left:-8px;background:var(--a)}
 .character-tools button{display:flex;align-items:center;gap:7px;min-height:44px;color:#4c1fc4;font-size:15px;font-weight:750}
+.character-free{margin-top:4px;font-size:16px;line-height:1.35}
+.character-model-large{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:52px;margin:14px 0 12px;border-radius:99px;border:2px solid #6234e7;background:#fff;color:#4c1fc4;font-size:17px;font-weight:850}
 .character-time{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:6px;padding:4px;border-radius:99px;background:#eee2ff}
 .character-time button{min-height:40px;border-radius:99px;font-size:15px;font-weight:800;color:#4c1fc4}
 .character-time button[aria-pressed=true]{background:#fff;color:#241333;box-shadow:0 3px 10px #4c1fc426}
@@ -53,6 +55,7 @@
 .taste-picker section>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}
 .taste-picker section button{display:flex;align-items:center;gap:6px;min-height:46px;padding:9px 16px;border-radius:99px;border:2px solid #e2d1f4;background:#fff;font-size:15px;font-weight:750;text-align:left}
 .taste-picker section button[aria-pressed=true]{border-color:#6234e7;background:#6234e7;color:#fff}
+.taste-picker section .taste-more{border-style:dashed;color:#4c1fc4}
 .taste-picker>footer{position:fixed;left:0;right:0;bottom:0;display:grid;gap:2px;padding:14px 20px calc(env(safe-area-inset-bottom) + 10px);background:linear-gradient(#fffaf400,#fffaf4 24%)}
 .taste-picker>footer>:first-child{height:58px;min-height:58px;border-radius:99px;background:#6234e7;color:#fff;font-size:18px;font-weight:850}
 .taste-picker>footer>:nth-child(2){min-height:44px;color:#4c1fc4;font-size:15px;font-weight:750}

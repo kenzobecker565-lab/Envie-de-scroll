@@ -26,10 +26,11 @@ const tags = (id: string) => CHARACTERS.find((character) => character.id === id)
 
 describe('la base de personnages', () => {
   it('est complète et sans doublon', () => {
-    expect(CHARACTERS.length).toBeGreaterThanOrEqual(240)
+    expect(CHARACTERS.length).toBeGreaterThanOrEqual(2_700)
     expect(new Set(CHARACTERS.map((c) => c.id)).size).toBe(CHARACTERS.length)
     for (const c of CHARACTERS) {
-      expect(c.signs, c.id).toHaveLength(3)
+      expect([0, 3], c.id).toContain(c.signs.length)
+      expect(c.name, c.id).not.toMatch(/[@()|:]/)
       expect([1, 2, 3]).toContain(c.level)
       expect(c.colors.every((color) => /^#[0-9A-F]{6}$/.test(color)), c.id).toBe(true)
       expect(c.tags.length > 0 && c.tags.every((tag) => tag in CHARACTER_TAGS), c.id).toBe(true)
@@ -65,6 +66,12 @@ describe('le moteur de goûts', () => {
     const first = recommendCharacters({ picks: ['one-piece', 'zelda', 'marvel'], log: [], count: 10, today: TODAY, random: seeded(3) })
     expect(first.filter(({ item }) => ['one-piece', 'zelda', 'marvel'].includes(item.group)).length).toBeGreaterThanOrEqual(5)
     expect(first.some(({ reason }) => reasonText(reason) === 'Parce que tu aimes One Piece')).toBe(true)
+  })
+  it('n’écrit jamais « tu aimes » devant un univers qui mélange plusieurs œuvres', () => {
+    expect(reasonText({ kind: 'group', group: 'naruto' })).toBe('Parce que tu aimes Naruto')
+    expect(reasonText({ kind: 'group', group: 'series' })).toBe('Dans tes goûts : films et séries')
+    expect(reasonText({ kind: 'group', group: 'bd-franco' })).toBe('Dans tes goûts : BD et super-héros')
+    expect(reasonText({ kind: 'trait', trait: 'oeuvre:Re:Zero' })).toBe('Parce que tu aimes Re:Zero')
   })
   it('garde des découvertes et de la variété, même avec un goût très marqué', () => {
     const { shown } = scroll((id) => id.startsWith('naruto.') || id.startsWith('one-piece.'), { picks: ['naruto', 'one-piece'], cards: 50, seed: 9 })

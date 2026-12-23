@@ -1,13 +1,13 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
-import { ArrowLeft, ArrowUpRight, Check, LoaderCircle, Shuffle } from 'lucide-react'
-import { activityBrief, type Activity, DURATIONS, SPORT_EXERCISES, studioConfig, sportProgram, getActivity, getPassion, guideFor, keyboardMelody, scrollSuggestions } from '@scroll-up/shared'
+import { ArrowLeft, ArrowUpRight, Check, LoaderCircle, Shuffle, ChevronRight, Clock3, Eye, Pencil, BookOpen, Ear, Piano, Footprints, Wind, Lightbulb, ListChecks, Package, Smartphone, NotebookPen, type LucideIcon } from 'lucide-react'
+import { activityBrief, type Activity, type PassionId, DURATIONS, SPORT_EXERCISES, studioConfig, sportProgram, getActivity, getPassion, guideFor, keyboardMelody, scrollSuggestions } from '@scroll-up/shared'
 import { StudioTaskPlayer } from './StudioSession.tsx'
 import { SportInstructions } from '../components/SportMovement.tsx'
 import { api, track } from '../api/client.ts'
 import { Logo } from '../components/Brand.tsx'
 import { MinutonFigure } from '../components/Mascot.tsx'
-import { PassionArtwork } from '../components/PassionArtwork.tsx'
+import { ScrollPassionIcon } from '../components/ScrollPassionIcon.tsx'
 import { DrawingPad, type DrawingPadHandle } from '../components/DrawingPad.tsx'
 import { Button } from '../components/ui/button.tsx'
 import { Screen } from '../components/Screen.tsx'
@@ -22,18 +22,21 @@ import { haptics } from '../telegram/webApp.ts'
 import './ScrollFlow.css'
 
 const MATERIALS:Record<string,string>={dessin:'Papier et crayon, ou feuille numérique',ecriture:'Un carnet, ou l’éditeur de l’app',piano:'Ton piano, ou le clavier de l’app',sport:'Un peu d’espace, sans matériel',logique:'De quoi noter, ou les outils de l’app',francais:'Un carnet, ou les exercices de l’app'}
-export function FlowShell({step,title,subtitle,children,illustration,heroExtra}:{step:number;title:string;subtitle?:string;children:ReactNode;illustration?:ReactNode;heroExtra?:ReactNode}) {
+function FlowHeader({step, duration, passion}:{step:number;duration?:number;passion?:PassionId}) {
  const {back,canGoBack}=useNavigation()
- return <Screen className="scroll-flow carnet-page"><div className="scroll-flow-cover"><header>{canGoBack&&<button type="button" onClick={back} aria-label="Retour"><ArrowLeft size={22}/></button>}<Logo height={27}/><span className="flow-step" aria-label={`Étape ${step} sur 3`}>{[1,2,3].map(i=><i key={i} data-active={i<=step}/>)}</span></header><div className="scroll-flow-title"><div><h1>{title}</h1>{subtitle&&<p>{subtitle}</p>}</div>{illustration}</div>{heroExtra}</div>{children}</Screen>
+ return <header className="scroll-flow-header">{canGoBack&&<button type="button" className="scroll-back" onClick={back} aria-label="Retour"><ArrowLeft size={23}/></button>}{passion?<span className="scroll-passion-label" data-passion={passion}>{getPassion(passion).label}</span>:<Logo height={26}/>}<span className="flow-step" aria-label={`Étape ${step} sur 3`}>{[1,2,3].map(i=><i key={i} data-active={i<=step}/>)}</span>{duration!==undefined&&<span className="scroll-duration-chip"><Clock3 size={15}/>{duration} min</span>}</header>
 }
 export function DurationScreen() {
  const {state,dispatch}=useAppState(),{push}=useNavigation()
  const [index,setIndex]=useState(DURATIONS.indexOf(state.flow.duration??15))
  const duration=DURATIONS[index]!
- return <FlowShell step={1} title="Tu as combien de temps ?" subtitle="Une pause à ta mesure." heroExtra={<div className="duration-flight" aria-hidden="true"><div className="duration-flight-craft"><MinutonFigure pose="cheer" size={100} animated={false}/><img src="/art/home-takeoff.webp" alt=""/></div></div>}>
-  <section className="duration-choice" aria-label="Choisir mon temps"><output htmlFor="duration-gauge"><strong>{duration}</strong> minutes</output><div className="duration-gauge"><input id="duration-gauge" type="range" min="0" max="2" step="1" value={index} aria-label="Durée disponible" aria-valuetext={`${duration} minutes`} onChange={e=>{setIndex(Number(e.target.value));haptics.selection()}}/><div className="duration-ticks" aria-hidden="true">{DURATIONS.map(value=><span key={value}>{value} min</span>)}</div></div><p>Le temps de créer quelque chose.</p></section>
+ return <Screen className="scroll-flow carnet-page duration-page">
+  <FlowHeader step={1}/>
+  <h1 className="scroll-flow-heading duration-heading">Tu as combien<br/>de temps ?</h1>
+  <div className="duration-sky" aria-hidden="true"><div className="duration-air-trail"/><div className="duration-aircraft"><span className="duration-pilot"><MinutonFigure pose="cheer" size={105} animated={false}/></span><img src="/art/home-takeoff.webp" alt="" draggable={false}/></div></div>
+  <section className="duration-choice" aria-label="Choisir mon temps"><output htmlFor="duration-gauge"><strong>{duration}</strong> min</output><div className="duration-gauge" data-index={index}><input id="duration-gauge" type="range" min="0" max="2" step="1" value={index} aria-label="Durée disponible" aria-valuetext={`${duration} minutes`} onChange={e=>{setIndex(Number(e.target.value));haptics.selection()}}/><div className="duration-ticks" aria-hidden="true">{DURATIONS.map(value=><span key={value} data-active={value===duration}>{value} min</span>)}</div></div><p>Un moment pour toi.</p></section>
   <Button className="scroll-primary" onClick={()=>{track('time',{duration});dispatch({type:'flow',flow:{duration,scrollFlow:true}});push({name:'ideas'})}}>Découvrir mes 3 idées<ArrowUpRight size={23}/></Button><p className="scroll-note">Selon tes passions enregistrées</p>
- </FlowShell>
+ </Screen>
 }
 export function IdeasScreen() {
  const {state,dispatch}=useAppState(),{push,back}=useNavigation(),duration=state.flow.duration??15
@@ -44,11 +47,11 @@ export function IdeasScreen() {
  const [batch,setBatch]=useState(0)
  const reduced=useReducedMotion()
  const another=()=>{const nextRecent=[...recent,...ideas.map(a=>a.id)].slice(-60);setRecent(nextRecent);setIdeas(scrollSuggestions(preferred,duration,tried,nextRecent));setBatch(v=>v+1);haptics.selection()}
- return <FlowShell step={2} title="3 idées pour toi" subtitle={`${duration} minutes · Laquelle te donne envie ?`} illustration={<MinutonFigure pose="idea" size={84} animated={false}/>}>
-  <AnimatePresence mode="wait" initial={false}><motion.div key={batch} className="scroll-ideas" initial={{opacity:0,y:reduced?0:12}} animate={{opacity:1,y:0}} exit={{opacity:0,y:reduced?0:-8}} transition={{duration:reduced?0:.22}}>{ideas.map((activity,index)=><motion.button type="button" className="scroll-idea" data-passion={activity.passion} key={activity.id} initial={{opacity:0,y:reduced?0:14}} animate={{opacity:1,y:0}} transition={{delay:reduced?0:index*.06,duration:.24}} onClick={()=>{dispatch({type:'flow',flow:{selectedActivity:activity.id,passion:activity.passion,duration,scrollFlow:true,proposal:undefined,fixedStep:undefined}});push({name:'activityBrief'})}}><span><small>{getPassion(activity.passion).label}</small><strong>{activityBrief(activity)?.title??activity.text}</strong><em>{activityBrief(activity)?.outcome??MATERIALS[activity.passion]}</em></span><PassionArtwork passion={activity.passion}/><ArrowUpRight size={20} aria-hidden="true"/></motion.button>)}</motion.div></AnimatePresence>
+ return <Screen className="scroll-flow carnet-page ideas-page"><FlowHeader step={2} duration={duration}/><section className="ideas-intro"><MinutonFigure pose="idea" size={90} animated={false}/><div><h1 className="scroll-flow-heading">Tes 3 idées</h1><p>Choisis ce qui te fait envie.</p></div></section>
+  <AnimatePresence mode="wait" initial={false}><motion.div key={batch} className="scroll-ideas" initial={{opacity:0,y:reduced?0:12}} animate={{opacity:1,y:0}} exit={{opacity:0,y:reduced?0:-8}} transition={{duration:reduced?0:.22}}>{ideas.map((activity,index)=><motion.button type="button" className="scroll-idea" data-passion={activity.passion} key={activity.id} initial={{opacity:0,y:reduced?0:14}} animate={{opacity:1,y:0}} transition={{delay:reduced?0:index*.06,duration:.24}} onClick={()=>{dispatch({type:'flow',flow:{selectedActivity:activity.id,passion:activity.passion,duration,scrollFlow:true,proposal:undefined,fixedStep:undefined}});push({name:'activityBrief'})}}><ScrollPassionIcon passion={activity.passion}/><span className="scroll-idea-copy"><small>{getPassion(activity.passion).label}</small><strong>{activityBrief(activity)?.title??activity.text}</strong><em>{activityBrief(activity)?.outcome??MATERIALS[activity.passion]}</em></span><ChevronRight size={20} aria-hidden="true"/></motion.button>)}</motion.div></AnimatePresence>
   {!ideas.length&&<p role="status">Aucune idée pour ce temps. Choisis une autre durée.</p>}
   <Button variant="secondary" onClick={another}><Shuffle size={19}/>Trois autres idées</Button><button type="button" className="scroll-text-button" onClick={()=>{if(state.stack.at(-2)?.name==='home')push({name:'signal'});else back()}}>Modifier mon temps</button>
- </FlowShell>
+ </Screen>
 }
 export function ActivityBriefScreen() {
  const {state,dispatch}=useAppState(),{push,back}=useNavigation()
@@ -68,12 +71,25 @@ export function ActivityBriefScreen() {
  if(!activity)return <Screen><p>Choisis d’abord une activité.</p><Button onClick={back}>Voir les idées</Button></Screen>
  const brief=activityBrief(activity)
  const support=activity.passion==='dessin'?'Sur papier':activity.passion==='piano'?'Sur mon piano':'Hors de l’app'
- return <FlowShell step={3} title={getPassion(activity.passion).label} subtitle={`${activity.duration} minutes · À toi de jouer`}>
-  <PassionArtwork passion={activity.passion} className="scroll-brief-art"/><h2 className="scroll-instruction">{brief?.title??activity.text}</h2>{brief&&<p className="scroll-outcome">{brief.outcome}</p>}<p className="scroll-materials">{brief?.materials??MATERIALS[activity.passion]}</p><p className="scroll-original-instruction">{activity.text}</p><ActivityPlan activity={activity} collapsible label="Comment te lancer"/>
-  <fieldset className="scroll-support" disabled={busy}><legend>Où veux-tu pratiquer ?</legend><div><button type="button" aria-pressed={!external} onClick={()=>setExternal(false)}>Dans l’app</button><button type="button" aria-pressed={external} onClick={()=>setExternal(true)}>{support}</button></div></fieldset>
-  <p className="scroll-note">Tu pourras valider avec ou sans création jointe.</p>{state.me.openProposal&&<p className="session-task-reminder">Ta séance précédente sera gardée dans « Mes séances à reprendre » sur l’accueil.</p>}{error&&<p role="alert">{error}</p>}<Button className="scroll-primary" disabled={busy} onClick={()=>void start()}>{busy?<LoaderCircle className="animate-spin"/>:<ArrowUpRight/>}{busy?'On ouvre ton activité…':'Commencer mon activité'}</Button><button type="button" className="scroll-text-button" disabled={busy} onClick={back}>Choisir une autre idée</button>
- </FlowShell>
+ return <Screen className="scroll-flow carnet-page brief-page">
+  <FlowHeader step={3} duration={activity.duration} passion={activity.passion}/>
+  <h1 className="scroll-flow-heading brief-heading">{brief?.title??activity.text}</h1>
+  <section className="brief-objective" aria-label="Ton objectif"><ScrollPassionIcon passion={activity.passion}/><div><h2>Ton objectif</h2><p>{brief?.outcome??activity.text}</p></div></section>
+  {brief&&<><BriefSteps activity={activity} steps={brief.steps}/><details className="brief-details"><summary>Consigne complète <ChevronRight size={16}/></summary><p>{activity.text}</p></details></>}
+  <div className="brief-materials"><Package size={22} aria-hidden="true"/><p><strong>Matériel</strong><span>{brief?.materials??MATERIALS[activity.passion]}</span></p></div>
+  <fieldset className="scroll-support" disabled={busy}><legend>Où veux-tu pratiquer ?</legend><div><button type="button" aria-pressed={!external} onClick={()=>setExternal(false)}><Smartphone size={17}/>Dans l’app</button><button type="button" aria-pressed={external} onClick={()=>setExternal(true)}>{activity.passion==='piano'?<Piano size={19}/>:<NotebookPen size={17}/>} {support}</button></div></fieldset>
+  {state.me.openProposal&&<p className="session-task-reminder">Ta séance précédente sera gardée dans « Mes séances à reprendre » sur l’accueil.</p>}{error&&<p role="alert">{error}</p>}
+  <Button className="scroll-primary" disabled={busy} onClick={()=>void start()}>{busy?<LoaderCircle className="animate-spin"/>:<ArrowUpRight/>}{busy?'On ouvre ton activité…':'Commencer'}</Button><p className="scroll-note">Tu pourras valider avec ou sans création jointe.</p><button type="button" className="scroll-text-button" disabled={busy} onClick={back}>Choisir une autre idée</button>
+ </Screen>
+
 }
+
+const STEP_ICONS:Partial<Record<PassionId,readonly LucideIcon[]>>={dessin:[Eye,Pencil,Check],piano:[Ear,Piano,Check],ecriture:[Eye,Pencil,BookOpen],sport:[Footprints,Footprints,Wind],logique:[Eye,Lightbulb,ListChecks],francais:[BookOpen,Pencil,Check]}
+function BriefSteps({activity,steps}:{activity:Activity;steps:NonNullable<ReturnType<typeof activityBrief>>['steps']}) {
+ const icons=STEP_ICONS[activity.passion]??[Eye,Pencil,Check]
+ return <section className="brief-program" aria-label="Comment te lancer"><ol>{steps.map((step,index)=>{const Icon=icons[index]??Check;return <li key={step.title}><span className="brief-step-number" aria-hidden="true">{index+1}</span><span className="brief-step-icon" aria-hidden="true"><Icon size={28} strokeWidth={1.8}/></span><div><h3>{step.title}{step.minutes!==undefined&&<small>{step.minutes} min</small>}</h3><p>{step.text}</p></div></li>})}</ol>{steps.some(step=>step.minutes!==undefined)&&<p className="brief-pace">Un rythme indicatif, à ton rythme.</p>}</section>
+}
+
 export function CreativeSessionScreen() {
  const {state,dispatch}=useAppState(),{reset}=useNavigation(),proposal=state.flow.proposal
  const [external,setExternal]=useState(()=>readSessionSupport(state.me.user.id,proposal?.id,Boolean(state.flow.external??proposal?.external))),[hasInk,setHasInk]=useState(false),[saving,setSaving]=useState(false),[error,setError]=useState(''),[preparing,setPreparing]=useState(false)

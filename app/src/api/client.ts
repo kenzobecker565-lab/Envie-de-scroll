@@ -1,3 +1,4 @@
+import { deviceAuthorization, isDeviceMode } from '../lib/device.ts'
 /**
  * Appels à l'API du serveur (même origine : /api).
  * Chaque requête porte les initData Telegram, que le serveur vérifie.
@@ -58,6 +59,9 @@ const localApi = (): LocalApi | undefined => (globalThis as { __SCROLLUP_LOCAL_A
 function authorization(): string | undefined {
   if (localApi()) return 'local'
   if (telegram?.initData) return `tma ${telegram.initData}`
+  if (isDeviceMode()) {
+    try { return deviceAuthorization(localStorage, bytes => crypto.getRandomValues(bytes)) } catch { return undefined }
+  }
   if (import.meta.env.DEV) return `dev ${devUser()}`
   return undefined
 }
@@ -107,6 +111,7 @@ async function call<T>(path: string, init: RequestInit = {}): Promise<T> {
 }
 
 export const api = {
+  testers: (page = 1, q = '') => call<import('@scroll-up/shared').TestersResponse>(`/admin/testers?page=${page}&q=${encodeURIComponent(q)}`),
   learning:()=>call<{items:import('@scroll-up/shared').LearningRecord[]}>('/learning'),
   learningEntry:(id:string)=>call<import('@scroll-up/shared').LearningRecord>(`/learning/${encodeURIComponent(id)}`),
   setLearningReview:(id:string,review:boolean)=>call<import('@scroll-up/shared').LearningRecord>(`/learning/${encodeURIComponent(id)}/review`,{method:'PATCH',body:JSON.stringify({review})}),

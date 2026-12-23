@@ -70,7 +70,7 @@
 .character-tile{position:relative;flex:none;display:grid;place-items:end center;width:82px;height:100px;border-radius:16px;background:var(--c);overflow:hidden}
 .character-tile:before{content:'';position:absolute;width:84px;height:84px;right:-24px;bottom:-26px;border-radius:50%;background:var(--a)}
 .character-tile>*{position:relative;margin-bottom:4px}
-.explore-idea>span.character-tile.character-tile{display:grid;gap:0;flex:0 0 72px;width:72px;height:75px;border-radius:12px}
+.explore-idea>.character-tile.character-tile{display:grid;gap:0;flex:0 0 72px;width:72px;height:75px;border-radius:12px}
 .ideas-page .character-tile{width:88px;height:88px;border-radius:17px}
 .brief-objective .character-tile{align-self:flex-start;width:60px;height:60px;border-radius:12px}
 .brief-objective .character-tile:before{width:62px;height:62px}
@@ -78,4 +78,55 @@
 .brief-objective .character-reference{background:#fffdf8;margin-bottom:0}
 .stage-task-heading.has-reference{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:center}.stage-task-heading.has-reference p{grid-column:1/-1}.stage-task-heading.has-reference .character-reference{grid-row:1;grid-column:2;margin:0;padding:8px 14px}
 .character-reference{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:8px 0 4px;padding:9px 16px;border-radius:99px;background:#eee2ff;color:#4c1fc4;font-size:15px;font-weight:750}
-@media (max-width:359px){.ideas-page .character-tile{width:68px;height:68px}.character-tile{width:63px;height:87px}.explore-idea>span.character-tile.character-tile{flex-basis:57px;width:57px;height:63px}}
+@media (max-width:359px){.ideas-page .character-tile{width:68px;height:68px}.character-tile{width:63px;height:87px}.explore-idea>.character-tile.character-tile{flex-basis:57px;width:57px;height:63px}}
+
+/* Inspiration — a shared landscape for every page in the sketchbook. */
+.inspire-banner{display:flex;align-items:center;text-align:left;width:100%;padding:14px 15px;border-radius:22px;background:linear-gradient(115deg,#f6dcff,#d6bdff);font:800 clamp(18px,5vw,23px)/1.07 'Outfit Variable',sans-serif;color:#29113e}
+.inspire-banner strong{display:block;font-size:1.28em;letter-spacing:-.04em;margin-bottom:6px}
+.inspire-banner small{display:block;font-size:13px;border-radius:30px;background:#ffe12a;padding:9px 10px;margin-top:10px}
+.inspire-banner img{width:41%;margin-left:auto}
+.taste-picker header input{width:100%;margin-top:14px;background:white;color:#241333;padding:12px 16px;border-radius:30px}
+.taste-picker section>div,.note-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
+.taste-picker section button:not(.taste-more){display:block;border:0;background:none;color:#241333;text-align:left;padding:0;align-self:start;border-radius:14px}
+.taste-picker section button .universe-art,.note-grid .universe-art{display:block;width:100%;aspect-ratio:1.8;object-fit:cover;border-radius:14px}
+.taste-picker section button span{display:flex;justify-content:space-between;padding:6px 2px;line-height:1.15}
+.taste-picker section button[aria-pressed=true] .universe-art{outline:3px solid #6638ef}
+.taste-picker section button svg{flex:none;color:#622ce6}
+.taste-picker section button:disabled{opacity:.55}
+.taste-picker>footer{max-width:480px;margin:auto;z-index:5}
+.character-feed-bar{background:linear-gradient(120deg,#5021d2,#7338ef);padding-bottom:10px;gap:6px}
+.character-feed-bar h1{background:none;font-size:22px;margin-right:auto;padding:0}
+.character-feed-bar button{background:none;color:white;box-shadow:none}
+.character-card{background:#fffaf4;overflow-y:auto}
+.character-hero{display:flex;flex-direction:column;min-height:222px;overflow:hidden;padding:calc(env(safe-area-inset-top) + 82px) 20px 6px}
+.character-hero:before,.character-hero:after,.character-tile:before{display:none}
+.character-hero .character-reason{align-self:start;background:#ffdf28;color:#241333;padding:4px 10px;font-size:13px}
+.character-hero .character-title{margin:8px 0 12px;width:74%}
+.character-title h2{font-size:clamp(34px,6vh,56px)}
+.character-title h2[data-long]{font-size:28px}
+.character-title p{margin-top:4px;font-size:15px}
+.character-hero>.minuton-art{position:absolute;right:5%;top:calc(env(safe-area-inset-top) + 90px);width:21%!important;height:auto!important}
+.character-hero figure.sketch:last-child{position:relative;inset:auto;flex:1;min-height:0;margin:0 3px;padding:8px;background:#fffbef;border:1px solid #896956;border-radius:12px;box-shadow:0 4px #eadbc6,0 5px #82654e;transform:rotate(-2deg)}
+.sketch:before{content:'';position:absolute;top:-7px;left:8%;width:84%;height:13px;background:repeating-linear-gradient(90deg,#403144 0 3px,transparent 3px 21px);z-index:2}
+.sketch .universe-art{width:100%;height:100%;object-fit:cover;filter:saturate(.64) sepia(.17);border-radius:6px}
+.sketch div:last-child{position:absolute;bottom:7px;right:7px;background:#fffbef;padding:7px 10px;border-radius:10px 0}
+.sketch i{display:inline-block;width:36px;height:12px;background:var(--c);transform:skew(-24deg);margin:0 3px}
+.sketch i+i{background:var(--a)}
+.character-sheet{padding-top:12px}
+.character-time button[aria-pressed=true],.note-book nav button[aria-pressed=true]{background:#ffdf28;color:#241333}
+.character-tile .universe-art,.brief-objective .character-tile .universe-art{width:100%;height:100%;object-fit:cover;margin:0;transform:none;position:absolute;inset:0}
+.note-book{position:absolute;inset:0;z-index:10;overflow:auto;padding:0 18px 48px;overscroll-behavior:contain}
+.note-book header{position:relative;margin:0 -18px}
+.note-book header .minuton-art{position:absolute;right:22px;bottom:8px}
+.note-book nav{display:flex;border:1px solid #cabbd0;border-radius:18px;margin:20px 0}
+.note-book nav button{flex:1;font-weight:750;border-radius:17px;padding:12px 0;font-size:14px}
+.note-grid article{position:relative;border:1px solid #dbcdbb;background:#fffbef;border-radius:15px;overflow:hidden}
+.note-grid button:first-child{width:100%;text-align:left;padding:8px}
+.note-grid .universe-art{filter:saturate(.55) sepia(.18)}
+.note-grid :is(strong,small,span){display:block;overflow-wrap:anywhere}
+.note-grid span{font-size:13px;color:#5624e4;font-weight:750;margin-top:8px}
+.note-grid button+button{position:absolute;top:6px;right:6px;padding:11px;background:white;color:#632ae4;border-radius:14px}
+.note-book h2{margin-top:24px;font-size:26px}
+.note-line{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid #dfd6ce;font-weight:700}
+.note-line .universe-art{width:28%;aspect-ratio:2;border-radius:10px}
+@media(max-height:700px){.character-sheet .character-hint,.character-sheet .character-colors{display:none}.character-hero{min-height:270px}.character-sheet ol{gap:2px}}

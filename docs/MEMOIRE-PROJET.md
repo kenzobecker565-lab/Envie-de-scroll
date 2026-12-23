@@ -101,7 +101,7 @@ prototype/ ancien prototype web ; graphify-out/ graphe du dépôt
 
 - **Branche par défaut du dépôt** : `claude/kind-keller-t193rd` (et non `main`). Une nouvelle session clone celle-là : **il faut se placer sur `claude/charming-curie-pg6vs5`** pour retrouver ce fichier et le site.
 - **`claude/charming-curie-pg6vs5`** : la branche de travail de Claude (site, musique, scripts promo, ce fichier).
-  - Elle est en retard sur `develop` et `v1-test` pour l'app elle-même.
+  - Depuis le 23/12, elle contient la **nouvelle version pour les testeurs** : `develop` + le suivi des testeurs et l'APK de `v1-test`. PR vers `v1-test` ouverte en brouillon ; la fusionner met à jour le bot des testeurs, donc seulement avec l'accord de Kenzo.
   - PR ouvertes : #2 (→ `claude/kind-keller-t193rd`, « V1 test en Telegram Mini App ») et #12 (→ `main`, logo).
 - **`v1-test`** : la **V1 des testeurs**, servie par le bot de test. Dernier commit connu : cf882eb (13/10, APK Android).
 - **`develop`** : la **version de développement**, avec la refonte ChatGPT, servie par le bot de dev.
@@ -302,11 +302,12 @@ Autres travaux de cours ou perso dans les artifacts, sans lien avec Scroll-up : 
 
 ## 11. Pistes ouvertes et prochaines étapes possibles
 
-**État constaté le 23/12, à traiter en premier :**
-- **Les deux bots sont hors ligne.** Les adresses Railway (`envie-de-scroll-production` et `envie-de-scroll-scroll-up-devellopment`) répondent « Application not found », et GitHub montre les deux déploiements arrêtés le 31/10 à 15h04 UTC. Cause probable : fin de l'essai gratuit de 30 jours.
-- **Données des testeurs peut-être perdues** : Railway supprime les volumes d'essai 30 jours après l'expiration. À vérifier dans le compte de Kenzo, sans rien supprimer.
+**État au 23/12 :**
+- Les deux bots étaient coupés depuis le 31/10 (fin probable de l'essai Railway). Kenzo a repris l'abonnement le 23/12. **Le bot de développement est revenu. Celui des testeurs (`envie-de-scroll-production`) répondait encore « Application not found »** : à relancer dans Railway.
+- **Données des testeurs peut-être perdues** : Railway supprime les volumes d'essai 30 jours après l'expiration. À vérifier (écran « Les testeurs », ou onglet du volume).
+- **Reprise des données testée** : une base créée par la V1 (créations, photo, minutons, tenue, profil APK) s'ouvre sans perte dans la nouvelle version.
+- « Minuton Bruno Mars » n'est plus proposé en boutique. Les tenues par code (Maradona, Rabbi Jacob, poney…) restent des cadeaux privés, à retirer avant une sortie sur les stores.
 - **`develop` est en bon état** (commit 1fd328f) : types et build OK, 118 tests app et contenus et 126 tests serveur réussis, parcours complet d'un nouvel utilisateur sans erreur.
-- **`develop` n'est jamais arrivée chez les testeurs** : 57 commits d'avance sur `v1-test`, 13 fichiers en conflit. À reprendre de `v1-test` : le suivi des testeurs et l'APK V1.
 
 1. **Site** : brancher le vrai lien du bot, puis héberger et remplir les pages légales (voir section 6).
 2. **App** : corriger le message de bienvenue du bot ; suivre la refonte `develop` (4 onglets, moins de compteurs, retirer les tenues à l'image de vraies personnes).

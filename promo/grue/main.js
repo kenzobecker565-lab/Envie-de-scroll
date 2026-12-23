@@ -72,7 +72,7 @@ window.__promo = await jouer(({ S, E, Wd, SEC, gOuv, FF }) => {
     },
     cartons: [
       [[[0, 'UN IMMEUBLE BRÛLE', 'stamp', 76], [T.douze - 0.05, '12e ÉTAGE', 'pill', 96], [T.deux - 0.05, 'DEUX ENFANTS', 'white', 92], [T.ech - 0.05, 'L’ÉCHELLE…', 'pill', 88], [T.huit - 0.06, 'STOP AU 8e', 'stamp', 100]], SEC.accueil.t1 - 0.05],
-      [[[S('02') + 0.05, 'EN FACE', 'pill', 92], [T.envoye - 0.05, 'UNE BENNE', 'white', 104], [T.vent - 0.05, 'TROP DE VENT', 'stamp', 90], [T.al - 0.05, 'ALARME : BLOQUÉ', 'pill', 72], [T.coince - 0.05, 'ELLE LA COINCE', 'white', 82], [T.elas - 0.05, 'UN ÉLASTIQUE', 'stamp', 90]], SEC.ecran.t1 - 0.1],
+      [[[S('02') + 0.05, 'EN FACE', 'pill', 92], [T.envoye - 0.05, 'UNE BENNE', 'white', 104], [T.vent - 0.05, 'TROP DE VENT', 'stamp', 90], [T.al - 0.05, 'TOUT EST BLOQUÉ', 'pill', 72], [T.coince - 0.05, 'ELLE LA COINCE', 'white', 82], [T.elas - 0.05, 'UN ÉLASTIQUE', 'stamp', 90]], SEC.ecran.t1 - 0.1],
     ],
     duel: {
       '04': [[null, '90 KM/H DE VENT', 'pill', 78], ['soixantedouze', 'LIMITE : 72', 'stamp', 96], ['cest', 'C’EST ÉCRIT', 'white', 92]],

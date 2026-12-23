@@ -224,7 +224,7 @@ prototype/ ancien prototype web ; graphify-out/ graphe du dépôt
 
 **Pub complète de 53 s** (22/12) : `promo/pub-complete/` (MP4, animation, voix, bruitages, README). À savoir :
 - La voix vient d'ElevenLabs en compte gratuit : pas d'usage commercial, mention obligatoire. À régénérer avec un abonnement ou à réenregistrer avant toute pub payante.
-- Elle montre le design de `develop`. Le bot des testeurs (`v1-test`) n'a pas encore ces écrans : la diffuser largement plutôt après la fusion.
+- Ne pas la diffuser tant que les bots sont hors ligne (voir section 11). Elle montre le design de `develop`. Le bot des testeurs (`v1-test`) n'a pas encore ces écrans : la diffuser largement plutôt après la fusion.
 - Sprites de tenues réutilisables dans `promo/pub-complete/assets/` (`o_*.webp`, `sp_*.webp`).
 
 **Documents Word** envoyés à Kenzo le 16/10. Ils ne sont pas dans le dépôt : « le projet en entier » (01/10), « avant / après » (03/10) et le dossier marketing de cours (14/10).
@@ -301,6 +301,12 @@ Autres travaux de cours ou perso dans les artifacts, sans lien avec Scroll-up : 
 ---
 
 ## 11. Pistes ouvertes et prochaines étapes possibles
+
+**État constaté le 23/12, à traiter en premier :**
+- **Les deux bots sont hors ligne.** Les adresses Railway (`envie-de-scroll-production` et `envie-de-scroll-scroll-up-devellopment`) répondent « Application not found », et GitHub montre les deux déploiements arrêtés le 31/10 à 15h04 UTC. Cause probable : fin de l'essai gratuit de 30 jours.
+- **Données des testeurs peut-être perdues** : Railway supprime les volumes d'essai 30 jours après l'expiration. À vérifier dans le compte de Kenzo, sans rien supprimer.
+- **`develop` est en bon état** (commit 1fd328f) : types et build OK, 118 tests app et contenus et 126 tests serveur réussis, parcours complet d'un nouvel utilisateur sans erreur.
+- **`develop` n'est jamais arrivée chez les testeurs** : 57 commits d'avance sur `v1-test`, 13 fichiers en conflit. À reprendre de `v1-test` : le suivi des testeurs et l'APK V1.
 
 1. **Site** : brancher le vrai lien du bot, puis héberger et remplir les pages légales (voir section 6).
 2. **App** : corriger le message de bienvenue du bot ; suivre la refonte `develop` (4 onglets, moins de compteurs, retirer les tenues à l'image de vraies personnes).

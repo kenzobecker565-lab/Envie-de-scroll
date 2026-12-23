@@ -1,6 +1,7 @@
 import { HomeCharacter } from '../components/HomeCharacter.tsx'
+import {MinutonFigure} from '../components/Mascot.tsx'
 import {PassionIllustration} from '../components/PassionIllustration.tsx'
-import {useEffect,useMemo,useState} from 'react'
+import {useEffect,useMemo,useState,type CSSProperties} from 'react'
 import {AnimatePresence,motion,useReducedMotion} from 'motion/react'
 import {BookOpen,Check,ChevronDown,ChevronRight,Heart,Images,Pencil,Shuffle} from 'lucide-react'
 import {ACTIVE_PASSION_IDS,DURATIONS,LEARNING_LESSONS,LEARNING_LEVELS,getPassion,activityBrief,scrollSuggestions,type Activity,type Duration,type PassionId,type Lesson} from '@scroll-up/shared'
@@ -18,21 +19,40 @@ const LABELS:Partial<Record<PassionId,string>>={dessin:'le dessin',ecriture:'l�
 const GALLERY_LABELS:Partial<Record<PassionId,string>>={dessin:'mes dessins',ecriture:'mes textes',piano:'mon répertoire',sport:'mes séances',logique:'mes énigmes',francais:'mes pages de français'}
 const POSES={dessin:'gallery-drawing',ecriture:'gallery-writing',piano:'gallery-piano',sport:'gallery-sport',logique:'gallery-logic',francais:'gallery-reading'} as const
 function ExplorerArt({passion,editorial=false}:{passion:PassionId;editorial?:boolean}){return <PassionIllustration passion={passion} variant={editorial?'editorial':'classic'} className="explore-passion-art"/>}
+const PASSION_COPY:Partial<Record<PassionId,{description:string;verb:string}>>={
+ dessin:{description:'Donne forme à tes idées.',verb:'Dessiner'},
+ piano:{description:'Fais tes premiers morceaux.',verb:'Jouer'},
+ ecriture:{description:'Une page, mille histoires.',verb:'Écrire'},
+ sport:{description:'Fais une place au mouvement.',verb:'Bouger'},
+ logique:{description:'Suis les indices, trouve le déclic.',verb:'Résoudre'},
+ francais:{description:'Trouve les mots justes.',verb:'Progresser'},
+}
 function passionLabel(passion:PassionId){return passion==='logique'?'Logique':getPassion(passion).label}
 
 export function ExplorerScreen({catalogue=false}:{catalogue?:boolean}){
  const {state,dispatch}=useAppState(),{push,reset}=useNavigation(),learning=useLearning()
  const [busy,setBusy]=useState<PassionId>(),[error,setError]=useState('')
- const passions=catalogue?ACTIVE_PASSION_IDS:ACTIVE_PASSION_IDS.filter(id=>state.me.user.passions.includes(id))
+ const passions=ACTIVE_PASSION_IDS
  const resume=learning.items.find(item=>!item.completed&&LEARNING_LESSONS.some(lesson=>lesson.id===item.lessonId))
  const toggle=async(passion:PassionId)=>{if(busy)return;const selected=state.me.user.passions.includes(passion),next=selected?state.me.user.passions.filter(id=>id!==passion):[...state.me.user.passions,passion];if(!next.length){setError('Garde au moins une passion pour recevoir des idées adaptées.');return}setBusy(passion);setError('');try{const result=await api.updatePassions(next);dispatch({type:'user',user:result.user})}catch(e){setError((e as Error).message)}finally{setBusy(undefined)}}
- return <Screen tabs className="carnet-page explorer-screen"><CarnetHeader variant="banner" title={catalogue?'Toutes les passions':'Explorer'} subtitle={catalogue?'Trouve ce qui te donne envie.':'Activités et leçons par passion.'} pose={catalogue?'idea':'gallery-writing'} onBack={catalogue?()=>reset([{name:'home'},{name:'passionHub'}]):undefined} backLabel="Retour à Explorer"/>
+ return <Screen tabs className="carnet-page explorer-screen explorer-hub"><CarnetHeader variant="banner" title={catalogue?'Toutes les passions':'Explorer'} subtitle={catalogue?'Garde tes envies à portée de main.':'Une envie à explorer. Un moment pour toi.'} pose={catalogue?'idea':'gallery-writing'} onBack={catalogue?()=>reset([{name:'home'},{name:'passionHub'}]):undefined} backLabel="Retour à Explorer"/>
  {!catalogue&&resume&&<section className="explore-resume"><ExplorerArt passion={resume.passion}/><div><small>Reprendre ma leçon</small><strong>{resume.title}</strong><span>{getPassion(resume.passion).label} · Leçon en cours</span></div><button type="button" onClick={()=>push({name:'learningLesson',lessonId:resume.lessonId,entryId:resume.id})}>Continuer<ChevronRight size={14}/></button></section>}
- {!catalogue&&<div className="explore-section-title"><h2>Mes passions</h2><button type="button" aria-label="Gérer mes passions" onClick={()=>push({name:'exploreCatalogue'})}><Pencil size={17}/>Gérer</button></div>}
+ <div className="explore-section-title"><div><span className="explore-eyebrow">{catalogue?'TES FAVORIS, À TA FAÇON':'À TOI DE CHOISIR'}</span><h2>{catalogue?'Mes passions':'Quelque chose te tente ?'}</h2></div>{!catalogue&&<button type="button" aria-label="Gérer mes passions" onClick={()=>push({name:'exploreCatalogue'})}><Pencil size={16}/>Gérer</button>}</div>
+ {catalogue&&<p className="explore-hub-intro">Un cœur pour retrouver une passion dans tes suggestions. Tu peux toujours toutes les explorer.</p>}
  {error&&<p className="explore-error" role="alert">{error}</p>}
- <div className="explore-passions">{passions.map(id=><article key={id} className="explore-passion-card"><button type="button" className="explore-passion-open" onClick={()=>push({name:'passionSpace',passion:id})}><ExplorerArt passion={id} editorial/><strong>{passionLabel(id)}</strong>{catalogue&&<small>{state.me.user.passions.includes(id)?'Dans mes passions':'À découvrir'}</small>}<ChevronRight size={18}/></button>{catalogue&&<button type="button" className="explore-favorite" aria-label={`${state.me.user.passions.includes(id)?'Retirer':'Ajouter'} ${getPassion(id).label} ${state.me.user.passions.includes(id)?'de':'à'} mes passions`} aria-pressed={state.me.user.passions.includes(id)} disabled={!!busy} onClick={()=>void toggle(id)}><Heart size={18} fill={state.me.user.passions.includes(id)?'currentColor':'none'}/></button>}</article>)}</div>
- {!catalogue&&<Button variant="secondary" className="explore-all" onClick={()=>push({name:'exploreCatalogue'})}>Voir les {ACTIVE_PASSION_IDS.length} passions<ChevronRight size={18}/></Button>}
- {catalogue&&<p className="explore-note">Toutes les passions restent accessibles.</p>}
+ <div className="explore-passions" aria-label="Les six passions">{passions.map((id,index)=>{
+  const selected=state.me.user.passions.includes(id),copy=PASSION_COPY[id]
+  return <article key={id} className="explore-passion-card" data-passion={id} data-selected={selected} style={{'--card-order':index} as CSSProperties}>
+   <button type="button" className="explore-passion-open" aria-label={`Explorer ${getPassion(id).label}`} onClick={()=>{haptics.selection();push({name:'passionSpace',passion:id})}}>
+    <span className="explore-passion-visual"><span className="explore-passion-orbit"/><MinutonFigure pose={POSES[id as keyof typeof POSES]??'idea'} size={112} animated={false}/></span>
+    <span className="explore-passion-copy"><strong>{passionLabel(id)}</strong><span>{copy?.description??getPassion(id).tagline}</span></span>
+    <span className="explore-passion-action">{copy?.verb??'Explorer'}<ChevronRight size={16}/></span>
+   </button>
+   {catalogue?<button type="button" className="explore-favorite" aria-label={`${selected?'Retirer':'Ajouter'} ${getPassion(id).label} ${selected?'de':'à'} mes passions`} aria-pressed={selected} disabled={!!busy} onClick={()=>void toggle(id)}><Heart size={17} fill={selected?'currentColor':'none'}/></button>:selected&&<span className="explore-passion-saved" aria-label="Dans mes passions"><Heart size={12} fill="currentColor"/></span>}
+  </article>
+ })}</div>
+ {!catalogue&&<p className="explore-note explore-hub-note"><Heart size={13} fill="currentColor"/>Tes favoris inspirent les idées proposées pour toi.</p>}
+ {catalogue&&<Button variant="secondary" className="explore-all" onClick={()=>reset([{name:'home'},{name:'passionHub'}])}>Revenir à Explorer<ChevronRight size={18}/></Button>}
  {!catalogue&&learning.error&&<div role="alert" className="explore-error"><p>La reprise de tes leçons n’a pas pu être chargée.</p><button type="button" onClick={()=>void learning.reload()}>Réessayer</button></div>}
  </Screen>
 }

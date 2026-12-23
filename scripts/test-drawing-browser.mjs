@@ -56,7 +56,7 @@ try {
   await button('Je me lance').click()
 
   // Durée, puis trois idées
-  await page.getByText('15 min', { exact: true }).waitFor()
+  await page.getByText('15 min', { exact: true }).first().waitFor()
   await checkWidths('Le choix de la durée')
   await button(/Découvrir mes 3 idées/, false).click()
   await button('Trois autres idées').waitFor()
@@ -68,7 +68,7 @@ try {
   // Cinq activités par durée : avec une seule passion, un tirage apporte au moins deux nouvelles idées.
   await button('Trois autres idées').click()
   await page.waitForFunction((old) => {
-    const now = [...document.querySelectorAll('button')].map((b) => b.innerText).filter((t) => t.startsWith('Dessin'))
+    const now = [...document.querySelectorAll('button')].map((b) => b.innerText).filter((t) => /^dessin/i.test(t))
     return now.length === 3 && now.filter((t) => !old.includes(t)).length >= 2
   }, first)
 
@@ -76,7 +76,7 @@ try {
   await ideas.first().click()
   await button('Dans l’app').click()
   await checkWidths('La fiche')
-  await button('Commencer mon activité').click()
+  await button('Commencer').click()
   const canvas = page.locator('canvas').first()
   await canvas.waitFor()
 

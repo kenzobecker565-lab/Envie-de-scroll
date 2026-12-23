@@ -1,10 +1,12 @@
 import { HomeCharacter } from '../components/HomeCharacter.tsx'
+import { CharacterTile } from '../components/CharacterTile.tsx'
+import { useTastes } from '../lib/useTastes.ts'
 import {MinutonFigure} from '../components/Mascot.tsx'
 import {PassionIllustration} from '../components/PassionIllustration.tsx'
 import {useEffect,useMemo,useState,type CSSProperties} from 'react'
 import {AnimatePresence,motion,useReducedMotion} from 'motion/react'
 import {BookOpen,Check,ChevronDown,ChevronRight,Heart,Images,Pencil,Shuffle} from 'lucide-react'
-import {ACTIVE_PASSION_IDS,DURATIONS,LEARNING_LESSONS,LEARNING_LEVELS,getPassion,activityBrief,scrollSuggestions,type Activity,type Duration,type PassionId,type Lesson} from '@scroll-up/shared'
+import {ACTIVE_PASSION_IDS,DURATIONS,LEARNING_LESSONS,LEARNING_LEVELS,getPassion,activityBrief,ideasFor,parseCharacterActivity,type Activity,type Duration,type PassionId,type Lesson} from '@scroll-up/shared'
 import {CarnetHeader} from '../components/CarnetHeader.tsx'
 import {Screen} from '../components/Screen.tsx'
 import {Button} from '../components/ui/button.tsx'
@@ -67,11 +69,12 @@ function ExplorerPractice({passion}:{passion:PassionId}){
  const {state,dispatch}=useAppState(),{push}=useNavigation(),reduced=useReducedMotion()
  const [duration,setDuration]=useState<Duration>(state.flow.duration??15),[recent,setRecent]=useState<string[]>([]),[batch,setBatch]=useState(0)
  const tried=state.me.stats.byPassion.find(item=>item.passion===passion)?.tried??[]
- const [ideas,setIdeas]=useState(()=>scrollSuggestions([passion],duration,tried))
- const change=(value:Duration)=>{setDuration(value);setRecent([]);setIdeas(scrollSuggestions([passion],value,tried));setBatch(v=>v+1);haptics.selection()}
- const another=()=>{const next=[...recent,...ideas.map(item=>item.id)].slice(-30);setRecent(next);setIdeas(scrollSuggestions([passion],duration,tried,next));setBatch(v=>v+1);haptics.selection()}
+ const {tastes,signal}=useTastes(state.me.user.id)
+ const [ideas,setIdeas]=useState(()=>ideasFor({passions:[passion],duration,tried,tastes}))
+ const change=(value:Duration)=>{setDuration(value);setRecent([]);setIdeas(ideasFor({passions:[passion],duration:value,tried,tastes}));setBatch(v=>v+1);haptics.selection()}
+ const another=()=>{const next=[...recent,...ideas.map(item=>item.id)].slice(-60);setRecent(next);for(const {id} of ideas){const seen=parseCharacterActivity(id);if(seen)signal(seen.character.id,'skip')}setIdeas(ideasFor({passions:[passion],duration,tried,recent:next,tastes}));setBatch(v=>v+1);haptics.selection()}
  const select=(activity:Activity)=>{dispatch({type:'newFlow',flow:{selectedActivity:activity.id,passion,duration,fixedPassion:passion,scrollFlow:true}});push({name:'activityBrief'})}
- return <><h2 className="explore-time-title">Combien de temps ?</h2><section className="explore-duration"><input type="range" min="0" max="2" step="1" value={DURATIONS.indexOf(duration)} aria-label="Durée de pratique" aria-valuetext={`${duration} minutes`} onChange={e=>change(DURATIONS[Number(e.target.value)]!)}/><div aria-hidden="true">{DURATIONS.map(d=><span key={d}>{d} min</span>)}</div><output>{duration} minutes</output></section><h2>3 idées pour toi</h2><AnimatePresence mode="wait" initial={false}><motion.div className="explore-ideas" key={batch} initial={{opacity:reduced?1:0,y:reduced?0:8}} animate={{opacity:1,y:0}} exit={{opacity:reduced?1:0,y:reduced?0:-6}} transition={{duration:reduced?0:.18}}>{ideas.map((activity,index)=>{const brief=activityBrief(activity);return <button type="button" className="explore-idea" key={activity.id} onClick={()=>select(activity)}>{passion==='dessin'?<img src={index===2?'/art/explorer-learn.webp':'/art/explorer-practice.webp'} alt="" width="100" height="100"/>:<ExplorerArt passion={passion}/>}<span><strong>{brief?.title??activity.text}</strong><small>{brief?.outcome??activity.text}</small></span><ChevronRight size={19}/></button>})}</motion.div></AnimatePresence><Button variant="secondary" className="explore-all" onClick={another}><Shuffle size={20}/>Trois autres idées</Button><p className="explore-note">{passion==='dessin'?'Dans l’app ou sur papier, à toi de choisir.':'Dans l’app ou ailleurs, à toi de choisir.'}</p></>
+ return <><h2 className="explore-time-title">Combien de temps ?</h2><section className="explore-duration"><input type="range" min="0" max="2" step="1" value={DURATIONS.indexOf(duration)} aria-label="Durée de pratique" aria-valuetext={`${duration} minutes`} onChange={e=>change(DURATIONS[Number(e.target.value)]!)}/><div aria-hidden="true">{DURATIONS.map(d=><span key={d}>{d} min</span>)}</div><output>{duration} minutes</output></section><h2>3 idées pour toi</h2><AnimatePresence mode="wait" initial={false}><motion.div className="explore-ideas" key={batch} initial={{opacity:reduced?1:0,y:reduced?0:8}} animate={{opacity:1,y:0}} exit={{opacity:reduced?1:0,y:reduced?0:-6}} transition={{duration:reduced?0:.18}}>{ideas.map((activity,index)=>{const brief=activityBrief(activity);return <button type="button" className="explore-idea" key={activity.id} onClick={()=>select(activity)}>{parseCharacterActivity(activity.id)?<CharacterTile character={parseCharacterActivity(activity.id)!.character.id}/>:passion==='dessin'?<img src={index===2?'/art/explorer-learn.webp':'/art/explorer-practice.webp'} alt="" width="100" height="100"/>:<ExplorerArt passion={passion}/>}<span><strong>{brief?.title??activity.text}</strong><small>{brief?.outcome??activity.text}</small></span><ChevronRight size={19}/></button>})}</motion.div></AnimatePresence><Button variant="secondary" className="explore-all" onClick={another}><Shuffle size={20}/>Trois autres idées</Button><p className="explore-note">{passion==='dessin'?'Dans l’app ou sur papier, à toi de choisir.':'Dans l’app ou ailleurs, à toi de choisir.'}</p></>
 }
 function ExplorerLessons({passion}:{passion:PassionId}){
  const {push}=useNavigation(),{items,loading,error,reload}=useLearning()

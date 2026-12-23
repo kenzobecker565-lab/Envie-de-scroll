@@ -4,7 +4,7 @@ import { characterActivityId, type Duration } from '@scroll-up/shared'
 import { api, track } from '../api/client.ts'
 import { useAppState, useNavigation } from '../state/AppState.tsx'
 import { haptics } from '../telegram/webApp.ts'
-import { flushTastes } from './useTastes.ts'
+import { flushTastes, useTastes } from './useTastes.ts'
 
 const KEY = 'scroll-up:duree-personnage'
 export function readCharacterDuration(): Duration {
@@ -15,6 +15,7 @@ export function saveCharacterDuration(duration: Duration): void { try { localSto
 export function useCharacterStart() {
   const { state, dispatch } = useAppState(), { push } = useNavigation()
   const [starting, setStarting] = useState<string>(), [error, setError] = useState('')
+  const { signal } = useTastes(state.me.user.id)
   const lock = useRef(false)
   const start = async (character: string, duration: Duration) => {
     if (lock.current) return
@@ -24,6 +25,7 @@ export function useCharacterStart() {
       const step = characterActivityId(character, duration)
       const { proposal, serverTime } = await api.propose({ passion: 'dessin', duration, step, external: false })
       track('time', { duration })
+      signal(character, 'start')
       flushTastes()
       dispatch({ type: 'newFlow', flow: { passion: 'dessin', duration, fixedStep: step, selectedActivity: step, proposal, external: false, scrollFlow: true, clockOffset: Date.parse(serverTime) - Date.now() } })
       dispatch({ type: 'openProposal', proposal })

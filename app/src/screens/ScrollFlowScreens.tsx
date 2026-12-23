@@ -1,9 +1,11 @@
-import { parseCharacterActivity } from '@scroll-up/shared'
-import { forgetTastes } from '../lib/useTastes.ts'
+import { ideasFor, parseCharacterActivity } from '@scroll-up/shared'
+import { flushTastes, forgetTastes, useTastes } from '../lib/useTastes.ts'
+import { CharacterReference } from '../components/CharacterReference.tsx'
+import { CharacterTile } from '../components/CharacterTile.tsx'
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { ArrowLeft, ArrowUpRight, Check, LoaderCircle, Shuffle, ChevronRight, Clock3, Eye, Pencil, BookOpen, Ear, Piano, Footprints, Wind, Lightbulb, ListChecks, Package, Smartphone, NotebookPen, type LucideIcon } from 'lucide-react'
-import { activityBrief, type Activity, type PassionId, DURATIONS, SPORT_EXERCISES, studioConfig, sportProgram, getActivity, getPassion, guideFor, keyboardMelody, scrollSuggestions } from '@scroll-up/shared'
+import { activityBrief, type Activity, type PassionId, DURATIONS, SPORT_EXERCISES, studioConfig, sportProgram, getActivity, getPassion, guideFor, keyboardMelody } from '@scroll-up/shared'
 import { StudioTaskPlayer } from './StudioSession.tsx'
 import { SportInstructions } from '../components/SportMovement.tsx'
 import { api, track } from '../api/client.ts'
@@ -45,12 +47,13 @@ export function IdeasScreen() {
  const preferred=state.flow.fixedPassion?[state.flow.fixedPassion]:state.me.user.passions
  const tried=state.me.stats.byPassion.flatMap(row=>row.tried)
  const [recent,setRecent]=useState<string[]>([])
- const [ideas,setIdeas]=useState(()=>scrollSuggestions(preferred,duration,tried))
+ const {tastes,signal}=useTastes(state.me.user.id)
+ const [ideas,setIdeas]=useState(()=>ideasFor({passions:preferred,duration,tried,tastes}))
  const [batch,setBatch]=useState(0)
  const reduced=useReducedMotion()
- const another=()=>{const nextRecent=[...recent,...ideas.map(a=>a.id)].slice(-60);setRecent(nextRecent);setIdeas(scrollSuggestions(preferred,duration,tried,nextRecent));setBatch(v=>v+1);haptics.selection()}
+ const another=()=>{const nextRecent=[...recent,...ideas.map(a=>a.id)].slice(-60);setRecent(nextRecent);for(const {id} of ideas){const seen=parseCharacterActivity(id);if(seen)signal(seen.character.id,'skip')}setIdeas(ideasFor({passions:preferred,duration,tried,recent:nextRecent,tastes}));setBatch(v=>v+1);haptics.selection()}
  return <Screen className="scroll-flow carnet-page ideas-page"><FlowHeader step={2} duration={duration}/><section className="ideas-intro"><MinutonFigure pose="idea" size={90} animated={false}/><div><h1 className="scroll-flow-heading">Tes 3 idées</h1><p>Choisis ce qui te fait envie.</p></div></section>
-  <AnimatePresence mode="wait" initial={false}><motion.div key={batch} className="scroll-ideas" initial={{opacity:0,y:reduced?0:12}} animate={{opacity:1,y:0}} exit={{opacity:0,y:reduced?0:-8}} transition={{duration:reduced?0:.22}}>{ideas.map((activity,index)=><motion.button type="button" className="scroll-idea" data-passion={activity.passion} key={activity.id} initial={{opacity:0,y:reduced?0:14}} animate={{opacity:1,y:0}} transition={{delay:reduced?0:index*.06,duration:.24}} onClick={()=>{dispatch({type:'flow',flow:{selectedActivity:activity.id,passion:activity.passion,duration,scrollFlow:true,proposal:undefined,fixedStep:undefined}});push({name:'activityBrief'})}}><ScrollPassionIcon passion={activity.passion}/><span className="scroll-idea-copy"><small>{getPassion(activity.passion).label}</small><strong>{activityBrief(activity)?.title??activity.text}</strong><em>{activityBrief(activity)?.outcome??MATERIALS[activity.passion]}</em></span><ChevronRight size={20} aria-hidden="true"/></motion.button>)}</motion.div></AnimatePresence>
+  <AnimatePresence mode="wait" initial={false}><motion.div key={batch} className="scroll-ideas" initial={{opacity:0,y:reduced?0:12}} animate={{opacity:1,y:0}} exit={{opacity:0,y:reduced?0:-8}} transition={{duration:reduced?0:.22}}>{ideas.map((activity,index)=><motion.button type="button" className="scroll-idea" data-passion={activity.passion} key={activity.id} initial={{opacity:0,y:reduced?0:14}} animate={{opacity:1,y:0}} transition={{delay:reduced?0:index*.06,duration:.24}} onClick={()=>{dispatch({type:'flow',flow:{selectedActivity:activity.id,passion:activity.passion,duration,scrollFlow:true,proposal:undefined,fixedStep:undefined}});push({name:'activityBrief'})}}>{parseCharacterActivity(activity.id)?<CharacterTile character={parseCharacterActivity(activity.id)!.character.id}/>:<ScrollPassionIcon passion={activity.passion}/>}<span className="scroll-idea-copy"><small>{getPassion(activity.passion).label}</small><strong>{activityBrief(activity)?.title??activity.text}</strong><em>{activityBrief(activity)?.outcome??MATERIALS[activity.passion]}</em></span><ChevronRight size={20} aria-hidden="true"/></motion.button>)}</motion.div></AnimatePresence>
   {!ideas.length&&<p role="status">Aucune idée pour ce temps. Choisis une autre durée.</p>}
   <Button variant="secondary" onClick={another}><Shuffle size={19}/>Trois autres idées</Button><button type="button" className="scroll-text-button" onClick={()=>{if(state.stack.at(-2)?.name==='home')push({name:'signal'});else back()}}>Modifier mon temps</button>
  </Screen>
@@ -59,12 +62,14 @@ export function ActivityBriefScreen() {
  const {state,dispatch}=useAppState(),{push,back}=useNavigation()
  const activity=getActivity(state.flow.selectedActivity??'')
  const [external,setExternal]=useState(false),[busy,setBusy]=useState(false),[error,setError]=useState('')
+ const character=parseCharacterActivity(activity?.id??'')?.character,{signal}=useTastes(state.me.user.id)
  const lock=useRef(false)
  const start=async()=>{
   if(!activity||lock.current)return;lock.current=true;setBusy(true);setError('')
   try{
    if(!state.me.user.passions.includes(activity.passion)){const response=await api.updatePassions([...state.me.user.passions,activity.passion]);dispatch({type:'user',user:response.user})}
    const response=await api.propose({passion:activity.passion,duration:activity.duration,step:activity.id,external})
+   if(character){signal(character.id,'start');flushTastes()}
    dispatch({type:'flow',flow:{passion:activity.passion,duration:activity.duration,fixedStep:activity.id,proposal:response.proposal,external,scrollFlow:true,clockOffset:Date.parse(response.serverTime)-Date.now()}})
    dispatch({type:'openProposal',proposal:response.proposal});haptics.impact('light')
    push(external||['dessin','ecriture'].includes(activity.passion)?{name:'creativeSession'}:{name:'activity'})
@@ -76,7 +81,7 @@ export function ActivityBriefScreen() {
  return <Screen className="scroll-flow carnet-page brief-page">
   <FlowHeader step={3} duration={activity.duration} passion={activity.passion}/>
   <h1 className="scroll-flow-heading brief-heading">{brief?.title??activity.text}</h1>
-  <section className="brief-objective" aria-label="Ton objectif"><ScrollPassionIcon passion={activity.passion}/><div><h2>Ton objectif</h2><p>{brief?.outcome??activity.text}</p></div></section>
+  <section className="brief-objective" aria-label="Ton objectif">{character?<CharacterTile character={character.id}/>:<ScrollPassionIcon passion={activity.passion}/>}<div><h2>Ton objectif</h2><p>{brief?.outcome??activity.text}</p>{character&&<CharacterReference character={character.id}/>}</div></section>
   {brief&&<><BriefSteps activity={activity} steps={brief.steps}/><details className="brief-details"><summary>Consigne complète <ChevronRight size={16}/></summary><p>{activity.text}</p></details></>}
   <div className="brief-materials"><Package size={22} aria-hidden="true"/><p><strong>Matériel</strong><span>{brief?.materials??MATERIALS[activity.passion]}</span></p></div>
   <fieldset className="scroll-support" disabled={busy}><legend>Où veux-tu pratiquer ?</legend><div><button type="button" aria-pressed={!external} onClick={()=>setExternal(false)}><Smartphone size={17}/>Dans l’app</button><button type="button" aria-pressed={external} onClick={()=>setExternal(true)}>{activity.passion==='piano'?<Piano size={19}/>:<NotebookPen size={17}/>} {support}</button></div></fieldset>
@@ -127,7 +132,7 @@ export function CreativeSessionScreen() {
  const melody=keyboardMelody(proposal.activityId)
  const brief=activity?activityBrief(activity):undefined
  return <ActivityStage passion={proposal.passion} clock={<ActivityClock clock={clock}/>}>
-  <section className="stage-task-heading"><h2>{brief?.title??getPassion(proposal.passion).label}</h2><p>{brief?.outcome??proposal.text}</p></section>
+  <section className={`stage-task-heading ${parseCharacterActivity(proposal.activityId)?'has-reference':''}`}><h2>{brief?.title??getPassion(proposal.passion).label}</h2><p>{brief?.outcome??proposal.text}</p>{parseCharacterActivity(proposal.activityId)&&<CharacterReference character={parseCharacterActivity(proposal.activityId)!.character.id}/>}</section>
   {isDrawing&&<div hidden={external}><DrawingPad key={proposal.id} draftKey={inkKey} ref={drawing} onInkChange={setHasInk}/></div>}
   {isWriting&&<label className="session-writing">{external?'Un texte ou une note à conserver (facultatif)':'Ton texte'}<textarea maxLength={6000} rows={8} value={text} disabled={saving} onChange={e=>setText(e.target.value)} placeholder="Tes premières lignes…"/><small>{draftError?'Le brouillon n’a pas pu être sauvegardé. Garde cette page ouverte pour le conserver.':'Brouillon gardé sur ce téléphone.'}</small></label>}
   {external&&<ExternalReference activityId={proposal.activityId}/>}

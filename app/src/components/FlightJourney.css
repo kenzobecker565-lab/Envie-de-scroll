@@ -1,14 +1,21 @@
 /* One continuous flight, with a painted sky moving independently of the craft. */
 .journey-craft-art{position:absolute;inset:0;pointer-events:none;isolation:isolate}
-.journey-plane{position:absolute;left:0;top:-8%;width:100%;height:125%;object-fit:contain;object-position:center;z-index:2}
-.journey-pilot{position:absolute;z-index:3;left:45%;top:-1%;width:32%;transform:rotate(5deg);filter:drop-shadow(0 3px 3px #35137d30)}
-.journey-pilot img{display:block;width:100%;height:auto}
+.journey-plane{position:absolute;inset:4% 2% 4% 13%;width:85%;height:92%;object-fit:contain;filter:drop-shadow(0 7px 5px #34105e20)}
+.journey-ribbon{position:absolute;inset:0;width:100%;height:100%;overflow:visible;color:#fff4d9}
+.grand-geste-home .flight-stage::before,.grand-geste-home .flight-stage::after{content:none}
+.grand-geste-home .flight-stage{margin-top:0}
+.grand-geste-home .flight-subtitle{max-width:none}
+.duration-page .duration-sky{background:none;mask-image:none;height:clamp(150px,26svh,235px)}
+.duration-page .duration-sky .duration-air-trail{display:none}
+.duration-page .duration-heading{text-align:left;letter-spacing:-.04em;margin:8px 0 0}
+.duration-page .duration-sky .duration-aircraft{left:58%;height:100%;width:min(78%,330px)}
+.duration-page .journey-ribbon{color:#f5e7ff}
+.duration-page .duration-choice{justify-content:center}
 .journey-overlay{position:fixed;inset:0;max-width:480px;margin:auto;z-index:1000;overflow:hidden;isolation:isolate;pointer-events:auto;touch-action:none}
 .journey-world{position:absolute;inset:0;overflow:hidden;background:linear-gradient(145deg,#5624e4,#7134e9);animation:flight-cover-in 165ms ease-out both}
 .journey-overlay[data-landing=true] .journey-world{animation:flight-cover-out 210ms ease-in-out both}
 .journey-wave{overflow:visible;position:absolute;inset:0;width:100%;height:100%;animation:flight-sweep 435ms 150ms cubic-bezier(.35,.05,.4,1) both}
 .journey-flying-object{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;z-index:2}
-.journey-flying-object .journey-plane{mask-image:linear-gradient(45deg,transparent 4%,black 29%)}
 @keyframes flight-cover-in{from{opacity:0}to{opacity:1}}
 @keyframes flight-cover-out{from{opacity:1}to{opacity:0}}
 @keyframes flight-sweep{from{transform:translateY(90%)}60%{transform:translateY(0)}to{transform:translateY(-74%)}}

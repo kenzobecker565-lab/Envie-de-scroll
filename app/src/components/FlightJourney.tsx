@@ -26,7 +26,13 @@ export function FlightJourneyProvider({children}:{children:ReactNode}) {
 
 /** Plane proportions are identical at departure, in flight and on the landing screen. */
 export function FlightCraft({className=''}:{className?:string}) {
- return <div className={`journey-craft-art ${className}`} aria-hidden="true"><img className="journey-plane" src="/art/home-takeoff.webp" alt="" draggable={false}/><span className="journey-pilot"><img src="/art/minuton-flight.webp" alt="" draggable={false}/></span></div>
+ return <div className={`journey-craft-art ${className}`} aria-hidden="true">
+  <svg className="journey-ribbon" viewBox="0 0 400 280" preserveAspectRatio="none">
+   <path d="M-400 319 C-120 36 -20 318 169 169 C-12 345 -165 120 -400 390Z" fill="currentColor"/>
+   <path d="M-400 319 C-120 36 -20 318 169 169" fill="none" stroke="#f8c451" strokeWidth="3"/>
+  </svg>
+  <img className="journey-plane" src="/art/minuton-cockpit.webp" alt="" draggable={false}/>
+ </div>
 }
 
 function FlightOverlay({journey,finish}:{journey:Journey;finish:()=>void}) {

@@ -43,6 +43,7 @@ import {
 } from '@scroll-up/shared'
 import { ApiError, badRequest } from '../../server/src/http/errors.ts'
 import { completeProposal, listCompletions, toCompletionDTO } from '../../server/src/services/completions.ts'
+import { addTasteSignals, getTastes, setTastePicks } from '../../server/src/services/tastes.ts'
 import { cleanEventData, rateCompletion, recordEvent, saveFeedback } from '../../server/src/services/feedback.ts'
 import { assignProject, createProject, deleteProject, listProjects, passionDetail, projectDetail, updateProject } from '../../server/src/services/projects.ts'
 import { createProposal, findOpenProposal, listSavedProposals, toProposalDTO, updateSession } from '../../server/src/services/proposals.ts'
@@ -280,6 +281,12 @@ export async function createLocalApi() {
   })
 
   // Activités.
+  route('GET', '/tastes', async (c) => getTastes(db, await currentUser(c)))
+  route('PUT', '/tastes', async (c) => setTastePicks(db, await currentUser(c), c.body.picks))
+  route('POST', '/tastes/signals', async (c) => {
+    await addTasteSignals(db, await currentUser(c), c.body.signals, now())
+    return { status: 204 }
+  })
   route('POST', '/drawing/suggestions', async (c) => {
     const { duration, style, recent } = c.body as Any
     if (!DURATIONS.includes(duration) || !isDrawingStyle(style)) throw badRequest('Style ou durée invalide.')

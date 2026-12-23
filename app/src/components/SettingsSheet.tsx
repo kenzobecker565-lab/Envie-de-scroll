@@ -1,3 +1,4 @@
+import { forgetTastes } from '../lib/useTastes.ts'
 import { isDeviceMode } from '../lib/device.ts'
 import { BellRing, Check, ChevronRight, CircleHelp, Clock3, Heart, ShieldCheck, LoaderCircle, MessageCircleHeart, Music2, Settings2, Smartphone, Trash2, UserPlus } from 'lucide-react'
 import { motion } from 'motion/react'
@@ -216,6 +217,7 @@ export function EraseDialog({ open, onOpenChange }: { open: boolean; onOpenChang
     haptics.impact('heavy')
     try {
       await api.deleteMe()
+      forgetTastes()
       try { await clearUserPhotoDrafts(photoDraftState.me.user.id) } catch { /* Device storage may be unavailable. */ }
       try {
         for (const key of Object.keys(window.localStorage)) if (key.startsWith('scroll-up:')) window.localStorage.removeItem(key)

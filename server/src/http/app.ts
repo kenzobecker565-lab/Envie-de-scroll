@@ -74,6 +74,7 @@ import { createProposal, findOpenProposal, toProposalDTO, listSavedProposals, up
 import { isAdmin, cleanEventData, rateCompletion, recordEvent, saveFeedback, type Notify } from '../services/feedback.ts'
 import { assignProject, createProject, deleteProject, listProjects, passionDetail, projectDetail, updateProject } from '../services/projects.ts'
 import { deleteUserData, getStats, parsePassions, toUserDTO, upsertFromTelegram } from '../services/users.ts'
+import { addTasteSignals, getTastes, setTastePicks } from '../services/tastes.ts'
 import { getShop, buyItem, equipItem, bonusMelody, claimShopTestCredit, redeemSkinCode } from '../services/shop.ts'
 import { ApiError, badRequest } from './errors.ts'
 
@@ -421,6 +422,13 @@ export function createApp({ prisma, config, photos, webhook, notify, botUsername
     const appearance=parseAtelierAppearance({...previous,...v})
     const updated=await prisma.user.update({where:{id:user.id},data:{atelierAppearance:JSON.stringify(appearance)}})
     res.json({user:toUserDTO(updated)})
+  }))
+
+  api.get('/tastes', asyncRoute(async (req, res) => { res.json(await getTastes(prisma, await currentUser(req, res))) }))
+  api.put('/tastes', asyncRoute(async (req, res) => { res.json(await setTastePicks(prisma, await currentUser(req, res), req.body?.picks)) }))
+  api.post('/tastes/signals', asyncRoute(async (req, res) => {
+    await addTasteSignals(prisma, await currentUser(req, res), req.body?.signals, now())
+    res.status(204).end()
   }))
 
   api.post('/drawing/suggestions',asyncRoute(async(req,res)=>{

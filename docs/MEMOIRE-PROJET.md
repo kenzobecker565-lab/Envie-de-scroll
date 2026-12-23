@@ -302,6 +302,16 @@ Autres travaux de cours ou perso dans les artifacts, sans lien avec Scroll-up : 
 
 ## 11. Pistes ouvertes et prochaines étapes possibles
 
+**Décisions de Kenzo (23/12)** :
+- La version testeurs (`v1-test`) est abandonnée. Cap sur une première version Google Play ; pas d'iPhone pour le moment.
+- Priorité au cœur de l'app : les passions, avec un **algorithme de recommandation** (base de données + goûts de chacun). Les activités doivent être accessibles « en 1 seconde », pour remplacer le scroll.
+- À ajouter ensuite : **film** (critiques, recommandations, visionnages), **lecture**, **anglais**, **musique** (à repenser entièrement). Photo écartée : trop flou.
+- Kenzo veut être consulté avant un nouveau chantier : proposer, attendre son accord, puis faire.
+
+**Moteur de goûts** (fait pour le dessin, `shared/src/taste/`) : `engine.ts` classe n'importe quel catalogue (à réutiliser pour films et livres), `characters.ts` = 244 personnages dans 33 univers (nom, 3 signes, 2 couleurs, étiquettes ; jamais d'image ni de logo d'œuvre), `drawing.ts` = lien avec les activités (`dessin-perso-5-naruto.kakashi`), `state.ts` = ce qui est gardé. Écrans : `CharacterFeed.tsx`, `HomeCharacter.tsx`. Mesuré par simulation : un fan de manga passe de 10 % à 80 % de cartes à son goût en 10 cartes.
+
+**À savoir** : chaque passion n'a que 5 activités par durée (3 au piano). Un essai d'app Android (Capacitor, sans serveur) a été commencé puis mis en pause ; il n'est pas sur GitHub.
+
 **État au 23/12 :**
 - Les deux bots étaient coupés depuis le 31/10 (fin probable de l'essai Railway). Kenzo a repris l'abonnement le 23/12. **Le bot de développement est revenu. Celui des testeurs (`envie-de-scroll-production`) répondait encore « Application not found »** : à relancer dans Railway.
 - **Données des testeurs peut-être perdues** : Railway supprime les volumes d'essai 30 jours après l'expiration. À vérifier (écran « Les testeurs », ou onglet du volume).

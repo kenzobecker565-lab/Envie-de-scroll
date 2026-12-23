@@ -1,3 +1,4 @@
+import { characterBrief } from './taste/drawing.ts'
 import type { Activity } from './types.ts'
 import { keyboardMelody } from './guides.ts'
 import { studioConfig } from './studio.ts'
@@ -48,6 +49,8 @@ const WRITING: readonly CreativeBrief[] = [
 
 /** Presentation only: stable activity IDs, canonical instructions and grading stay intact. */
 export function activityBrief(activity:Activity):ActivityBrief|undefined {
+ const character=characterBrief(activity.id)
+ if(character)return character
  const creative=(activity.passion==='dessin'?DRAWING:activity.passion==='ecriture'?WRITING:undefined)
  const item=creative?.[activity.number-1]
  if(item&&activity.id===`${activity.passion}-${activity.duration}-${activity.number}`){

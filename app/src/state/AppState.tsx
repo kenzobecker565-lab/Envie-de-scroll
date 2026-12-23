@@ -16,6 +16,7 @@ export type Route =
   | { name: 'signal' }
   | { name: 'time' }
   | { name: 'ideas' }
+  | { name: 'characters' }
   | { name: 'activityBrief' }
   | { name: 'creativeSession' }
   | { name: 'passion' }

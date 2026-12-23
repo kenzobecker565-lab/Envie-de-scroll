@@ -2,6 +2,7 @@ import { isDeviceMode } from './lib/device.ts'
 import { TestersScreen } from './screens/TestersScreen.tsx'
 import './Harmonized.css'
 import { IdeasScreen, ActivityBriefScreen, CreativeSessionScreen } from './screens/ScrollFlowScreens.tsx'
+import { CharacterFeed } from './screens/CharacterFeed.tsx'
 import {DrawingAtelier,DrawingNotebook} from './screens/DrawingAtelier.tsx'
 import {LearningLessonScreen,LearningNotebooks} from './learning/LearningScreens.tsx'
 import { AnimatePresence, motion, MotionConfig, useReducedMotion, type Variants } from 'motion/react'
@@ -152,6 +153,7 @@ function screenFor(route: Route) {
     case 'time':
       return <TimeScreen />
     case 'ideas': return <IdeasScreen/>
+    case 'characters': return <CharacterFeed/>
     case 'activityBrief': return <ActivityBriefScreen/>
     case 'creativeSession': return <CreativeSessionScreen/>
     case 'passion':

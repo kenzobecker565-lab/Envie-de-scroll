@@ -3,13 +3,14 @@
  * dessiner. Le fil apprend de ce qu'on aime, passe ou commence (moteur de goûts).
  */
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
-import { ArrowLeft, Check, ChevronUp, Heart, ImageIcon, LoaderCircle, PencilLine, SlidersHorizontal, X } from 'lucide-react'
+import { ArrowLeft, Check, ChevronUp, Heart, LoaderCircle, PencilLine, SlidersHorizontal, X } from 'lucide-react'
 import { DURATIONS, getUniverse, MAX_PICKS, reasonText, recommendCharacters, UNIVERSE_KINDS, UNIVERSES, type CharacterItem, type Duration, type Recommendation, type TasteState, type UniverseKind } from '@scroll-up/shared'
 import { Button } from '../components/ui/button.tsx'
+import { CharacterReference } from '../components/CharacterReference.tsx'
 import { Screen } from '../components/Screen.tsx'
 import { MinutonFigure } from '../components/Mascot.tsx'
 import { useBackButtonOverlay } from '../telegram/buttons.ts'
-import { haptics, openExternal } from '../telegram/webApp.ts'
+import { haptics } from '../telegram/webApp.ts'
 import { readCharacterDuration, saveCharacterDuration, useCharacterStart } from '../lib/useCharacterStart.ts'
 import { readableOn } from '../lib/readableOn.ts'
 import { flushTastes, useTastes } from '../lib/useTastes.ts'
@@ -63,7 +64,7 @@ function Feed({ tastes, signal, onEdit }: { tastes: TasteState; signal: ReturnTy
     setLiked((old) => new Set(old).add(id)); judged.current.add(id); signal(id, 'like')
   }
   const hide = (id: string) => { haptics.impact('light'); judged.current.add(id); signal(id, 'hide'); next() }
-  const draw = (id: string) => { judged.current.add(id); signal(id, 'start'); void start(id, duration) }
+  const draw = (id: string) => { judged.current.add(id); void start(id, duration) }
 
   return <main className="character-feed">
     <header className="character-feed-bar">
@@ -86,7 +87,7 @@ function Feed({ tastes, signal, onEdit }: { tastes: TasteState; signal: ReturnTy
               <ol>{character.signs.map((sign) => <li key={sign}>{sign.charAt(0).toUpperCase() + sign.slice(1)}</li>)}</ol>
               <div className="character-tools">
                 <span className="character-colors" role="img" aria-label="Ses deux couleurs"><i/><i/></span>
-                <button type="button" onClick={() => openExternal(`https://www.google.com/search?tbm=isch&safe=active&q=${encodeURIComponent(`${character.name} ${getUniverse(character.universe).name}`)}`)}><ImageIcon size={17}/>Voir un modèle</button>
+                <CharacterReference character={character.id} className="character-model"/>
               </div>
               <div className="character-time" role="group" aria-label="Durée">{DURATIONS.map((value) => <button key={value} type="button" aria-pressed={duration === value} onClick={() => { setDuration(value); saveCharacterDuration(value); haptics.selection() }}>{value} min</button>)}</div>
               <div className="character-actions">

@@ -310,6 +310,8 @@ Autres travaux de cours ou perso dans les artifacts, sans lien avec Scroll-up : 
 
 **Moteur de goûts** (fait pour le dessin, `shared/src/taste/`) : `engine.ts` classe n'importe quel catalogue (à réutiliser pour films et livres), `characters.ts` = 244 personnages dans 33 univers (nom, 3 signes, 2 couleurs, étiquettes ; jamais d'image ni de logo d'œuvre), `drawing.ts` = lien avec les activités (`dessin-perso-5-naruto.kakashi`), `state.ts` = ce qui est gardé. Écrans : `CharacterFeed.tsx`, `HomeCharacter.tsx`. Mesuré par simulation : un fan de manga passe de 10 % à 80 % de cartes à son goût en 10 cartes.
 
+Les personnages entrent aussi dans les « 3 idées pour toi » du dessin (`taste/ideas.ts` : un exercice et deux personnages), sur l'accueil comme dans Explorer. « Voir un modèle » (recherche d'images filtrée) est validé par Kenzo et présent sur la carte, la fiche et pendant le dessin.
+
 **À savoir** : chaque passion n'a que 5 activités par durée (3 au piano). Un essai d'app Android (Capacitor, sans serveur) a été commencé puis mis en pause ; il n'est pas sur GitHub.
 
 **État au 23/12 :**

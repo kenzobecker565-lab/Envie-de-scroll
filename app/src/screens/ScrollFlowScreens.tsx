@@ -1,3 +1,4 @@
+import { FlightCraft, useFlightJourney } from '../components/FlightJourney.tsx'
 import { ideasFor, parseCharacterActivity } from '@scroll-up/shared'
 import { flushTastes, forgetTastes, useTastes } from '../lib/useTastes.ts'
 import { CharacterReference } from '../components/CharacterReference.tsx'
@@ -34,12 +35,13 @@ export function DurationScreen() {
  const {state,dispatch}=useAppState(),{push}=useNavigation()
  const [index,setIndex]=useState(DURATIONS.indexOf(state.flow.duration??15))
  const duration=DURATIONS[index]!
- return <Screen className="scroll-flow carnet-page duration-page">
+ const {flying}=useFlightJourney()
+ return <Screen className={`scroll-flow carnet-page duration-page ${flying?'duration-in-flight':''}`}>
   <FlowHeader step={1}/>
-  <h1 className="scroll-flow-heading duration-heading">Tu as combien<br/>de temps ?</h1>
-  <div className="duration-sky" aria-hidden="true"><div className="duration-air-trail"/><div className="duration-aircraft"><span className="duration-pilot"><MinutonFigure pose="cheer" size={105} animated={false}/></span><img src="/art/home-takeoff.webp" alt="" draggable={false}/></div></div>
-  <section className="duration-choice" aria-label="Choisir mon temps"><output htmlFor="duration-gauge"><strong>{duration}</strong> min</output><div className="duration-gauge" data-index={index}><input id="duration-gauge" type="range" min="0" max="2" step="1" value={index} aria-label="Durée disponible" aria-valuetext={`${duration} minutes`} onChange={e=>{setIndex(Number(e.target.value));haptics.selection()}}/><div className="duration-ticks" aria-hidden="true">{DURATIONS.map(value=><span key={value} data-active={value===duration}>{value} min</span>)}</div></div><p>Un moment pour toi.</p></section>
-  <Button className="scroll-primary" onClick={()=>{track('time',{duration});dispatch({type:'flow',flow:{duration,scrollFlow:true}});push({name:'ideas'})}}>Découvrir mes 3 idées<ArrowUpRight size={23}/></Button><p className="scroll-note">Selon tes passions enregistrées</p>
+  <h1 className="scroll-flow-heading duration-heading duration-reveal">Tu as combien<br/>de temps ?</h1>
+  <div className="duration-sky" aria-hidden="true"><div className="duration-air-trail"/><div className="duration-aircraft" data-flight-landing><FlightCraft/></div></div>
+  <section className="duration-choice duration-reveal" aria-label="Choisir mon temps"><output htmlFor="duration-gauge"><strong>{duration}</strong> min</output><div className="duration-gauge" data-index={index}><input id="duration-gauge" disabled={flying} type="range" min="0" max="2" step="1" value={index} aria-label="Durée disponible" aria-valuetext={`${duration} minutes`} onChange={e=>{setIndex(Number(e.target.value));haptics.selection()}}/><div className="duration-ticks" aria-hidden="true">{DURATIONS.map(value=><span key={value} data-active={value===duration}>{value} min</span>)}</div></div><p>Un moment pour toi.</p></section>
+  <Button disabled={flying} className="scroll-primary duration-reveal" onClick={()=>{track('time',{duration});dispatch({type:'flow',flow:{duration,scrollFlow:true}});push({name:'ideas'})}}>Découvrir mes 3 idées<ArrowUpRight size={23}/></Button><p className="scroll-note duration-reveal">Selon tes passions enregistrées</p>
  </Screen>
 }
 export function IdeasScreen() {

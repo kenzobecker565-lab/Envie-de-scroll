@@ -1,3 +1,4 @@
+import { FlightJourneyProvider } from './components/FlightJourney.tsx'
 import { isDeviceMode } from './lib/device.ts'
 import { TestersScreen } from './screens/TestersScreen.tsx'
 import './Harmonized.css'
@@ -78,7 +79,7 @@ export function App() {
         {boot.status === 'error' && <BootError error={boot.error} onRetry={load} />}
         {boot.status === 'ready' && (
           <AppStateProvider me={boot.me}>
-            <Router onTone={setTone} />
+            <FlightJourneyProvider><Router onTone={setTone} /></FlightJourneyProvider>
           </AppStateProvider>
         )}
       </div>

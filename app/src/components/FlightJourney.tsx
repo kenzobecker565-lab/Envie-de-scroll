@@ -26,7 +26,6 @@ export function FlightJourneyProvider({children}:{children:ReactNode}) {
 
 /** Plane proportions are identical at departure, in flight and on the landing screen. */
 export function FlightCraft({className=''}:{className?:string}) {
- useEffect(()=>{const sky=new Image();sky.src='/art/flight-twilight.webp'},[])
  return <div className={`journey-craft-art ${className}`} aria-hidden="true"><img className="journey-plane" src="/art/home-takeoff.webp" alt="" draggable={false}/><span className="journey-pilot"><img src="/art/minuton-flight.webp" alt="" draggable={false}/></span></div>
 }
 
@@ -50,15 +49,18 @@ function FlightOverlay({journey,finish}:{journey:Journey;finish:()=>void}) {
   const position=(x:number,y:number,scale:number,rotate:number,scaleY=scale)=>`translate3d(${x}px,${y}px,0) scale(${scale},${scaleY}) rotate(${rotate}deg)`
   const stage=(x:number,y:number,scale:number,rotate:number)=>position(x-w*scale/2,y-h*scale/2,scale,rotate)
   const run=async()=>{
-   // Accelerate into the open sky, with a gentle bank and a sense of depth.
-   const start=position(fromX,fromY,1,0)
-   await animate([{transform:start,offset:0,easing:'cubic-bezier(.42,0,.65,1)'},{transform:position(fromX-4,fromY+5,.98,-3),offset:.13,easing:'cubic-bezier(.28,.03,.35,1)'},{transform:stage(cx+bounds.width*.23,cy-bounds.height*.19,.68,-17),offset:.72,easing:'cubic-bezier(.22,.6,.35,1)'},{transform:stage(cx+bounds.width*.10,cy-bounds.height*.13,.60,-8),offset:1}],550)
+   const closeUp=stage(cx-w*.17,cy+h*.20,1.85,4)
+   const climb=stage(cx+bounds.width*.17,cy-bounds.height*.15,.54,-6)
+   await animate([
+    {transform:position(fromX,fromY,1,0),easing:'cubic-bezier(.2,.65,.3,1)'},
+    {transform:closeUp}
+   ],185)
    if(cancelled)return
    if(!navigateRef.current){navigateRef.current=true;journey.navigate()}
-   // The camera glides around the plane as the destination mounts behind the sky.
-   const last=stage(cx+bounds.width*.10,cy-bounds.height*.13,.60,-8)
-   const approach=stage(cx-bounds.width*.08,cy+bounds.height*.06,.84,8)
-   await animate([{transform:last,offset:0,easing:'cubic-bezier(.35,.15,.55,1)'},{transform:stage(cx-bounds.width*.09,cy-bounds.height*.035,.72,4),offset:.55,easing:'ease-in-out'},{transform:approach,offset:1}],360)
+   await animate([
+    {transform:closeUp,easing:'cubic-bezier(.35,.05,.22,1)'},
+    {transform:climb}
+   ],305)
    if(cancelled)return
    let target=document.querySelector<HTMLElement>('[data-flight-landing]')
    for(let i=0;!target&&i<8;i++){await delay(35);if(cancelled)return;target=document.querySelector<HTMLElement>('[data-flight-landing]')}
@@ -66,15 +68,18 @@ function FlightOverlay({journey,finish}:{journey:Journey;finish:()=>void}) {
    const t=target.getBoundingClientRect(),scale=t.width/w
    const end=position(t.left-bounds.left,t.top-bounds.top,scale,0,t.height/h)
    layer.dataset.landing='true'
-   await animate([{transform:approach,offset:0,easing:'cubic-bezier(.21,.6,.28,1)'},{transform:position(t.left-bounds.left,t.top-bounds.top-3,scale*1.01,1,t.height/h*1.01),offset:.78,easing:'ease-out'},{transform:end,offset:1}],440)
+   await animate([{transform:climb,easing:'cubic-bezier(.2,.65,.3,1)'},{transform:end}],210)
    if(!cancelled)finish()
   }
   void run()
   return()=>{cancelled=true;animation?.cancel();animations.forEach(a=>a.cancel());timers.forEach(clearTimeout)}
  },[journey,finish])
  return <div ref={overlay} className="journey-overlay" aria-hidden="true">
-  <div className="journey-world"><div className="journey-sky-art"/><div className="journey-horizon"/><div className="journey-mist"/><div className="journey-speed"><i/><i/><i/></div></div>
+  <div className="journey-world">
+   <svg className="journey-wave" viewBox="0 0 400 800" preserveAspectRatio="none">
+    <path d="M-10 550 C95 365 265 525 410 140 V1700 H-10Z" fill="#fffaf3" stroke="#f8c451" strokeWidth="5"/>
+   </svg>
+  </div>
   <div className="journey-flying-object" ref={craft} style={{width:journey.source.width,height:journey.source.height,transform:`translate3d(${journey.source.left-Math.max(0,(window.innerWidth-480)/2)}px,${journey.source.top}px,0)`}}><FlightCraft/></div>
-  <div className="journey-foreground"/>
  </div>
 }

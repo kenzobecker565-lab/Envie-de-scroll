@@ -142,10 +142,14 @@ Ce qui est en place et qu'on garde :
     cravate or ; fond bordeaux avec bokeh ;
   - `souriant`, **le second avocat** : roux, costume vert, cravate orange. Pour varier
     d'une affaire à l'autre, jamais dans le même épisode que le nounours sans raison.
-  **Leurs voix** (ElevenLabs, `eleven_v4`, sans décalage de hauteur), celles d'« Incendie » et
-  de « Quatorze feux » : narrateur Nicolas `aQROLel5sQbj1vuIVi6B` ; `applique` Paul K
-  `5l4ttmr4SKNgi0HnOelT` ; `nounours` Ilan `ozVFcYMzEYF561D1IKA0`. Les voix de « La
-  vétérinaire » (Honoré monté, Bass baissé) n'ont pas plu à l'utilisateur : ne pas y revenir.
+  **Leurs voix, choisies par l'utilisateur en décembre 2026** (l'abonnement ElevenLabs est arrêté) :
+  - narrateur : Nicolas `aQROLel5sQbj1vuIVi6B`, **par vidIQ** (`vidiq_voiceover_generate`,
+    `scriptLines`, 14 crédits pour les quatre répliques, soit dix épisodes par mois sur les 150
+    crédits gratuits). Demander le prix avec `quoteOnly` avant de lancer ;
+  - `applique` et `nounours` : Qwen3-TTS, gratuit, lancé sur place par
+    `promo/voix-libres/voix_libres.py <episode>`. Leurs voix sont figées par les deux extraits
+    de `promo/voix-libres/refs/` : **ne jamais les remplacer**.
+  Les voix de « La vétérinaire » (Honoré monté, Bass baissé) n'ont pas plu : ne pas y revenir.
   Pastille sous le menton : `LE PROCUREUR` / `L'AVOCAT DE LA DÉFENSE`.
 - **Un encart graphique au-dessus de la tête, à chaque réplique, sans exception.**
   Chiffre géant, calendrier, balance, polaroid, enveloppes, panneau SORTIE, horloge,
@@ -208,7 +212,7 @@ les changements se propagent par copie.
 
 `script.json` tient `_doc`, `voices` et `lines` (quinze entrées `id` / `text`).
 
-Chaîne : voix ElevenLabs → mp3 → `ffmpeg -nostdin -ac 1 -ar 44100` → wav dans
+Chaîne : narrateur vidIQ + avocats `voix_libres.py` → mp3 → `ffmpeg -nostdin -ac 1 -ar 44100` → wav dans
 `media/lignes/` → `python3 voix.py` → `timeline.json` + `voice/<id>.wav` →
 `python3 ../demo-v2/levres.py <nom>` → `levres.json`. Puis enregistrer l'épisode dans
 `promo/render.mjs` et lancer le rendu :

@@ -1,3 +1,4 @@
+import { deviceAuthorization, isDeviceMode } from '../lib/device.ts'
 /**
  * Appels à l'API du serveur (même origine : /api).
  * Chaque requête porte les initData Telegram, que le serveur vérifie.
@@ -58,6 +59,9 @@ const localApi = (): LocalApi | undefined => (globalThis as { __SCROLLUP_LOCAL_A
 function authorization(): string | undefined {
   if (localApi()) return 'local'
   if (telegram?.initData) return `tma ${telegram.initData}`
+  if (isDeviceMode()) {
+    try { return deviceAuthorization(localStorage, bytes => crypto.getRandomValues(bytes)) } catch { return undefined }
+  }
   if (import.meta.env.DEV) return `dev ${devUser()}`
   return undefined
 }
@@ -107,6 +111,7 @@ async function call<T>(path: string, init: RequestInit = {}): Promise<T> {
 }
 
 export const api = {
+  testers: (page = 1, q = '') => call<import('@scroll-up/shared').TestersResponse>(`/admin/testers?page=${page}&q=${encodeURIComponent(q)}`),
   learning:()=>call<{items:import('@scroll-up/shared').LearningRecord[]}>('/learning'),
   learningEntry:(id:string)=>call<import('@scroll-up/shared').LearningRecord>(`/learning/${encodeURIComponent(id)}`),
   setLearningReview:(id:string,review:boolean)=>call<import('@scroll-up/shared').LearningRecord>(`/learning/${encodeURIComponent(id)}/review`,{method:'PATCH',body:JSON.stringify({review})}),
@@ -125,6 +130,9 @@ export const api = {
   updatePassions: (passions: PassionId[]) => call<UserResponse>('/me/passions', { method: 'PUT', body: JSON.stringify({ passions }) }),
 
   drawingSuggestions:(duration:import('@scroll-up/shared').Duration,style:import('@scroll-up/shared').DrawingStyle,recent:string[]=[])=>call<{items:import('@scroll-up/shared').DrawingActivity[]}>('/drawing/suggestions',{method:'POST',body:JSON.stringify({duration,style,recent})}),
+  tastes: () => call<import('@scroll-up/shared').TasteState>('/tastes'),
+  setTastes: (picks: string[]) => call<import('@scroll-up/shared').TasteState>('/tastes', { method: 'PUT', body: JSON.stringify({ picks }) }),
+  tasteSignals: (signals: { item: string; signal: import('@scroll-up/shared').TasteSignal }[]) => call<null>('/tastes/signals', { method: 'POST', body: JSON.stringify({ signals }), keepalive: true }),
   finishGuide:(id:import('@scroll-up/shared').DiscoveryGuide)=>call<UserResponse>(`/me/guides/${id}`,{method:'POST'}),
   savedSessions:()=>call<{items:import('@scroll-up/shared').ProposalDTO[];serverTime:string}>('/proposals/saved'),
   session:(id:string,action:'pause'|'resume',keepalive=false)=>call<ProposalResponse>(`/proposals/${encodeURIComponent(id)}/session`,{method:'POST',body:JSON.stringify({action}),keepalive}),

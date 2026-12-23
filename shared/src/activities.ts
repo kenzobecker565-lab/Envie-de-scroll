@@ -1,3 +1,4 @@
+import { characterActivity } from './taste/drawing.ts'
 import {PIANO_FREE_ACTIVITIES} from './pianoFree.ts'
 import {drawingActivity} from './drawing.ts'
 /**
@@ -180,7 +181,7 @@ const BY_ID = new Map(ACTIVITIES.map((activity) => [activity.id, activity]))
 
 /** Une des 60 activités, une étape de parcours (voir paths.ts) ou un mot du jour (voir monthly.ts). */
 export function getActivity(id: string): Activity | undefined {
-  return drawingActivity(id) ?? BY_ID.get(id) ?? getPathStep(id) ?? getChallengeActivity(id)
+  return characterActivity(id) ?? drawingActivity(id) ?? BY_ID.get(id) ?? getPathStep(id) ?? getChallengeActivity(id)
 }
 
 /** Une étape de parcours ou un mot du jour : une activité fixée d'avance, sans « Une autre idée ». */
@@ -190,7 +191,7 @@ export function isFixedActivityId(id: string): boolean {
 
 /** Vrai pour les 60 activités de base (pas les étapes de parcours) : celles de la collection. */
 export function isBaseActivity(id: string): boolean {
-  return BY_ID.has(id)||Boolean(drawingActivity(id))
+  return BY_ID.has(id)||Boolean(drawingActivity(id))||Boolean(characterActivity(id))
 }
 
 /** Les 5 activités d'une passion pour un temps donné. */

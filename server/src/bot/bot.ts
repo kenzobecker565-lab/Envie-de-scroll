@@ -65,13 +65,14 @@ export function createBot(config: Pick<Config, 'botToken' | 'webAppUrl' | 'stora
 
   bot.start(async (ctx) => {
     await welcome(ctx.from)
+    if (!(await prisma.appEvent.findFirst({ where: { userId: BigInt(ctx.from.id), name: 'bot_start' } }))) await prisma.appEvent.create({ data: { userId: BigInt(ctx.from.id), name: 'bot_start' } })
     await prisma.user.update({ where: { id: BigInt(ctx.from.id) }, data: { remindersEnabled: true } })
     const keyboard = openAppKeyboard(config.webAppUrl)
     await ctx.reply(
       [
         `Salut ${ctx.from.first_name}\u00A0!`,
         '',
-        'Ici, chaque envie de scroller peut devenir un petit moment créatif\u00A0: dessin, écriture, musique, cinéma, piano.',
+        'Ici, chaque envie de scroller peut devenir un petit moment à toi\u00A0: dessin, piano, écriture, sport, énigmes ou français.',
         '',
         'La prochaine fois que ton pouce te démange, ouvre l’app et appuie sur « J’ai envie de scroller ». On s’occupe du reste.',
         '',

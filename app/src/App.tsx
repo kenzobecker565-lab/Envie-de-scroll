@@ -1,5 +1,8 @@
+import { isDeviceMode } from './lib/device.ts'
+import { TestersScreen } from './screens/TestersScreen.tsx'
 import './Harmonized.css'
 import { IdeasScreen, ActivityBriefScreen, CreativeSessionScreen } from './screens/ScrollFlowScreens.tsx'
+import { CharacterFeed } from './screens/CharacterFeed.tsx'
 import {DrawingAtelier,DrawingNotebook} from './screens/DrawingAtelier.tsx'
 import {LearningLessonScreen,LearningNotebooks} from './learning/LearningScreens.tsx'
 import { AnimatePresence, motion, MotionConfig, useReducedMotion, type Variants } from 'motion/react'
@@ -144,11 +147,13 @@ function screenFor(route: Route) {
     case 'passionSpace': return <ExplorerPassion passion={route.passion} mode={route.mode}/>
     case 'profile': return <ProfileScreen />
     case 'settings': return <SettingsScreen />
+    case 'testers': return <TestersScreen />
     case 'signal':
       return <SignalScreen />
     case 'time':
       return <TimeScreen />
     case 'ideas': return <IdeasScreen/>
+    case 'characters': return <CharacterFeed/>
     case 'activityBrief': return <ActivityBriefScreen/>
     case 'creativeSession': return <CreativeSessionScreen/>
     case 'passion':
@@ -230,7 +235,7 @@ function BootSkeleton() {
 }
 
 function BootError({ error, onRetry }: { error: Error; onRetry: () => void }) {
-  const outsideTelegram = (error instanceof ApiError && error.code === 'unauthorized') || !canAuthenticate()
+  const outsideTelegram = !isDeviceMode() && ((error instanceof ApiError && error.code === 'unauthorized') || !canAuthenticate())
   const botUsername = import.meta.env.VITE_BOT_USERNAME as string | undefined
   return (
     <div className="flow-boot flow-boot-error">

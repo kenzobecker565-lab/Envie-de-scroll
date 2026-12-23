@@ -15,6 +15,7 @@ import { formatNumber } from '../lib/format.ts'
 import { useAppState, useNavigation } from '../state/AppState.tsx'
 import { haptics } from '../telegram/webApp.ts'
 import { track } from '../api/client.ts'
+import { HomeCharacter } from '../components/HomeCharacter.tsx'
 import './HomeScreen.css'
 
 /** The approved “Le décollage” home. Existing activity flows are preserved. */
@@ -50,6 +51,7 @@ export function HomeScreen() {
   <ScrollCallToAction onStart={start}/>
   </div>
   <div className="flight-content">
+  {state.me.user.passions.includes('dessin')&&<HomeCharacter/>}
   <button type="button" className="grand-geste-quick" onClick={quickStart}><Clock3 size={25} aria-hidden="true"/><span>Juste 5 minutes ?</span><ChevronRight size={20} aria-hidden="true"/></button>
   {(openProposal||learning)&&<section className="grand-geste-resume" aria-label="Reprendre une activité">
    <button type="button" onClick={openProposal?resume:()=>learning&&push({name:'learningLesson',lessonId:learning.lessonId,entryId:learning.id})}>

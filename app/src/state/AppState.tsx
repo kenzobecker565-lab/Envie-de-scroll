@@ -16,6 +16,7 @@ export type Route =
   | { name: 'signal' }
   | { name: 'time' }
   | { name: 'ideas' }
+  | { name: 'characters' }
   | { name: 'activityBrief' }
   | { name: 'creativeSession' }
   | { name: 'passion' }
@@ -38,6 +39,7 @@ export type Route =
   | { name: 'passionSpace'; passion: PassionId; mode?:'practice'|'learn' }
   | { name: 'profile' }
   | { name: 'settings' }
+  | { name: 'testers' }
   | { name: 'path'; pathId: string }
   | { name: 'challenge' }
 

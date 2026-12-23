@@ -29,6 +29,8 @@ model User {
   /// Tutoriel de première utilisation terminé ou passé
   tutorialCompleted   Boolean  @default(false)
   completedGuides String @default("[]")
+  /// Goûts pour les recommandations, en JSON : choix de départ et derniers gestes (voir shared/src/taste)
+  tastes              String   @default("{}")
   /// Moment où la personne scrolle le plus (matin, midi, soir, nuit) : la relance arrive juste avant
   scrollMoment        String?
   /// Heure de rappel locale, en minutes depuis minuit (0–1439)

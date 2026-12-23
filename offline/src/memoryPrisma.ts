@@ -38,7 +38,7 @@ const MODELS: Record<string, Model> = {
   user: {
     defaults: () => ({
       firstName: '', username: null, languageCode: null, passions: '[]', theme: 'pop', timezone: 'Europe/Paris', canMessage: false,
-      remindersEnabled: true, tutorialCompleted: false, completedGuides: '[]', scrollMoment: null, reminderTime: null, skills: '{}',
+      remindersEnabled: true, tutorialCompleted: false, completedGuides: '[]', tastes: '{}', scrollMoment: null, reminderTime: null, skills: '{}',
       reminderCount: 0, unansweredReminders: 0, lastReminderDate: null, lastSeenAt: new Date(), createdAt: new Date(),
       atelierAppearance: '{}', shopBonus: 0, shopTestCreditClaimed: false, coinsSpent: 0, shopEquipment: '{}',
     }),

@@ -1,3 +1,9 @@
+# Applications Android
+
+- `app/` : l’APK V1 des testeurs (`fr.scrollup.v1`), qui ouvre le serveur des testeurs. Elle est compilée par `.github/workflows/android-v1.yml`.
+- `offline/` : l’APK de présentation sans Internet.
+- L’ancienne APK de présentation connectée à develop (décrite ci-dessous) n’est plus dans `app/` ; son code reste sur la branche `develop`.
+
 # APK de présentation Scroll-up (develop)
 
 Cette application Android dédiée ouvre exclusivement le service develop en HTTPS :

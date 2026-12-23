@@ -1,3 +1,5 @@
+import { parseCharacterActivity } from '@scroll-up/shared'
+import { forgetTastes } from '../lib/useTastes.ts'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { ArrowLeft, ArrowUpRight, Check, LoaderCircle, Shuffle } from 'lucide-react'
@@ -96,6 +98,7 @@ export function CreativeSessionScreen() {
    clock.markFinished()
    await photoDraft.clear()
    clearSessionSupport(state.me.user.id,proposal.id)
+   if(parseCharacterActivity(proposal.activityId))forgetTastes()
    dispatch({type:'stats',stats:response.stats});dispatch({type:'openProposal',proposal:null});dispatch({type:'done',done:{response,previousStats:state.me.stats,photoPending:response.completion.photoPending}});dispatch({type:'newFlow'})
    try{localStorage.removeItem(draftKey);localStorage.removeItem(inkKey)}catch{/* no-op */}reset([{name:'home'},{name:'done'}])
   }catch(e){setError((e as Error).message);setSaving(false);lock.current=false}

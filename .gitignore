@@ -17,3 +17,21 @@ npm-debug.log*
 .DS_Store
 *.suo
 *.sw?
+
+# Serveur : base SQLite locale, photos de développement, client Prisma généré
+server/data/
+server/src/generated/
+.env
+*.tsbuildinfo
+
+# Android build outputs and private signing material
+android/**/build/
+android/.gradle/
+android/local.properties
+*.jks
+*.keystore
+
+# Version hors ligne (APK de présentation)
+offline/dist/
+android/offline/build/
+*.p12

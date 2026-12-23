@@ -56,7 +56,7 @@ try {
   await button('Je me lance').click()
 
   // Durée, puis trois idées
-  await page.getByText('15 min', { exact: true }).waitFor()
+  await page.getByText('15 min', { exact: true }).first().waitFor()
   await checkWidths('Le choix de la durée')
   await button(/Découvrir mes 3 idées/, false).click()
   await button('Trois autres idées').waitFor()

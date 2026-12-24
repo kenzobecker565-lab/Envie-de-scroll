@@ -31,7 +31,7 @@ export function FlightCraft({className=''}:{className?:string}) {
    <path d="M-400 319 C-120 36 -20 318 169 169 C-12 345 -165 120 -400 390Z" fill="currentColor"/>
    <path d="M-400 319 C-120 36 -20 318 169 169" fill="none" stroke="#f8c451" strokeWidth="3"/>
   </svg>
-  <img className="journey-plane" src="/art/minuton-cockpit-sun.webp" alt="" draggable={false}/>
+  <img className="journey-plane" src="/art/minuton-pilot.webp" alt="" draggable={false}/>
  </div>
 }
 

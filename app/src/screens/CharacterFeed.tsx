@@ -3,8 +3,8 @@ import { UniverseArt } from '../components/UniverseArt'
  * « Qui dessines-tu ? » : le geste du scroll, mais chaque carte est une idée à
  * dessiner. Le fil apprend de ce qu'on aime, passe ou commence (moteur de goûts).
  */
-import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
-import { ArrowLeft, Bookmark, Check, ChevronUp, Heart, LoaderCircle, PencilLine, Plus, SlidersHorizontal, X } from 'lucide-react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { Crown, Eye, Glasses, Shirt, Sword, Flame, Star, PawPrint, Feather, Pencil, Shapes, Brush, ArrowLeft, Bookmark, Check, ChevronUp, Heart, LoaderCircle, PencilLine, Plus, SlidersHorizontal, X } from 'lucide-react'
 import { getCharacter, getUniverse, parseCharacterActivity, DURATIONS, MAX_PICKS, originOf, reasonText, recommendCharacters, UNIVERSE_KINDS, UNIVERSES, type CharacterItem, type Duration, type Recommendation, type TasteState, type UniverseKind } from '@scroll-up/shared'
 import { Button } from '../components/ui/button.tsx'
 import { CharacterReference } from '../components/CharacterReference.tsx'
@@ -25,6 +25,20 @@ const SKIP_MS = 4_000
 /** Univers montrés d'emblée par famille : le choix doit rester rapide. */
 const SHORT_LIST = 8
 /** Un nom long, ou un seul mot qui se couperait en grand. */
+function SignIcon({ sign, index }: { sign: string; index: number }) {
+  const hint = sign.toLowerCase()
+  const path = hint === 'trois têtes' ? 'M15 10a5 5 0 1 0-6 0 M12 15a5 5 0 1 0 0 .1 M12 15a5 5 0 1 1 0 .1'
+    : hint === 'collier' ? 'M2 7a10 3 0 1 0 20 0a10 3 0 1 0-20 0v6a10 3 0 0 0 20 0V7 M15 18a3 3 0 1 1-6 0a3 3 0 1 1 6 0'
+    : /crocs|canines/.test(hint) ? 'M2 5Q12 10 22 5Q22 14 18 19L16 11Q12 13 8 11L6 19Q2 14 2 5Z' : null
+  if (path) return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" aria-hidden="true"><path d={path}/></svg>
+  const Icon = /lunettes/.test(hint) ? Glasses : /yeux|œil|regard/.test(hint) ? Eye
+    : /couronne|diadème/.test(hint) ? Crown : /épée|sabre|lame/.test(hint) ? Sword
+    : /feu|flamme/.test(hint) ? Flame : /chemise|tenue|cape|veste|robe/.test(hint) ? Shirt
+    : /patte|griffe/.test(hint) ? PawPrint : /aile|plume/.test(hint) ? Feather
+    : /étoile/.test(hint) ? Star : [Shapes, Pencil, Brush][index] ?? Pencil
+  return <Icon aria-hidden="true" strokeWidth={1.7}/>
+}
+
 const isLong = (name: string) => name.length > 13 || name.split(/[ -]/).some((word) => word.length > 10)
 const POSES = ['gallery-drawing', 'idea', 'draw', 'cheer'] as const
 
@@ -92,21 +106,22 @@ function Feed({ tastes, signal, onEdit }: { tastes: TasteState; signal: ReturnTy
     {book && <Notebook tastes={tastes} liked={liked} toggle={like} close={()=>setBook(false)} draw={draw} error={error}/>}
     <div inert={book} ref={list} className="character-feed-list" onScroll={onScroll}>
       {cards.map(({ item, reason }, index) => {
-        const { character } = item, [color, accent] = character.colors
-        return <article key={item.id} className="character-card" aria-label={`${character.name}, ${originOf(character)}`} inert={index !== active || book} style={{ '--c': color, '--a': accent, '--on': '#241333' } as CSSProperties}>
+        const { character } = item
+        return <article key={item.id} className="character-card" aria-label={`${character.name}, ${originOf(character)}`} inert={index !== active || book} data-current={active === index}>
           {Math.abs(index - active) <= 2 && <>
             <div className="character-hero">
-              <span className="character-reason">{reasonText(reason)} · {index % BATCH + 1} / {BATCH}</span>
-              <div className="character-title"><h2 data-long={isLong(character.name) || undefined}>{character.name}</h2>{originOf(character) !== character.name && <p>{originOf(character)}</p>}</div>
+              <UniverseArt id={character.universe}/>
+              <div className="character-progress" role="img" aria-label={reasonText(reason) + ' · ' + (index % BATCH + 1) + ' sur ' + BATCH}>
+                {Array.from({ length: BATCH }, (_, n) => <i key={n} data-filled={n <= index % BATCH}/>)}
+              </div>
+              <div className="character-title"><h2 data-long={isLong(character.name) || undefined}>{character.name}</h2><p>{originOf(character)}</p></div>
               <MinutonFigure pose={POSES[index % POSES.length]!} size={150} animated={false}/>
-              <figure className="sketch"><UniverseArt id={character.universe}/><div><i/><i/></div></figure>
             </div>
             <div className="character-sheet">
               {character.signs.length > 0 ? <>
-                <h3>Trois repères</h3>
-                <ol>{character.signs.map((sign) => <li key={sign}>{sign.charAt(0).toUpperCase() + sign.slice(1)}</li>)}</ol>
+                <h3>À dessiner</h3>
+                <ol>{character.signs.map((sign, n) => <li key={sign}><SignIcon sign={sign} index={n}/>{sign.charAt(0).toUpperCase() + sign.slice(1)}</li>)}</ol>
                 <div className="character-tools">
-                  <span className="character-colors" role="img" aria-label="Ses deux couleurs"><i/><i/></span>
                   <CharacterReference character={character.id} className="character-model"/>
                 </div>
               </> : <>
@@ -121,7 +136,7 @@ function Feed({ tastes, signal, onEdit }: { tastes: TasteState; signal: ReturnTy
                 <button type="button" className="character-round" aria-label="Garder dans mon carnet" aria-pressed={liked.has(item.id)} onClick={() => like(item.id)}><Heart size={24}/></button>
               </div>
               {error && index === active && <p className="character-error" role="alert">{error}</p>}
-              <p className="character-hint" aria-hidden="true"><ChevronUp size={16}/>{index === 0 ? 'Glisse pour une autre idée' : ''}</p>
+              <p className="character-hint" aria-hidden="true"><ChevronUp size={16}/></p>
             </div>
           </>}
         </article>

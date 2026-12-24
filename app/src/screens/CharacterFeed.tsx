@@ -110,7 +110,8 @@ function Feed({ tastes, signal, onEdit }: { tastes: TasteState; signal: ReturnTy
         return <article key={item.id} className="character-card" aria-label={`${character.name}, ${originOf(character)}`} inert={index !== active || book} data-current={active === index}>
           {Math.abs(index - active) <= 2 && <>
             <div className="character-hero">
-              <UniverseArt id={character.universe}/>
+              <UniverseArt id={character.universe}
+                priority={index === active ? 'high' : index > active && !book ? 'low' : undefined}/>
               <div className="character-progress" role="img" aria-label={reasonText(reason) + ' · ' + (index % BATCH + 1) + ' sur ' + BATCH}>
                 {Array.from({ length: BATCH }, (_, n) => <i key={n} data-filled={n <= index % BATCH}/>)}
               </div>

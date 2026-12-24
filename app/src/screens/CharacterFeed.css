@@ -94,6 +94,7 @@
 .character-card{position:relative;height:100%;display:flex;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;background:#301036;overflow-y:auto}
 .character-hero{position:relative;isolation:isolate;display:flex;align-items:end;flex:1 0 auto;padding:calc(env(safe-area-inset-top) + 86px) 5% 16px;color:white}
 .character-hero .universe-art{position:absolute;inset:0 0 17%;z-index:-2}
+.character-hero .universe-art img{width:100%;height:100%;object-fit:cover;object-position:center}
 .character-hero:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(#130d3abb,transparent 37%,transparent 47%,#301036 82%)}
 .character-progress{position:absolute;top:calc(env(safe-area-inset-top) + 54px);left:22%;width:56%;display:flex;gap:6px}
 .character-progress i{height:7px;flex:1;background:#ffffffa8;border-radius:20px;box-shadow:0 1px 4px #25114044}

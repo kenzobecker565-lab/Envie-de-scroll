@@ -1,0 +1,1005 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 69.86,
+ "lines": [
+  {
+   "id": "01-courses",
+   "who": "narrateur",
+   "text": "Pendant onze mois, une factrice a monté les courses d'un homme de quatre-vingt-neuf ans. Quatrième étage. Sans ascenseur.",
+   "start": 0.25,
+   "dur": 5.37,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "onze",
+     "t": 0.49
+    },
+    {
+     "w": "mois,",
+     "t": 0.75
+    },
+    {
+     "w": "une",
+     "t": 1.25
+    },
+    {
+     "w": "factrice",
+     "t": 1.35
+    },
+    {
+     "w": "a",
+     "t": 1.77
+    },
+    {
+     "w": "monté",
+     "t": 1.89
+    },
+    {
+     "w": "les",
+     "t": 2.13
+    },
+    {
+     "w": "courses",
+     "t": 2.21
+    },
+    {
+     "w": "d'un",
+     "t": 2.43
+    },
+    {
+     "w": "homme",
+     "t": 2.65
+    },
+    {
+     "w": "de",
+     "t": 2.83
+    },
+    {
+     "w": "quatre-vingt-neuf",
+     "t": 3.13
+    },
+    {
+     "w": "ans.",
+     "t": 3.43
+    },
+    {
+     "w": "Quatrième",
+     "t": 3.81
+    },
+    {
+     "w": "étage.",
+     "t": 4.19
+    },
+    {
+     "w": "Sans",
+     "t": 4.73
+    },
+    {
+     "w": "ascenseur.",
+     "t": 4.91
+    }
+   ]
+  },
+  {
+   "id": "02-absent",
+   "who": "narrateur",
+   "text": "Sur sa tournée, elle scannait « avisé absent ». La personne absente, c'était elle. Huit minutes, chaque matin.",
+   "start": 5.87,
+   "dur": 5.526,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 5.87
+    },
+    {
+     "w": "sa",
+     "t": 6.03
+    },
+    {
+     "w": "tournée,",
+     "t": 6.17
+    },
+    {
+     "w": "elle",
+     "t": 6.73
+    },
+    {
+     "w": "scannait «",
+     "t": 6.85
+    },
+    {
+     "w": "avisé",
+     "t": 7.36
+    },
+    {
+     "w": "absent ».",
+     "t": 7.87
+    },
+    {
+     "w": "La",
+     "t": 8.47
+    },
+    {
+     "w": "personne",
+     "t": 8.57
+    },
+    {
+     "w": "absente,",
+     "t": 8.77
+    },
+    {
+     "w": "c'était",
+     "t": 9.18
+    },
+    {
+     "w": "elle.",
+     "t": 9.59
+    },
+    {
+     "w": "Huit",
+     "t": 9.91
+    },
+    {
+     "w": "minutes,",
+     "t": 10.23
+    },
+    {
+     "w": "chaque",
+     "t": 10.69
+    },
+    {
+     "w": "matin.",
+     "t": 10.89
+    }
+   ]
+  },
+  {
+   "id": "03-veronique",
+   "who": "narrateur",
+   "text": "Elle s'appelle Véronique. Cinquante-trois ans. Factrice depuis vingt-six ans. Aujourd'hui, elle est jugée pour faux.",
+   "start": 11.646,
+   "dur": 5.18,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.646
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.856
+    },
+    {
+     "w": "Véronique.",
+     "t": 12.066
+    },
+    {
+     "w": "Cinquante-trois",
+     "t": 12.666
+    },
+    {
+     "w": "ans.",
+     "t": 13.266
+    },
+    {
+     "w": "Factrice",
+     "t": 13.686
+    },
+    {
+     "w": "depuis",
+     "t": 14.066
+    },
+    {
+     "w": "vingt-six",
+     "t": 14.416
+    },
+    {
+     "w": "ans.",
+     "t": 14.766
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 15.306
+    },
+    {
+     "w": "elle",
+     "t": 15.846
+    },
+    {
+     "w": "est",
+     "t": 15.926
+    },
+    {
+     "w": "jugée",
+     "t": 16.026
+    },
+    {
+     "w": "pour",
+     "t": 16.286
+    },
+    {
+     "w": "faux.",
+     "t": 16.446
+    }
+   ]
+  },
+  {
+   "id": "04-scan",
+   "who": "procureur",
+   "text": "Chaque scan est un document officiel. Elle en a falsifié deux cent douze.",
+   "start": 17.076,
+   "dur": 3.93,
+   "words": [
+    {
+     "w": "Chaque",
+     "t": 17.076
+    },
+    {
+     "w": "scan",
+     "t": 17.376
+    },
+    {
+     "w": "est",
+     "t": 17.636
+    },
+    {
+     "w": "un",
+     "t": 17.856
+    },
+    {
+     "w": "document",
+     "t": 17.976
+    },
+    {
+     "w": "officiel.",
+     "t": 18.276
+    },
+    {
+     "w": "Elle",
+     "t": 19.056
+    },
+    {
+     "w": "en",
+     "t": 19.216
+    },
+    {
+     "w": "a",
+     "t": 19.336
+    },
+    {
+     "w": "falsifié",
+     "t": 19.436
+    },
+    {
+     "w": "deux",
+     "t": 19.835
+    },
+    {
+     "w": "cent",
+     "t": 20.234
+    },
+    {
+     "w": "douze.",
+     "t": 20.633
+    }
+   ]
+  },
+  {
+   "id": "05-lucien",
+   "who": "avocate",
+   "text": "Cet homme s'appelle Lucien. Quatre-vingt-neuf ans. Une hanche en titane. Quatre étages.",
+   "start": 21.256,
+   "dur": 3.66,
+   "words": [
+    {
+     "w": "Cet",
+     "t": 21.256
+    },
+    {
+     "w": "homme",
+     "t": 21.496
+    },
+    {
+     "w": "s'appelle",
+     "t": 21.706
+    },
+    {
+     "w": "Lucien.",
+     "t": 21.916
+    },
+    {
+     "w": "Quatre-vingt-neuf",
+     "t": 22.376
+    },
+    {
+     "w": "ans.",
+     "t": 22.836
+    },
+    {
+     "w": "Une",
+     "t": 23.196
+    },
+    {
+     "w": "hanche",
+     "t": 23.316
+    },
+    {
+     "w": "en",
+     "t": 23.616
+    },
+    {
+     "w": "titane.",
+     "t": 23.696
+    },
+    {
+     "w": "Quatre",
+     "t": 24.016
+    },
+    {
+     "w": "étages.",
+     "t": 24.336
+    }
+   ]
+  },
+  {
+   "id": "06-portage",
+   "who": "procureur",
+   "text": "Il existe le portage de courses. La mairie le finance. Il suffisait d'un appel.",
+   "start": 25.166,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "Il",
+     "t": 25.166
+    },
+    {
+     "w": "existe",
+     "t": 25.306
+    },
+    {
+     "w": "le",
+     "t": 25.606
+    },
+    {
+     "w": "portage",
+     "t": 25.786
+    },
+    {
+     "w": "de",
+     "t": 26.146
+    },
+    {
+     "w": "courses.",
+     "t": 26.426
+    },
+    {
+     "w": "La",
+     "t": 26.706
+    },
+    {
+     "w": "mairie",
+     "t": 26.886
+    },
+    {
+     "w": "le",
+     "t": 27.086
+    },
+    {
+     "w": "finance.",
+     "t": 27.226
+    },
+    {
+     "w": "Il",
+     "t": 27.806
+    },
+    {
+     "w": "suffisait",
+     "t": 27.906
+    },
+    {
+     "w": "d'un",
+     "t": 28.166
+    },
+    {
+     "w": "appel.",
+     "t": 28.426
+    }
+   ]
+  },
+  {
+   "id": "07-attente",
+   "who": "avocate",
+   "text": "Elle a appelé. Six mois d'attente. Lucien, lui, mangeait des biscuits.",
+   "start": 29.176,
+   "dur": 3.5,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 29.176
+    },
+    {
+     "w": "a",
+     "t": 29.316
+    },
+    {
+     "w": "appelé.",
+     "t": 29.396
+    },
+    {
+     "w": "Six",
+     "t": 29.766
+    },
+    {
+     "w": "mois",
+     "t": 30.136
+    },
+    {
+     "w": "d'attente.",
+     "t": 30.546
+    },
+    {
+     "w": "Lucien,",
+     "t": 30.956
+    },
+    {
+     "w": "lui,",
+     "t": 31.336
+    },
+    {
+     "w": "mangeait",
+     "t": 31.836
+    },
+    {
+     "w": "des",
+     "t": 32.176
+    },
+    {
+     "w": "biscuits.",
+     "t": 32.236
+    }
+   ]
+  },
+  {
+   "id": "08-recommandes",
+   "who": "procureur",
+   "text": "Pendant ces huit minutes, quarante-trois recommandés ont été marqués « absent ».",
+   "start": 32.926,
+   "dur": 3.68,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 32.926
+    },
+    {
+     "w": "ces",
+     "t": 33.246
+    },
+    {
+     "w": "huit",
+     "t": 33.406
+    },
+    {
+     "w": "minutes,",
+     "t": 33.566
+    },
+    {
+     "w": "quarante-trois",
+     "t": 34.046
+    },
+    {
+     "w": "recommandés",
+     "t": 34.526
+    },
+    {
+     "w": "ont",
+     "t": 35.166
+    },
+    {
+     "w": "été",
+     "t": 35.346
+    },
+    {
+     "w": "marqués «",
+     "t": 35.486
+    },
+    {
+     "w": "absent ».",
+     "t": 36.078
+    }
+   ]
+  },
+  {
+   "id": "09-lendemain",
+   "who": "avocate",
+   "text": "Elle les a tous remis le lendemain. Un jour de retard.",
+   "start": 36.856,
+   "dur": 2.21,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 36.856
+    },
+    {
+     "w": "les",
+     "t": 36.996
+    },
+    {
+     "w": "a",
+     "t": 37.096
+    },
+    {
+     "w": "tous",
+     "t": 37.236
+    },
+    {
+     "w": "remis",
+     "t": 37.376
+    },
+    {
+     "w": "le",
+     "t": 37.716
+    },
+    {
+     "w": "lendemain.",
+     "t": 37.756
+    },
+    {
+     "w": "Un",
+     "t": 38.256
+    },
+    {
+     "w": "jour",
+     "t": 38.336
+    },
+    {
+     "w": "de",
+     "t": 38.476
+    },
+    {
+     "w": "retard.",
+     "t": 38.596
+    }
+   ]
+  },
+  {
+   "id": "10-recours",
+   "who": "procureur",
+   "text": "Un jour de retard sur un recommandé, c'est un délai qui court. Un homme a perdu son recours.",
+   "start": 39.316,
+   "dur": 4.64,
+   "words": [
+    {
+     "w": "Un",
+     "t": 39.316
+    },
+    {
+     "w": "jour",
+     "t": 39.456
+    },
+    {
+     "w": "de",
+     "t": 39.636
+    },
+    {
+     "w": "retard",
+     "t": 39.756
+    },
+    {
+     "w": "sur",
+     "t": 39.996
+    },
+    {
+     "w": "un",
+     "t": 40.196
+    },
+    {
+     "w": "recommandé,",
+     "t": 40.316
+    },
+    {
+     "w": "c'est",
+     "t": 40.796
+    },
+    {
+     "w": "un",
+     "t": 41.276
+    },
+    {
+     "w": "délai",
+     "t": 41.396
+    },
+    {
+     "w": "qui",
+     "t": 41.716
+    },
+    {
+     "w": "court.",
+     "t": 41.796
+    },
+    {
+     "w": "Un",
+     "t": 42.296
+    },
+    {
+     "w": "homme",
+     "t": 42.416
+    },
+    {
+     "w": "a",
+     "t": 42.676
+    },
+    {
+     "w": "perdu",
+     "t": 42.856
+    },
+    {
+     "w": "son",
+     "t": 43.116
+    },
+    {
+     "w": "recours.",
+     "t": 43.376
+    }
+   ]
+  },
+  {
+   "id": "11-trois",
+   "who": "avocate",
+   "text": "Elle risque trois ans de prison. Pour huit minutes par matin.",
+   "start": 44.206,
+   "dur": 2.53,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 44.206
+    },
+    {
+     "w": "risque",
+     "t": 44.326
+    },
+    {
+     "w": "trois",
+     "t": 44.606
+    },
+    {
+     "w": "ans",
+     "t": 44.886
+    },
+    {
+     "w": "de",
+     "t": 45.026
+    },
+    {
+     "w": "prison.",
+     "t": 45.106
+    },
+    {
+     "w": "Pour",
+     "t": 45.366
+    },
+    {
+     "w": "huit",
+     "t": 45.636
+    },
+    {
+     "w": "minutes",
+     "t": 45.906
+    },
+    {
+     "w": "par",
+     "t": 46.106
+    },
+    {
+     "w": "matin.",
+     "t": 46.306
+    }
+   ]
+  },
+  {
+   "id": "12-mensonges",
+   "who": "procureur",
+   "text": "Ce ne sont pas huit minutes. Ce sont deux cent douze mensonges dans un registre public.",
+   "start": 46.986,
+   "dur": 4.414,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 46.986
+    },
+    {
+     "w": "ne",
+     "t": 47.126
+    },
+    {
+     "w": "sont",
+     "t": 47.226
+    },
+    {
+     "w": "pas",
+     "t": 47.366
+    },
+    {
+     "w": "huit",
+     "t": 47.556
+    },
+    {
+     "w": "minutes.",
+     "t": 47.746
+    },
+    {
+     "w": "Ce",
+     "t": 48.346
+    },
+    {
+     "w": "sont",
+     "t": 48.426
+    },
+    {
+     "w": "deux",
+     "t": 48.646
+    },
+    {
+     "w": "cent",
+     "t": 48.866
+    },
+    {
+     "w": "douze",
+     "t": 49.086
+    },
+    {
+     "w": "mensonges",
+     "t": 49.306
+    },
+    {
+     "w": "dans",
+     "t": 49.986
+    },
+    {
+     "w": "un",
+     "t": 50.186
+    },
+    {
+     "w": "registre",
+     "t": 50.366
+    },
+    {
+     "w": "public.",
+     "t": 50.826
+    }
+   ]
+  },
+  {
+   "id": "13-anniversaire",
+   "who": "avocate",
+   "text": "Lucien a fêté ses quatre-vingt-dix ans en mars. Il a invité une seule personne. Elle attend son verdict.",
+   "start": 51.65,
+   "dur": 4.69,
+   "words": [
+    {
+     "w": "Lucien",
+     "t": 51.65
+    },
+    {
+     "w": "a",
+     "t": 52.07
+    },
+    {
+     "w": "fêté",
+     "t": 52.17
+    },
+    {
+     "w": "ses",
+     "t": 52.41
+    },
+    {
+     "w": "quatre-vingt-dix",
+     "t": 52.63
+    },
+    {
+     "w": "ans",
+     "t": 52.85
+    },
+    {
+     "w": "en",
+     "t": 53.23
+    },
+    {
+     "w": "mars.",
+     "t": 53.37
+    },
+    {
+     "w": "Il",
+     "t": 53.89
+    },
+    {
+     "w": "a",
+     "t": 53.99
+    },
+    {
+     "w": "invité",
+     "t": 54.07
+    },
+    {
+     "w": "une",
+     "t": 54.39
+    },
+    {
+     "w": "seule",
+     "t": 54.63
+    },
+    {
+     "w": "personne.",
+     "t": 54.79
+    },
+    {
+     "w": "Elle",
+     "t": 55.37
+    },
+    {
+     "w": "attend",
+     "t": 55.49
+    },
+    {
+     "w": "son",
+     "t": 55.65
+    },
+    {
+     "w": "verdict.",
+     "t": 55.81
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
+   "start": 56.59,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 56.59
+    },
+    {
+     "w": "es",
+     "t": 56.73
+    },
+    {
+     "w": "le",
+     "t": 56.81
+    },
+    {
+     "w": "juré.",
+     "t": 56.91
+    },
+    {
+     "w": "Coupable…",
+     "t": 57.41
+    },
+    {
+     "w": "ou",
+     "t": 57.77
+    },
+    {
+     "w": "non",
+     "t": 58.17
+    },
+    {
+     "w": "coupable ?",
+     "t": 58.31
+    },
+    {
+     "w": "Écris",
+     "t": 58.95
+    },
+    {
+     "w": "ton",
+     "t": 59.17
+    },
+    {
+     "w": "verdict",
+     "t": 59.27
+    },
+    {
+     "w": "en",
+     "t": 59.49
+    },
+    {
+     "w": "commentaire.",
+     "t": 59.71
+    }
+   ]
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
+   "start": 60.6,
+   "dur": 5.856,
+   "words": [
+    {
+     "w": "Le",
+     "t": 60.6
+    },
+    {
+     "w": "verdict",
+     "t": 60.74
+    },
+    {
+     "w": "tombe",
+     "t": 61.02
+    },
+    {
+     "w": "dans",
+     "t": 61.58
+    },
+    {
+     "w": "la",
+     "t": 61.74
+    },
+    {
+     "w": "prochaine",
+     "t": 61.86
+    },
+    {
+     "w": "vidéo.",
+     "t": 62.14
+    },
+    {
+     "w": "Appuie",
+     "t": 62.68
+    },
+    {
+     "w": "sur",
+     "t": 62.94
+    },
+    {
+     "w": "le",
+     "t": 63.02
+    },
+    {
+     "w": "plus",
+     "t": 63.12
+    },
+    {
+     "w": "pour",
+     "t": 63.34
+    },
+    {
+     "w": "devenir",
+     "t": 63.58
+    },
+    {
+     "w": "juré",
+     "t": 63.86
+    },
+    {
+     "w": "officiel…",
+     "t": 64.28
+    },
+    {
+     "w": "sinon,",
+     "t": 65.0
+    },
+    {
+     "w": "tu",
+     "t": 65.24
+    },
+    {
+     "w": "ne",
+     "t": 65.66
+    },
+    {
+     "w": "sauras",
+     "t": 65.84
+    },
+    {
+     "w": "jamais.",
+     "t": 66.02
+    }
+   ]
+  }
+ ]
+}

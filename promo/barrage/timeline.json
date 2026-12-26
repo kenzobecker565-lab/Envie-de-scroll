@@ -1,0 +1,1072 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 63.67,
+ "lines": [
+  {
+   "id": "01-menton",
+   "who": "narrateur",
+   "text": "Une petite fille a le pied coincé entre deux rochers. La rivière monte. L'eau lui arrive déjà au menton.",
+   "start": 0.25,
+   "dur": 4.04,
+   "words": [
+    {
+     "w": "Une",
+     "t": 0.25
+    },
+    {
+     "w": "petite",
+     "t": 0.39
+    },
+    {
+     "w": "fille",
+     "t": 0.55
+    },
+    {
+     "w": "a",
+     "t": 0.77
+    },
+    {
+     "w": "le",
+     "t": 0.93
+    },
+    {
+     "w": "pied",
+     "t": 1.01
+    },
+    {
+     "w": "coincé",
+     "t": 1.15
+    },
+    {
+     "w": "entre",
+     "t": 1.49
+    },
+    {
+     "w": "deux",
+     "t": 1.63
+    },
+    {
+     "w": "rochers.",
+     "t": 1.83
+    },
+    {
+     "w": "La",
+     "t": 2.31
+    },
+    {
+     "w": "rivière",
+     "t": 2.37
+    },
+    {
+     "w": "monte.",
+     "t": 2.63
+    },
+    {
+     "w": "L'eau",
+     "t": 2.92
+    },
+    {
+     "w": "lui",
+     "t": 3.21
+    },
+    {
+     "w": "arrive",
+     "t": 3.31
+    },
+    {
+     "w": "déjà",
+     "t": 3.51
+    },
+    {
+     "w": "au",
+     "t": 3.77
+    },
+    {
+     "w": "menton.",
+     "t": 3.91
+    }
+   ]
+  },
+  {
+   "id": "02-fissure",
+   "who": "narrateur",
+   "text": "Alors, la gardienne du barrage a arrêté la rivière. Pour en avoir le droit, elle a écrit un mot dans le registre : fissure. C'était faux.",
+   "start": 4.54,
+   "dur": 5.43,
+   "words": [
+    {
+     "w": "Alors,",
+     "t": 4.54
+    },
+    {
+     "w": "la",
+     "t": 5.0
+    },
+    {
+     "w": "gardienne",
+     "t": 5.08
+    },
+    {
+     "w": "du",
+     "t": 5.34
+    },
+    {
+     "w": "barrage",
+     "t": 5.44
+    },
+    {
+     "w": "a",
+     "t": 5.8
+    },
+    {
+     "w": "arrêté",
+     "t": 5.96
+    },
+    {
+     "w": "la",
+     "t": 6.24
+    },
+    {
+     "w": "rivière.",
+     "t": 6.3
+    },
+    {
+     "w": "Pour",
+     "t": 6.78
+    },
+    {
+     "w": "en",
+     "t": 6.86
+    },
+    {
+     "w": "avoir",
+     "t": 6.94
+    },
+    {
+     "w": "le",
+     "t": 7.04
+    },
+    {
+     "w": "droit,",
+     "t": 7.18
+    },
+    {
+     "w": "elle",
+     "t": 7.56
+    },
+    {
+     "w": "a",
+     "t": 7.62
+    },
+    {
+     "w": "écrit",
+     "t": 7.7
+    },
+    {
+     "w": "un",
+     "t": 7.88
+    },
+    {
+     "w": "mot",
+     "t": 8.02
+    },
+    {
+     "w": "dans",
+     "t": 8.16
+    },
+    {
+     "w": "le",
+     "t": 8.28
+    },
+    {
+     "w": "registre :",
+     "t": 8.34
+    },
+    {
+     "w": "fissure.",
+     "t": 9.06
+    },
+    {
+     "w": "C'était",
+     "t": 9.34
+    },
+    {
+     "w": "faux.",
+     "t": 9.62
+    }
+   ]
+  },
+  {
+   "id": "03-ingrid",
+   "who": "narrateur",
+   "text": "Elle s'appelle Ingrid. Quarante-cinq ans. Elle garde le barrage depuis vingt ans. Jugée pour faux et blessures, elle risque trois ans de prison.",
+   "start": 10.22,
+   "dur": 5.59,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.22
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.24
+    },
+    {
+     "w": "Ingrid.",
+     "t": 10.6
+    },
+    {
+     "w": "Quarante-cinq",
+     "t": 11.07
+    },
+    {
+     "w": "ans.",
+     "t": 11.54
+    },
+    {
+     "w": "Elle",
+     "t": 11.9
+    },
+    {
+     "w": "garde",
+     "t": 11.96
+    },
+    {
+     "w": "le",
+     "t": 12.14
+    },
+    {
+     "w": "barrage",
+     "t": 12.26
+    },
+    {
+     "w": "depuis",
+     "t": 12.56
+    },
+    {
+     "w": "vingt",
+     "t": 12.78
+    },
+    {
+     "w": "ans.",
+     "t": 13.0
+    },
+    {
+     "w": "Jugée",
+     "t": 13.26
+    },
+    {
+     "w": "pour",
+     "t": 13.58
+    },
+    {
+     "w": "faux",
+     "t": 13.72
+    },
+    {
+     "w": "et",
+     "t": 13.96
+    },
+    {
+     "w": "blessures,",
+     "t": 14.33
+    },
+    {
+     "w": "elle",
+     "t": 14.7
+    },
+    {
+     "w": "risque",
+     "t": 14.76
+    },
+    {
+     "w": "trois",
+     "t": 15.01
+    },
+    {
+     "w": "ans",
+     "t": 15.26
+    },
+    {
+     "w": "de",
+     "t": 15.38
+    },
+    {
+     "w": "prison.",
+     "t": 15.42
+    }
+   ]
+  },
+  {
+   "id": "04-noir",
+   "who": "procureur",
+   "text": "Ce barrage, c'est l'électricité de toute la vallée. Elle l'a coupé. Quarante mille personnes dans le noir.",
+   "start": 16.06,
+   "dur": 4.61,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 16.06
+    },
+    {
+     "w": "barrage,",
+     "t": 16.21
+    },
+    {
+     "w": "c'est",
+     "t": 16.663
+    },
+    {
+     "w": "l'électricité",
+     "t": 17.117
+    },
+    {
+     "w": "de",
+     "t": 17.57
+    },
+    {
+     "w": "toute",
+     "t": 17.71
+    },
+    {
+     "w": "la",
+     "t": 17.89
+    },
+    {
+     "w": "vallée.",
+     "t": 18.07
+    },
+    {
+     "w": "Elle",
+     "t": 18.43
+    },
+    {
+     "w": "l'a",
+     "t": 18.666
+    },
+    {
+     "w": "coupé.",
+     "t": 18.902
+    },
+    {
+     "w": "Quarante",
+     "t": 19.138
+    },
+    {
+     "w": "mille",
+     "t": 19.374
+    },
+    {
+     "w": "personnes",
+     "t": 19.61
+    },
+    {
+     "w": "dans",
+     "t": 19.89
+    },
+    {
+     "w": "le",
+     "t": 20.13
+    },
+    {
+     "w": "noir.",
+     "t": 20.23
+    }
+   ]
+  },
+  {
+   "id": "05-air",
+   "who": "avocate",
+   "text": "Quarante mille personnes sans lumière. Et Zoé, sept ans, sans air.",
+   "start": 20.92,
+   "dur": 3.33,
+   "words": [
+    {
+     "w": "Quarante",
+     "t": 20.92
+    },
+    {
+     "w": "mille",
+     "t": 21.127
+    },
+    {
+     "w": "personnes",
+     "t": 21.4
+    },
+    {
+     "w": "sans",
+     "t": 21.7
+    },
+    {
+     "w": "lumière.",
+     "t": 22.02
+    },
+    {
+     "w": "Et",
+     "t": 22.28
+    },
+    {
+     "w": "Zoé,",
+     "t": 22.633
+    },
+    {
+     "w": "sept",
+     "t": 22.987
+    },
+    {
+     "w": "ans,",
+     "t": 23.34
+    },
+    {
+     "w": "sans",
+     "t": 23.5
+    },
+    {
+     "w": "air.",
+     "t": 23.84
+    }
+   ]
+  },
+  {
+   "id": "06-louise",
+   "who": "procureur",
+   "text": "À la clinique, un chirurgien opérait l'œil de Louise Morel. Et tout s'est éteint.",
+   "start": 24.5,
+   "dur": 3.7,
+   "words": [
+    {
+     "w": "À",
+     "t": 24.5
+    },
+    {
+     "w": "la",
+     "t": 24.62
+    },
+    {
+     "w": "clinique,",
+     "t": 24.68
+    },
+    {
+     "w": "un",
+     "t": 25.26
+    },
+    {
+     "w": "chirurgien",
+     "t": 25.36
+    },
+    {
+     "w": "opérait",
+     "t": 25.84
+    },
+    {
+     "w": "l'œil",
+     "t": 26.11
+    },
+    {
+     "w": "de",
+     "t": 26.38
+    },
+    {
+     "w": "Louise",
+     "t": 26.48
+    },
+    {
+     "w": "Morel.",
+     "t": 26.7
+    },
+    {
+     "w": "Et",
+     "t": 27.18
+    },
+    {
+     "w": "tout",
+     "t": 27.42
+    },
+    {
+     "w": "s'est",
+     "t": 27.61
+    },
+    {
+     "w": "éteint.",
+     "t": 27.8
+    }
+   ]
+  },
+  {
+   "id": "07-secours",
+   "who": "avocate",
+   "text": "Une clinique doit avoir un groupe de secours. Le sien était en panne depuis un mois !",
+   "start": 28.45,
+   "dur": 3.3,
+   "words": [
+    {
+     "w": "Une",
+     "t": 28.45
+    },
+    {
+     "w": "clinique",
+     "t": 28.59
+    },
+    {
+     "w": "doit",
+     "t": 28.95
+    },
+    {
+     "w": "avoir",
+     "t": 29.03
+    },
+    {
+     "w": "un",
+     "t": 29.23
+    },
+    {
+     "w": "groupe",
+     "t": 29.39
+    },
+    {
+     "w": "de",
+     "t": 29.53
+    },
+    {
+     "w": "secours.",
+     "t": 29.65
+    },
+    {
+     "w": "Le",
+     "t": 30.17
+    },
+    {
+     "w": "sien",
+     "t": 30.25
+    },
+    {
+     "w": "était",
+     "t": 30.45
+    },
+    {
+     "w": "en",
+     "t": 30.57
+    },
+    {
+     "w": "panne",
+     "t": 30.73
+    },
+    {
+     "w": "depuis",
+     "t": 30.97
+    },
+    {
+     "w": "un",
+     "t": 31.11
+    },
+    {
+     "w": "mois !",
+     "t": 31.35
+    }
+   ]
+  },
+  {
+   "id": "08-oeil",
+   "who": "procureur",
+   "text": "Neuf secondes dans le noir. La main a glissé. Louise a vingt-six ans, et elle a perdu un œil.",
+   "start": 32.0,
+   "dur": 4.53,
+   "words": [
+    {
+     "w": "Neuf",
+     "t": 32.0
+    },
+    {
+     "w": "secondes",
+     "t": 32.25
+    },
+    {
+     "w": "dans",
+     "t": 32.77
+    },
+    {
+     "w": "le",
+     "t": 32.89
+    },
+    {
+     "w": "noir.",
+     "t": 32.97
+    },
+    {
+     "w": "La",
+     "t": 33.49
+    },
+    {
+     "w": "main",
+     "t": 33.55
+    },
+    {
+     "w": "a",
+     "t": 33.69
+    },
+    {
+     "w": "glissé.",
+     "t": 33.87
+    },
+    {
+     "w": "Louise",
+     "t": 34.37
+    },
+    {
+     "w": "a",
+     "t": 34.59
+    },
+    {
+     "w": "vingt-six",
+     "t": 34.87
+    },
+    {
+     "w": "ans,",
+     "t": 35.15
+    },
+    {
+     "w": "et",
+     "t": 35.37
+    },
+    {
+     "w": "elle",
+     "t": 35.61
+    },
+    {
+     "w": "a",
+     "t": 35.69
+    },
+    {
+     "w": "perdu",
+     "t": 35.75
+    },
+    {
+     "w": "un",
+     "t": 35.99
+    },
+    {
+     "w": "œil.",
+     "t": 36.13
+    }
+   ]
+  },
+  {
+   "id": "09-bouton",
+   "who": "avocate",
+   "text": "Les pompiers étaient à vingt minutes. Ingrid, elle, était à un bouton.",
+   "start": 36.78,
+   "dur": 3.14,
+   "words": [
+    {
+     "w": "Les",
+     "t": 36.78
+    },
+    {
+     "w": "pompiers",
+     "t": 36.92
+    },
+    {
+     "w": "étaient",
+     "t": 37.24
+    },
+    {
+     "w": "à",
+     "t": 37.42
+    },
+    {
+     "w": "vingt",
+     "t": 37.6
+    },
+    {
+     "w": "minutes.",
+     "t": 37.78
+    },
+    {
+     "w": "Ingrid,",
+     "t": 38.18
+    },
+    {
+     "w": "elle,",
+     "t": 38.64
+    },
+    {
+     "w": "était",
+     "t": 39.06
+    },
+    {
+     "w": "à",
+     "t": 39.2
+    },
+    {
+     "w": "un",
+     "t": 39.36
+    },
+    {
+     "w": "bouton.",
+     "t": 39.52
+    }
+   ]
+  },
+  {
+   "id": "10-regle",
+   "who": "procureur",
+   "text": "Il y a une règle : on appelle, on demande, on attend l'accord. Elle a préféré mentir.",
+   "start": 40.17,
+   "dur": 4.15,
+   "words": [
+    {
+     "w": "Il",
+     "t": 40.17
+    },
+    {
+     "w": "y",
+     "t": 40.31
+    },
+    {
+     "w": "a",
+     "t": 40.37
+    },
+    {
+     "w": "une",
+     "t": 40.45
+    },
+    {
+     "w": "règle :",
+     "t": 40.63
+    },
+    {
+     "w": "on",
+     "t": 41.07
+    },
+    {
+     "w": "appelle,",
+     "t": 41.17
+    },
+    {
+     "w": "on",
+     "t": 41.79
+    },
+    {
+     "w": "demande,",
+     "t": 41.85
+    },
+    {
+     "w": "on",
+     "t": 42.43
+    },
+    {
+     "w": "attend",
+     "t": 42.53
+    },
+    {
+     "w": "l'accord.",
+     "t": 42.92
+    },
+    {
+     "w": "Elle",
+     "t": 43.31
+    },
+    {
+     "w": "a",
+     "t": 43.41
+    },
+    {
+     "w": "préféré",
+     "t": 43.53
+    },
+    {
+     "w": "mentir.",
+     "t": 43.79
+    }
+   ]
+  },
+  {
+   "id": "11-patienter",
+   "who": "avocate",
+   "text": "Elle a appelé. Deux fois ! On lui a répondu : veuillez patienter.",
+   "start": 44.57,
+   "dur": 2.68,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 44.57
+    },
+    {
+     "w": "a",
+     "t": 44.68
+    },
+    {
+     "w": "appelé.",
+     "t": 44.78
+    },
+    {
+     "w": "Deux",
+     "t": 45.04
+    },
+    {
+     "w": "fois !",
+     "t": 45.34
+    },
+    {
+     "w": "On",
+     "t": 45.8
+    },
+    {
+     "w": "lui",
+     "t": 45.8
+    },
+    {
+     "w": "a",
+     "t": 45.9
+    },
+    {
+     "w": "répondu :",
+     "t": 45.96
+    },
+    {
+     "w": "veuillez",
+     "t": 46.52
+    },
+    {
+     "w": "patienter.",
+     "t": 46.72
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un faux mot dans un registre, et une femme ne voit plus que d'un œil. Je requiers un an avec sursis.",
+   "start": 47.5,
+   "dur": 4.38,
+   "words": [
+    {
+     "w": "Un",
+     "t": 47.5
+    },
+    {
+     "w": "faux",
+     "t": 47.66
+    },
+    {
+     "w": "mot",
+     "t": 47.86
+    },
+    {
+     "w": "dans",
+     "t": 48.0
+    },
+    {
+     "w": "un",
+     "t": 48.14
+    },
+    {
+     "w": "registre,",
+     "t": 48.28
+    },
+    {
+     "w": "et",
+     "t": 48.78
+    },
+    {
+     "w": "une",
+     "t": 48.9
+    },
+    {
+     "w": "femme",
+     "t": 49.02
+    },
+    {
+     "w": "ne",
+     "t": 49.24
+    },
+    {
+     "w": "voit",
+     "t": 49.36
+    },
+    {
+     "w": "plus",
+     "t": 49.48
+    },
+    {
+     "w": "que",
+     "t": 49.66
+    },
+    {
+     "w": "d'un",
+     "t": 49.8
+    },
+    {
+     "w": "œil.",
+     "t": 49.94
+    },
+    {
+     "w": "Je",
+     "t": 50.32
+    },
+    {
+     "w": "requiers",
+     "t": 50.55
+    },
+    {
+     "w": "un",
+     "t": 50.78
+    },
+    {
+     "w": "an",
+     "t": 50.98
+    },
+    {
+     "w": "avec",
+     "t": 51.16
+    },
+    {
+     "w": "sursis.",
+     "t": 51.36
+    }
+   ]
+  },
+  {
+   "id": "13-quatre",
+   "who": "avocate",
+   "text": "Quatre minutes. C'est ce qu'il restait à Zoé. Vous auriez patienté, vous ?",
+   "start": 52.13,
+   "dur": 2.63,
+   "words": [
+    {
+     "w": "Quatre",
+     "t": 52.2
+    },
+    {
+     "w": "minutes.",
+     "t": 52.4
+    },
+    {
+     "w": "C'est",
+     "t": 52.7
+    },
+    {
+     "w": "ce",
+     "t": 53.0
+    },
+    {
+     "w": "qu'il",
+     "t": 53.07
+    },
+    {
+     "w": "restait",
+     "t": 53.14
+    },
+    {
+     "w": "à",
+     "t": 53.44
+    },
+    {
+     "w": "Zoé.",
+     "t": 53.52
+    },
+    {
+     "w": "Vous",
+     "t": 53.84
+    },
+    {
+     "w": "auriez",
+     "t": 53.92
+    },
+    {
+     "w": "patienté,",
+     "t": 54.12
+    },
+    {
+     "w": "vous ?",
+     "t": 54.52
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 55.41,
+   "dur": 5.056,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 55.41
+    },
+    {
+     "w": "es",
+     "t": 55.55
+    },
+    {
+     "w": "le",
+     "t": 55.63
+    },
+    {
+     "w": "juré.",
+     "t": 55.71
+    },
+    {
+     "w": "Coupable…",
+     "t": 56.13
+    },
+    {
+     "w": "ou",
+     "t": 56.45
+    },
+    {
+     "w": "non",
+     "t": 56.79
+    },
+    {
+     "w": "coupable ?",
+     "t": 56.99
+    },
+    {
+     "w": "Écris",
+     "t": 57.59
+    },
+    {
+     "w": "ton",
+     "t": 57.77
+    },
+    {
+     "w": "verdict",
+     "t": 57.87
+    },
+    {
+     "w": "en",
+     "t": 58.07
+    },
+    {
+     "w": "commentaire,",
+     "t": 58.23
+    },
+    {
+     "w": "et",
+     "t": 58.73
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 59.08
+    },
+    {
+     "w": "le",
+     "t": 59.43
+    },
+    {
+     "w": "verdict",
+     "t": 59.47
+    },
+    {
+     "w": "tombe",
+     "t": 59.73
+    },
+    {
+     "w": "demain.",
+     "t": 60.11
+    }
+   ]
+  }
+ ]
+}

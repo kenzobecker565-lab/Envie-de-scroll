@@ -1,0 +1,1172 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 71.1,
+ "lines": [
+  {
+   "id": "01-mere",
+   "who": "narrateur",
+   "text": "À l'hôpital, une aide-soignante a nourri en cachette la mère d'un petit garçon opéré du cœur. Elle dormait sur une chaise, et elle ne mangeait plus.",
+   "start": 0.25,
+   "dur": 5.059,
+   "words": [
+    {
+     "w": "À",
+     "t": 0.25
+    },
+    {
+     "w": "l'hôpital,",
+     "t": 0.58
+    },
+    {
+     "w": "une",
+     "t": 0.91
+    },
+    {
+     "w": "aide-soignante",
+     "t": 1.17
+    },
+    {
+     "w": "a",
+     "t": 1.43
+    },
+    {
+     "w": "nourri",
+     "t": 1.51
+    },
+    {
+     "w": "en",
+     "t": 1.69
+    },
+    {
+     "w": "cachette",
+     "t": 1.75
+    },
+    {
+     "w": "la",
+     "t": 2.09
+    },
+    {
+     "w": "mère",
+     "t": 2.23
+    },
+    {
+     "w": "d'un",
+     "t": 2.39
+    },
+    {
+     "w": "petit",
+     "t": 2.55
+    },
+    {
+     "w": "garçon",
+     "t": 2.65
+    },
+    {
+     "w": "opéré",
+     "t": 2.95
+    },
+    {
+     "w": "du",
+     "t": 3.25
+    },
+    {
+     "w": "cœur.",
+     "t": 3.48
+    },
+    {
+     "w": "Elle",
+     "t": 3.71
+    },
+    {
+     "w": "dormait",
+     "t": 3.73
+    },
+    {
+     "w": "sur",
+     "t": 3.99
+    },
+    {
+     "w": "une",
+     "t": 4.07
+    },
+    {
+     "w": "chaise,",
+     "t": 4.17
+    },
+    {
+     "w": "et",
+     "t": 4.47
+    },
+    {
+     "w": "elle",
+     "t": 4.67
+    },
+    {
+     "w": "ne",
+     "t": 4.71
+    },
+    {
+     "w": "mangeait",
+     "t": 4.81
+    },
+    {
+     "w": "plus.",
+     "t": 5.03
+    }
+   ]
+  },
+  {
+   "id": "02-douze",
+   "who": "narrateur",
+   "text": "Chaque soir, elle commandait un plateau-repas de trop. Au nom d'une chambre vide : la douze.",
+   "start": 5.559,
+   "dur": 3.55,
+   "words": [
+    {
+     "w": "Chaque",
+     "t": 5.559
+    },
+    {
+     "w": "soir,",
+     "t": 5.759
+    },
+    {
+     "w": "elle",
+     "t": 6.179
+    },
+    {
+     "w": "commandait",
+     "t": 6.259
+    },
+    {
+     "w": "un",
+     "t": 6.579
+    },
+    {
+     "w": "plateau-repas",
+     "t": 6.839
+    },
+    {
+     "w": "de",
+     "t": 7.099
+    },
+    {
+     "w": "trop.",
+     "t": 7.179
+    },
+    {
+     "w": "Au",
+     "t": 7.379
+    },
+    {
+     "w": "nom",
+     "t": 7.639
+    },
+    {
+     "w": "d'une",
+     "t": 7.749
+    },
+    {
+     "w": "chambre",
+     "t": 7.859
+    },
+    {
+     "w": "vide :",
+     "t": 8.059
+    },
+    {
+     "w": "la",
+     "t": 8.539
+    },
+    {
+     "w": "douze.",
+     "t": 8.837
+    }
+   ]
+  },
+  {
+   "id": "03-patricia",
+   "who": "narrateur",
+   "text": "Elle s'appelle Patricia. Cinquante-deux ans. Aide-soignante en pédiatrie depuis dix-neuf ans. Jugée pour vol et faux, elle risque deux ans de prison.",
+   "start": 9.359,
+   "dur": 5.38,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 9.359
+    },
+    {
+     "w": "s'appelle",
+     "t": 9.529
+    },
+    {
+     "w": "Patricia.",
+     "t": 9.699
+    },
+    {
+     "w": "Cinquante-deux",
+     "t": 10.149
+    },
+    {
+     "w": "ans.",
+     "t": 10.599
+    },
+    {
+     "w": "Aide-soignante",
+     "t": 10.999
+    },
+    {
+     "w": "en",
+     "t": 11.399
+    },
+    {
+     "w": "pédiatrie",
+     "t": 11.419
+    },
+    {
+     "w": "depuis",
+     "t": 11.819
+    },
+    {
+     "w": "dix-neuf",
+     "t": 12.039
+    },
+    {
+     "w": "ans.",
+     "t": 12.259
+    },
+    {
+     "w": "Jugée",
+     "t": 12.539
+    },
+    {
+     "w": "pour",
+     "t": 12.819
+    },
+    {
+     "w": "vol",
+     "t": 12.939
+    },
+    {
+     "w": "et",
+     "t": 13.159
+    },
+    {
+     "w": "faux,",
+     "t": 13.339
+    },
+    {
+     "w": "elle",
+     "t": 13.759
+    },
+    {
+     "w": "risque",
+     "t": 13.759
+    },
+    {
+     "w": "deux",
+     "t": 13.959
+    },
+    {
+     "w": "ans",
+     "t": 14.219
+    },
+    {
+     "w": "de",
+     "t": 14.319
+    },
+    {
+     "w": "prison.",
+     "t": 14.359
+    }
+   ]
+  },
+  {
+   "id": "04-trentehuit",
+   "who": "procureur",
+   "text": "Trente-huit plateaux en cinq semaines, au nom de la chambre douze. Une chambre vide… jusqu'au trois mars.",
+   "start": 14.989,
+   "dur": 4.67,
+   "words": [
+    {
+     "w": "Trente-huit",
+     "t": 15.129
+    },
+    {
+     "w": "plateaux",
+     "t": 15.269
+    },
+    {
+     "w": "en",
+     "t": 15.689
+    },
+    {
+     "w": "cinq",
+     "t": 15.889
+    },
+    {
+     "w": "semaines,",
+     "t": 16.089
+    },
+    {
+     "w": "au",
+     "t": 16.409
+    },
+    {
+     "w": "nom",
+     "t": 16.729
+    },
+    {
+     "w": "de",
+     "t": 16.869
+    },
+    {
+     "w": "la",
+     "t": 16.989
+    },
+    {
+     "w": "chambre",
+     "t": 17.069
+    },
+    {
+     "w": "douze.",
+     "t": 17.419
+    },
+    {
+     "w": "Une",
+     "t": 17.769
+    },
+    {
+     "w": "chambre",
+     "t": 17.889
+    },
+    {
+     "w": "vide…",
+     "t": 18.149
+    },
+    {
+     "w": "jusqu'au",
+     "t": 18.496
+    },
+    {
+     "w": "trois",
+     "t": 18.842
+    },
+    {
+     "w": "mars.",
+     "t": 19.189
+    }
+   ]
+  },
+  {
+   "id": "05-evanouie",
+   "who": "avocate",
+   "text": "Et la mère de Timéo ? Sept kilos perdus. Le vingt février, on l'a retrouvée évanouie dans le couloir.",
+   "start": 19.909,
+   "dur": 4.22,
+   "words": [
+    {
+     "w": "Et",
+     "t": 19.909
+    },
+    {
+     "w": "la",
+     "t": 20.029
+    },
+    {
+     "w": "mère",
+     "t": 20.119
+    },
+    {
+     "w": "de",
+     "t": 20.209
+    },
+    {
+     "w": "Timéo ?",
+     "t": 20.309
+    },
+    {
+     "w": "Sept",
+     "t": 20.639
+    },
+    {
+     "w": "kilos",
+     "t": 20.969
+    },
+    {
+     "w": "perdus.",
+     "t": 21.329
+    },
+    {
+     "w": "Le",
+     "t": 21.689
+    },
+    {
+     "w": "vingt",
+     "t": 21.839
+    },
+    {
+     "w": "février,",
+     "t": 21.989
+    },
+    {
+     "w": "on",
+     "t": 22.569
+    },
+    {
+     "w": "l'a",
+     "t": 22.794
+    },
+    {
+     "w": "retrouvée",
+     "t": 23.019
+    },
+    {
+     "w": "évanouie",
+     "t": 23.244
+    },
+    {
+     "w": "dans",
+     "t": 23.469
+    },
+    {
+     "w": "le",
+     "t": 23.589
+    },
+    {
+     "w": "couloir.",
+     "t": 23.629
+    }
+   ]
+  },
+  {
+   "id": "06-leon",
+   "who": "procureur",
+   "text": "Le trois mars, on installe Léon à la douze. Sept ans, diabétique. Dans l'ordinateur, son plateau est déjà « servi ». Il ne le reçoit jamais.",
+   "start": 24.379,
+   "dur": 6.26,
+   "words": [
+    {
+     "w": "Le",
+     "t": 24.379
+    },
+    {
+     "w": "trois",
+     "t": 24.529
+    },
+    {
+     "w": "mars,",
+     "t": 24.679
+    },
+    {
+     "w": "on",
+     "t": 25.159
+    },
+    {
+     "w": "installe",
+     "t": 25.239
+    },
+    {
+     "w": "Léon",
+     "t": 25.599
+    },
+    {
+     "w": "à",
+     "t": 25.779
+    },
+    {
+     "w": "la",
+     "t": 25.859
+    },
+    {
+     "w": "douze.",
+     "t": 26.086
+    },
+    {
+     "w": "Sept",
+     "t": 26.312
+    },
+    {
+     "w": "ans,",
+     "t": 26.539
+    },
+    {
+     "w": "diabétique.",
+     "t": 26.819
+    },
+    {
+     "w": "Dans",
+     "t": 27.459
+    },
+    {
+     "w": "l'ordinateur,",
+     "t": 27.869
+    },
+    {
+     "w": "son",
+     "t": 28.279
+    },
+    {
+     "w": "plateau",
+     "t": 28.379
+    },
+    {
+     "w": "est",
+     "t": 28.579
+    },
+    {
+     "w": "déjà «",
+     "t": 28.759
+    },
+    {
+     "w": "servi ».",
+     "t": 28.979
+    },
+    {
+     "w": "Il",
+     "t": 29.679
+    },
+    {
+     "w": "ne",
+     "t": 29.759
+    },
+    {
+     "w": "le",
+     "t": 29.879
+    },
+    {
+     "w": "reçoit",
+     "t": 29.959
+    },
+    {
+     "w": "jamais.",
+     "t": 30.259
+    }
+   ]
+  },
+  {
+   "id": "07-repos",
+   "who": "avocate",
+   "text": "Servi ? Ce soir-là, Patricia était de repos. C'est l'équipe de nuit qui n'a rien vérifié.",
+   "start": 30.889,
+   "dur": 3.69,
+   "words": [
+    {
+     "w": "Servi ?",
+     "t": 30.889
+    },
+    {
+     "w": "Ce",
+     "t": 31.369
+    },
+    {
+     "w": "soir-là,",
+     "t": 31.679
+    },
+    {
+     "w": "Patricia",
+     "t": 31.989
+    },
+    {
+     "w": "était",
+     "t": 32.309
+    },
+    {
+     "w": "de",
+     "t": 32.509
+    },
+    {
+     "w": "repos.",
+     "t": 32.649
+    },
+    {
+     "w": "C'est",
+     "t": 32.916
+    },
+    {
+     "w": "l'équipe",
+     "t": 33.182
+    },
+    {
+     "w": "de",
+     "t": 33.449
+    },
+    {
+     "w": "nuit",
+     "t": 33.529
+    },
+    {
+     "w": "qui",
+     "t": 33.689
+    },
+    {
+     "w": "n'a",
+     "t": 33.809
+    },
+    {
+     "w": "rien",
+     "t": 33.929
+    },
+    {
+     "w": "vérifié.",
+     "t": 34.049
+    }
+   ]
+  },
+  {
+   "id": "08-convulse",
+   "who": "procureur",
+   "text": "À vingt-deux heures, Léon fait une hypoglycémie. Il convulse dans son lit. Une nuit en soins intensifs.",
+   "start": 34.829,
+   "dur": 4.76,
+   "words": [
+    {
+     "w": "À",
+     "t": 34.829
+    },
+    {
+     "w": "vingt-deux",
+     "t": 35.082
+    },
+    {
+     "w": "heures,",
+     "t": 35.376
+    },
+    {
+     "w": "Léon",
+     "t": 35.669
+    },
+    {
+     "w": "fait",
+     "t": 35.989
+    },
+    {
+     "w": "une",
+     "t": 36.129
+    },
+    {
+     "w": "hypoglycémie.",
+     "t": 36.589
+    },
+    {
+     "w": "Il",
+     "t": 37.049
+    },
+    {
+     "w": "convulse",
+     "t": 37.329
+    },
+    {
+     "w": "dans",
+     "t": 37.609
+    },
+    {
+     "w": "son",
+     "t": 37.749
+    },
+    {
+     "w": "lit.",
+     "t": 37.889
+    },
+    {
+     "w": "Une",
+     "t": 38.169
+    },
+    {
+     "w": "nuit",
+     "t": 38.309
+    },
+    {
+     "w": "en",
+     "t": 38.529
+    },
+    {
+     "w": "soins",
+     "t": 38.729
+    },
+    {
+     "w": "intensifs.",
+     "t": 38.969
+    }
+   ]
+  },
+  {
+   "id": "09-onze",
+   "who": "avocate",
+   "text": "À l'hôpital, les parents n'ont droit à aucun repas. Aucun. La mère de Timéo avait onze euros sur son compte.",
+   "start": 39.839,
+   "dur": 4.77,
+   "words": [
+    {
+     "w": "À",
+     "t": 39.839
+    },
+    {
+     "w": "l'hôpital,",
+     "t": 40.179
+    },
+    {
+     "w": "les",
+     "t": 40.519
+    },
+    {
+     "w": "parents",
+     "t": 40.639
+    },
+    {
+     "w": "n'ont",
+     "t": 40.829
+    },
+    {
+     "w": "droit",
+     "t": 41.019
+    },
+    {
+     "w": "à",
+     "t": 41.179
+    },
+    {
+     "w": "aucun",
+     "t": 41.359
+    },
+    {
+     "w": "repas.",
+     "t": 41.699
+    },
+    {
+     "w": "Aucun.",
+     "t": 42.139
+    },
+    {
+     "w": "La",
+     "t": 42.559
+    },
+    {
+     "w": "mère",
+     "t": 42.639
+    },
+    {
+     "w": "de",
+     "t": 42.779
+    },
+    {
+     "w": "Timéo",
+     "t": 43.009
+    },
+    {
+     "w": "avait",
+     "t": 43.239
+    },
+    {
+     "w": "onze",
+     "t": 43.466
+    },
+    {
+     "w": "euros",
+     "t": 43.692
+    },
+    {
+     "w": "sur",
+     "t": 43.919
+    },
+    {
+     "w": "son",
+     "t": 44.079
+    },
+    {
+     "w": "compte.",
+     "t": 44.199
+    }
+   ]
+  },
+  {
+   "id": "10-demande",
+   "who": "procureur",
+   "text": "Alors on demande. Il y a une assistante sociale à l'étage, des tickets repas, une cafétéria. Patricia n'a rien demandé à personne.",
+   "start": 44.859,
+   "dur": 5.57,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 44.859
+    },
+    {
+     "w": "on",
+     "t": 45.199
+    },
+    {
+     "w": "demande.",
+     "t": 45.259
+    },
+    {
+     "w": "Il",
+     "t": 45.719
+    },
+    {
+     "w": "y",
+     "t": 45.779
+    },
+    {
+     "w": "a",
+     "t": 45.879
+    },
+    {
+     "w": "une",
+     "t": 45.919
+    },
+    {
+     "w": "assistante",
+     "t": 46.019
+    },
+    {
+     "w": "sociale",
+     "t": 46.339
+    },
+    {
+     "w": "à",
+     "t": 46.639
+    },
+    {
+     "w": "l'étage,",
+     "t": 46.879
+    },
+    {
+     "w": "des",
+     "t": 47.119
+    },
+    {
+     "w": "tickets",
+     "t": 47.359
+    },
+    {
+     "w": "repas,",
+     "t": 47.599
+    },
+    {
+     "w": "une",
+     "t": 48.139
+    },
+    {
+     "w": "cafétéria.",
+     "t": 48.179
+    },
+    {
+     "w": "Patricia",
+     "t": 48.759
+    },
+    {
+     "w": "n'a",
+     "t": 49.019
+    },
+    {
+     "w": "rien",
+     "t": 49.279
+    },
+    {
+     "w": "demandé",
+     "t": 49.459
+    },
+    {
+     "w": "à",
+     "t": 49.739
+    },
+    {
+     "w": "personne.",
+     "t": 49.839
+    }
+   ]
+  },
+  {
+   "id": "11-budget",
+   "who": "avocate",
+   "text": "À personne ? Elle a écrit deux fois à la direction, en janvier. Réponse : « Pas de budget pour les accompagnants ».",
+   "start": 50.679,
+   "dur": 4.14,
+   "words": [
+    {
+     "w": "À",
+     "t": 50.679
+    },
+    {
+     "w": "personne ?",
+     "t": 50.779
+    },
+    {
+     "w": "Elle",
+     "t": 51.279
+    },
+    {
+     "w": "a",
+     "t": 51.359
+    },
+    {
+     "w": "écrit",
+     "t": 51.439
+    },
+    {
+     "w": "deux",
+     "t": 51.579
+    },
+    {
+     "w": "fois",
+     "t": 51.779
+    },
+    {
+     "w": "à",
+     "t": 51.999
+    },
+    {
+     "w": "la",
+     "t": 52.099
+    },
+    {
+     "w": "direction,",
+     "t": 52.119
+    },
+    {
+     "w": "en",
+     "t": 52.639
+    },
+    {
+     "w": "janvier.",
+     "t": 52.719
+    },
+    {
+     "w": "Réponse : «",
+     "t": 53.179
+    },
+    {
+     "w": "Pas",
+     "t": 53.639
+    },
+    {
+     "w": "de",
+     "t": 53.759
+    },
+    {
+     "w": "budget",
+     "t": 53.839
+    },
+    {
+     "w": "pour",
+     "t": 54.039
+    },
+    {
+     "w": "les",
+     "t": 54.199
+    },
+    {
+     "w": "accompagnants ».",
+     "t": 54.279
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un enfant diabétique privé de repas. Je requiers huit mois avec sursis.",
+   "start": 55.069,
+   "dur": 3.51,
+   "words": [
+    {
+     "w": "Un",
+     "t": 55.069
+    },
+    {
+     "w": "enfant",
+     "t": 55.219
+    },
+    {
+     "w": "diabétique",
+     "t": 55.439
+    },
+    {
+     "w": "privé",
+     "t": 55.979
+    },
+    {
+     "w": "de",
+     "t": 56.379
+    },
+    {
+     "w": "repas.",
+     "t": 56.439
+    },
+    {
+     "w": "Je",
+     "t": 56.879
+    },
+    {
+     "w": "requiers",
+     "t": 57.149
+    },
+    {
+     "w": "huit",
+     "t": 57.419
+    },
+    {
+     "w": "mois",
+     "t": 57.599
+    },
+    {
+     "w": "avec",
+     "t": 57.799
+    },
+    {
+     "w": "sursis.",
+     "t": 58.039
+    }
+   ]
+  },
+  {
+   "id": "13-debout",
+   "who": "avocate",
+   "text": "Huit mois avec sursis… pour avoir nourri une mère qui ne tenait plus debout.",
+   "start": 58.829,
+   "dur": 3.69,
+   "words": [
+    {
+     "w": "Huit",
+     "t": 58.829
+    },
+    {
+     "w": "mois",
+     "t": 59.089
+    },
+    {
+     "w": "avec",
+     "t": 59.269
+    },
+    {
+     "w": "sursis…",
+     "t": 59.469
+    },
+    {
+     "w": "pour",
+     "t": 59.929
+    },
+    {
+     "w": "avoir",
+     "t": 60.369
+    },
+    {
+     "w": "nourri",
+     "t": 60.529
+    },
+    {
+     "w": "une",
+     "t": 60.909
+    },
+    {
+     "w": "mère",
+     "t": 61.029
+    },
+    {
+     "w": "qui",
+     "t": 61.249
+    },
+    {
+     "w": "ne",
+     "t": 61.429
+    },
+    {
+     "w": "tenait",
+     "t": 61.549
+    },
+    {
+     "w": "plus",
+     "t": 61.789
+    },
+    {
+     "w": "debout.",
+     "t": 61.989
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 62.769,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 62.769
+    },
+    {
+     "w": "es",
+     "t": 62.909
+    },
+    {
+     "w": "le",
+     "t": 62.989
+    },
+    {
+     "w": "juré.",
+     "t": 63.069
+    },
+    {
+     "w": "Coupable…",
+     "t": 63.509
+    },
+    {
+     "w": "ou",
+     "t": 63.829
+    },
+    {
+     "w": "non",
+     "t": 64.189
+    },
+    {
+     "w": "coupable ?",
+     "t": 64.369
+    },
+    {
+     "w": "Écris",
+     "t": 64.989
+    },
+    {
+     "w": "ton",
+     "t": 65.169
+    },
+    {
+     "w": "verdict",
+     "t": 65.249
+    },
+    {
+     "w": "en",
+     "t": 65.469
+    },
+    {
+     "w": "commentaire,",
+     "t": 65.629
+    },
+    {
+     "w": "et",
+     "t": 66.129
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 66.479
+    },
+    {
+     "w": "le",
+     "t": 66.829
+    },
+    {
+     "w": "verdict",
+     "t": 66.869
+    },
+    {
+     "w": "tombe",
+     "t": 67.149
+    },
+    {
+     "w": "demain.",
+     "t": 67.549
+    }
+   ]
+  }
+ ]
+}

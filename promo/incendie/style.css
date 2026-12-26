@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #000; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Figtree Variable', sans-serif; }
+#stage > svg { position: absolute; inset: 0; }
+.grain { position: absolute; inset: 0; width: 100%; height: 100%; mix-blend-mode: overlay; pointer-events: none; }
+#ui { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
+.tag { position: absolute; left: 0; top: 0; white-space: nowrap; font-weight: 900; will-change: transform; }
+
+/* Étiquettes. */
+.pill { font-size: 58px; padding: 12px 38px 16px; border-radius: 26px; color: #fff; background: linear-gradient(#2b3158, #0f1228); border: 4px solid rgba(255, 255, 255, 0.22); box-shadow: 0 10px 0 #05060f, 0 26px 44px rgba(0, 0, 0, 0.5), inset 0 3px 0 rgba(255, 255, 255, 0.25); }
+.pill.small { font-size: 40px; padding: 8px 24px 10px; }
+.pill.red { background: #e5484d; box-shadow: 0 10px 0 #8f1f24; }
+.pill.yellow { background: linear-gradient(#ffe39a, #ffc13d); color: #14101f; border-color: #fff3cf; box-shadow: 0 10px 0 #a8741a, 0 26px 44px rgba(0, 0, 0, 0.5); }
+.stamp { font-size: 112px; color: #fff; padding: 8px 40px 14px; border: 8px solid #fff; border-radius: 26px; background: linear-gradient(#ff5b60, #c0162c); box-shadow: 0 10px 0 #6d0a1a, 0 28px 50px rgba(0, 0, 0, 0.55), inset 0 4px 0 rgba(255, 255, 255, 0.35); }
+.stamp.green { color: #12a150; border-color: #12a150; font-size: 92px; }
+.counter { display: flex; flex-direction: column; align-items: center; color: #fff; -webkit-text-stroke: 18px #10121a; paint-order: stroke fill; text-shadow: 0 14px 0 rgba(0, 0, 0, 0.35); }
+.counter .num { font-size: 210px; line-height: 1; letter-spacing: 0.01em; }
+.counter .unit { font-size: 74px; color: #ffd166; margin-top: -6px; }
+.big { font-size: 130px; color: #fff; -webkit-text-stroke: 20px #10121a; paint-order: stroke fill; text-shadow: 0 14px 0 rgba(0, 0, 0, 0.35); }
+.big.white { font-size: 112px; }
+.slam { font-size: 128px; -webkit-text-stroke: 22px #10121a; paint-order: stroke fill; text-shadow: 0 14px 0 rgba(0, 0, 0, 0.35); }
+.slam.white { color: #fff; }
+.slam.yellow { color: #ffd166; font-size: 190px; }
+.quote { width: 920px; white-space: normal; text-align: center; font-size: 92px; line-height: 1.05; color: #ffd166; -webkit-text-stroke: 18px #10121a; paint-order: stroke fill; text-shadow: 0 12px 0 rgba(0, 0, 0, 0.35); }
+.vote { font-size: 108px; color: #fff; padding: 12px 56px 20px; border-radius: 34px; border: 7px solid #fff; }
+.vote.red { background: linear-gradient(#ff6468, #c0162c); box-shadow: 0 14px 0 #6d0a1a, 0 34px 60px rgba(0, 0, 0, 0.55), inset 0 5px 0 rgba(255, 255, 255, 0.4); }
+.vote.blue { background: linear-gradient(#62a3ff, #1f56d8); box-shadow: 0 14px 0 #0f2d7c, 0 34px 60px rgba(0, 0, 0, 0.55), inset 0 5px 0 rgba(255, 255, 255, 0.4); }
+.who { font-size: 34px; letter-spacing: 0.06em; color: #fff; padding: 10px 26px 12px; border-radius: 999px; background: #10121a; border: 4px solid #fff; box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5); }
+.who.procureur { background: linear-gradient(#ff5b50, #b3202a); }
+.who.avocate { background: linear-gradient(#34384a, #12141f); border-color: #ffc58a; }
+
+/* Gros sous-titres animés : le mot prononcé passe dans un bloc jaune. */
+.caps { position: absolute; left: 0; right: 0; top: 1390px; display: flex; justify-content: center; }
+.caps .line { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; max-width: 1000px; transform-origin: 50% 50%; }
+.caps .w { display: inline-block; font-size: 104px; font-weight: 900; color: #fff; -webkit-text-stroke: 18px #10121a; paint-order: stroke fill; text-shadow: 0 10px 0 rgba(0, 0, 0, 0.4); padding: 0 14px 6px; border-radius: 22px; transform-origin: 50% 80%; }
+.caps .w.on { color: #14101f; -webkit-text-stroke: 0; background: linear-gradient(#ffe27a, #ffc02e); text-shadow: none; box-shadow: 0 10px 0 #a8741a, 0 0 60px rgba(255, 200, 60, 0.45); }
+.caps .line.procureur .w.on { background: linear-gradient(#ff7a6e, #ec3540); box-shadow: 0 10px 0 #7a0f1c, 0 0 60px rgba(255, 70, 70, 0.45); color: #fff; }
+
+/* Bouton « abonne-toi » de la fin. */
+.subscribe { font-size: 88px; color: #fff; background: #fe2c55; border-radius: 999px; padding: 18px 64px 24px 30px; box-shadow: 0 14px 0 #9b1030, 0 24px 40px rgba(0, 0, 0, 0.45); }
+.subscribe .plus { display: inline-block; width: 96px; height: 96px; margin-right: 24px; border-radius: 50%; background: #fff; color: #fe2c55; text-align: center; line-height: 92px; vertical-align: middle; }
+.stamp.blue { color: #3b82f6; border-color: #3b82f6; }
+.chat { width: 760px; white-space: normal; font-size: 56px; line-height: 1.12; color: #10121a; background: #fff; padding: 26px 34px 30px; border-radius: 40px 40px 40px 8px; box-shadow: 0 12px 0 rgba(0, 0, 0, 0.3); font-weight: 800; }
+.chat .from { display: block; font-size: 30px; color: #6b7280; margin-bottom: 8px; letter-spacing: 0.04em; }
+.hand { font-family: 'Figtree Variable'; }
+.rec { font: 700 34px "DejaVu Sans Mono", monospace; color: #fff; letter-spacing: 0.06em; text-shadow: 0 2px 10px #000; }
+.rec i { display: inline-block; width: 24px; height: 24px; border-radius: 50%; background: #ff4d57; margin-right: 12px; vertical-align: -1px; }
+.rec.off i { opacity: 0.15; }

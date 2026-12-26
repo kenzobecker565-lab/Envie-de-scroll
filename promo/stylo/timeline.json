@@ -1,0 +1,1244 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 71.07,
+ "lines": [
+  {
+   "id": "01-guepe",
+   "who": "narrateur",
+   "text": "En colonie de vacances, une petite fille piquée par une guêpe ne respirait plus. Une monitrice lui a fait une piqûre d'adrénaline. Avec le stylo d'un autre enfant.",
+   "start": 0.25,
+   "dur": 5.85,
+   "words": [
+    {
+     "w": "En",
+     "t": 0.25
+    },
+    {
+     "w": "colonie",
+     "t": 0.35
+    },
+    {
+     "w": "de",
+     "t": 0.63
+    },
+    {
+     "w": "vacances,",
+     "t": 0.67
+    },
+    {
+     "w": "une",
+     "t": 1.21
+    },
+    {
+     "w": "petite",
+     "t": 1.31
+    },
+    {
+     "w": "fille",
+     "t": 1.47
+    },
+    {
+     "w": "piquée",
+     "t": 1.65
+    },
+    {
+     "w": "par",
+     "t": 1.91
+    },
+    {
+     "w": "une",
+     "t": 2.01
+    },
+    {
+     "w": "guêpe",
+     "t": 2.13
+    },
+    {
+     "w": "ne",
+     "t": 2.37
+    },
+    {
+     "w": "respirait",
+     "t": 2.51
+    },
+    {
+     "w": "plus.",
+     "t": 2.87
+    },
+    {
+     "w": "Une",
+     "t": 3.17
+    },
+    {
+     "w": "monitrice",
+     "t": 3.25
+    },
+    {
+     "w": "lui",
+     "t": 3.65
+    },
+    {
+     "w": "a",
+     "t": 3.79
+    },
+    {
+     "w": "fait",
+     "t": 3.85
+    },
+    {
+     "w": "une",
+     "t": 3.95
+    },
+    {
+     "w": "piqûre",
+     "t": 4.03
+    },
+    {
+     "w": "d'adrénaline.",
+     "t": 4.39
+    },
+    {
+     "w": "Avec",
+     "t": 4.75
+    },
+    {
+     "w": "le",
+     "t": 5.01
+    },
+    {
+     "w": "stylo",
+     "t": 5.15
+    },
+    {
+     "w": "d'un",
+     "t": 5.36
+    },
+    {
+     "w": "autre",
+     "t": 5.57
+    },
+    {
+     "w": "enfant.",
+     "t": 5.69
+    }
+   ]
+  },
+  {
+   "id": "02-vide",
+   "who": "narrateur",
+   "text": "Puis elle a remis le stylo vide dans sa trousse. Sans rien dire. Le soir même, cet enfant en a eu besoin.",
+   "start": 6.35,
+   "dur": 3.93,
+   "words": [
+    {
+     "w": "Puis",
+     "t": 6.35
+    },
+    {
+     "w": "elle",
+     "t": 6.65
+    },
+    {
+     "w": "a",
+     "t": 6.73
+    },
+    {
+     "w": "remis",
+     "t": 6.79
+    },
+    {
+     "w": "le",
+     "t": 6.97
+    },
+    {
+     "w": "stylo",
+     "t": 7.03
+    },
+    {
+     "w": "vide",
+     "t": 7.27
+    },
+    {
+     "w": "dans",
+     "t": 7.41
+    },
+    {
+     "w": "sa",
+     "t": 7.55
+    },
+    {
+     "w": "trousse.",
+     "t": 7.67
+    },
+    {
+     "w": "Sans",
+     "t": 8.07
+    },
+    {
+     "w": "rien",
+     "t": 8.19
+    },
+    {
+     "w": "dire.",
+     "t": 8.33
+    },
+    {
+     "w": "Le",
+     "t": 8.65
+    },
+    {
+     "w": "soir",
+     "t": 8.69
+    },
+    {
+     "w": "même,",
+     "t": 8.83
+    },
+    {
+     "w": "cet",
+     "t": 9.31
+    },
+    {
+     "w": "enfant",
+     "t": 9.41
+    },
+    {
+     "w": "en",
+     "t": 9.65
+    },
+    {
+     "w": "a",
+     "t": 9.75
+    },
+    {
+     "w": "eu",
+     "t": 9.81
+    },
+    {
+     "w": "besoin.",
+     "t": 9.87
+    }
+   ]
+  },
+  {
+   "id": "03-morgane",
+   "who": "narrateur",
+   "text": "Elle s'appelle Morgane. Vingt-neuf ans. Monitrice de colonie depuis neuf étés. Jugée pour mise en danger d'un enfant, elle risque un an de prison.",
+   "start": 10.53,
+   "dur": 5.322,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.53
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.68
+    },
+    {
+     "w": "Morgane.",
+     "t": 10.83
+    },
+    {
+     "w": "Vingt-neuf",
+     "t": 11.24
+    },
+    {
+     "w": "ans.",
+     "t": 11.65
+    },
+    {
+     "w": "Monitrice",
+     "t": 11.91
+    },
+    {
+     "w": "de",
+     "t": 12.25
+    },
+    {
+     "w": "colonie",
+     "t": 12.33
+    },
+    {
+     "w": "depuis",
+     "t": 12.63
+    },
+    {
+     "w": "neuf",
+     "t": 12.82
+    },
+    {
+     "w": "étés.",
+     "t": 13.01
+    },
+    {
+     "w": "Jugée",
+     "t": 13.37
+    },
+    {
+     "w": "pour",
+     "t": 13.65
+    },
+    {
+     "w": "mise",
+     "t": 13.77
+    },
+    {
+     "w": "en",
+     "t": 13.91
+    },
+    {
+     "w": "danger",
+     "t": 13.99
+    },
+    {
+     "w": "d'un",
+     "t": 14.14
+    },
+    {
+     "w": "enfant,",
+     "t": 14.29
+    },
+    {
+     "w": "elle",
+     "t": 14.81
+    },
+    {
+     "w": "risque",
+     "t": 14.87
+    },
+    {
+     "w": "un",
+     "t": 15.07
+    },
+    {
+     "w": "an",
+     "t": 15.27
+    },
+    {
+     "w": "de",
+     "t": 15.39
+    },
+    {
+     "w": "prison.",
+     "t": 15.45
+    }
+   ]
+  },
+  {
+   "id": "04-lucas",
+   "who": "procureur",
+   "text": "Ce stylo, c'était celui de Lucas, neuf ans. Allergique aux cacahuètes. Sur sa trousse, son nom, en gros, au feutre.",
+   "start": 16.102,
+   "dur": 5.46,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 16.102
+    },
+    {
+     "w": "stylo,",
+     "t": 16.242
+    },
+    {
+     "w": "c'était",
+     "t": 16.602
+    },
+    {
+     "w": "celui",
+     "t": 16.962
+    },
+    {
+     "w": "de",
+     "t": 17.162
+    },
+    {
+     "w": "Lucas,",
+     "t": 17.452
+    },
+    {
+     "w": "neuf",
+     "t": 17.742
+    },
+    {
+     "w": "ans.",
+     "t": 18.032
+    },
+    {
+     "w": "Allergique",
+     "t": 18.322
+    },
+    {
+     "w": "aux",
+     "t": 18.675
+    },
+    {
+     "w": "cacahuètes.",
+     "t": 19.029
+    },
+    {
+     "w": "Sur",
+     "t": 19.382
+    },
+    {
+     "w": "sa",
+     "t": 19.442
+    },
+    {
+     "w": "trousse,",
+     "t": 19.582
+    },
+    {
+     "w": "son",
+     "t": 20.082
+    },
+    {
+     "w": "nom,",
+     "t": 20.242
+    },
+    {
+     "w": "en",
+     "t": 20.522
+    },
+    {
+     "w": "gros,",
+     "t": 20.662
+    },
+    {
+     "w": "au",
+     "t": 21.002
+    },
+    {
+     "w": "feutre.",
+     "t": 21.122
+    }
+   ]
+  },
+  {
+   "id": "05-jade",
+   "who": "avocate",
+   "text": "Et Jade, huit ans, avait la gorge qui gonflait. Son stylo à elle était resté au camp, à vingt minutes. Les pompiers, à trente-cinq.",
+   "start": 21.812,
+   "dur": 5.38,
+   "words": [
+    {
+     "w": "Et",
+     "t": 21.812
+    },
+    {
+     "w": "Jade,",
+     "t": 21.932
+    },
+    {
+     "w": "huit",
+     "t": 22.222
+    },
+    {
+     "w": "ans,",
+     "t": 22.512
+    },
+    {
+     "w": "avait",
+     "t": 22.932
+    },
+    {
+     "w": "la",
+     "t": 23.052
+    },
+    {
+     "w": "gorge",
+     "t": 23.192
+    },
+    {
+     "w": "qui",
+     "t": 23.412
+    },
+    {
+     "w": "gonflait.",
+     "t": 23.532
+    },
+    {
+     "w": "Son",
+     "t": 23.992
+    },
+    {
+     "w": "stylo",
+     "t": 24.112
+    },
+    {
+     "w": "à",
+     "t": 24.392
+    },
+    {
+     "w": "elle",
+     "t": 24.492
+    },
+    {
+     "w": "était",
+     "t": 24.612
+    },
+    {
+     "w": "resté",
+     "t": 24.732
+    },
+    {
+     "w": "au",
+     "t": 25.012
+    },
+    {
+     "w": "camp,",
+     "t": 25.092
+    },
+    {
+     "w": "à",
+     "t": 25.352
+    },
+    {
+     "w": "vingt",
+     "t": 25.472
+    },
+    {
+     "w": "minutes.",
+     "t": 25.592
+    },
+    {
+     "w": "Les",
+     "t": 26.012
+    },
+    {
+     "w": "pompiers,",
+     "t": 26.072
+    },
+    {
+     "w": "à",
+     "t": 26.532
+    },
+    {
+     "w": "trente-cinq.",
+     "t": 26.877
+    }
+   ]
+  },
+  {
+   "id": "06-diner",
+   "who": "procureur",
+   "text": "À dix-neuf heures, au dîner, une sauce aux cacahuètes. Lucas étouffe. On ouvre sa trousse : le stylo est vide.",
+   "start": 27.442,
+   "dur": 5.09,
+   "words": [
+    {
+     "w": "À",
+     "t": 27.442
+    },
+    {
+     "w": "dix-neuf",
+     "t": 27.712
+    },
+    {
+     "w": "heures,",
+     "t": 27.992
+    },
+    {
+     "w": "au",
+     "t": 28.272
+    },
+    {
+     "w": "dîner,",
+     "t": 28.352
+    },
+    {
+     "w": "une",
+     "t": 28.812
+    },
+    {
+     "w": "sauce",
+     "t": 28.932
+    },
+    {
+     "w": "aux",
+     "t": 29.132
+    },
+    {
+     "w": "cacahuètes.",
+     "t": 29.272
+    },
+    {
+     "w": "Lucas",
+     "t": 29.872
+    },
+    {
+     "w": "étouffe.",
+     "t": 30.072
+    },
+    {
+     "w": "On",
+     "t": 30.772
+    },
+    {
+     "w": "ouvre",
+     "t": 30.852
+    },
+    {
+     "w": "sa",
+     "t": 31.112
+    },
+    {
+     "w": "trousse :",
+     "t": 31.212
+    },
+    {
+     "w": "le",
+     "t": 31.672
+    },
+    {
+     "w": "stylo",
+     "t": 31.732
+    },
+    {
+     "w": "est",
+     "t": 32.052
+    },
+    {
+     "w": "vide.",
+     "t": 32.152
+    }
+   ]
+  },
+  {
+   "id": "07-course",
+   "who": "avocate",
+   "text": "Vide ? Et c'est Morgane qui a couru chercher celui de Jade. Huit minutes aller-retour. Lucas l'a eu à temps.",
+   "start": 32.782,
+   "dur": 3.97,
+   "words": [
+    {
+     "w": "Vide ?",
+     "t": 32.782
+    },
+    {
+     "w": "Et",
+     "t": 33.202
+    },
+    {
+     "w": "c'est",
+     "t": 33.395
+    },
+    {
+     "w": "Morgane",
+     "t": 33.589
+    },
+    {
+     "w": "qui",
+     "t": 33.782
+    },
+    {
+     "w": "a",
+     "t": 33.822
+    },
+    {
+     "w": "couru",
+     "t": 33.902
+    },
+    {
+     "w": "chercher",
+     "t": 34.122
+    },
+    {
+     "w": "celui",
+     "t": 34.242
+    },
+    {
+     "w": "de",
+     "t": 34.522
+    },
+    {
+     "w": "Jade.",
+     "t": 34.642
+    },
+    {
+     "w": "Huit",
+     "t": 34.912
+    },
+    {
+     "w": "minutes",
+     "t": 35.182
+    },
+    {
+     "w": "aller-retour.",
+     "t": 35.477
+    },
+    {
+     "w": "Lucas",
+     "t": 35.772
+    },
+    {
+     "w": "l'a",
+     "t": 36.067
+    },
+    {
+     "w": "eu",
+     "t": 36.362
+    },
+    {
+     "w": "à",
+     "t": 36.422
+    },
+    {
+     "w": "temps.",
+     "t": 36.522
+    }
+   ]
+  },
+  {
+   "id": "08-rea",
+   "who": "procureur",
+   "text": "Huit minutes à étouffer. Deux nuits en réanimation. Sa mère le dit : il a encore peur de manger.",
+   "start": 37.002,
+   "dur": 4.38,
+   "words": [
+    {
+     "w": "Huit",
+     "t": 37.002
+    },
+    {
+     "w": "minutes",
+     "t": 37.242
+    },
+    {
+     "w": "à",
+     "t": 37.422
+    },
+    {
+     "w": "étouffer.",
+     "t": 37.852
+    },
+    {
+     "w": "Deux",
+     "t": 38.282
+    },
+    {
+     "w": "nuits",
+     "t": 38.402
+    },
+    {
+     "w": "en",
+     "t": 38.662
+    },
+    {
+     "w": "réanimation.",
+     "t": 38.762
+    },
+    {
+     "w": "Sa",
+     "t": 39.442
+    },
+    {
+     "w": "mère",
+     "t": 39.582
+    },
+    {
+     "w": "le",
+     "t": 39.722
+    },
+    {
+     "w": "dit :",
+     "t": 39.842
+    },
+    {
+     "w": "il",
+     "t": 40.202
+    },
+    {
+     "w": "a",
+     "t": 40.282
+    },
+    {
+     "w": "encore",
+     "t": 40.362
+    },
+    {
+     "w": "peur",
+     "t": 40.502
+    },
+    {
+     "w": "de",
+     "t": 40.802
+    },
+    {
+     "w": "manger.",
+     "t": 40.922
+    }
+   ]
+  },
+  {
+   "id": "09-mail",
+   "who": "avocate",
+   "text": "En juin, elle avait demandé un stylo de secours pour les sorties. Par mail. Réponse de la colo : « trop cher ».",
+   "start": 41.632,
+   "dur": 4.09,
+   "words": [
+    {
+     "w": "En",
+     "t": 41.632
+    },
+    {
+     "w": "juin,",
+     "t": 41.752
+    },
+    {
+     "w": "elle",
+     "t": 42.152
+    },
+    {
+     "w": "avait",
+     "t": 42.232
+    },
+    {
+     "w": "demandé",
+     "t": 42.352
+    },
+    {
+     "w": "un",
+     "t": 42.572
+    },
+    {
+     "w": "stylo",
+     "t": 42.692
+    },
+    {
+     "w": "de",
+     "t": 42.952
+    },
+    {
+     "w": "secours",
+     "t": 43.032
+    },
+    {
+     "w": "pour",
+     "t": 43.332
+    },
+    {
+     "w": "les",
+     "t": 43.432
+    },
+    {
+     "w": "sorties.",
+     "t": 43.512
+    },
+    {
+     "w": "Par",
+     "t": 43.892
+    },
+    {
+     "w": "mail.",
+     "t": 43.992
+    },
+    {
+     "w": "Réponse",
+     "t": 44.412
+    },
+    {
+     "w": "de",
+     "t": 44.652
+    },
+    {
+     "w": "la",
+     "t": 44.752
+    },
+    {
+     "w": "colo : «",
+     "t": 44.832
+    },
+    {
+     "w": "trop",
+     "t": 45.152
+    },
+    {
+     "w": "cher ».",
+     "t": 45.292
+    }
+   ]
+  },
+  {
+   "id": "10-taire",
+   "who": "procureur",
+   "text": "Elle pouvait le dire. Un mot au directeur, et on rachetait un stylo dans l'après-midi. Elle a choisi de se taire.",
+   "start": 45.972,
+   "dur": 4.29,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 45.972
+    },
+    {
+     "w": "pouvait",
+     "t": 46.112
+    },
+    {
+     "w": "le",
+     "t": 46.292
+    },
+    {
+     "w": "dire.",
+     "t": 46.412
+    },
+    {
+     "w": "Un",
+     "t": 46.812
+    },
+    {
+     "w": "mot",
+     "t": 46.932
+    },
+    {
+     "w": "au",
+     "t": 47.092
+    },
+    {
+     "w": "directeur,",
+     "t": 47.192
+    },
+    {
+     "w": "et",
+     "t": 47.832
+    },
+    {
+     "w": "on",
+     "t": 47.852
+    },
+    {
+     "w": "rachetait",
+     "t": 47.932
+    },
+    {
+     "w": "un",
+     "t": 48.212
+    },
+    {
+     "w": "stylo",
+     "t": 48.252
+    },
+    {
+     "w": "dans",
+     "t": 48.552
+    },
+    {
+     "w": "l'après-midi.",
+     "t": 48.862
+    },
+    {
+     "w": "Elle",
+     "t": 49.172
+    },
+    {
+     "w": "a",
+     "t": 49.272
+    },
+    {
+     "w": "choisi",
+     "t": 49.352
+    },
+    {
+     "w": "de",
+     "t": 49.632
+    },
+    {
+     "w": "se",
+     "t": 49.732
+    },
+    {
+     "w": "taire.",
+     "t": 49.852
+    }
+   ]
+  },
+  {
+   "id": "11-medecin",
+   "who": "avocate",
+   "text": "Se taire ? Elle avait peur d'être renvoyée. Et le médecin des pompiers l'a écrit : « sans adrénaline, Jade mourait ».",
+   "start": 50.512,
+   "dur": 4.33,
+   "words": [
+    {
+     "w": "Se",
+     "t": 50.685
+    },
+    {
+     "w": "taire ?",
+     "t": 50.859
+    },
+    {
+     "w": "Elle",
+     "t": 51.032
+    },
+    {
+     "w": "avait",
+     "t": 51.132
+    },
+    {
+     "w": "peur",
+     "t": 51.272
+    },
+    {
+     "w": "d'être",
+     "t": 51.442
+    },
+    {
+     "w": "renvoyée.",
+     "t": 51.612
+    },
+    {
+     "w": "Et",
+     "t": 52.172
+    },
+    {
+     "w": "le",
+     "t": 52.192
+    },
+    {
+     "w": "médecin",
+     "t": 52.292
+    },
+    {
+     "w": "des",
+     "t": 52.512
+    },
+    {
+     "w": "pompiers",
+     "t": 52.572
+    },
+    {
+     "w": "l'a",
+     "t": 52.752
+    },
+    {
+     "w": "écrit : «",
+     "t": 52.932
+    },
+    {
+     "w": "sans",
+     "t": 53.292
+    },
+    {
+     "w": "adrénaline,",
+     "t": 53.452
+    },
+    {
+     "w": "Jade",
+     "t": 54.152
+    },
+    {
+     "w": "mourait ».",
+     "t": 54.332
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un stylo vide. Un enfant qui étouffe. Je requiers six mois avec sursis.",
+   "start": 55.092,
+   "dur": 3.35,
+   "words": [
+    {
+     "w": "Un",
+     "t": 55.092
+    },
+    {
+     "w": "stylo",
+     "t": 55.332
+    },
+    {
+     "w": "vide.",
+     "t": 55.572
+    },
+    {
+     "w": "Un",
+     "t": 55.952
+    },
+    {
+     "w": "enfant",
+     "t": 56.032
+    },
+    {
+     "w": "qui",
+     "t": 56.272
+    },
+    {
+     "w": "étouffe.",
+     "t": 56.472
+    },
+    {
+     "w": "Je",
+     "t": 56.932
+    },
+    {
+     "w": "requiers",
+     "t": 57.142
+    },
+    {
+     "w": "six",
+     "t": 57.352
+    },
+    {
+     "w": "mois",
+     "t": 57.532
+    },
+    {
+     "w": "avec",
+     "t": 57.712
+    },
+    {
+     "w": "sursis.",
+     "t": 57.952
+    }
+   ]
+  },
+  {
+   "id": "13-vivants",
+   "who": "avocate",
+   "text": "Six mois avec sursis… pour deux enfants qui sont rentrés de colo vivants.",
+   "start": 58.692,
+   "dur": 3.8,
+   "words": [
+    {
+     "w": "Six",
+     "t": 58.842
+    },
+    {
+     "w": "mois",
+     "t": 58.992
+    },
+    {
+     "w": "avec",
+     "t": 59.132
+    },
+    {
+     "w": "sursis…",
+     "t": 59.312
+    },
+    {
+     "w": "pour",
+     "t": 59.752
+    },
+    {
+     "w": "deux",
+     "t": 60.112
+    },
+    {
+     "w": "enfants",
+     "t": 60.472
+    },
+    {
+     "w": "qui",
+     "t": 60.812
+    },
+    {
+     "w": "sont",
+     "t": 60.972
+    },
+    {
+     "w": "rentrés",
+     "t": 61.112
+    },
+    {
+     "w": "de",
+     "t": 61.412
+    },
+    {
+     "w": "colo",
+     "t": 61.612
+    },
+    {
+     "w": "vivants.",
+     "t": 61.812
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 62.742,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 62.742
+    },
+    {
+     "w": "es",
+     "t": 62.882
+    },
+    {
+     "w": "le",
+     "t": 62.962
+    },
+    {
+     "w": "juré.",
+     "t": 63.042
+    },
+    {
+     "w": "Coupable…",
+     "t": 63.482
+    },
+    {
+     "w": "ou",
+     "t": 63.802
+    },
+    {
+     "w": "non",
+     "t": 64.162
+    },
+    {
+     "w": "coupable ?",
+     "t": 64.342
+    },
+    {
+     "w": "Écris",
+     "t": 64.962
+    },
+    {
+     "w": "ton",
+     "t": 65.142
+    },
+    {
+     "w": "verdict",
+     "t": 65.222
+    },
+    {
+     "w": "en",
+     "t": 65.442
+    },
+    {
+     "w": "commentaire,",
+     "t": 65.602
+    },
+    {
+     "w": "et",
+     "t": 66.102
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 66.452
+    },
+    {
+     "w": "le",
+     "t": 66.802
+    },
+    {
+     "w": "verdict",
+     "t": 66.842
+    },
+    {
+     "w": "tombe",
+     "t": 67.122
+    },
+    {
+     "w": "demain.",
+     "t": 67.522
+    }
+   ]
+  }
+ ]
+}

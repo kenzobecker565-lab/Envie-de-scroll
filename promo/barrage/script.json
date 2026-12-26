@@ -1,0 +1,81 @@
+{
+  "_doc": "Fissure : la gardienne d'un barrage arrête la rivière pour sauver une petite fille coincée entre deux rochers, et plonge la vallée dans le noir. Innocente : Louise Morel, 26 ans, qu'on opérait de l'œil.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-menton",
+      "who": "narrateur",
+      "text": "Une petite fille a le pied coincé entre deux rochers. La rivière monte. L'eau lui arrive déjà au menton."
+    },
+    {
+      "id": "02-fissure",
+      "who": "narrateur",
+      "text": "Alors, la gardienne du barrage a arrêté la rivière. Pour en avoir le droit, elle a écrit un mot dans le registre : fissure. C'était faux."
+    },
+    {
+      "id": "03-ingrid",
+      "who": "narrateur",
+      "text": "Elle s'appelle Ingrid. Quarante-cinq ans. Elle garde le barrage depuis vingt ans. Jugée pour faux et blessures, elle risque trois ans de prison."
+    },
+    {
+      "id": "04-noir",
+      "who": "procureur",
+      "text": "Ce barrage, c'est l'électricité de toute la vallée. Elle l'a coupé. Quarante mille personnes dans le noir."
+    },
+    {
+      "id": "05-air",
+      "who": "avocate",
+      "text": "Quarante mille personnes sans lumière. Et Zoé, sept ans, sans air."
+    },
+    {
+      "id": "06-louise",
+      "who": "procureur",
+      "text": "À la clinique, un chirurgien opérait l'œil de Louise Morel. Et tout s'est éteint."
+    },
+    {
+      "id": "07-secours",
+      "who": "avocate",
+      "text": "Une clinique doit avoir un groupe de secours. Le sien était en panne depuis un mois !"
+    },
+    {
+      "id": "08-oeil",
+      "who": "procureur",
+      "text": "Neuf secondes dans le noir. La main a glissé. Louise a vingt-six ans, et elle a perdu un œil."
+    },
+    {
+      "id": "09-bouton",
+      "who": "avocate",
+      "text": "Les pompiers étaient à vingt minutes. Ingrid, elle, était à un bouton."
+    },
+    {
+      "id": "10-regle",
+      "who": "procureur",
+      "text": "Il y a une règle : on appelle, on demande, on attend l'accord. Elle a préféré mentir."
+    },
+    {
+      "id": "11-patienter",
+      "who": "avocate",
+      "text": "Elle a appelé. Deux fois ! On lui a répondu : veuillez patienter."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Un faux mot dans un registre, et une femme ne voit plus que d'un œil. Je requiers un an avec sursis."
+    },
+    {
+      "id": "13-quatre",
+      "who": "avocate",
+      "text": "Quatre minutes. C'est ce qu'il restait à Zoé. Vous auriez patienté, vous ?"
+    },
+    {
+      "id": "14-jury",
+      "gap": 0.65,
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

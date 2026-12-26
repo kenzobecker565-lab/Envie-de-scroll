@@ -1,0 +1,24 @@
+{
+  "_doc": "La vétérinaire : la nuit, les urgences sont fermées ; elle opère un petit garçon sur la table des chiens et le déclare comme un labrador.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "L1V0RmZWRGWzz9B82YSO",
+    "avocate": "wQjKP9DkO6pDLKdaqFn6"
+  },
+  "lines": [
+    {"id": "01-enfant", "who": "narrateur", "text": "Un petit garçon de six ans s'est ouvert le bras. La nuit, les urgences de sa ville sont fermées. Alors sa mère a couru chez la vétérinaire."},
+    {"id": "02-labrador", "who": "narrateur", "text": "Elle l'a opéré sur la table des chiens. Et dans le dossier, elle a écrit : labrador, vingt-deux kilos."},
+    {"id": "03-elsa", "who": "narrateur", "text": "Elle s'appelle Elsa. Quarante et un ans. Vétérinaire depuis quinze ans. Jugée pour exercice illégal de la médecine, elle risque deux ans de prison."},
+    {"id": "04-chien", "who": "procureur", "text": "Elle a déclaré un enfant comme un chien. Pour cacher qu'elle n'avait pas le droit de l'opérer."},
+    {"id": "05-armoire", "who": "avocate", "text": "Pour ouvrir l'armoire ! Sans nom d'animal, impossible de prendre l'anesthésiant."},
+    {"id": "06-oslo", "who": "procureur", "text": "Ce soir-là, elle devait opérer Oslo. Le chien guide de Julie Morel, qui est aveugle. Il est mort dans la salle d'attente."},
+    {"id": "07-mains", "gap": 0.45, "who": "avocate", "text": "Elle avait deux mains. Un chien, et un enfant de six ans. Vous auriez pris lequel ?"},
+    {"id": "08-attente", "who": "procureur", "text": "Sans Oslo, Julie Morel ne sort plus seule. Un nouveau chien guide, c'est deux ans d'attente."},
+    {"id": "09-route", "who": "avocate", "text": "Et les urgences les plus proches ? Une heure dix de route. Le petit tenait vingt minutes."},
+    {"id": "10-appel", "who": "procureur", "text": "Elle n'a même pas appelé les secours. Pas un appel. J'ai ses relevés."},
+    {"id": "11-mere", "who": "avocate", "text": "C'est la mère qui les a appelés. Ils ont mis cinquante minutes. Le bras était déjà recousu."},
+    {"id": "12-requiers", "who": "procureur", "text": "Elle soigne des chiens, pas des enfants. Je requiers un an avec sursis, et l'interdiction d'exercer."},
+    {"id": "13-kilos", "who": "avocate", "text": "Vingt-deux kilos. C'est le poids d'un labrador. C'est aussi le poids de Sacha. Et il est vivant."},
+    {"id": "14-jury", "gap": 0.65, "who": "narrateur", "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "_doc": "« La maîtresse » (affaire fictive). Voix ElevenLabs : Nicolas (narrateur), Dorian (procureur), Imrane (défense), Corinne (accusée). Le champ « plan » vient de promo/plans.js : verifiePlans() refuse deux plans identiques à la suite.",
+  "voices": {
+    "narrateur": { "name": "narrateur", "file": "media/narrateur.wav" },
+    "procureur": { "name": "procureur", "file": "media/procureur.wav" },
+    "avocate":   { "name": "avocate",   "file": "media/avocate.wav" },
+    "accusee":   { "name": "accusee",   "file": "media/accusee.wav" }
+  },
+  "lines": [
+    { "id": "01-tongs",    "who": "narrateur", "text": "En janvier, un enfant est arrivé à l'école en tongs. Sa maîtresse lui a acheté des bottes." },
+    { "id": "02-caisse",   "who": "narrateur", "text": "Puis un manteau. Puis des gants. Puis la même chose pour trois autres. Sept cent quarante euros, pris dans la caisse de la classe.", "gap": 0.3 },
+    { "id": "03-pascale",  "who": "narrateur", "text": "Elle s'appelle Pascale. Quarante-trois ans. Institutrice depuis dix-neuf ans. Aujourd'hui, elle est jugée pour vol.", "gap": 0.55 },
+    { "id": "04-parents",  "who": "procureur", "text": "Cette caisse, ce sont les parents qui la remplissent. Deux euros par semaine. Pendant trois ans.", "gap": 0.6, "plan": "piece" },
+    { "id": "05-janvier",  "who": "avocate",   "text": "Un enfant de six ans. En tongs. Au mois de janvier. Dans une cour de récréation.", "gap": 0.35, "plan": "coteD" },
+    { "id": "06-voyage",   "who": "procureur", "text": "Au mois de juin, le voyage scolaire a été annulé. Vingt-huit enfants ne sont pas partis.", "gap": 0.35, "plan": "face" },
+    { "id": "07-chaud",    "who": "avocate",   "text": "Vingt-huit enfants ont raté un car. Quatre enfants ont passé l'hiver au chaud.", "gap": 0.35, "plan": "serre" },
+    { "id": "08-demander", "who": "procureur", "text": "Madame, vous avez pris cet argent sans demander à personne.", "gap": 0.45, "plan": "coteG" },
+    { "id": "09-oui",      "who": "accusee",   "text": "Oui.", "gap": 0.3, "plan": "box" },
+    { "id": "10-votre",    "who": "procureur", "text": "Vous saviez que ce n'était pas le vôtre.", "gap": 0.3, "plan": "coteG" },
+    { "id": "11-savais",   "who": "accusee",   "text": "Je le savais.", "gap": 0.3, "plan": "box" },
+    { "id": "12-directrice","who": "procureur","text": "Alors pourquoi ne pas avoir prévenu la directrice ?", "gap": 0.35, "plan": "coteG" },
+    { "id": "13-dossier",  "who": "accusee",   "text": "Je l'ai prévenue. Elle m'a dit qu'il fallait monter un dossier. Que ça prenait six semaines.", "gap": 0.3, "plan": "box" },
+    { "id": "14-qui",      "who": "procureur", "text": "Et les vingt-huit autres ? Qui a décidé qu'ils ne partiraient pas ?", "gap": 0.45, "plan": "face" },
+    { "id": "15-moi",      "who": "accusee",   "text": "Personne. Moi.", "gap": 0.35, "plan": "serre" },
+    { "id": "16-peine",    "who": "procureur", "text": "La loi ne fait pas de différence. Trois ans de prison. Quarante-cinq mille euros.", "gap": 0.5, "plan": "piece" },
+    { "id": "17-absences", "who": "avocate",   "text": "L'hiver d'avant, Gabin avait manqué trente et un jours d'école. Cet hiver : zéro.", "gap": 0.4, "plan": "coteD" },
+    { "id": "18-jury",     "who": "narrateur", "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi : une nouvelle affaire chaque jour à midi trente.", "gap": 0.6 }
+  ]
+}

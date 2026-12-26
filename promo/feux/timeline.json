@@ -1,0 +1,1132 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 69.46,
+ "lines": [
+  {
+   "id": "01-feux",
+   "who": "narrateur",
+   "text": "Un petit garçon s'étouffe à l'arrière d'une voiture. Et jusqu'à l'hôpital, il y a quatorze feux rouges.",
+   "start": 0.25,
+   "dur": 4.28,
+   "words": [
+    {
+     "w": "Un",
+     "t": 0.25
+    },
+    {
+     "w": "petit",
+     "t": 0.39
+    },
+    {
+     "w": "garçon",
+     "t": 0.55
+    },
+    {
+     "w": "s'étouffe",
+     "t": 0.95
+    },
+    {
+     "w": "à",
+     "t": 1.35
+    },
+    {
+     "w": "l'arrière",
+     "t": 1.49
+    },
+    {
+     "w": "d'une",
+     "t": 1.63
+    },
+    {
+     "w": "voiture.",
+     "t": 1.77
+    },
+    {
+     "w": "Et",
+     "t": 2.05
+    },
+    {
+     "w": "jusqu'à",
+     "t": 2.39
+    },
+    {
+     "w": "l'hôpital,",
+     "t": 2.73
+    },
+    {
+     "w": "il",
+     "t": 3.07
+    },
+    {
+     "w": "y",
+     "t": 3.37
+    },
+    {
+     "w": "a",
+     "t": 3.43
+    },
+    {
+     "w": "quatorze",
+     "t": 3.63
+    },
+    {
+     "w": "feux",
+     "t": 3.83
+    },
+    {
+     "w": "rouges.",
+     "t": 4.15
+    }
+   ]
+  },
+  {
+   "id": "02-convoi",
+   "who": "narrateur",
+   "text": "Alors la femme qui contrôle les feux de la ville les a tous mis au vert. Sur l'ordinateur, elle a tapé : convoi du président.",
+   "start": 4.78,
+   "dur": 5.04,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 4.78
+    },
+    {
+     "w": "la",
+     "t": 4.92
+    },
+    {
+     "w": "femme",
+     "t": 5.08
+    },
+    {
+     "w": "qui",
+     "t": 5.22
+    },
+    {
+     "w": "contrôle",
+     "t": 5.38
+    },
+    {
+     "w": "les",
+     "t": 5.64
+    },
+    {
+     "w": "feux",
+     "t": 5.78
+    },
+    {
+     "w": "de",
+     "t": 5.94
+    },
+    {
+     "w": "la",
+     "t": 5.96
+    },
+    {
+     "w": "ville",
+     "t": 6.06
+    },
+    {
+     "w": "les",
+     "t": 6.24
+    },
+    {
+     "w": "a",
+     "t": 6.5
+    },
+    {
+     "w": "tous",
+     "t": 6.64
+    },
+    {
+     "w": "mis",
+     "t": 6.78
+    },
+    {
+     "w": "au",
+     "t": 7.02
+    },
+    {
+     "w": "vert.",
+     "t": 7.27
+    },
+    {
+     "w": "Sur",
+     "t": 7.52
+    },
+    {
+     "w": "l'ordinateur,",
+     "t": 7.88
+    },
+    {
+     "w": "elle",
+     "t": 8.24
+    },
+    {
+     "w": "a",
+     "t": 8.32
+    },
+    {
+     "w": "tapé :",
+     "t": 8.4
+    },
+    {
+     "w": "convoi",
+     "t": 8.7
+    },
+    {
+     "w": "du",
+     "t": 9.18
+    },
+    {
+     "w": "président.",
+     "t": 9.28
+    }
+   ]
+  },
+  {
+   "id": "03-estelle",
+   "who": "narrateur",
+   "text": "Elle s'appelle Estelle. Trente-six ans. Elle règle les feux de la ville depuis neuf ans. Jugée pour blessures involontaires, elle risque deux ans de prison.",
+   "start": 10.07,
+   "dur": 5.6,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.07
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.16
+    },
+    {
+     "w": "Estelle.",
+     "t": 10.43
+    },
+    {
+     "w": "Trente-six",
+     "t": 10.87
+    },
+    {
+     "w": "ans.",
+     "t": 11.31
+    },
+    {
+     "w": "Elle",
+     "t": 11.67
+    },
+    {
+     "w": "règle",
+     "t": 11.67
+    },
+    {
+     "w": "les",
+     "t": 11.89
+    },
+    {
+     "w": "feux",
+     "t": 12.03
+    },
+    {
+     "w": "de",
+     "t": 12.21
+    },
+    {
+     "w": "la",
+     "t": 12.21
+    },
+    {
+     "w": "ville",
+     "t": 12.29
+    },
+    {
+     "w": "depuis",
+     "t": 12.41
+    },
+    {
+     "w": "neuf",
+     "t": 12.63
+    },
+    {
+     "w": "ans.",
+     "t": 12.85
+    },
+    {
+     "w": "Jugée",
+     "t": 13.12
+    },
+    {
+     "w": "pour",
+     "t": 13.39
+    },
+    {
+     "w": "blessures",
+     "t": 13.51
+    },
+    {
+     "w": "involontaires,",
+     "t": 13.79
+    },
+    {
+     "w": "elle",
+     "t": 14.49
+    },
+    {
+     "w": "risque",
+     "t": 14.57
+    },
+    {
+     "w": "deux",
+     "t": 14.83
+    },
+    {
+     "w": "ans",
+     "t": 15.09
+    },
+    {
+     "w": "de",
+     "t": 15.19
+    },
+    {
+     "w": "prison.",
+     "t": 15.25
+    }
+   ]
+  },
+  {
+   "id": "04-menti",
+   "who": "procureur",
+   "text": "Il n'y avait aucun président. Elle a menti, pour ouvrir une route réservée aux convois officiels.",
+   "start": 15.92,
+   "dur": 4.34,
+   "words": [
+    {
+     "w": "Il",
+     "t": 15.92
+    },
+    {
+     "w": "n'y",
+     "t": 16.06
+    },
+    {
+     "w": "avait",
+     "t": 16.2
+    },
+    {
+     "w": "aucun",
+     "t": 16.3
+    },
+    {
+     "w": "président.",
+     "t": 16.66
+    },
+    {
+     "w": "Elle",
+     "t": 17.32
+    },
+    {
+     "w": "a",
+     "t": 17.44
+    },
+    {
+     "w": "menti,",
+     "t": 17.54
+    },
+    {
+     "w": "pour",
+     "t": 17.9
+    },
+    {
+     "w": "ouvrir",
+     "t": 18.14
+    },
+    {
+     "w": "une",
+     "t": 18.42
+    },
+    {
+     "w": "route",
+     "t": 18.56
+    },
+    {
+     "w": "réservée",
+     "t": 18.74
+    },
+    {
+     "w": "aux",
+     "t": 19.2
+    },
+    {
+     "w": "convois",
+     "t": 19.66
+    },
+    {
+     "w": "officiels.",
+     "t": 20.119
+    }
+   ]
+  },
+  {
+   "id": "05-guepe",
+   "who": "avocate",
+   "text": "Aucun président, non. Un enfant de cinq ans, piqué par une guêpe. Sa gorge se fermait.",
+   "start": 20.51,
+   "dur": 4.13,
+   "words": [
+    {
+     "w": "Aucun",
+     "t": 20.51
+    },
+    {
+     "w": "président,",
+     "t": 20.77
+    },
+    {
+     "w": "non.",
+     "t": 21.39
+    },
+    {
+     "w": "Un",
+     "t": 21.65
+    },
+    {
+     "w": "enfant",
+     "t": 21.73
+    },
+    {
+     "w": "de",
+     "t": 21.95
+    },
+    {
+     "w": "cinq",
+     "t": 22.13
+    },
+    {
+     "w": "ans,",
+     "t": 22.31
+    },
+    {
+     "w": "piqué",
+     "t": 22.61
+    },
+    {
+     "w": "par",
+     "t": 22.87
+    },
+    {
+     "w": "une",
+     "t": 23.03
+    },
+    {
+     "w": "guêpe.",
+     "t": 23.15
+    },
+    {
+     "w": "Sa",
+     "t": 23.63
+    },
+    {
+     "w": "gorge",
+     "t": 23.75
+    },
+    {
+     "w": "se",
+     "t": 23.97
+    },
+    {
+     "w": "fermait.",
+     "t": 24.17
+    }
+   ]
+  },
+  {
+   "id": "06-theo",
+   "who": "procureur",
+   "text": "Pour un vrai convoi, la police bloque chaque carrefour. Là, personne. Et au neuvième feu, il y avait Théo Lambert, à vélo.",
+   "start": 24.89,
+   "dur": 5.71,
+   "words": [
+    {
+     "w": "Pour",
+     "t": 24.89
+    },
+    {
+     "w": "un",
+     "t": 25.01
+    },
+    {
+     "w": "vrai",
+     "t": 25.15
+    },
+    {
+     "w": "convoi,",
+     "t": 25.29
+    },
+    {
+     "w": "la",
+     "t": 25.87
+    },
+    {
+     "w": "police",
+     "t": 25.99
+    },
+    {
+     "w": "bloque",
+     "t": 26.19
+    },
+    {
+     "w": "chaque",
+     "t": 26.49
+    },
+    {
+     "w": "carrefour.",
+     "t": 26.71
+    },
+    {
+     "w": "Là,",
+     "t": 27.31
+    },
+    {
+     "w": "personne.",
+     "t": 27.65
+    },
+    {
+     "w": "Et",
+     "t": 28.19
+    },
+    {
+     "w": "au",
+     "t": 28.25
+    },
+    {
+     "w": "neuvième",
+     "t": 28.46
+    },
+    {
+     "w": "feu,",
+     "t": 28.67
+    },
+    {
+     "w": "il",
+     "t": 29.09
+    },
+    {
+     "w": "y",
+     "t": 29.15
+    },
+    {
+     "w": "avait",
+     "t": 29.23
+    },
+    {
+     "w": "Théo",
+     "t": 29.33
+    },
+    {
+     "w": "Lambert,",
+     "t": 29.61
+    },
+    {
+     "w": "à",
+     "t": 30.15
+    },
+    {
+     "w": "vélo.",
+     "t": 30.25
+    }
+   ]
+  },
+  {
+   "id": "07-camion",
+   "who": "avocate",
+   "text": "Le camion qui l'a renversé a grillé un feu rouge. Rouge depuis quatre secondes !",
+   "start": 30.85,
+   "dur": 3.69,
+   "words": [
+    {
+     "w": "Le",
+     "t": 30.85
+    },
+    {
+     "w": "camion",
+     "t": 31.01
+    },
+    {
+     "w": "qui",
+     "t": 31.17
+    },
+    {
+     "w": "l'a",
+     "t": 31.33
+    },
+    {
+     "w": "renversé",
+     "t": 31.49
+    },
+    {
+     "w": "a",
+     "t": 31.95
+    },
+    {
+     "w": "grillé",
+     "t": 32.09
+    },
+    {
+     "w": "un",
+     "t": 32.41
+    },
+    {
+     "w": "feu",
+     "t": 32.45
+    },
+    {
+     "w": "rouge.",
+     "t": 32.59
+    },
+    {
+     "w": "Rouge",
+     "t": 32.97
+    },
+    {
+     "w": "depuis",
+     "t": 33.29
+    },
+    {
+     "w": "quatre",
+     "t": 33.57
+    },
+    {
+     "w": "secondes !",
+     "t": 33.85
+    }
+   ]
+  },
+  {
+   "id": "08-orange",
+   "who": "procureur",
+   "text": "Rouge d'un coup ! Sans orange. C'est elle qui l'avait coupé. Théo a la jambe brisée en trois.",
+   "start": 34.79,
+   "dur": 4.19,
+   "words": [
+    {
+     "w": "Rouge",
+     "t": 34.79
+    },
+    {
+     "w": "d'un",
+     "t": 34.93
+    },
+    {
+     "w": "coup !",
+     "t": 35.3
+    },
+    {
+     "w": "Sans",
+     "t": 35.7
+    },
+    {
+     "w": "orange.",
+     "t": 35.82
+    },
+    {
+     "w": "C'est",
+     "t": 36.068
+    },
+    {
+     "w": "elle",
+     "t": 36.316
+    },
+    {
+     "w": "qui",
+     "t": 36.564
+    },
+    {
+     "w": "l'avait",
+     "t": 36.812
+    },
+    {
+     "w": "coupé.",
+     "t": 37.06
+    },
+    {
+     "w": "Théo",
+     "t": 37.48
+    },
+    {
+     "w": "a",
+     "t": 37.74
+    },
+    {
+     "w": "la",
+     "t": 37.84
+    },
+    {
+     "w": "jambe",
+     "t": 37.9
+    },
+    {
+     "w": "brisée",
+     "t": 38.18
+    },
+    {
+     "w": "en",
+     "t": 38.44
+    },
+    {
+     "w": "trois.",
+     "t": 38.56
+    }
+   ]
+  },
+  {
+   "id": "09-minutes",
+   "who": "avocate",
+   "text": "Avec les bouchons, l'hôpital était à vingt-six minutes. Avec les feux verts, à six. À dix, il était mort.",
+   "start": 39.23,
+   "dur": 4.9,
+   "words": [
+    {
+     "w": "Avec",
+     "t": 39.23
+    },
+    {
+     "w": "les",
+     "t": 39.42
+    },
+    {
+     "w": "bouchons,",
+     "t": 39.56
+    },
+    {
+     "w": "l'hôpital",
+     "t": 40.02
+    },
+    {
+     "w": "était",
+     "t": 40.48
+    },
+    {
+     "w": "à",
+     "t": 40.6
+    },
+    {
+     "w": "vingt-six",
+     "t": 40.8
+    },
+    {
+     "w": "minutes.",
+     "t": 41.0
+    },
+    {
+     "w": "Avec",
+     "t": 41.52
+    },
+    {
+     "w": "les",
+     "t": 41.68
+    },
+    {
+     "w": "feux",
+     "t": 41.82
+    },
+    {
+     "w": "verts,",
+     "t": 42.0
+    },
+    {
+     "w": "à",
+     "t": 42.36
+    },
+    {
+     "w": "six.",
+     "t": 42.64
+    },
+    {
+     "w": "À",
+     "t": 42.92
+    },
+    {
+     "w": "dix,",
+     "t": 43.21
+    },
+    {
+     "w": "il",
+     "t": 43.5
+    },
+    {
+     "w": "était",
+     "t": 43.58
+    },
+    {
+     "w": "mort.",
+     "t": 43.72
+    }
+   ]
+  },
+  {
+   "id": "10-image",
+   "who": "procureur",
+   "text": "Elle n'avait qu'une image, sans le son. Elle ne savait même pas ce qu'avait cet enfant.",
+   "start": 44.38,
+   "dur": 3.55,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 44.38
+    },
+    {
+     "w": "n'avait",
+     "t": 44.403
+    },
+    {
+     "w": "qu'une",
+     "t": 44.697
+    },
+    {
+     "w": "image,",
+     "t": 44.99
+    },
+    {
+     "w": "sans",
+     "t": 45.51
+    },
+    {
+     "w": "le",
+     "t": 45.71
+    },
+    {
+     "w": "son.",
+     "t": 45.83
+    },
+    {
+     "w": "Elle",
+     "t": 46.19
+    },
+    {
+     "w": "ne",
+     "t": 46.27
+    },
+    {
+     "w": "savait",
+     "t": 46.37
+    },
+    {
+     "w": "même",
+     "t": 46.63
+    },
+    {
+     "w": "pas",
+     "t": 46.75
+    },
+    {
+     "w": "ce",
+     "t": 47.01
+    },
+    {
+     "w": "qu'avait",
+     "t": 47.16
+    },
+    {
+     "w": "cet",
+     "t": 47.31
+    },
+    {
+     "w": "enfant.",
+     "t": 47.49
+    }
+   ]
+  },
+  {
+   "id": "11-camera",
+   "who": "avocate",
+   "text": "Sa mère l'a porté devant la caméra, à bout de bras. L'ambulance, elle, était bloquée derrière.",
+   "start": 48.18,
+   "dur": 4.09,
+   "words": [
+    {
+     "w": "Sa",
+     "t": 48.18
+    },
+    {
+     "w": "mère",
+     "t": 48.34
+    },
+    {
+     "w": "l'a",
+     "t": 48.52
+    },
+    {
+     "w": "porté",
+     "t": 48.7
+    },
+    {
+     "w": "devant",
+     "t": 48.88
+    },
+    {
+     "w": "la",
+     "t": 49.02
+    },
+    {
+     "w": "caméra,",
+     "t": 49.14
+    },
+    {
+     "w": "à",
+     "t": 49.72
+    },
+    {
+     "w": "bout",
+     "t": 49.78
+    },
+    {
+     "w": "de",
+     "t": 49.94
+    },
+    {
+     "w": "bras.",
+     "t": 50.06
+    },
+    {
+     "w": "L'ambulance,",
+     "t": 50.49
+    },
+    {
+     "w": "elle,",
+     "t": 50.92
+    },
+    {
+     "w": "était",
+     "t": 51.38
+    },
+    {
+     "w": "bloquée",
+     "t": 51.5
+    },
+    {
+     "w": "derrière.",
+     "t": 51.8
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Théo allait devenir pompier. Il ne courra plus jamais. Je requiers un an avec sursis.",
+   "start": 52.52,
+   "dur": 3.95,
+   "words": [
+    {
+     "w": "Théo",
+     "t": 52.52
+    },
+    {
+     "w": "allait",
+     "t": 52.78
+    },
+    {
+     "w": "devenir",
+     "t": 52.98
+    },
+    {
+     "w": "pompier.",
+     "t": 53.18
+    },
+    {
+     "w": "Il",
+     "t": 53.88
+    },
+    {
+     "w": "ne",
+     "t": 53.9
+    },
+    {
+     "w": "courra",
+     "t": 54.04
+    },
+    {
+     "w": "plus",
+     "t": 54.34
+    },
+    {
+     "w": "jamais.",
+     "t": 54.52
+    },
+    {
+     "w": "Je",
+     "t": 55.0
+    },
+    {
+     "w": "requiers",
+     "t": 55.23
+    },
+    {
+     "w": "un",
+     "t": 55.46
+    },
+    {
+     "w": "an",
+     "t": 55.66
+    },
+    {
+     "w": "avec",
+     "t": 55.82
+    },
+    {
+     "w": "sursis.",
+     "t": 56.188
+    }
+   ]
+  },
+  {
+   "id": "13-prison",
+   "who": "avocate",
+   "text": "Quatorze feux verts pour un président, c'est normal. Pour un enfant… c'est la prison ?",
+   "start": 56.72,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "Quatorze",
+     "t": 56.77
+    },
+    {
+     "w": "feux",
+     "t": 56.98
+    },
+    {
+     "w": "verts",
+     "t": 57.28
+    },
+    {
+     "w": "pour",
+     "t": 57.44
+    },
+    {
+     "w": "un",
+     "t": 57.52
+    },
+    {
+     "w": "président,",
+     "t": 57.64
+    },
+    {
+     "w": "c'est",
+     "t": 58.03
+    },
+    {
+     "w": "normal.",
+     "t": 58.42
+    },
+    {
+     "w": "Pour",
+     "t": 58.98
+    },
+    {
+     "w": "un",
+     "t": 59.04
+    },
+    {
+     "w": "enfant…",
+     "t": 59.16
+    },
+    {
+     "w": "c'est",
+     "t": 59.57
+    },
+    {
+     "w": "la",
+     "t": 59.98
+    },
+    {
+     "w": "prison ?",
+     "t": 60.04
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 61.13,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 61.13
+    },
+    {
+     "w": "es",
+     "t": 61.27
+    },
+    {
+     "w": "le",
+     "t": 61.35
+    },
+    {
+     "w": "juré.",
+     "t": 61.43
+    },
+    {
+     "w": "Coupable…",
+     "t": 61.87
+    },
+    {
+     "w": "ou",
+     "t": 62.19
+    },
+    {
+     "w": "non",
+     "t": 62.55
+    },
+    {
+     "w": "coupable ?",
+     "t": 62.73
+    },
+    {
+     "w": "Écris",
+     "t": 63.35
+    },
+    {
+     "w": "ton",
+     "t": 63.53
+    },
+    {
+     "w": "verdict",
+     "t": 63.61
+    },
+    {
+     "w": "en",
+     "t": 63.83
+    },
+    {
+     "w": "commentaire,",
+     "t": 63.99
+    },
+    {
+     "w": "et",
+     "t": 64.49
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 64.84
+    },
+    {
+     "w": "le",
+     "t": 65.19
+    },
+    {
+     "w": "verdict",
+     "t": 65.23
+    },
+    {
+     "w": "tombe",
+     "t": 65.51
+    },
+    {
+     "w": "demain.",
+     "t": 65.91
+    }
+   ]
+  }
+ ]
+}

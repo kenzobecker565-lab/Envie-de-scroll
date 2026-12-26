@@ -1,0 +1,1229 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 82.85,
+ "lines": [
+  {
+   "id": "01-micro",
+   "who": "narrateur",
+   "text": "Pendant trois semaines, une mère a espionné la crèche de son fils. Elle avait cousu un micro dans son doudou. Et ce qu'elle a entendu… Aujourd'hui, c'est elle qu'on juge.",
+   "start": 0.25,
+   "dur": 7.61,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "trois",
+     "t": 0.49
+    },
+    {
+     "w": "semaines,",
+     "t": 0.67
+    },
+    {
+     "w": "une",
+     "t": 1.23
+    },
+    {
+     "w": "mère",
+     "t": 1.35
+    },
+    {
+     "w": "a",
+     "t": 1.55
+    },
+    {
+     "w": "espionné",
+     "t": 1.67
+    },
+    {
+     "w": "la",
+     "t": 2.03
+    },
+    {
+     "w": "crèche",
+     "t": 2.11
+    },
+    {
+     "w": "de",
+     "t": 2.41
+    },
+    {
+     "w": "son",
+     "t": 2.49
+    },
+    {
+     "w": "fils.",
+     "t": 2.61
+    },
+    {
+     "w": "Elle",
+     "t": 3.17
+    },
+    {
+     "w": "avait",
+     "t": 3.23
+    },
+    {
+     "w": "cousu",
+     "t": 3.39
+    },
+    {
+     "w": "un",
+     "t": 3.71
+    },
+    {
+     "w": "micro",
+     "t": 3.79
+    },
+    {
+     "w": "dans",
+     "t": 4.13
+    },
+    {
+     "w": "son",
+     "t": 4.31
+    },
+    {
+     "w": "doudou.",
+     "t": 4.47
+    },
+    {
+     "w": "Et",
+     "t": 4.93
+    },
+    {
+     "w": "ce",
+     "t": 5.05
+    },
+    {
+     "w": "qu'elle",
+     "t": 5.19
+    },
+    {
+     "w": "a",
+     "t": 5.33
+    },
+    {
+     "w": "entendu…",
+     "t": 5.41
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 5.943
+    },
+    {
+     "w": "c'est",
+     "t": 6.477
+    },
+    {
+     "w": "elle",
+     "t": 7.01
+    },
+    {
+     "w": "qu'on",
+     "t": 7.21
+    },
+    {
+     "w": "juge.",
+     "t": 7.41
+    }
+   ]
+  },
+  {
+   "id": "02-enregistrement",
+   "who": "narrateur",
+   "text": "Sur l'enregistrement, une voix d'adulte : « Tu pues. Personne ne veut jouer avec toi. » Puis une porte qui se ferme… et un petit garçon qui pleure dans le noir.",
+   "start": 8.11,
+   "dur": 6.97,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 8.11
+    },
+    {
+     "w": "l'enregistrement,",
+     "t": 8.63
+    },
+    {
+     "w": "une",
+     "t": 9.15
+    },
+    {
+     "w": "voix",
+     "t": 9.29
+    },
+    {
+     "w": "d'adulte : «",
+     "t": 9.67
+    },
+    {
+     "w": "Tu",
+     "t": 10.05
+    },
+    {
+     "w": "pues.",
+     "t": 10.33
+    },
+    {
+     "w": "Personne",
+     "t": 10.61
+    },
+    {
+     "w": "ne",
+     "t": 10.89
+    },
+    {
+     "w": "veut",
+     "t": 11.09
+    },
+    {
+     "w": "jouer",
+     "t": 11.21
+    },
+    {
+     "w": "avec",
+     "t": 11.33
+    },
+    {
+     "w": "toi. »",
+     "t": 11.47
+    },
+    {
+     "w": "Puis",
+     "t": 11.91
+    },
+    {
+     "w": "une",
+     "t": 12.01
+    },
+    {
+     "w": "porte",
+     "t": 12.17
+    },
+    {
+     "w": "qui",
+     "t": 12.37
+    },
+    {
+     "w": "se",
+     "t": 12.55
+    },
+    {
+     "w": "ferme…",
+     "t": 12.67
+    },
+    {
+     "w": "et",
+     "t": 13.21
+    },
+    {
+     "w": "un",
+     "t": 13.35
+    },
+    {
+     "w": "petit",
+     "t": 13.45
+    },
+    {
+     "w": "garçon",
+     "t": 13.61
+    },
+    {
+     "w": "qui",
+     "t": 13.97
+    },
+    {
+     "w": "pleure",
+     "t": 14.11
+    },
+    {
+     "w": "dans",
+     "t": 14.45
+    },
+    {
+     "w": "le",
+     "t": 14.55
+    },
+    {
+     "w": "noir.",
+     "t": 14.65
+    }
+   ]
+  },
+  {
+   "id": "03-aurelie",
+   "who": "narrateur",
+   "text": "Elle s'appelle Aurélie. Trente et un ans. Maman de Noé, trois ans. Jamais un problème avec la crèche. Aujourd'hui, elle est jugée pour atteinte à la vie privée.",
+   "start": 15.33,
+   "dur": 7.3,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 15.33
+    },
+    {
+     "w": "s'appelle",
+     "t": 15.54
+    },
+    {
+     "w": "Aurélie.",
+     "t": 15.75
+    },
+    {
+     "w": "Trente",
+     "t": 15.965
+    },
+    {
+     "w": "et",
+     "t": 16.18
+    },
+    {
+     "w": "un",
+     "t": 16.395
+    },
+    {
+     "w": "ans.",
+     "t": 16.61
+    },
+    {
+     "w": "Maman",
+     "t": 17.11
+    },
+    {
+     "w": "de",
+     "t": 17.31
+    },
+    {
+     "w": "Noé,",
+     "t": 17.47
+    },
+    {
+     "w": "trois",
+     "t": 17.82
+    },
+    {
+     "w": "ans.",
+     "t": 18.17
+    },
+    {
+     "w": "Jamais",
+     "t": 18.61
+    },
+    {
+     "w": "un",
+     "t": 18.95
+    },
+    {
+     "w": "problème",
+     "t": 19.03
+    },
+    {
+     "w": "avec",
+     "t": 19.27
+    },
+    {
+     "w": "la",
+     "t": 19.49
+    },
+    {
+     "w": "crèche.",
+     "t": 19.63
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 20.2
+    },
+    {
+     "w": "elle",
+     "t": 20.77
+    },
+    {
+     "w": "est",
+     "t": 20.85
+    },
+    {
+     "w": "jugée",
+     "t": 20.95
+    },
+    {
+     "w": "pour",
+     "t": 21.21
+    },
+    {
+     "w": "atteinte",
+     "t": 21.37
+    },
+    {
+     "w": "à",
+     "t": 21.83
+    },
+    {
+     "w": "la",
+     "t": 21.93
+    },
+    {
+     "w": "vie",
+     "t": 21.99
+    },
+    {
+     "w": "privée.",
+     "t": 22.13
+    }
+   ]
+  },
+  {
+   "id": "04-onze",
+   "who": "procureur",
+   "text": "Elle a enregistré des adultes, et onze autres enfants, sans l'accord de personne. Pendant trois semaines.",
+   "start": 22.88,
+   "dur": 5.07,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 22.88
+    },
+    {
+     "w": "a",
+     "t": 23.0
+    },
+    {
+     "w": "enregistré",
+     "t": 23.1
+    },
+    {
+     "w": "des",
+     "t": 23.6
+    },
+    {
+     "w": "adultes,",
+     "t": 23.72
+    },
+    {
+     "w": "et",
+     "t": 24.36
+    },
+    {
+     "w": "onze",
+     "t": 24.56
+    },
+    {
+     "w": "autres",
+     "t": 24.76
+    },
+    {
+     "w": "enfants,",
+     "t": 24.96
+    },
+    {
+     "w": "sans",
+     "t": 25.36
+    },
+    {
+     "w": "l'accord",
+     "t": 25.71
+    },
+    {
+     "w": "de",
+     "t": 26.06
+    },
+    {
+     "w": "personne.",
+     "t": 26.2
+    },
+    {
+     "w": "Pendant",
+     "t": 26.62
+    },
+    {
+     "w": "trois",
+     "t": 27.02
+    },
+    {
+     "w": "semaines.",
+     "t": 27.42
+    }
+   ]
+  },
+  {
+   "id": "05-invente",
+   "who": "avocate",
+   "text": "Elle avait prévenu la directrice. Deux fois. On lui a répondu qu'un enfant de trois ans, ça invente.",
+   "start": 28.2,
+   "dur": 4.35,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 28.2
+    },
+    {
+     "w": "avait",
+     "t": 28.32
+    },
+    {
+     "w": "prévenu",
+     "t": 28.46
+    },
+    {
+     "w": "la",
+     "t": 28.8
+    },
+    {
+     "w": "directrice.",
+     "t": 28.86
+    },
+    {
+     "w": "Deux",
+     "t": 29.64
+    },
+    {
+     "w": "fois.",
+     "t": 29.84
+    },
+    {
+     "w": "On",
+     "t": 30.16
+    },
+    {
+     "w": "lui",
+     "t": 30.2
+    },
+    {
+     "w": "a",
+     "t": 30.3
+    },
+    {
+     "w": "répondu",
+     "t": 30.38
+    },
+    {
+     "w": "qu'un",
+     "t": 30.64
+    },
+    {
+     "w": "enfant",
+     "t": 30.9
+    },
+    {
+     "w": "de",
+     "t": 31.14
+    },
+    {
+     "w": "trois",
+     "t": 31.24
+    },
+    {
+     "w": "ans,",
+     "t": 31.46
+    },
+    {
+     "w": "ça",
+     "t": 31.71
+    },
+    {
+     "w": "invente.",
+     "t": 31.96
+    }
+   ]
+  },
+  {
+   "id": "06-mouchard",
+   "who": "procureur",
+   "text": "Alors on porte plainte. On ne transforme pas un doudou en mouchard.",
+   "start": 32.8,
+   "dur": 3.27,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 32.8
+    },
+    {
+     "w": "on",
+     "t": 33.02
+    },
+    {
+     "w": "porte",
+     "t": 33.32
+    },
+    {
+     "w": "plainte.",
+     "t": 33.56
+    },
+    {
+     "w": "On",
+     "t": 34.1
+    },
+    {
+     "w": "ne",
+     "t": 34.18
+    },
+    {
+     "w": "transforme",
+     "t": 34.3
+    },
+    {
+     "w": "pas",
+     "t": 34.78
+    },
+    {
+     "w": "un",
+     "t": 34.9
+    },
+    {
+     "w": "doudou",
+     "t": 35.02
+    },
+    {
+     "w": "en",
+     "t": 35.38
+    },
+    {
+     "w": "mouchard.",
+     "t": 35.46
+    }
+   ]
+  },
+  {
+   "id": "07-preuve",
+   "who": "avocate",
+   "text": "Porter plainte avec quoi ? La parole d'un enfant de trois ans contre celle d'une professionnelle ? Ce micro, c'était sa seule preuve.",
+   "start": 36.32,
+   "dur": 5.27,
+   "words": [
+    {
+     "w": "Porter",
+     "t": 36.45
+    },
+    {
+     "w": "plainte",
+     "t": 36.6
+    },
+    {
+     "w": "avec",
+     "t": 36.8
+    },
+    {
+     "w": "quoi ?",
+     "t": 36.92
+    },
+    {
+     "w": "La",
+     "t": 37.4
+    },
+    {
+     "w": "parole",
+     "t": 37.5
+    },
+    {
+     "w": "d'un",
+     "t": 37.68
+    },
+    {
+     "w": "enfant",
+     "t": 37.86
+    },
+    {
+     "w": "de",
+     "t": 38.08
+    },
+    {
+     "w": "trois",
+     "t": 38.26
+    },
+    {
+     "w": "ans",
+     "t": 38.44
+    },
+    {
+     "w": "contre",
+     "t": 38.6
+    },
+    {
+     "w": "celle",
+     "t": 38.8
+    },
+    {
+     "w": "d'une",
+     "t": 38.96
+    },
+    {
+     "w": "professionnelle ?",
+     "t": 39.12
+    },
+    {
+     "w": "Ce",
+     "t": 39.8
+    },
+    {
+     "w": "micro,",
+     "t": 39.98
+    },
+    {
+     "w": "c'était",
+     "t": 40.35
+    },
+    {
+     "w": "sa",
+     "t": 40.72
+    },
+    {
+     "w": "seule",
+     "t": 40.86
+    },
+    {
+     "w": "preuve.",
+     "t": 41.1
+    }
+   ]
+  },
+  {
+   "id": "08-facebook",
+   "who": "procureur",
+   "text": "Et ensuite ? Elle a posté l'enregistrement sur le groupe des parents. Deux mille membres.",
+   "start": 41.84,
+   "dur": 3.763,
+   "words": [
+    {
+     "w": "Et",
+     "t": 41.84
+    },
+    {
+     "w": "ensuite ?",
+     "t": 41.98
+    },
+    {
+     "w": "Elle",
+     "t": 42.44
+    },
+    {
+     "w": "a",
+     "t": 42.54
+    },
+    {
+     "w": "posté",
+     "t": 42.62
+    },
+    {
+     "w": "l'enregistrement",
+     "t": 43.07
+    },
+    {
+     "w": "sur",
+     "t": 43.52
+    },
+    {
+     "w": "le",
+     "t": 43.68
+    },
+    {
+     "w": "groupe",
+     "t": 43.8
+    },
+    {
+     "w": "des",
+     "t": 44.0
+    },
+    {
+     "w": "parents.",
+     "t": 44.16
+    },
+    {
+     "w": "Deux",
+     "t": 44.453
+    },
+    {
+     "w": "mille",
+     "t": 44.747
+    },
+    {
+     "w": "membres.",
+     "t": 45.04
+    }
+   ]
+  },
+  {
+   "id": "09-suspendue",
+   "who": "avocate",
+   "text": "Parce que la crèche refusait toujours d'agir. Quarante-huit heures plus tard, l'auxiliaire était suspendue.",
+   "start": 45.853,
+   "dur": 4.34,
+   "words": [
+    {
+     "w": "Parce",
+     "t": 45.853
+    },
+    {
+     "w": "que",
+     "t": 46.013
+    },
+    {
+     "w": "la",
+     "t": 46.133
+    },
+    {
+     "w": "crèche",
+     "t": 46.213
+    },
+    {
+     "w": "refusait",
+     "t": 46.493
+    },
+    {
+     "w": "toujours",
+     "t": 46.913
+    },
+    {
+     "w": "d'agir.",
+     "t": 47.293
+    },
+    {
+     "w": "Quarante-huit",
+     "t": 47.673
+    },
+    {
+     "w": "heures",
+     "t": 48.053
+    },
+    {
+     "w": "plus",
+     "t": 48.273
+    },
+    {
+     "w": "tard,",
+     "t": 48.413
+    },
+    {
+     "w": "l'auxiliaire",
+     "t": 48.913
+    },
+    {
+     "w": "était",
+     "t": 49.413
+    },
+    {
+     "w": "suspendue.",
+     "t": 49.825
+    }
+   ]
+  },
+  {
+   "id": "10-menacee",
+   "who": "procureur",
+   "text": "Suspendue… et menacée de mort. Son adresse a circulé. Elle a dû déménager. Sans aucun procès.",
+   "start": 50.443,
+   "dur": 5.38,
+   "words": [
+    {
+     "w": "Suspendue…",
+     "t": 50.813
+    },
+    {
+     "w": "et",
+     "t": 51.183
+    },
+    {
+     "w": "menacée",
+     "t": 51.573
+    },
+    {
+     "w": "de",
+     "t": 51.963
+    },
+    {
+     "w": "mort.",
+     "t": 52.043
+    },
+    {
+     "w": "Son",
+     "t": 52.583
+    },
+    {
+     "w": "adresse",
+     "t": 52.663
+    },
+    {
+     "w": "a",
+     "t": 53.003
+    },
+    {
+     "w": "circulé.",
+     "t": 53.103
+    },
+    {
+     "w": "Elle",
+     "t": 53.743
+    },
+    {
+     "w": "a",
+     "t": 53.823
+    },
+    {
+     "w": "dû",
+     "t": 53.903
+    },
+    {
+     "w": "déménager.",
+     "t": 54.003
+    },
+    {
+     "w": "Sans",
+     "t": 54.523
+    },
+    {
+     "w": "aucun",
+     "t": 54.843
+    },
+    {
+     "w": "procès.",
+     "t": 55.243
+    }
+   ]
+  },
+  {
+   "id": "11-familles",
+   "who": "avocate",
+   "text": "Après ça, quatre autres familles ont témoigné. Quatre autres enfants qui pleuraient chaque matin.",
+   "start": 56.073,
+   "dur": 4.0,
+   "words": [
+    {
+     "w": "Après",
+     "t": 56.073
+    },
+    {
+     "w": "ça,",
+     "t": 56.293
+    },
+    {
+     "w": "quatre",
+     "t": 56.733
+    },
+    {
+     "w": "autres",
+     "t": 56.833
+    },
+    {
+     "w": "familles",
+     "t": 57.073
+    },
+    {
+     "w": "ont",
+     "t": 57.433
+    },
+    {
+     "w": "témoigné.",
+     "t": 57.513
+    },
+    {
+     "w": "Quatre",
+     "t": 58.013
+    },
+    {
+     "w": "autres",
+     "t": 58.173
+    },
+    {
+     "w": "enfants",
+     "t": 58.453
+    },
+    {
+     "w": "qui",
+     "t": 58.773
+    },
+    {
+     "w": "pleuraient",
+     "t": 59.033
+    },
+    {
+     "w": "chaque",
+     "t": 59.413
+    },
+    {
+     "w": "matin.",
+     "t": 59.573
+    }
+   ]
+  },
+  {
+   "id": "12-amende",
+   "who": "procureur",
+   "text": "Elle risque deux ans de prison et quarante-cinq mille euros d'amende.",
+   "start": 60.323,
+   "dur": 3.13,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 60.323
+    },
+    {
+     "w": "risque",
+     "t": 60.463
+    },
+    {
+     "w": "deux",
+     "t": 60.703
+    },
+    {
+     "w": "ans",
+     "t": 61.023
+    },
+    {
+     "w": "de",
+     "t": 61.223
+    },
+    {
+     "w": "prison",
+     "t": 61.283
+    },
+    {
+     "w": "et",
+     "t": 61.623
+    },
+    {
+     "w": "quarante-cinq",
+     "t": 61.963
+    },
+    {
+     "w": "mille",
+     "t": 62.303
+    },
+    {
+     "w": "euros",
+     "t": 62.643
+    },
+    {
+     "w": "d'amende.",
+     "t": 63.057
+    }
+   ]
+  },
+  {
+   "id": "13-ecoute",
+   "who": "avocate",
+   "text": "Deux ans… pour avoir écouté son fils. Quand personne d'autre ne voulait l'entendre.",
+   "start": 63.703,
+   "dur": 3.58,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 63.703
+    },
+    {
+     "w": "ans…",
+     "t": 63.923
+    },
+    {
+     "w": "pour",
+     "t": 64.123
+    },
+    {
+     "w": "avoir",
+     "t": 64.503
+    },
+    {
+     "w": "écouté",
+     "t": 64.643
+    },
+    {
+     "w": "son",
+     "t": 65.063
+    },
+    {
+     "w": "fils.",
+     "t": 65.163
+    },
+    {
+     "w": "Quand",
+     "t": 65.643
+    },
+    {
+     "w": "personne",
+     "t": 65.723
+    },
+    {
+     "w": "d'autre",
+     "t": 66.053
+    },
+    {
+     "w": "ne",
+     "t": 66.383
+    },
+    {
+     "w": "voulait",
+     "t": 66.543
+    },
+    {
+     "w": "l'entendre.",
+     "t": 66.932
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Un : relaxe. Deux : coupable, sans prison. Trois : prison. Écris ton chiffre en commentaire.",
+   "start": 67.533,
+   "dur": 5.81,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 67.533
+    },
+    {
+     "w": "es",
+     "t": 67.693
+    },
+    {
+     "w": "le",
+     "t": 67.763
+    },
+    {
+     "w": "juré.",
+     "t": 67.833
+    },
+    {
+     "w": "Un :",
+     "t": 68.323
+    },
+    {
+     "w": "relaxe.",
+     "t": 68.813
+    },
+    {
+     "w": "Deux :",
+     "t": 69.303
+    },
+    {
+     "w": "coupable,",
+     "t": 69.793
+    },
+    {
+     "w": "sans",
+     "t": 70.173
+    },
+    {
+     "w": "prison.",
+     "t": 70.573
+    },
+    {
+     "w": "Trois :",
+     "t": 71.093
+    },
+    {
+     "w": "prison.",
+     "t": 71.613
+    },
+    {
+     "w": "Écris",
+     "t": 71.993
+    },
+    {
+     "w": "ton",
+     "t": 72.273
+    },
+    {
+     "w": "chiffre",
+     "t": 72.353
+    },
+    {
+     "w": "en",
+     "t": 72.673
+    },
+    {
+     "w": "commentaire.",
+     "t": 72.693
+    }
+   ]
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
+   "start": 73.593,
+   "dur": 5.856,
+   "words": [
+    {
+     "w": "Le",
+     "t": 73.593
+    },
+    {
+     "w": "verdict",
+     "t": 73.733
+    },
+    {
+     "w": "tombe",
+     "t": 74.013
+    },
+    {
+     "w": "dans",
+     "t": 74.573
+    },
+    {
+     "w": "la",
+     "t": 74.733
+    },
+    {
+     "w": "prochaine",
+     "t": 74.853
+    },
+    {
+     "w": "vidéo.",
+     "t": 75.133
+    },
+    {
+     "w": "Appuie",
+     "t": 75.673
+    },
+    {
+     "w": "sur",
+     "t": 75.933
+    },
+    {
+     "w": "le",
+     "t": 76.013
+    },
+    {
+     "w": "plus",
+     "t": 76.113
+    },
+    {
+     "w": "pour",
+     "t": 76.333
+    },
+    {
+     "w": "devenir",
+     "t": 76.573
+    },
+    {
+     "w": "juré",
+     "t": 76.853
+    },
+    {
+     "w": "officiel…",
+     "t": 77.273
+    },
+    {
+     "w": "sinon,",
+     "t": 77.993
+    },
+    {
+     "w": "tu",
+     "t": 78.233
+    },
+    {
+     "w": "ne",
+     "t": 78.653
+    },
+    {
+     "w": "sauras",
+     "t": 78.833
+    },
+    {
+     "w": "jamais.",
+     "t": 79.013
+    }
+   ]
+  }
+ ]
+}

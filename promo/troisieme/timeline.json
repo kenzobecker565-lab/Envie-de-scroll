@@ -1,0 +1,1136 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 67.81,
+ "lines": [
+  {
+   "id": "01-feu",
+   "who": "narrateur",
+   "text": "Une mère a mis le feu à la porte du dealer qui recrutait son fils de quatorze ans.",
+   "start": 0.25,
+   "dur": 3.67,
+   "words": [
+    {
+     "w": "Une",
+     "t": 0.25
+    },
+    {
+     "w": "mère",
+     "t": 0.37
+    },
+    {
+     "w": "a",
+     "t": 0.61
+    },
+    {
+     "w": "mis",
+     "t": 0.81
+    },
+    {
+     "w": "le",
+     "t": 0.91
+    },
+    {
+     "w": "feu",
+     "t": 1.01
+    },
+    {
+     "w": "à",
+     "t": 1.23
+    },
+    {
+     "w": "la",
+     "t": 1.33
+    },
+    {
+     "w": "porte",
+     "t": 1.41
+    },
+    {
+     "w": "du",
+     "t": 1.63
+    },
+    {
+     "w": "dealer",
+     "t": 1.81
+    },
+    {
+     "w": "qui",
+     "t": 2.07
+    },
+    {
+     "w": "recrutait",
+     "t": 2.35
+    },
+    {
+     "w": "son",
+     "t": 2.77
+    },
+    {
+     "w": "fils",
+     "t": 2.87
+    },
+    {
+     "w": "de",
+     "t": 3.09
+    },
+    {
+     "w": "quatorze",
+     "t": 3.31
+    },
+    {
+     "w": "ans.",
+     "t": 3.53
+    }
+   ]
+  },
+  {
+   "id": "02-ticket",
+   "who": "narrateur",
+   "text": "Ticket de caisse, une heure douze : cinq litres d'essence. Quarante minutes plus tard, le feu monte l'escalier. Au troisième, Yvette ne sort pas.",
+   "start": 4.17,
+   "dur": 5.209,
+   "words": [
+    {
+     "w": "Ticket",
+     "t": 4.17
+    },
+    {
+     "w": "de",
+     "t": 4.27
+    },
+    {
+     "w": "caisse,",
+     "t": 4.37
+    },
+    {
+     "w": "une",
+     "t": 4.61
+    },
+    {
+     "w": "heure",
+     "t": 4.85
+    },
+    {
+     "w": "douze :",
+     "t": 5.09
+    },
+    {
+     "w": "cinq",
+     "t": 5.33
+    },
+    {
+     "w": "litres",
+     "t": 5.57
+    },
+    {
+     "w": "d'essence.",
+     "t": 5.863
+    },
+    {
+     "w": "Quarante",
+     "t": 6.157
+    },
+    {
+     "w": "minutes",
+     "t": 6.45
+    },
+    {
+     "w": "plus",
+     "t": 6.59
+    },
+    {
+     "w": "tard,",
+     "t": 6.77
+    },
+    {
+     "w": "le",
+     "t": 7.17
+    },
+    {
+     "w": "feu",
+     "t": 7.27
+    },
+    {
+     "w": "monte",
+     "t": 7.43
+    },
+    {
+     "w": "l'escalier.",
+     "t": 7.78
+    },
+    {
+     "w": "Au",
+     "t": 8.13
+    },
+    {
+     "w": "troisième,",
+     "t": 8.44
+    },
+    {
+     "w": "Yvette",
+     "t": 8.75
+    },
+    {
+     "w": "ne",
+     "t": 8.87
+    },
+    {
+     "w": "sort",
+     "t": 8.97
+    },
+    {
+     "w": "pas.",
+     "t": 9.09
+    }
+   ]
+  },
+  {
+   "id": "03-carole",
+   "who": "narrateur",
+   "text": "Elle s'appelle Carole. Trente-neuf ans. Aide-soignante, trois enfants, jamais condamnée. Aujourd'hui, elle risque la perpétuité.",
+   "start": 9.629,
+   "dur": 4.996,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 9.629
+    },
+    {
+     "w": "s'appelle",
+     "t": 9.789
+    },
+    {
+     "w": "Carole.",
+     "t": 9.949
+    },
+    {
+     "w": "Trente-neuf",
+     "t": 10.339
+    },
+    {
+     "w": "ans.",
+     "t": 10.729
+    },
+    {
+     "w": "Aide-soignante,",
+     "t": 11.209
+    },
+    {
+     "w": "trois",
+     "t": 11.689
+    },
+    {
+     "w": "enfants,",
+     "t": 11.849
+    },
+    {
+     "w": "jamais",
+     "t": 12.389
+    },
+    {
+     "w": "condamnée.",
+     "t": 12.796
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 13.202
+    },
+    {
+     "w": "elle",
+     "t": 13.609
+    },
+    {
+     "w": "risque",
+     "t": 13.689
+    },
+    {
+     "w": "la",
+     "t": 13.869
+    },
+    {
+     "w": "perpétuité.",
+     "t": 14.009
+    }
+   ]
+  },
+  {
+   "id": "04-escalier",
+   "who": "procureur",
+   "text": "Deux heures du matin. Vingt-trois logements, une seule cage d'escalier. Elle a versé l'essence au pied de la porte, puis elle est sortie par là.",
+   "start": 14.875,
+   "dur": 5.4,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 15.002
+    },
+    {
+     "w": "heures",
+     "t": 15.128
+    },
+    {
+     "w": "du",
+     "t": 15.255
+    },
+    {
+     "w": "matin.",
+     "t": 15.355
+    },
+    {
+     "w": "Vingt-trois",
+     "t": 15.685
+    },
+    {
+     "w": "logements,",
+     "t": 16.015
+    },
+    {
+     "w": "une",
+     "t": 16.655
+    },
+    {
+     "w": "seule",
+     "t": 16.755
+    },
+    {
+     "w": "cage",
+     "t": 16.935
+    },
+    {
+     "w": "d'escalier.",
+     "t": 17.365
+    },
+    {
+     "w": "Elle",
+     "t": 17.795
+    },
+    {
+     "w": "a",
+     "t": 17.855
+    },
+    {
+     "w": "versé",
+     "t": 17.915
+    },
+    {
+     "w": "l'essence",
+     "t": 18.185
+    },
+    {
+     "w": "au",
+     "t": 18.455
+    },
+    {
+     "w": "pied",
+     "t": 18.575
+    },
+    {
+     "w": "de",
+     "t": 18.695
+    },
+    {
+     "w": "la",
+     "t": 18.775
+    },
+    {
+     "w": "porte,",
+     "t": 18.855
+    },
+    {
+     "w": "puis",
+     "t": 19.295
+    },
+    {
+     "w": "elle",
+     "t": 19.335
+    },
+    {
+     "w": "est",
+     "t": 19.555
+    },
+    {
+     "w": "sortie",
+     "t": 19.635
+    },
+    {
+     "w": "par",
+     "t": 19.815
+    },
+    {
+     "w": "là.",
+     "t": 20.035
+    }
+   ]
+  },
+  {
+   "id": "05-mains",
+   "who": "avocate",
+   "text": "Quatorze mains courantes en dix-huit mois. Neuf signalements du point de deal. En février, son fils a été planté en bas de l'immeuble.",
+   "start": 20.525,
+   "dur": 5.32,
+   "words": [
+    {
+     "w": "Quatorze",
+     "t": 20.645
+    },
+    {
+     "w": "mains",
+     "t": 20.765
+    },
+    {
+     "w": "courantes",
+     "t": 20.985
+    },
+    {
+     "w": "en",
+     "t": 21.365
+    },
+    {
+     "w": "dix-huit",
+     "t": 21.575
+    },
+    {
+     "w": "mois.",
+     "t": 21.785
+    },
+    {
+     "w": "Neuf",
+     "t": 22.065
+    },
+    {
+     "w": "signalements",
+     "t": 22.345
+    },
+    {
+     "w": "du",
+     "t": 22.785
+    },
+    {
+     "w": "point",
+     "t": 22.905
+    },
+    {
+     "w": "de",
+     "t": 23.045
+    },
+    {
+     "w": "deal.",
+     "t": 23.165
+    },
+    {
+     "w": "En",
+     "t": 23.525
+    },
+    {
+     "w": "février,",
+     "t": 23.605
+    },
+    {
+     "w": "son",
+     "t": 24.225
+    },
+    {
+     "w": "fils",
+     "t": 24.365
+    },
+    {
+     "w": "a",
+     "t": 24.505
+    },
+    {
+     "w": "été",
+     "t": 24.645
+    },
+    {
+     "w": "planté",
+     "t": 24.745
+    },
+    {
+     "w": "en",
+     "t": 25.105
+    },
+    {
+     "w": "bas",
+     "t": 25.185
+    },
+    {
+     "w": "de",
+     "t": 25.325
+    },
+    {
+     "w": "l'immeuble.",
+     "t": 25.617
+    }
+   ]
+  },
+  {
+   "id": "06-yvette",
+   "who": "procureur",
+   "text": "Yvette dormait au troisième. Elle a appelé les pompiers à deux heures sept. On l'a retrouvée derrière sa porte.",
+   "start": 26.095,
+   "dur": 4.85,
+   "words": [
+    {
+     "w": "Yvette",
+     "t": 26.095
+    },
+    {
+     "w": "dormait",
+     "t": 26.355
+    },
+    {
+     "w": "au",
+     "t": 26.735
+    },
+    {
+     "w": "troisième.",
+     "t": 26.835
+    },
+    {
+     "w": "Elle",
+     "t": 27.515
+    },
+    {
+     "w": "a",
+     "t": 27.615
+    },
+    {
+     "w": "appelé",
+     "t": 27.715
+    },
+    {
+     "w": "les",
+     "t": 27.935
+    },
+    {
+     "w": "pompiers",
+     "t": 28.035
+    },
+    {
+     "w": "à",
+     "t": 28.415
+    },
+    {
+     "w": "deux",
+     "t": 28.615
+    },
+    {
+     "w": "heures",
+     "t": 28.815
+    },
+    {
+     "w": "sept.",
+     "t": 28.995
+    },
+    {
+     "w": "On",
+     "t": 29.375
+    },
+    {
+     "w": "l'a",
+     "t": 29.575
+    },
+    {
+     "w": "retrouvée",
+     "t": 29.775
+    },
+    {
+     "w": "derrière",
+     "t": 29.975
+    },
+    {
+     "w": "sa",
+     "t": 30.175
+    },
+    {
+     "w": "porte.",
+     "t": 30.475
+    }
+   ]
+  },
+  {
+   "id": "07-soins",
+   "who": "avocate",
+   "text": "Yvette ? Elle connaissait Carole. C'est Carole qui lui faisait ses soins trois matins par semaine, depuis quatre ans.",
+   "start": 31.195,
+   "dur": 4.71,
+   "words": [
+    {
+     "w": "Yvette ?",
+     "t": 31.195
+    },
+    {
+     "w": "Elle",
+     "t": 31.715
+    },
+    {
+     "w": "connaissait",
+     "t": 31.815
+    },
+    {
+     "w": "Carole.",
+     "t": 32.235
+    },
+    {
+     "w": "C'est",
+     "t": 32.575
+    },
+    {
+     "w": "Carole",
+     "t": 32.915
+    },
+    {
+     "w": "qui",
+     "t": 33.215
+    },
+    {
+     "w": "lui",
+     "t": 33.335
+    },
+    {
+     "w": "faisait",
+     "t": 33.455
+    },
+    {
+     "w": "ses",
+     "t": 33.675
+    },
+    {
+     "w": "soins",
+     "t": 33.855
+    },
+    {
+     "w": "trois",
+     "t": 34.095
+    },
+    {
+     "w": "matins",
+     "t": 34.255
+    },
+    {
+     "w": "par",
+     "t": 34.535
+    },
+    {
+     "w": "semaine,",
+     "t": 34.655
+    },
+    {
+     "w": "depuis",
+     "t": 35.135
+    },
+    {
+     "w": "quatre",
+     "t": 35.375
+    },
+    {
+     "w": "ans.",
+     "t": 35.635
+    }
+   ]
+  },
+  {
+   "id": "08-savait",
+   "who": "procureur",
+   "text": "Elle savait qui dormait au-dessus. Elle connaissait l'escalier, les horaires. Et elle a versé l'essence.",
+   "start": 36.155,
+   "dur": 3.88,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 36.155
+    },
+    {
+     "w": "savait",
+     "t": 36.255
+    },
+    {
+     "w": "qui",
+     "t": 36.595
+    },
+    {
+     "w": "dormait",
+     "t": 36.695
+    },
+    {
+     "w": "au-dessus.",
+     "t": 37.035
+    },
+    {
+     "w": "Elle",
+     "t": 37.375
+    },
+    {
+     "w": "connaissait",
+     "t": 37.435
+    },
+    {
+     "w": "l'escalier,",
+     "t": 37.915
+    },
+    {
+     "w": "les",
+     "t": 38.395
+    },
+    {
+     "w": "horaires.",
+     "t": 38.475
+    },
+    {
+     "w": "Et",
+     "t": 38.955
+    },
+    {
+     "w": "elle",
+     "t": 38.995
+    },
+    {
+     "w": "a",
+     "t": 39.215
+    },
+    {
+     "w": "versé",
+     "t": 39.275
+    },
+    {
+     "w": "l'essence.",
+     "t": 39.666
+    }
+   ]
+  },
+  {
+   "id": "09-fumee",
+   "who": "avocate",
+   "text": "Elle a tapé à toutes les portes du premier et du deuxième. Les pompiers l'ont sortie de la fumée, intubée douze jours.",
+   "start": 40.285,
+   "dur": 4.39,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 40.285
+    },
+    {
+     "w": "a",
+     "t": 40.385
+    },
+    {
+     "w": "tapé",
+     "t": 40.465
+    },
+    {
+     "w": "à",
+     "t": 40.665
+    },
+    {
+     "w": "toutes",
+     "t": 40.745
+    },
+    {
+     "w": "les",
+     "t": 40.905
+    },
+    {
+     "w": "portes",
+     "t": 41.065
+    },
+    {
+     "w": "du",
+     "t": 41.325
+    },
+    {
+     "w": "premier",
+     "t": 41.425
+    },
+    {
+     "w": "et",
+     "t": 41.685
+    },
+    {
+     "w": "du",
+     "t": 41.905
+    },
+    {
+     "w": "deuxième.",
+     "t": 42.025
+    },
+    {
+     "w": "Les",
+     "t": 42.465
+    },
+    {
+     "w": "pompiers",
+     "t": 42.565
+    },
+    {
+     "w": "l'ont",
+     "t": 42.772
+    },
+    {
+     "w": "sortie",
+     "t": 42.978
+    },
+    {
+     "w": "de",
+     "t": 43.185
+    },
+    {
+     "w": "la",
+     "t": 43.245
+    },
+    {
+     "w": "fumée,",
+     "t": 43.325
+    },
+    {
+     "w": "intubée",
+     "t": 43.645
+    },
+    {
+     "w": "douze",
+     "t": 43.965
+    },
+    {
+     "w": "jours.",
+     "t": 44.285
+    }
+   ]
+  },
+  {
+   "id": "10-troisieme",
+   "who": "procureur",
+   "text": "Elle a frappé au premier et au deuxième. Pas au troisième. Le troisième, c'était Yvette.",
+   "start": 44.925,
+   "dur": 4.214,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 44.925
+    },
+    {
+     "w": "a",
+     "t": 45.045
+    },
+    {
+     "w": "frappé",
+     "t": 45.125
+    },
+    {
+     "w": "au",
+     "t": 45.425
+    },
+    {
+     "w": "premier",
+     "t": 45.715
+    },
+    {
+     "w": "et",
+     "t": 46.005
+    },
+    {
+     "w": "au",
+     "t": 46.165
+    },
+    {
+     "w": "deuxième.",
+     "t": 46.485
+    },
+    {
+     "w": "Pas",
+     "t": 46.805
+    },
+    {
+     "w": "au",
+     "t": 46.945
+    },
+    {
+     "w": "troisième.",
+     "t": 47.275
+    },
+    {
+     "w": "Le",
+     "t": 47.605
+    },
+    {
+     "w": "troisième,",
+     "t": 47.988
+    },
+    {
+     "w": "c'était",
+     "t": 48.372
+    },
+    {
+     "w": "Yvette.",
+     "t": 48.755
+    }
+   ]
+  },
+  {
+   "id": "11-pompiers",
+   "who": "avocate",
+   "text": "Les pompiers l'ont écrit : au-dessus du deuxième, personne ne passait plus. Elle a essayé. Elle s'est effondrée.",
+   "start": 49.388,
+   "dur": 4.11,
+   "words": [
+    {
+     "w": "Les",
+     "t": 49.388
+    },
+    {
+     "w": "pompiers",
+     "t": 49.508
+    },
+    {
+     "w": "l'ont",
+     "t": 49.698
+    },
+    {
+     "w": "écrit :",
+     "t": 49.888
+    },
+    {
+     "w": "au-dessus",
+     "t": 50.228
+    },
+    {
+     "w": "du",
+     "t": 50.568
+    },
+    {
+     "w": "deuxième,",
+     "t": 50.688
+    },
+    {
+     "w": "personne",
+     "t": 51.188
+    },
+    {
+     "w": "ne",
+     "t": 51.428
+    },
+    {
+     "w": "passait",
+     "t": 51.608
+    },
+    {
+     "w": "plus.",
+     "t": 51.848
+    },
+    {
+     "w": "Elle",
+     "t": 52.148
+    },
+    {
+     "w": "a",
+     "t": 52.248
+    },
+    {
+     "w": "essayé.",
+     "t": 52.328
+    },
+    {
+     "w": "Elle",
+     "t": 52.768
+    },
+    {
+     "w": "s'est",
+     "t": 52.888
+    },
+    {
+     "w": "effondrée.",
+     "t": 53.008
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Pas une porte. Un immeuble. Quarante personnes qui dormaient. Je requiers vingt ans.",
+   "start": 53.748,
+   "dur": 3.49,
+   "words": [
+    {
+     "w": "Pas",
+     "t": 53.748
+    },
+    {
+     "w": "une",
+     "t": 53.898
+    },
+    {
+     "w": "porte.",
+     "t": 54.058
+    },
+    {
+     "w": "Un",
+     "t": 54.598
+    },
+    {
+     "w": "immeuble.",
+     "t": 54.658
+    },
+    {
+     "w": "Quarante",
+     "t": 55.018
+    },
+    {
+     "w": "personnes",
+     "t": 55.378
+    },
+    {
+     "w": "qui",
+     "t": 55.738
+    },
+    {
+     "w": "dormaient.",
+     "t": 55.898
+    },
+    {
+     "w": "Je",
+     "t": 56.358
+    },
+    {
+     "w": "requiers",
+     "t": 56.545
+    },
+    {
+     "w": "vingt",
+     "t": 56.731
+    },
+    {
+     "w": "ans.",
+     "t": 56.918
+    }
+   ]
+  },
+  {
+   "id": "13-chiffres",
+   "who": "avocate",
+   "text": "Vingt ans de prison… pour quatorze mains courantes auxquelles personne n'a jamais répondu.",
+   "start": 57.488,
+   "dur": 3.23,
+   "words": [
+    {
+     "w": "Vingt",
+     "t": 57.598
+    },
+    {
+     "w": "ans",
+     "t": 57.708
+    },
+    {
+     "w": "de",
+     "t": 57.868
+    },
+    {
+     "w": "prison…",
+     "t": 57.888
+    },
+    {
+     "w": "pour",
+     "t": 58.148
+    },
+    {
+     "w": "quatorze",
+     "t": 58.468
+    },
+    {
+     "w": "mains",
+     "t": 58.788
+    },
+    {
+     "w": "courantes",
+     "t": 58.968
+    },
+    {
+     "w": "auxquelles",
+     "t": 59.288
+    },
+    {
+     "w": "personne",
+     "t": 59.508
+    },
+    {
+     "w": "n'a",
+     "t": 59.778
+    },
+    {
+     "w": "jamais",
+     "t": 60.048
+    },
+    {
+     "w": "répondu.",
+     "t": 60.188
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures.",
+   "start": 60.968,
+   "dur": 3.643,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 60.968
+    },
+    {
+     "w": "es",
+     "t": 61.088
+    },
+    {
+     "w": "le",
+     "t": 61.168
+    },
+    {
+     "w": "juré.",
+     "t": 61.248
+    },
+    {
+     "w": "Coupable…",
+     "t": 61.608
+    },
+    {
+     "w": "ou",
+     "t": 61.928
+    },
+    {
+     "w": "non",
+     "t": 62.268
+    },
+    {
+     "w": "coupable ?",
+     "t": 62.448
+    },
+    {
+     "w": "Le",
+     "t": 62.988
+    },
+    {
+     "w": "vrai",
+     "t": 63.028
+    },
+    {
+     "w": "verdict",
+     "t": 63.148
+    },
+    {
+     "w": "tombe",
+     "t": 63.368
+    },
+    {
+     "w": "demain,",
+     "t": 63.728
+    },
+    {
+     "w": "vingt",
+     "t": 64.022
+    },
+    {
+     "w": "heures.",
+     "t": 64.317
+    }
+   ]
+  }
+ ]
+}

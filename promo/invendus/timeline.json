@@ -1,0 +1,1017 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 65.54,
+ "lines": [
+  {
+   "id": "01-invendus",
+   "who": "narrateur",
+   "text": "Pendant dix-huit mois, une employée de supérette a donné les invendus du soir à une mère de trois enfants.",
+   "start": 0.25,
+   "dur": 4.9,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "dix-huit",
+     "t": 0.49
+    },
+    {
+     "w": "mois,",
+     "t": 0.76
+    },
+    {
+     "w": "une",
+     "t": 1.32
+    },
+    {
+     "w": "employée",
+     "t": 1.42
+    },
+    {
+     "w": "de",
+     "t": 1.78
+    },
+    {
+     "w": "supérette",
+     "t": 2.11
+    },
+    {
+     "w": "a",
+     "t": 2.44
+    },
+    {
+     "w": "donné",
+     "t": 2.54
+    },
+    {
+     "w": "les",
+     "t": 2.72
+    },
+    {
+     "w": "invendus",
+     "t": 2.88
+    },
+    {
+     "w": "du",
+     "t": 3.3
+    },
+    {
+     "w": "soir",
+     "t": 3.38
+    },
+    {
+     "w": "à",
+     "t": 3.66
+    },
+    {
+     "w": "une",
+     "t": 3.94
+    },
+    {
+     "w": "mère",
+     "t": 4.06
+    },
+    {
+     "w": "de",
+     "t": 4.24
+    },
+    {
+     "w": "trois",
+     "t": 4.38
+    },
+    {
+     "w": "enfants.",
+     "t": 4.6
+    }
+   ]
+  },
+  {
+   "id": "02-jete",
+   "who": "narrateur",
+   "text": "Sur la fiche des invendus, elle cochait « jeté ». Mais les yaourts partaient dans un sac. Pas dans la benne.",
+   "start": 5.4,
+   "dur": 4.96,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 5.4
+    },
+    {
+     "w": "la",
+     "t": 5.56
+    },
+    {
+     "w": "fiche",
+     "t": 5.68
+    },
+    {
+     "w": "des",
+     "t": 5.88
+    },
+    {
+     "w": "invendus,",
+     "t": 5.98
+    },
+    {
+     "w": "elle",
+     "t": 6.66
+    },
+    {
+     "w": "cochait «",
+     "t": 6.8
+    },
+    {
+     "w": "jeté ».",
+     "t": 7.39
+    },
+    {
+     "w": "Mais",
+     "t": 7.98
+    },
+    {
+     "w": "les",
+     "t": 8.1
+    },
+    {
+     "w": "yaourts",
+     "t": 8.26
+    },
+    {
+     "w": "partaient",
+     "t": 8.62
+    },
+    {
+     "w": "dans",
+     "t": 8.94
+    },
+    {
+     "w": "un",
+     "t": 9.04
+    },
+    {
+     "w": "sac.",
+     "t": 9.2
+    },
+    {
+     "w": "Pas",
+     "t": 9.62
+    },
+    {
+     "w": "dans",
+     "t": 9.72
+    },
+    {
+     "w": "la",
+     "t": 9.84
+    },
+    {
+     "w": "benne.",
+     "t": 10.118
+    }
+   ]
+  },
+  {
+   "id": "03-aminata",
+   "who": "narrateur",
+   "text": "Elle s'appelle Aminata. Trente-neuf ans. Employée depuis onze ans. Aujourd'hui, elle est jugée pour vol.",
+   "start": 10.61,
+   "dur": 4.77,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.61
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.84
+    },
+    {
+     "w": "Aminata.",
+     "t": 11.07
+    },
+    {
+     "w": "Trente-neuf",
+     "t": 11.62
+    },
+    {
+     "w": "ans.",
+     "t": 12.17
+    },
+    {
+     "w": "Employée",
+     "t": 12.53
+    },
+    {
+     "w": "depuis",
+     "t": 12.89
+    },
+    {
+     "w": "onze",
+     "t": 13.14
+    },
+    {
+     "w": "ans.",
+     "t": 13.39
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 13.85
+    },
+    {
+     "w": "elle",
+     "t": 14.31
+    },
+    {
+     "w": "est",
+     "t": 14.39
+    },
+    {
+     "w": "jugée",
+     "t": 14.49
+    },
+    {
+     "w": "pour",
+     "t": 14.75
+    },
+    {
+     "w": "vol.",
+     "t": 14.89
+    }
+   ]
+  },
+  {
+   "id": "04-magasin",
+   "who": "procureur",
+   "text": "Ces produits appartenaient au magasin. Elle en a sorti quatre cents kilos.",
+   "start": 15.63,
+   "dur": 3.38,
+   "words": [
+    {
+     "w": "Ces",
+     "t": 15.63
+    },
+    {
+     "w": "produits",
+     "t": 15.79
+    },
+    {
+     "w": "appartenaient",
+     "t": 16.09
+    },
+    {
+     "w": "au",
+     "t": 16.61
+    },
+    {
+     "w": "magasin.",
+     "t": 16.69
+    },
+    {
+     "w": "Elle",
+     "t": 17.31
+    },
+    {
+     "w": "en",
+     "t": 17.39
+    },
+    {
+     "w": "a",
+     "t": 17.51
+    },
+    {
+     "w": "sorti",
+     "t": 17.61
+    },
+    {
+     "w": "quatre",
+     "t": 17.837
+    },
+    {
+     "w": "cents",
+     "t": 18.063
+    },
+    {
+     "w": "kilos.",
+     "t": 18.29
+    }
+   ]
+  },
+  {
+   "id": "05-benne",
+   "who": "avocate",
+   "text": "Quatre cents kilos qui partaient à la benne. Pas en rayon. À la benne.",
+   "start": 19.26,
+   "dur": 2.85,
+   "words": [
+    {
+     "w": "Quatre",
+     "t": 19.34
+    },
+    {
+     "w": "cents",
+     "t": 19.42
+    },
+    {
+     "w": "kilos",
+     "t": 19.5
+    },
+    {
+     "w": "qui",
+     "t": 19.78
+    },
+    {
+     "w": "partaient",
+     "t": 20.0
+    },
+    {
+     "w": "à",
+     "t": 20.3
+    },
+    {
+     "w": "la",
+     "t": 20.36
+    },
+    {
+     "w": "benne.",
+     "t": 20.42
+    },
+    {
+     "w": "Pas",
+     "t": 20.82
+    },
+    {
+     "w": "en",
+     "t": 20.92
+    },
+    {
+     "w": "rayon.",
+     "t": 21.04
+    },
+    {
+     "w": "À",
+     "t": 21.46
+    },
+    {
+     "w": "la",
+     "t": 21.56
+    },
+    {
+     "w": "benne.",
+     "t": 21.66
+    }
+   ]
+  },
+  {
+   "id": "06-contrat",
+   "who": "procureur",
+   "text": "La chaîne interdit le don. C'est écrit dans son contrat. Elle l'a signé.",
+   "start": 22.36,
+   "dur": 3.27,
+   "words": [
+    {
+     "w": "La",
+     "t": 22.36
+    },
+    {
+     "w": "chaîne",
+     "t": 22.5
+    },
+    {
+     "w": "interdit",
+     "t": 22.76
+    },
+    {
+     "w": "le",
+     "t": 23.32
+    },
+    {
+     "w": "don.",
+     "t": 23.44
+    },
+    {
+     "w": "C'est",
+     "t": 23.7
+    },
+    {
+     "w": "écrit",
+     "t": 23.96
+    },
+    {
+     "w": "dans",
+     "t": 24.18
+    },
+    {
+     "w": "son",
+     "t": 24.32
+    },
+    {
+     "w": "contrat.",
+     "t": 24.44
+    },
+    {
+     "w": "Elle",
+     "t": 24.98
+    },
+    {
+     "w": "l'a",
+     "t": 25.08
+    },
+    {
+     "w": "signé.",
+     "t": 25.18
+    }
+   ]
+  },
+  {
+   "id": "07-maelle",
+   "who": "avocate",
+   "text": "Cette famille, c'est une mère seule et trois enfants. La plus petite s'appelle Maëlle. Quatre ans.",
+   "start": 25.88,
+   "dur": 4.15,
+   "words": [
+    {
+     "w": "Cette",
+     "t": 25.88
+    },
+    {
+     "w": "famille,",
+     "t": 26.06
+    },
+    {
+     "w": "c'est",
+     "t": 26.42
+    },
+    {
+     "w": "une",
+     "t": 26.78
+    },
+    {
+     "w": "mère",
+     "t": 26.94
+    },
+    {
+     "w": "seule",
+     "t": 27.08
+    },
+    {
+     "w": "et",
+     "t": 27.34
+    },
+    {
+     "w": "trois",
+     "t": 27.56
+    },
+    {
+     "w": "enfants.",
+     "t": 27.76
+    },
+    {
+     "w": "La",
+     "t": 28.26
+    },
+    {
+     "w": "plus",
+     "t": 28.34
+    },
+    {
+     "w": "petite",
+     "t": 28.46
+    },
+    {
+     "w": "s'appelle",
+     "t": 28.77
+    },
+    {
+     "w": "Maëlle.",
+     "t": 29.08
+    },
+    {
+     "w": "Quatre",
+     "t": 29.58
+    },
+    {
+     "w": "ans.",
+     "t": 29.74
+    }
+   ]
+  },
+  {
+   "id": "08-chacun",
+   "who": "procureur",
+   "text": "Si on l'excuse, demain chaque employé décidera seul. Pour qui il veut.",
+   "start": 30.28,
+   "dur": 3.74,
+   "words": [
+    {
+     "w": "Si",
+     "t": 30.28
+    },
+    {
+     "w": "on",
+     "t": 30.44
+    },
+    {
+     "w": "l'excuse,",
+     "t": 30.88
+    },
+    {
+     "w": "demain",
+     "t": 31.32
+    },
+    {
+     "w": "chaque",
+     "t": 31.7
+    },
+    {
+     "w": "employé",
+     "t": 31.9
+    },
+    {
+     "w": "décidera",
+     "t": 32.38
+    },
+    {
+     "w": "seul.",
+     "t": 32.84
+    },
+    {
+     "w": "Pour",
+     "t": 33.04
+    },
+    {
+     "w": "qui",
+     "t": 33.36
+    },
+    {
+     "w": "il",
+     "t": 33.6
+    },
+    {
+     "w": "veut.",
+     "t": 33.72
+    }
+   ]
+  },
+  {
+   "id": "09-choisi",
+   "who": "avocate",
+   "text": "Elle a choisi entre une poubelle et trois enfants.",
+   "start": 34.27,
+   "dur": 2.22,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 34.27
+    },
+    {
+     "w": "a",
+     "t": 34.39
+    },
+    {
+     "w": "choisi",
+     "t": 34.45
+    },
+    {
+     "w": "entre",
+     "t": 34.79
+    },
+    {
+     "w": "une",
+     "t": 35.03
+    },
+    {
+     "w": "poubelle",
+     "t": 35.17
+    },
+    {
+     "w": "et",
+     "t": 35.55
+    },
+    {
+     "w": "trois",
+     "t": 35.81
+    },
+    {
+     "w": "enfants.",
+     "t": 36.05
+    }
+   ]
+  },
+  {
+   "id": "10-convention",
+   "who": "procureur",
+   "text": "Les invendus, ça se donne à une association. Avec une convention. Pas dans un sac.",
+   "start": 36.74,
+   "dur": 4.03,
+   "words": [
+    {
+     "w": "Les",
+     "t": 36.74
+    },
+    {
+     "w": "invendus,",
+     "t": 36.88
+    },
+    {
+     "w": "ça",
+     "t": 37.48
+    },
+    {
+     "w": "se",
+     "t": 37.74
+    },
+    {
+     "w": "donne",
+     "t": 37.82
+    },
+    {
+     "w": "à",
+     "t": 37.96
+    },
+    {
+     "w": "une",
+     "t": 38.06
+    },
+    {
+     "w": "association.",
+     "t": 38.16
+    },
+    {
+     "w": "Avec",
+     "t": 38.92
+    },
+    {
+     "w": "une",
+     "t": 39.08
+    },
+    {
+     "w": "convention.",
+     "t": 39.24
+    },
+    {
+     "w": "Pas",
+     "t": 39.9
+    },
+    {
+     "w": "dans",
+     "t": 40.0
+    },
+    {
+     "w": "un",
+     "t": 40.16
+    },
+    {
+     "w": "sac.",
+     "t": 40.32
+    }
+   ]
+  },
+  {
+   "id": "11-siege",
+   "who": "avocate",
+   "text": "Elle a demandé cette convention. Trois fois. Le siège n'a jamais répondu.",
+   "start": 41.02,
+   "dur": 3.26,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 41.02
+    },
+    {
+     "w": "a",
+     "t": 41.12
+    },
+    {
+     "w": "demandé",
+     "t": 41.2
+    },
+    {
+     "w": "cette",
+     "t": 41.48
+    },
+    {
+     "w": "convention.",
+     "t": 41.66
+    },
+    {
+     "w": "Trois",
+     "t": 42.08
+    },
+    {
+     "w": "fois.",
+     "t": 42.48
+    },
+    {
+     "w": "Le",
+     "t": 42.94
+    },
+    {
+     "w": "siège",
+     "t": 43.02
+    },
+    {
+     "w": "n'a",
+     "t": 43.24
+    },
+    {
+     "w": "jamais",
+     "t": 43.46
+    },
+    {
+     "w": "répondu.",
+     "t": 43.64
+    }
+   ]
+  },
+  {
+   "id": "12-peine",
+   "who": "procureur",
+   "text": "Elle risque trois ans de prison et quarante-cinq mille euros d'amende. Pour du vol.",
+   "start": 44.53,
+   "dur": 3.809,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 44.53
+    },
+    {
+     "w": "risque",
+     "t": 44.67
+    },
+    {
+     "w": "trois",
+     "t": 44.97
+    },
+    {
+     "w": "ans",
+     "t": 45.27
+    },
+    {
+     "w": "de",
+     "t": 45.47
+    },
+    {
+     "w": "prison",
+     "t": 45.53
+    },
+    {
+     "w": "et",
+     "t": 45.87
+    },
+    {
+     "w": "quarante-cinq",
+     "t": 46.197
+    },
+    {
+     "w": "mille",
+     "t": 46.523
+    },
+    {
+     "w": "euros",
+     "t": 46.85
+    },
+    {
+     "w": "d'amende.",
+     "t": 47.16
+    },
+    {
+     "w": "Pour",
+     "t": 47.47
+    },
+    {
+     "w": "du",
+     "t": 47.71
+    },
+    {
+     "w": "vol.",
+     "t": 47.87
+    }
+   ]
+  },
+  {
+   "id": "13-yaourts",
+   "who": "avocate",
+   "text": "Dix-huit mois de yaourts sauvés de la benne. Et c'est elle qui passe devant un tribunal.",
+   "start": 48.589,
+   "dur": 3.44,
+   "words": [
+    {
+     "w": "Dix-huit",
+     "t": 48.739
+    },
+    {
+     "w": "mois",
+     "t": 48.889
+    },
+    {
+     "w": "de",
+     "t": 49.089
+    },
+    {
+     "w": "yaourts",
+     "t": 49.369
+    },
+    {
+     "w": "sauvés",
+     "t": 49.649
+    },
+    {
+     "w": "de",
+     "t": 49.929
+    },
+    {
+     "w": "la",
+     "t": 49.989
+    },
+    {
+     "w": "benne.",
+     "t": 50.069
+    },
+    {
+     "w": "Et",
+     "t": 50.489
+    },
+    {
+     "w": "c'est",
+     "t": 50.589
+    },
+    {
+     "w": "elle",
+     "t": 50.689
+    },
+    {
+     "w": "qui",
+     "t": 50.869
+    },
+    {
+     "w": "passe",
+     "t": 50.989
+    },
+    {
+     "w": "devant",
+     "t": 51.169
+    },
+    {
+     "w": "un",
+     "t": 51.349
+    },
+    {
+     "w": "tribunal.",
+     "t": 51.469
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
+   "start": 52.279,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 52.279
+    },
+    {
+     "w": "es",
+     "t": 52.419
+    },
+    {
+     "w": "le",
+     "t": 52.499
+    },
+    {
+     "w": "juré.",
+     "t": 52.599
+    },
+    {
+     "w": "Coupable…",
+     "t": 53.099
+    },
+    {
+     "w": "ou",
+     "t": 53.459
+    },
+    {
+     "w": "non",
+     "t": 53.859
+    },
+    {
+     "w": "coupable ?",
+     "t": 53.999
+    },
+    {
+     "w": "Écris",
+     "t": 54.639
+    },
+    {
+     "w": "ton",
+     "t": 54.859
+    },
+    {
+     "w": "verdict",
+     "t": 54.959
+    },
+    {
+     "w": "en",
+     "t": 55.179
+    },
+    {
+     "w": "commentaire.",
+     "t": 55.399
+    }
+   ]
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
+   "start": 56.289,
+   "dur": 5.856,
+   "words": [
+    {
+     "w": "Le",
+     "t": 56.289
+    },
+    {
+     "w": "verdict",
+     "t": 56.429
+    },
+    {
+     "w": "tombe",
+     "t": 56.709
+    },
+    {
+     "w": "dans",
+     "t": 57.269
+    },
+    {
+     "w": "la",
+     "t": 57.429
+    },
+    {
+     "w": "prochaine",
+     "t": 57.549
+    },
+    {
+     "w": "vidéo.",
+     "t": 57.829
+    },
+    {
+     "w": "Appuie",
+     "t": 58.369
+    },
+    {
+     "w": "sur",
+     "t": 58.629
+    },
+    {
+     "w": "le",
+     "t": 58.709
+    },
+    {
+     "w": "plus",
+     "t": 58.809
+    },
+    {
+     "w": "pour",
+     "t": 59.029
+    },
+    {
+     "w": "devenir",
+     "t": 59.269
+    },
+    {
+     "w": "juré",
+     "t": 59.549
+    },
+    {
+     "w": "officiel…",
+     "t": 59.969
+    },
+    {
+     "w": "sinon,",
+     "t": 60.689
+    },
+    {
+     "w": "tu",
+     "t": 60.929
+    },
+    {
+     "w": "ne",
+     "t": 61.349
+    },
+    {
+     "w": "sauras",
+     "t": 61.529
+    },
+    {
+     "w": "jamais.",
+     "t": 61.709
+    }
+   ]
+  }
+ ]
+}

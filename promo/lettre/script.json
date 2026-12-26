@@ -1,0 +1,98 @@
+{
+  "_doc": {
+    "titre": "Une lettre",
+    "affaire": "Une comptable a détourné 3 100 000 € en créant un faux fournisseur dont le nom ne differe que d'une lettre (SOTRALUX / SOTRALU). L'argent est parti a un homme rencontre en ligne qu'elle n'a jamais vu.",
+    "format": "L'accusee arrive coupable : les trois premieres repliques posent le montant, la methode et la peine, sans plaider. C'est la defense qui doit construire le mobile pendant le duel.",
+    "duel": "Chaque replique de la defense repond directement a celle du procureur qui precede : 04 elle l'a fait 147 fois -> 05 alors ou est l'argent ; 06 dix-huit licencies -> 07 l'argent est parti chez un fantome ; 08 on l'avait prevenue -> 09 pourquoi on ne s'arrete pas ; 10 elle connaissait ces gens -> 11 elle s'est ruinee avec eux.",
+    "ecarts": "Zero question en echo (le tic des episodes precedents). La defense concede d'abord (Oui, elle a continue) puis retourne."
+  },
+  "voices": {
+    "narrateur": {
+      "name": "Nicolas - Narrator",
+      "voice_id": "aQROLel5sQbj1vuIVi6B",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "Paul K — Deep French Narrator",
+      "voice_id": "5l4ttmr4SKNgi0HnOelT",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "Ilan - Amical et professionnel",
+      "voice_id": "ozVFcYMzEYF561D1IKA0",
+      "file": "media/avocate.wav"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-lettre",
+      "who": "narrateur",
+      "text": "Une comptable a volé trois millions cent mille euros à l'entreprise où elle travaillait. Elle a fait ça avec une lettre en moins."
+    },
+    {
+      "id": "02-sotralu",
+      "who": "narrateur",
+      "text": "Le vrai fournisseur s'appelle SOTRALUX. Elle en a créé un faux : SOTRALU. Même adresse, même logo. Sauf le numéro de compte : celui-là, c'était le sien."
+    },
+    {
+      "id": "03-brigitte",
+      "who": "narrateur",
+      "text": "Elle s'appelle Brigitte. Cinquante-six ans. Vingt-deux ans dans la même boîte. Aujourd'hui, elle risque sept ans de prison."
+    },
+    {
+      "id": "04-virements",
+      "who": "procureur",
+      "text": "Pendant quatre ans, elle a envoyé l'argent de l'entreprise à une société qui n'existe pas. Cent quarante-sept virements. Elle les a signés un par un."
+    },
+    {
+      "id": "05-compte",
+      "who": "avocate",
+      "text": "Trois millions sont passés entre ses mains. Vous savez ce qu'il y avait sur son compte le jour de l'arrestation ? Quatre cent douze euros."
+    },
+    {
+      "id": "06-kaddour",
+      "who": "procureur",
+      "text": "Dix-huit personnes licenciées. Monsieur Kaddour était dans cette entreprise depuis trente et un ans. Il n'a rien retrouvé depuis."
+    },
+    {
+      "id": "07-etranger",
+      "who": "avocate",
+      "text": "L'argent est parti à l'étranger, chez un homme qu'elle n'a jamais rencontré. Quatre ans à s'écrire tous les jours. Elle ne sait même pas à quoi il ressemble."
+    },
+    {
+      "id": "08-fille",
+      "who": "procureur",
+      "text": "Sa fille l'avait prévenue. Par message, en deux mille vingt et un : maman, c'est une arnaque. Elle a continué deux ans. Un million neuf cent mille euros après ça."
+    },
+    {
+      "id": "09-rembourse",
+      "who": "avocate",
+      "text": "Oui, elle a continué. Parce qu'à chaque fois il disait : encore un virement et je te rembourse tout. Alors elle en faisait un de plus. S'arrêter, ça voulait dire qu'elle avait tout perdu pour rien."
+    },
+    {
+      "id": "10-paie",
+      "who": "procureur",
+      "text": "Elle connaissait ces gens. Elle faisait leurs fiches de paie. Le mois où monsieur Kaddour a reçu la dernière, elle a viré trois cent mille euros."
+    },
+    {
+      "id": "11-credit",
+      "who": "avocate",
+      "text": "Elle y a mis son argent à elle aussi. L'appartement de sa mère, vendu. Quatre-vingt-dix mille euros de crédit. Elle n'a plus rien non plus."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Trois millions cent mille euros. Cent quarante-sept virements. Dix-huit personnes à la porte. Je requiers sept ans."
+    },
+    {
+      "id": "13-centime",
+      "who": "avocate",
+      "text": "Sept ans de prison. Et pas un centime sur son compte."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures."
+    }
+  ]
+}

@@ -1,0 +1,1220 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 75.16,
+ "lines": [
+  {
+   "id": "01-fievre",
+   "who": "narrateur",
+   "text": "Un sans-abri était guéri. Pour qu'il ne retourne pas dormir dehors par moins huit, une aide-soignante a menti sur sa fièvre.",
+   "start": 0.25,
+   "dur": 5.66,
+   "words": [
+    {
+     "w": "Un",
+     "t": 0.25
+    },
+    {
+     "w": "sans-abri",
+     "t": 0.57
+    },
+    {
+     "w": "était",
+     "t": 0.89
+    },
+    {
+     "w": "guéri.",
+     "t": 1.09
+    },
+    {
+     "w": "Pour",
+     "t": 1.69
+    },
+    {
+     "w": "qu'il",
+     "t": 1.82
+    },
+    {
+     "w": "ne",
+     "t": 1.95
+    },
+    {
+     "w": "retourne",
+     "t": 2.07
+    },
+    {
+     "w": "pas",
+     "t": 2.35
+    },
+    {
+     "w": "dormir",
+     "t": 2.45
+    },
+    {
+     "w": "dehors",
+     "t": 2.65
+    },
+    {
+     "w": "par",
+     "t": 3.03
+    },
+    {
+     "w": "moins",
+     "t": 3.17
+    },
+    {
+     "w": "huit,",
+     "t": 3.33
+    },
+    {
+     "w": "une",
+     "t": 3.81
+    },
+    {
+     "w": "aide-soignante",
+     "t": 4.17
+    },
+    {
+     "w": "a",
+     "t": 4.53
+    },
+    {
+     "w": "menti",
+     "t": 4.71
+    },
+    {
+     "w": "sur",
+     "t": 5.09
+    },
+    {
+     "w": "sa",
+     "t": 5.25
+    },
+    {
+     "w": "fièvre.",
+     "t": 5.37
+    }
+   ]
+  },
+  {
+   "id": "02-thermo",
+   "who": "narrateur",
+   "text": "Chaque matin, sur sa fiche, elle écrivait trente-neuf. Le thermomètre affichait trente-sept. Neuf jours de suite.",
+   "start": 6.16,
+   "dur": 4.97,
+   "words": [
+    {
+     "w": "Chaque",
+     "t": 6.16
+    },
+    {
+     "w": "matin,",
+     "t": 6.4
+    },
+    {
+     "w": "sur",
+     "t": 6.82
+    },
+    {
+     "w": "sa",
+     "t": 6.94
+    },
+    {
+     "w": "fiche,",
+     "t": 7.08
+    },
+    {
+     "w": "elle",
+     "t": 7.54
+    },
+    {
+     "w": "écrivait",
+     "t": 7.64
+    },
+    {
+     "w": "trente-neuf.",
+     "t": 8.14
+    },
+    {
+     "w": "Le",
+     "t": 8.64
+    },
+    {
+     "w": "thermomètre",
+     "t": 8.7
+    },
+    {
+     "w": "affichait",
+     "t": 9.14
+    },
+    {
+     "w": "trente-sept.",
+     "t": 9.553
+    },
+    {
+     "w": "Neuf",
+     "t": 9.967
+    },
+    {
+     "w": "jours",
+     "t": 10.38
+    },
+    {
+     "w": "de",
+     "t": 10.58
+    },
+    {
+     "w": "suite.",
+     "t": 10.7
+    }
+   ]
+  },
+  {
+   "id": "03-chantal",
+   "who": "narrateur",
+   "text": "Elle s'appelle Chantal. Cinquante-deux ans. Aide-soignante depuis vingt-six ans. Jugée pour faux dans un dossier médical, elle risque trois ans de prison.",
+   "start": 11.38,
+   "dur": 6.15,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.38
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.57
+    },
+    {
+     "w": "Chantal.",
+     "t": 11.76
+    },
+    {
+     "w": "Cinquante-deux",
+     "t": 12.24
+    },
+    {
+     "w": "ans.",
+     "t": 12.72
+    },
+    {
+     "w": "Aide-soignante",
+     "t": 13.18
+    },
+    {
+     "w": "depuis",
+     "t": 13.64
+    },
+    {
+     "w": "vingt-six",
+     "t": 13.93
+    },
+    {
+     "w": "ans.",
+     "t": 14.22
+    },
+    {
+     "w": "Jugée",
+     "t": 14.53
+    },
+    {
+     "w": "pour",
+     "t": 14.84
+    },
+    {
+     "w": "faux",
+     "t": 14.96
+    },
+    {
+     "w": "dans",
+     "t": 15.16
+    },
+    {
+     "w": "un",
+     "t": 15.3
+    },
+    {
+     "w": "dossier",
+     "t": 15.44
+    },
+    {
+     "w": "médical,",
+     "t": 15.68
+    },
+    {
+     "w": "elle",
+     "t": 16.28
+    },
+    {
+     "w": "risque",
+     "t": 16.38
+    },
+    {
+     "w": "trois",
+     "t": 16.65
+    },
+    {
+     "w": "ans",
+     "t": 16.92
+    },
+    {
+     "w": "de",
+     "t": 17.02
+    },
+    {
+     "w": "prison.",
+     "t": 17.1
+    }
+   ]
+  },
+  {
+   "id": "04-papier",
+   "who": "procureur",
+   "text": "Neuf fausses fièvres, écrites de sa main. Le médecin a cru ce papier : il a gardé cet homme à l'hôpital neuf jours de plus.",
+   "start": 17.78,
+   "dur": 5.27,
+   "words": [
+    {
+     "w": "Neuf",
+     "t": 17.78
+    },
+    {
+     "w": "fausses",
+     "t": 18.12
+    },
+    {
+     "w": "fièvres,",
+     "t": 18.38
+    },
+    {
+     "w": "écrites",
+     "t": 18.76
+    },
+    {
+     "w": "de",
+     "t": 19.14
+    },
+    {
+     "w": "sa",
+     "t": 19.24
+    },
+    {
+     "w": "main.",
+     "t": 19.36
+    },
+    {
+     "w": "Le",
+     "t": 19.68
+    },
+    {
+     "w": "médecin",
+     "t": 19.7
+    },
+    {
+     "w": "a",
+     "t": 20.0
+    },
+    {
+     "w": "cru",
+     "t": 20.1
+    },
+    {
+     "w": "ce",
+     "t": 20.24
+    },
+    {
+     "w": "papier :",
+     "t": 20.38
+    },
+    {
+     "w": "il",
+     "t": 20.84
+    },
+    {
+     "w": "a",
+     "t": 20.9
+    },
+    {
+     "w": "gardé",
+     "t": 20.98
+    },
+    {
+     "w": "cet",
+     "t": 21.24
+    },
+    {
+     "w": "homme",
+     "t": 21.36
+    },
+    {
+     "w": "à",
+     "t": 21.52
+    },
+    {
+     "w": "l'hôpital",
+     "t": 21.73
+    },
+    {
+     "w": "neuf",
+     "t": 21.94
+    },
+    {
+     "w": "jours",
+     "t": 22.32
+    },
+    {
+     "w": "de",
+     "t": 22.46
+    },
+    {
+     "w": "plus.",
+     "t": 22.6
+    }
+   ]
+  },
+  {
+   "id": "05-moins8",
+   "who": "avocate",
+   "text": "Le médecin l'a gardé ? Heureusement. Dehors, il faisait moins huit. Monsieur Marchal avait soixante-sept ans et sortait d'une pneumonie.",
+   "start": 23.3,
+   "dur": 5.17,
+   "words": [
+    {
+     "w": "Le",
+     "t": 23.3
+    },
+    {
+     "w": "médecin",
+     "t": 23.44
+    },
+    {
+     "w": "l'a",
+     "t": 23.61
+    },
+    {
+     "w": "gardé ?",
+     "t": 23.78
+    },
+    {
+     "w": "Heureusement.",
+     "t": 24.2
+    },
+    {
+     "w": "Dehors,",
+     "t": 24.84
+    },
+    {
+     "w": "il",
+     "t": 25.2
+    },
+    {
+     "w": "faisait",
+     "t": 25.28
+    },
+    {
+     "w": "moins",
+     "t": 25.48
+    },
+    {
+     "w": "huit.",
+     "t": 25.68
+    },
+    {
+     "w": "Monsieur",
+     "t": 25.97
+    },
+    {
+     "w": "Marchal",
+     "t": 26.26
+    },
+    {
+     "w": "avait",
+     "t": 26.56
+    },
+    {
+     "w": "soixante-sept",
+     "t": 26.84
+    },
+    {
+     "w": "ans",
+     "t": 27.12
+    },
+    {
+     "w": "et",
+     "t": 27.38
+    },
+    {
+     "w": "sortait",
+     "t": 27.56
+    },
+    {
+     "w": "d'une",
+     "t": 27.76
+    },
+    {
+     "w": "pneumonie.",
+     "t": 27.96
+    }
+   ]
+  },
+  {
+   "id": "06-brancard",
+   "who": "procureur",
+   "text": "Et pendant ce temps, il manquait un lit. Madame Ferreira, quatre-vingt-quatre ans, a passé deux nuits sur un brancard, dans le couloir des urgences.",
+   "start": 28.72,
+   "dur": 5.93,
+   "words": [
+    {
+     "w": "Et",
+     "t": 28.72
+    },
+    {
+     "w": "pendant",
+     "t": 28.84
+    },
+    {
+     "w": "ce",
+     "t": 29.04
+    },
+    {
+     "w": "temps,",
+     "t": 29.22
+    },
+    {
+     "w": "il",
+     "t": 29.6
+    },
+    {
+     "w": "manquait",
+     "t": 29.68
+    },
+    {
+     "w": "un",
+     "t": 29.98
+    },
+    {
+     "w": "lit.",
+     "t": 30.08
+    },
+    {
+     "w": "Madame",
+     "t": 30.425
+    },
+    {
+     "w": "Ferreira,",
+     "t": 30.77
+    },
+    {
+     "w": "quatre-vingt-quatre",
+     "t": 31.115
+    },
+    {
+     "w": "ans,",
+     "t": 31.46
+    },
+    {
+     "w": "a",
+     "t": 31.88
+    },
+    {
+     "w": "passé",
+     "t": 31.96
+    },
+    {
+     "w": "deux",
+     "t": 32.16
+    },
+    {
+     "w": "nuits",
+     "t": 32.4
+    },
+    {
+     "w": "sur",
+     "t": 32.64
+    },
+    {
+     "w": "un",
+     "t": 32.76
+    },
+    {
+     "w": "brancard,",
+     "t": 32.86
+    },
+    {
+     "w": "dans",
+     "t": 33.32
+    },
+    {
+     "w": "le",
+     "t": 33.54
+    },
+    {
+     "w": "couloir",
+     "t": 33.62
+    },
+    {
+     "w": "des",
+     "t": 33.94
+    },
+    {
+     "w": "urgences.",
+     "t": 34.04
+    }
+   ]
+  },
+  {
+   "id": "07-lits",
+   "who": "avocate",
+   "text": "Deux nuits sur un brancard, c'est grave. Mais ce n'est pas Chantal qui a fermé quarante lits dans cet hôpital l'an dernier.",
+   "start": 34.9,
+   "dur": 5.11,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 34.9
+    },
+    {
+     "w": "nuits",
+     "t": 35.18
+    },
+    {
+     "w": "sur",
+     "t": 35.32
+    },
+    {
+     "w": "un",
+     "t": 35.46
+    },
+    {
+     "w": "brancard,",
+     "t": 35.773
+    },
+    {
+     "w": "c'est",
+     "t": 36.087
+    },
+    {
+     "w": "grave.",
+     "t": 36.4
+    },
+    {
+     "w": "Mais",
+     "t": 36.88
+    },
+    {
+     "w": "ce",
+     "t": 37.08
+    },
+    {
+     "w": "n'est",
+     "t": 37.19
+    },
+    {
+     "w": "pas",
+     "t": 37.3
+    },
+    {
+     "w": "Chantal",
+     "t": 37.42
+    },
+    {
+     "w": "qui",
+     "t": 37.72
+    },
+    {
+     "w": "a",
+     "t": 37.88
+    },
+    {
+     "w": "fermé",
+     "t": 37.98
+    },
+    {
+     "w": "quarante",
+     "t": 38.247
+    },
+    {
+     "w": "lits",
+     "t": 38.513
+    },
+    {
+     "w": "dans",
+     "t": 38.78
+    },
+    {
+     "w": "cet",
+     "t": 38.88
+    },
+    {
+     "w": "hôpital",
+     "t": 39.02
+    },
+    {
+     "w": "l'an",
+     "t": 39.29
+    },
+    {
+     "w": "dernier.",
+     "t": 39.56
+    }
+   ]
+  },
+  {
+   "id": "08-115",
+   "who": "procureur",
+   "text": "Elle avait une autre solution : appeler le 115. Elle ne l'a jamais fait. Pas une seule fois.",
+   "start": 40.26,
+   "dur": 4.29,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 40.26
+    },
+    {
+     "w": "avait",
+     "t": 40.38
+    },
+    {
+     "w": "une",
+     "t": 40.52
+    },
+    {
+     "w": "autre",
+     "t": 40.72
+    },
+    {
+     "w": "solution :",
+     "t": 40.9
+    },
+    {
+     "w": "appeler",
+     "t": 41.38
+    },
+    {
+     "w": "le",
+     "t": 41.86
+    },
+    {
+     "w": "115.",
+     "t": 41.94
+    },
+    {
+     "w": "Elle",
+     "t": 42.6
+    },
+    {
+     "w": "ne",
+     "t": 42.7
+    },
+    {
+     "w": "l'a",
+     "t": 42.82
+    },
+    {
+     "w": "jamais",
+     "t": 42.94
+    },
+    {
+     "w": "fait.",
+     "t": 43.12
+    },
+    {
+     "w": "Pas",
+     "t": 43.52
+    },
+    {
+     "w": "une",
+     "t": 43.66
+    },
+    {
+     "w": "seule",
+     "t": 43.94
+    },
+    {
+     "w": "fois.",
+     "t": 44.14
+    }
+   ]
+  },
+  {
+   "id": "09-appels",
+   "who": "avocate",
+   "text": "Le 115, l'assistante sociale l'a appelé pour lui. Vingt-trois fois en neuf jours. Vingt-trois fois, pas de place.",
+   "start": 44.8,
+   "dur": 4.744,
+   "words": [
+    {
+     "w": "Le",
+     "t": 44.8
+    },
+    {
+     "w": "115,",
+     "t": 44.9
+    },
+    {
+     "w": "l'assistante",
+     "t": 45.255
+    },
+    {
+     "w": "sociale",
+     "t": 45.61
+    },
+    {
+     "w": "l'a",
+     "t": 45.965
+    },
+    {
+     "w": "appelé",
+     "t": 46.32
+    },
+    {
+     "w": "pour",
+     "t": 46.52
+    },
+    {
+     "w": "lui.",
+     "t": 46.62
+    },
+    {
+     "w": "Vingt-trois",
+     "t": 46.9
+    },
+    {
+     "w": "fois",
+     "t": 47.18
+    },
+    {
+     "w": "en",
+     "t": 47.54
+    },
+    {
+     "w": "neuf",
+     "t": 47.75
+    },
+    {
+     "w": "jours.",
+     "t": 47.96
+    },
+    {
+     "w": "Vingt-trois",
+     "t": 48.24
+    },
+    {
+     "w": "fois,",
+     "t": 48.52
+    },
+    {
+     "w": "pas",
+     "t": 48.96
+    },
+    {
+     "w": "de",
+     "t": 49.04
+    },
+    {
+     "w": "place.",
+     "t": 49.12
+    }
+   ]
+  },
+  {
+   "id": "10-antibio",
+   "who": "procureur",
+   "text": "À cause de ce faux trente-neuf, on lui a donné des antibiotiques pendant neuf jours. Pour rien. Elle a mis sa santé en danger.",
+   "start": 49.794,
+   "dur": 5.06,
+   "words": [
+    {
+     "w": "À",
+     "t": 49.794
+    },
+    {
+     "w": "cause",
+     "t": 49.914
+    },
+    {
+     "w": "de",
+     "t": 50.054
+    },
+    {
+     "w": "ce",
+     "t": 50.214
+    },
+    {
+     "w": "faux",
+     "t": 50.314
+    },
+    {
+     "w": "trente-neuf,",
+     "t": 50.704
+    },
+    {
+     "w": "on",
+     "t": 51.094
+    },
+    {
+     "w": "lui",
+     "t": 51.174
+    },
+    {
+     "w": "a",
+     "t": 51.274
+    },
+    {
+     "w": "donné",
+     "t": 51.334
+    },
+    {
+     "w": "des",
+     "t": 51.514
+    },
+    {
+     "w": "antibiotiques",
+     "t": 51.634
+    },
+    {
+     "w": "pendant",
+     "t": 52.174
+    },
+    {
+     "w": "neuf",
+     "t": 52.424
+    },
+    {
+     "w": "jours.",
+     "t": 52.674
+    },
+    {
+     "w": "Pour",
+     "t": 53.114
+    },
+    {
+     "w": "rien.",
+     "t": 53.254
+    },
+    {
+     "w": "Elle",
+     "t": 53.674
+    },
+    {
+     "w": "a",
+     "t": 53.734
+    },
+    {
+     "w": "mis",
+     "t": 53.834
+    },
+    {
+     "w": "sa",
+     "t": 53.894
+    },
+    {
+     "w": "santé",
+     "t": 54.034
+    },
+    {
+     "w": "en",
+     "t": 54.274
+    },
+    {
+     "w": "danger.",
+     "t": 54.434
+    }
+   ]
+  },
+  {
+   "id": "11-foyer",
+   "who": "avocate",
+   "text": "L'hiver d'avant, trois sans-abri sont morts de froid dans cette ville. Monsieur Marchal, lui, a trouvé une place en foyer le dixième jour.",
+   "start": 55.104,
+   "dur": 5.278,
+   "words": [
+    {
+     "w": "L'hiver",
+     "t": 55.372
+    },
+    {
+     "w": "d'avant,",
+     "t": 55.64
+    },
+    {
+     "w": "trois",
+     "t": 55.908
+    },
+    {
+     "w": "sans-abri",
+     "t": 56.176
+    },
+    {
+     "w": "sont",
+     "t": 56.444
+    },
+    {
+     "w": "morts",
+     "t": 56.604
+    },
+    {
+     "w": "de",
+     "t": 56.804
+    },
+    {
+     "w": "froid",
+     "t": 56.864
+    },
+    {
+     "w": "dans",
+     "t": 57.084
+    },
+    {
+     "w": "cette",
+     "t": 57.164
+    },
+    {
+     "w": "ville.",
+     "t": 57.304
+    },
+    {
+     "w": "Monsieur",
+     "t": 57.624
+    },
+    {
+     "w": "Marchal,",
+     "t": 57.944
+    },
+    {
+     "w": "lui,",
+     "t": 58.264
+    },
+    {
+     "w": "a",
+     "t": 58.684
+    },
+    {
+     "w": "trouvé",
+     "t": 58.744
+    },
+    {
+     "w": "une",
+     "t": 58.924
+    },
+    {
+     "w": "place",
+     "t": 59.064
+    },
+    {
+     "w": "en",
+     "t": 59.251
+    },
+    {
+     "w": "foyer",
+     "t": 59.437
+    },
+    {
+     "w": "le",
+     "t": 59.624
+    },
+    {
+     "w": "dixième",
+     "t": 59.804
+    },
+    {
+     "w": "jour.",
+     "t": 59.984
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Neuf faux. Une vieille dame sur un brancard. Des médicaments pour rien. Je requiers un an de prison avec sursis.",
+   "start": 60.632,
+   "dur": 4.68,
+   "words": [
+    {
+     "w": "Neuf",
+     "t": 60.632
+    },
+    {
+     "w": "faux.",
+     "t": 60.952
+    },
+    {
+     "w": "Une",
+     "t": 61.192
+    },
+    {
+     "w": "vieille",
+     "t": 61.272
+    },
+    {
+     "w": "dame",
+     "t": 61.512
+    },
+    {
+     "w": "sur",
+     "t": 61.692
+    },
+    {
+     "w": "un",
+     "t": 61.832
+    },
+    {
+     "w": "brancard.",
+     "t": 62.152
+    },
+    {
+     "w": "Des",
+     "t": 62.472
+    },
+    {
+     "w": "médicaments",
+     "t": 62.552
+    },
+    {
+     "w": "pour",
+     "t": 62.952
+    },
+    {
+     "w": "rien.",
+     "t": 63.152
+    },
+    {
+     "w": "Je",
+     "t": 63.512
+    },
+    {
+     "w": "requiers",
+     "t": 63.732
+    },
+    {
+     "w": "un",
+     "t": 63.952
+    },
+    {
+     "w": "an",
+     "t": 64.152
+    },
+    {
+     "w": "de",
+     "t": 64.292
+    },
+    {
+     "w": "prison",
+     "t": 64.352
+    },
+    {
+     "w": "avec",
+     "t": 64.612
+    },
+    {
+     "w": "sursis.",
+     "t": 64.812
+    }
+   ]
+  },
+  {
+   "id": "13-chaud",
+   "who": "avocate",
+   "text": "Un an avec sursis… pour neuf nuits au chaud.",
+   "start": 65.562,
+   "dur": 2.68,
+   "words": [
+    {
+     "w": "Un",
+     "t": 65.562
+    },
+    {
+     "w": "an",
+     "t": 65.742
+    },
+    {
+     "w": "avec",
+     "t": 65.942
+    },
+    {
+     "w": "sursis…",
+     "t": 66.122
+    },
+    {
+     "w": "pour",
+     "t": 66.642
+    },
+    {
+     "w": "neuf",
+     "t": 67.082
+    },
+    {
+     "w": "nuits",
+     "t": 67.482
+    },
+    {
+     "w": "au",
+     "t": 67.762
+    },
+    {
+     "w": "chaud.",
+     "t": 67.842
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
+   "start": 68.492,
+   "dur": 3.463,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 68.492
+    },
+    {
+     "w": "es",
+     "t": 68.632
+    },
+    {
+     "w": "le",
+     "t": 68.712
+    },
+    {
+     "w": "juré.",
+     "t": 68.792
+    },
+    {
+     "w": "Coupable…",
+     "t": 69.252
+    },
+    {
+     "w": "ou",
+     "t": 69.572
+    },
+    {
+     "w": "non",
+     "t": 69.972
+    },
+    {
+     "w": "coupable ?",
+     "t": 70.132
+    },
+    {
+     "w": "Écris",
+     "t": 70.712
+    },
+    {
+     "w": "ton",
+     "t": 70.892
+    },
+    {
+     "w": "verdict",
+     "t": 70.992
+    },
+    {
+     "w": "en",
+     "t": 71.192
+    },
+    {
+     "w": "commentaire.",
+     "t": 71.372
+    }
+   ]
+  }
+ ]
+}

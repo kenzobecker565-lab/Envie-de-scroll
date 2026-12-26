@@ -1,0 +1,24 @@
+{
+  "_doc": "Quatorze feux : un petit garçon s'étouffe dans une voiture bloquée ; la femme qui contrôle les feux de la ville les met tous au vert en déclarant « convoi du président ».",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {"id": "01-feux", "who": "narrateur", "text": "Un petit garçon s'étouffe à l'arrière d'une voiture. Et jusqu'à l'hôpital, il y a quatorze feux rouges."},
+    {"id": "02-convoi", "who": "narrateur", "text": "Alors la femme qui contrôle les feux de la ville les a tous mis au vert. Sur l'ordinateur, elle a tapé : convoi du président."},
+    {"id": "03-estelle", "who": "narrateur", "text": "Elle s'appelle Estelle. Trente-six ans. Elle règle les feux de la ville depuis neuf ans. Jugée pour blessures involontaires, elle risque deux ans de prison."},
+    {"id": "04-menti", "who": "procureur", "text": "Il n'y avait aucun président. Elle a menti, pour ouvrir une route réservée aux convois officiels."},
+    {"id": "05-guepe", "who": "avocate", "text": "Aucun président, non. Un enfant de cinq ans, piqué par une guêpe. Sa gorge se fermait."},
+    {"id": "06-theo", "who": "procureur", "text": "Pour un vrai convoi, la police bloque chaque carrefour. Là, personne. Et au neuvième feu, il y avait Théo Lambert, à vélo."},
+    {"id": "07-camion", "who": "avocate", "text": "Le camion qui l'a renversé a grillé un feu rouge. Rouge depuis quatre secondes !"},
+    {"id": "08-orange", "who": "procureur", "text": "Rouge d'un coup ! Sans orange. C'est elle qui l'avait coupé. Théo a la jambe brisée en trois."},
+    {"id": "09-minutes", "who": "avocate", "text": "Avec les bouchons, l'hôpital était à vingt-six minutes. Avec les feux verts, à six. À dix, il était mort."},
+    {"id": "10-image", "who": "procureur", "text": "Elle n'avait qu'une image, sans le son. Elle ne savait même pas ce qu'avait cet enfant."},
+    {"id": "11-camera", "who": "avocate", "text": "Sa mère l'a porté devant la caméra, à bout de bras. L'ambulance, elle, était bloquée derrière."},
+    {"id": "12-requiers", "who": "procureur", "text": "Théo allait devenir pompier. Il ne courra plus jamais. Je requiers un an avec sursis."},
+    {"id": "13-prison", "who": "avocate", "text": "Quatorze feux verts pour un président, c'est normal. Pour un enfant… c'est la prison ?"},
+    {"id": "14-jury", "gap": 0.65, "who": "narrateur", "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."}
+  ]
+}

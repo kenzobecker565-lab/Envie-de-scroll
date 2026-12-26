@@ -86,6 +86,7 @@ const ADS = {
   vol: { page: 'promo/vol/index.html', audio: './vol/audio.mjs', build: 'build/vol', out: 'vol.mp4' },
   grue: { page: 'promo/grue/index.html', audio: './grue/audio.mjs', build: 'build/grue', out: 'grue.mp4' },
   barrage: { page: 'promo/barrage/index.html', audio: './barrage/audio.mjs', build: 'build/barrage', out: 'barrage.mp4' },
+  pont: { page: 'promo/pont/index.html', audio: './pont/audio.mjs', build: 'build/pont', out: 'pont.mp4' },
   'verdict-cantiniere': { page: 'promo/verdict-cantiniere/index.html', audio: './verdict-cantiniere/audio.mjs', build: 'build/verdict-cantiniere', out: 'verdict-cantiniere.mp4' },
   'verdict-sophie': { page: 'promo/verdict-sophie/index.html', audio: './verdict-sophie/audio.mjs', build: 'build/verdict-sophie', out: 'verdict-sophie.mp4' },
   gardienne: { page: 'promo/gardienne/index.html', audio: './gardienne/audio.mjs', build: 'build/gardienne', out: 'gardienne.mp4' },

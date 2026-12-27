@@ -87,6 +87,9 @@ export async function upsertFromTelegram(
  * effacer.
  */
 export async function deleteUserData(prisma: PrismaClient, userId: bigint): Promise<string[]> {
+  // Les réactions des autres à ses réponses partent aussi : rien ne les relie à une table.
+  const posts = (await prisma.completion.findMany({ where: { userId, sharedAt: { not: null } }, select: { id: true } })).map((row) => row.id)
+  if (posts.length) await prisma.$transaction([prisma.filmReaction.deleteMany({ where: { postId: { in: posts } } }), prisma.filmReport.deleteMany({ where: { postId: { in: posts } } })])
   const photos = await prisma.completion.findMany({ where: { userId, photoRef: { not: null } }, select: { photoRef: true } })
   // Les relations sont en cascade : supprimer l'utilisateur supprime le reste.
   await prisma.user.deleteMany({ where: { id: userId } })

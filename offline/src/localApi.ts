@@ -43,6 +43,7 @@ import {
 } from '@scroll-up/shared'
 import { ApiError, badRequest } from '../../server/src/http/errors.ts'
 import { completeProposal, listCompletions, toCompletionDTO } from '../../server/src/services/completions.ts'
+import { filmEchoes, filmRound, reactToFilm } from '../../server/src/services/filmPlayers.ts'
 import { getShelf, mentionedTitles, setFilmMarks } from '../../server/src/services/films.ts'
 import { addTasteSignals, getTastes, setTastePicks } from '../../server/src/services/tastes.ts'
 import { cleanEventData, rateCompletion, recordEvent, saveFeedback } from '../../server/src/services/feedback.ts'
@@ -284,6 +285,10 @@ export async function createLocalApi() {
   // Activités.
   route('GET', '/films', async (c) => { const user = await currentUser(c); return { shelf: await getShelf(db, user), titles: await mentionedTitles(db, user) } })
   route('POST', '/films', async (c) => ({ shelf: await setFilmMarks(db, await currentUser(c), c.body.marks) }))
+  // Sans serveur, il n'y a pas d'autres joueurs : on réagit aux réponses écrites par l'app.
+  route('GET', '/film-players', async (c) => ({ posts: await filmRound(db, await currentUser(c), Math.random) }))
+  route('GET', '/film-players/mine', async (c) => ({ items: await filmEchoes(db, await currentUser(c)) }))
+  route('POST', '/film-players/:id/reaction', async (c) => reactToFilm(db, await currentUser(c), c.params.id!, c.body.choice))
   route('GET', '/tastes', async (c) => getTastes(db, await currentUser(c)))
   route('PUT', '/tastes', async (c) => setTastePicks(db, await currentUser(c), c.body.picks))
   route('POST', '/tastes/signals', async (c) => {

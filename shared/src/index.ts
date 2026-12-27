@@ -49,6 +49,7 @@ export * from './pianoPractice.ts'
 export * from './pianoFree.ts'
 
 export * from './film.ts'
+export * from './filmPlayers.ts'
 
 export * from './taste/characters.ts'
 export * from './taste/engine.ts'

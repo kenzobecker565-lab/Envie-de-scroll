@@ -19,6 +19,7 @@ export type Route =
   | { name: 'characters' }
   /** Un film en entier : le choisir, ou en lancer un de la liste « À voir ». */
   | { name: 'filmFinder'; film?: string }
+  | { name: 'filmPlayers' }
   | { name: 'activityBrief' }
   | { name: 'creativeSession' }
   | { name: 'passion' }

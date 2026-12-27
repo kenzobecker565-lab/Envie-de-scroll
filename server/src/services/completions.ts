@@ -9,6 +9,7 @@ import {
   validateWorkshop,
   filmTask,
   FREE_FILM_ID,
+  sharingProblem,
   markFromRating,
   validateFreeFilm,
   type SessionDuration,
@@ -41,6 +42,8 @@ export interface CompleteInput {
   sport?: unknown
   workshop?: unknown
   film?: unknown
+  /** Film : montrer la réponse aux autres joueurs, sans nom. */
+  shared?: boolean
   proposalId: string
   text?: string
   exploredTitle?: string
@@ -104,6 +107,11 @@ export async function completeProposal(
     try { film = freeFilm ? validateFreeFilm(freeFilm.items[0] ?? 'Mon film', input.film) : validateFilm(proposal.activityId, input.film) }
     catch (error) { throw badRequest(error instanceof Error ? error.message : 'Réponse invalide.') }
   }
+  if (input.shared) {
+    if (user.id <= 0n) throw badRequest('Ouvre l’app depuis Telegram pour montrer ta réponse.')
+    const problem = film ? sharingProblem(proposal.activityId, film) : 'Cette activité reste dans ton carnet.'
+    if (problem) throw badRequest(problem)
+  }
   const drawing=drawingActivity(proposal.activityId)
   const duration = proposal.duration as SessionDuration
   const text = film ? filmText(proposal.activityId, film) || null : passion.proof === 'texte'||drawing ? clean(input.text, MAX_TEXT_LENGTH) : null
@@ -159,6 +167,7 @@ export async function completeProposal(
           photoPending: passion.proof === 'photo' && !photoRef,
           localDate: localDate(now, user.timezone),
           projectId: project?.id ?? null,
+          sharedAt: input.shared ? now : null,
           createdAt: now,
         },
       }),
@@ -193,6 +202,7 @@ export function toCompletionDTO(completion: Completion, photoUrl: (completion: C
     sport: completion.passion==='sport' && completion.workshopData ? JSON.parse(completion.workshopData) : null,
     film: completion.passion==='cinema' && completion.workshopData ? JSON.parse(completion.workshopData) : null,
     workshop: completion.passion!=='sport' && completion.passion!=='cinema' && completion.workshopData ? JSON.parse(completion.workshopData) : null,
+    shared: Boolean(completion.sharedAt),
     id: completion.id,
     activityId: completion.activityId,
     passion: completion.passion as PassionId,

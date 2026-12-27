@@ -45,7 +45,7 @@ const MODELS: Record<string, Model> = {
     unique: [], compound: {}, updatedAt: true, autoId: false,
     relations: {
       purchases: many('shopPurchase', 'userId'), proposals: many('proposal', 'userId'), completions: many('completion', 'userId'),
-      feedbacks: many('feedback', 'userId'), events: many('appEvent', 'userId'), projects: many('project', 'userId'), learningEntries: many('learningEntry', 'userId'),
+      feedbacks: many('feedback', 'userId'), events: many('appEvent', 'userId'), projects: many('project', 'userId'), learningEntries: many('learningEntry', 'userId'), filmReactions: many('filmReaction', 'userId'), filmReports: many('filmReport', 'userId'),
     },
   },
   proposal: {
@@ -54,7 +54,7 @@ const MODELS: Record<string, Model> = {
     relations: { user: one('user', 'userId'), completion: { model: 'completion', local: 'id', foreign: 'proposalId', many: false } },
   },
   completion: {
-    defaults: () => ({ mood: null, extra: null, text: null, workshopData: null, exploredTitle: null, photoRef: null, photoPending: false, rating: null, projectId: null, createdAt: new Date() }),
+    defaults: () => ({ mood: null, extra: null, text: null, workshopData: null, exploredTitle: null, photoRef: null, photoPending: false, rating: null, projectId: null, sharedAt: null, hiddenAt: null, createdAt: new Date() }),
     unique: [['proposalId']], compound: {}, updatedAt: false, autoId: true,
     relations: { user: one('user', 'userId'), proposal: one('proposal', 'proposalId'), project: one('project', 'projectId') },
   },
@@ -71,6 +71,16 @@ const MODELS: Record<string, Model> = {
   appEvent: {
     defaults: () => ({ data: null, createdAt: new Date() }),
     unique: [], compound: {}, updatedAt: false, autoId: true,
+    relations: { user: one('user', 'userId') },
+  },
+  filmReaction: {
+    defaults: () => ({ createdAt: new Date() }),
+    unique: [['userId', 'postId']], compound: { userId_postId: ['userId', 'postId'] }, updatedAt: false, autoId: true,
+    relations: { user: one('user', 'userId') },
+  },
+  filmReport: {
+    defaults: () => ({ block: false, resolved: false, createdAt: new Date() }),
+    unique: [['userId', 'postId']], compound: { userId_postId: ['userId', 'postId'] }, updatedAt: false, autoId: true,
     relations: { user: one('user', 'userId') },
   },
   setting: { defaults: () => ({}), unique: [], compound: {}, updatedAt: true, autoId: false, relations: {} },

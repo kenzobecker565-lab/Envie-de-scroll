@@ -1,17 +1,18 @@
 /** L'accueil de la passion film : se lancer, ou rouvrir son carnet. */
-import { useEffect } from 'react'
-import { ArrowLeft, ArrowUpRight, ChevronRight } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import { ArrowLeft, ArrowUpRight, ChevronRight, Users } from 'lucide-react'
 import { Screen } from '../components/Screen.tsx'
 import { MinutonFigure } from '../components/Mascot.tsx'
 import { FilmTicket } from '../components/FilmTicket.tsx'
 import { useAppState, useNavigation } from '../state/AppState.tsx'
-import { track } from '../api/client.ts'
+import { api, track } from '../api/client.ts'
 import { haptics } from '../telegram/webApp.ts'
 import { useGallery } from './useGallery.ts'
 
 export function FilmSpace() {
   const { dispatch } = useAppState(), { push, reset } = useNavigation(), gallery = useGallery('cinema')
-  useEffect(() => { window.scrollTo(0, 0) }, [])
+  const [reactions, setReactions] = useState(0)
+  useEffect(() => { window.scrollTo(0, 0); api.filmEchoes().then(({ items }) => setReactions(items.reduce((sum, item) => sum + item.total, 0))).catch(() => {}) }, [])
   const go = (duration?: 5) => {
     haptics.impact('light'); track('cta', { source: 'film' })
     dispatch({ type: 'newFlow', flow: { fixedPassion: 'cinema', scrollFlow: true, ...(duration ? { duration } : {}) } })
@@ -24,6 +25,7 @@ export function FilmSpace() {
     </section>
     <button type="button" className="film-quick" onClick={() => go(5)}><span><strong>Juste 5 minutes&nbsp;?</strong><small>Parle d’un film que tu connais déjà.</small></span><ChevronRight size={22} aria-hidden="true" /></button>
     <button type="button" className="film-tonight" onClick={() => { haptics.impact('light'); track('cta', { source: 'film-libre' }); dispatch({ type: 'newFlow', flow: { fixedPassion: 'cinema', scrollFlow: true } }); push({ name: 'filmFinder' }) }}><img src="/art/landscapes/city-hunter.webp" alt="" /><span><strong>Un film, ce soir&nbsp;?</strong><small>Trois propositions selon tes goûts.</small></span><ChevronRight size={22} aria-hidden="true" /></button>
+    <button type="button" className="film-others" onClick={() => { haptics.impact('light'); push({ name: 'filmPlayers' }) }}><Users size={30} aria-hidden="true" /><span><strong>Les autres joueurs</strong><small>{reactions ? `${reactions} réaction${reactions > 1 ? 's' : ''} à tes réponses. Réagis aux leurs.` : 'Devine leurs films, vote, réagis.'}</small></span><ChevronRight size={22} aria-hidden="true" /></button>
     <section className="film-list" aria-label="Mon carnet de cinéma">
       <div className="film-row"><h2>Mon carnet</h2>{gallery.items.length > 0 && <button type="button" className="film-link" onClick={() => push({ name: 'gallery', passion: 'cinema' })}>Tout voir</button>}</div>
       {gallery.items.slice(0, 3).map((item) => <FilmTicket key={item.id} item={item} onOpen={() => push({ name: 'gallery', passion: 'cinema', focus: item.id })} />)}

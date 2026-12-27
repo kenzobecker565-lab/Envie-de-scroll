@@ -94,6 +94,7 @@ const ExplorerScreen=lazy(()=>import('./screens/ExplorerScreen.tsx').then(module
 const ExplorerPassion=lazy(()=>import('./screens/ExplorerScreen.tsx').then(module=>({default:module.ExplorerPassion})))
 const PersonalGallery=lazy(()=>import('./screens/PersonalGallery.tsx').then(module=>({default:module.PersonalGallery})))
 const FilmFinder=lazy(()=>import('./screens/FilmFinder.tsx').then(module=>({default:module.FilmFinder})))
+const FilmPlayers=lazy(()=>import('./screens/FilmPlayers.tsx').then(module=>({default:module.FilmPlayers})))
 const AtelierScreen=lazy(()=>import('./screens/AtelierScreen.tsx').then(module=>({default:module.AtelierScreen})))
 
 const screenVariants: Variants = {
@@ -157,6 +158,7 @@ function screenFor(route: Route) {
     case 'ideas': return <IdeasScreen/>
     case 'characters': return <CharacterFeed/>
     case 'filmFinder': return <FilmFinder film={route.film}/>
+    case 'filmPlayers': return <FilmPlayers/>
     case 'activityBrief': return <ActivityBriefScreen/>
     case 'creativeSession': return <CreativeSessionScreen/>
     case 'passion':

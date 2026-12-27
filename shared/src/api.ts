@@ -95,6 +95,8 @@ export interface CompletionDTO {
   sport?: import('./sport.ts').SportResult | null
   workshop?: import('./workshops.ts').WorkshopResult | null
   film?: import('./film.ts').FilmResult | null
+  /** Film : la personne a choisi de montrer sa réponse aux autres joueurs. */
+  shared?: boolean
   id: string
   activityId: string
   passion: PassionId
@@ -251,6 +253,8 @@ export interface MeResponse {
   /** Identifiant du bot (pour les liens d'invitation), s'il est connu. */
   botUsername: string | null
   projects: ProjectDTO[]
+  /** Montrer une réponse aux autres joueurs : pas sans serveur, ni en invité. */
+  canShare?: boolean
 }
 
 export interface UserResponse {

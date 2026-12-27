@@ -325,7 +325,13 @@ Les personnages entrent aussi dans les « 3 idées pour toi » du dessin (`taste
 - **Algorithme** : `shared/src/taste/films.ts`. Trois rôles : très aimé, dans tes goûts, pour changer, avec une raison écrite. Il apprend de « Déjà vu », « Pour plus tard », « Pas pour moi », des notes et des films cités dans les activités. Une suite n'est pas proposée avant le film précédent. Les marques sont dans `User.tastes` (clé `films`, à côté de `dessin`) ; routes `GET` et `POST /api/films`.
 - **Séance libre** : durée `60` (`FREE_DURATION`, affichée « Temps libre » avec `durationLabel`), activité unique `film-libre`, film gardé dans `proposal.extra`. Le temps suit jusqu'à 6 h, mais une séance rapporte 60 minutons au plus.
 - **Écrans** : `FilmFinder.tsx` (cinq façons de choisir), `FilmWatch.tsx` (temps qui monte, puis note, émotion, phrase), `FilmWatchlist.tsx` (onglet « À voir » du carnet). Le cran « + de 30 » n'apparaît que si Film fait partie des passions : les autres passions l'auront quand leur contenu sera écrit avec Kenzo.
-- Reste l'étape 3 : les réactions entre joueurs.
+
+**Passion film, étape 3 construite (28/12)** : les réactions entre joueurs.
+- Règles dans `shared/src/filmPlayers.ts` : pour chaque activité, deviner, voter, réagir avec une émotion ou dire si ça donne envie. Les activités absentes de la liste restent privées, dont toutes celles avec une photo (« L'affiche » aussi, pour ne pas montrer d'images non relues).
+- **Privé par défaut** : la personne choisit « Juste moi » ou « Les joueurs », et peut changer d'avis dans son ticket. Aucun nom affiché, aucun commentaire libre. Liens, contacts, insultes et devinettes qui donnent le titre sont refusés avant l'envoi.
+- Écran `FilmPlayers.tsx` : cinq réponses, puis « À toi de jouer ». Quinze réponses « Écrit par Minuton » complètent quand il manque des joueurs ; les pourcentages sont toujours de vraies réactions.
+- **Modération** : signaler cache la réponse pour soi, deux signalements la cachent pour tous. L'admin reçoit le texte sur Telegram avec `/retirer code` et `/remettre code`. « Ne plus voir ce joueur » masque toutes ses réponses.
+- Données : `Completion.sharedAt` et `hiddenAt`, tables `FilmReaction` et `FilmReport`, routes `/api/film-players`. Effacer son compte efface aussi les réactions reçues. Invités et version hors ligne : on réagit, mais on ne montre rien (`canShare`).
 
 **Passion film, décisions (27/12)**, maquette cliquable privée : https://claude.ai/artifact/STDEVyAXEHnX74cbmaXwrU
 - Décidé par Kenzo : pas de film imposé à 5 et 15 min, des tournures générales et la personne choisit son film. 15 min : pas que des courts-métrages (épisodes, scènes, bandes-annonces). Une durée « plus de 30 min » en **temps libre** à ajouter **dans toutes les passions** ; au cinéma, elle suggère trois films avec l'algorithme de goûts.

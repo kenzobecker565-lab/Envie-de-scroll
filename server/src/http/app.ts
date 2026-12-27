@@ -74,6 +74,7 @@ import { createProposal, findOpenProposal, toProposalDTO, listSavedProposals, up
 import { isAdmin, cleanEventData, rateCompletion, recordEvent, saveFeedback, type Notify } from '../services/feedback.ts'
 import { assignProject, createProject, deleteProject, listProjects, passionDetail, projectDetail, updateProject } from '../services/projects.ts'
 import { deleteUserData, getStats, parsePassions, toUserDTO, upsertFromTelegram } from '../services/users.ts'
+import { filmEchoes, filmRound, reactToFilm, reportFilm, shareFilm } from '../services/filmPlayers.ts'
 import { getShelf, mentionedTitles, setFilmMarks } from '../services/films.ts'
 import { addTasteSignals, getTastes, setTastePicks } from '../services/tastes.ts'
 import { getShop, buyItem, equipItem, bonusMelody, claimShopTestCredit, redeemSkinCode } from '../services/shop.ts'
@@ -252,6 +253,7 @@ export function createApp({ prisma, config, photos, webhook, notify, botUsername
         serverTime: now().toISOString(),
         botUsername: botUsername?.() ?? null,
         projects,
+        canShare: user.id > 0n,
         shop: await getShop(prisma, user.id, config.adminIds),
       }
       res.json(body)
@@ -427,6 +429,11 @@ export function createApp({ prisma, config, photos, webhook, notify, botUsername
 
   api.get('/films', asyncRoute(async (req, res) => { const user = await currentUser(req, res); res.json({ shelf: await getShelf(prisma, user), titles: await mentionedTitles(prisma, user) }) }))
   api.post('/films', asyncRoute(async (req, res) => { res.json({ shelf: await setFilmMarks(prisma, await currentUser(req, res), req.body?.marks) }) }))
+  api.get('/film-players', asyncRoute(async (req, res) => { res.json({ posts: await filmRound(prisma, await currentUser(req, res), random) }) }))
+  api.get('/film-players/mine', asyncRoute(async (req, res) => { res.json({ items: await filmEchoes(prisma, await currentUser(req, res)) }) }))
+  api.put('/film-players/mine/:id', asyncRoute(async (req, res) => { res.json({ completion: toCompletionDTO(await shareFilm(prisma, await currentUser(req, res), String(req.params.id), (req.body as { shared?: unknown } | undefined)?.shared, now()), photoUrl) }) }))
+  api.post('/film-players/:id/reaction', asyncRoute(async (req, res) => { res.json(await reactToFilm(prisma, await currentUser(req, res), String(req.params.id), (req.body as { choice?: unknown } | undefined)?.choice)) }))
+  api.post('/film-players/:id/report', asyncRoute(async (req, res) => { await reportFilm(prisma, await currentUser(req, res), String(req.params.id), (req.body as { block?: unknown } | undefined)?.block === true, notify, now()); res.status(204).end() }))
   api.get('/tastes', asyncRoute(async (req, res) => { res.json(await getTastes(prisma, await currentUser(req, res))) }))
   api.put('/tastes', asyncRoute(async (req, res) => { res.json(await setTastePicks(prisma, await currentUser(req, res), req.body?.picks)) }))
   api.post('/tastes/signals', asyncRoute(async (req, res) => {
@@ -519,6 +526,7 @@ export function createApp({ prisma, config, photos, webhook, notify, botUsername
           sport: fields.sport,
           workshop: fields.workshop,
           film: parseField(fields.film),
+          shared: fields.shared === true || fields.shared === 'true',
           played: fields.played === true || fields.played === 'true',
           photo: req.file ? { buffer: req.file.buffer, mimetype: req.file.mimetype } : undefined,
           projectId: typeof fields.projectId === 'string' && fields.projectId ? fields.projectId : undefined,

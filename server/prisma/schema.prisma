@@ -61,6 +61,8 @@ model User {
   events      AppEvent[]
   projects    Project[]
   learningEntries LearningEntry[]
+  filmReactions FilmReaction[]
+  filmReports   FilmReport[]
 }
 
 /// Une activité proposée (tirée au sort) à un utilisateur.
@@ -123,10 +125,43 @@ model Completion {
   projectId     String?
   project       Project? @relation(fields: [projectId], references: [id], onDelete: SetNull)
   createdAt     DateTime @default(now())
+  /// Film : montrée aux autres joueurs, sans nom, parce que la personne l'a choisi
+  sharedAt      DateTime?
+  /// Film : retirée après des signalements, ou par un admin
+  hiddenAt      DateTime?
 
   @@index([userId, createdAt])
   @@index([userId, localDate])
+  @@index([sharedAt])
   @@index([projectId])
+}
+
+/// La réaction d'un joueur à une réponse film. `postId` : une création partagée, ou une réponse écrite par l'app (« minuton-… »).
+model FilmReaction {
+  id        String   @id @default(cuid())
+  userId    BigInt
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  postId    String
+  choice    String
+  createdAt DateTime @default(now())
+
+  @@unique([userId, postId])
+  @@index([postId])
+}
+
+/// Un signalement (`block` faux) ou « ne plus voir ce joueur » (`block` vrai).
+model FilmReport {
+  id        String   @id @default(cuid())
+  userId    BigInt
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  postId    String
+  block     Boolean  @default(false)
+  /// Vu par un admin, qui a laissé la réponse en ligne
+  resolved  Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, postId])
+  @@index([postId])
 }
 
 /// Un projet : des créations d'une même passion rangées ensemble (« Mon carnet de chats »).

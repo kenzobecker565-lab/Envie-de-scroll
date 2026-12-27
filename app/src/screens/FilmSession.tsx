@@ -5,8 +5,9 @@
  */
 import { useEffect, useRef, useState } from 'react'
 import { ArrowUpRight, Camera, Check, Fingerprint, Landmark, Leaf, LoaderCircle, Music, PencilLine, Rocket, Trophy } from 'lucide-react'
-import { filmFieldCount, filmSteps, filmTask, MAX_FILM_ANSWER, MAX_FILM_TITLE } from '@scroll-up/shared'
+import { filmFieldCount, filmSocial, filmSteps, filmTask, MAX_FILM_ANSWER, MAX_FILM_TITLE } from '@scroll-up/shared'
 import { ActivityClock, ActivityStage } from '../components/ActivityStage.tsx'
+import { SharePicker } from '../components/FilmEcho.tsx'
 import { MinutonFigure } from '../components/Mascot.tsx'
 import { Button } from '../components/ui/button.tsx'
 import { api } from '../api/client.ts'
@@ -18,15 +19,16 @@ import { haptics } from '../telegram/webApp.ts'
 import '../components/Film.css'
 
 type Phase = 'prepare' | 'watch' | 'answer'
-interface Draft { phase: Phase; title: string; guess: string; answers: string[] }
+interface Draft { phase: Phase; title: string; guess: string; answers: string[]; shared: boolean }
 const TOPICS = [['Espace', Rocket], ['Nature', Leaf], ['Affaires criminelles', Fingerprint], ['Sport', Trophy], ['Histoire', Landmark], ['Musique', Music]] as const
 const sentence = (text: string) => (/[.!?]$/.test(text) ? text : `${text}.`)
 
 export function FilmSession() {
   const { state, dispatch } = useAppState(), { reset } = useNavigation(), proposal = state.flow.proposal!
   const task = filmTask(proposal.activityId)!, key = `scroll-up:film:${state.me.user.id}:${proposal.id}`
-  const empty: Draft = { phase: task.watch ? 'prepare' : 'answer', title: '', guess: '', answers: Array.from({ length: filmFieldCount(task) }, () => '') }
+  const empty: Draft = { phase: task.watch ? 'prepare' : 'answer', title: '', guess: '', shared: false, answers: Array.from({ length: filmFieldCount(task) }, () => '') }
   const [draft, setDraft] = useState<Draft>(() => { try { return { ...empty, ...JSON.parse(localStorage.getItem(key) ?? '{}') } } catch { return empty } })
+  const social = state.me.canShare ? filmSocial(task.id) : undefined
   const [saving, setSaving] = useState(false), [error, setError] = useState(''), [preparing, setPreparing] = useState(false)
   // Pendant qu'on regarde, l'app passe derrière : le temps doit continuer.
   const clock = useCreativeClock(proposal, state.flow.clockOffset, draft.phase === 'watch')
@@ -65,7 +67,7 @@ export function FilmSession() {
     if (!draft.answers.some((answer) => answer.trim())) { setError('Écris au moins un petit quelque chose.'); document.getElementById('film-answer-0')?.focus(); return }
     setSaving(true); setError('')
     try {
-      const response = await api.complete({ proposalId: proposal.id, film: { title: draft.title, answers: draft.answers, ...(draft.guess.trim() ? { guess: draft.guess } : {}) }, ...(photos.photo ? { photo: photos.photo } : {}) })
+      const response = await api.complete({ proposalId: proposal.id, film: { title: draft.title, answers: draft.answers, ...(draft.guess.trim() ? { guess: draft.guess } : {}) }, ...(draft.shared && social ? { shared: true } : {}), ...(photos.photo ? { photo: photos.photo } : {}) })
       leave.current.saved = true
       clock.markFinished(); await photos.clear()
       try { localStorage.removeItem(key) } catch { /* déjà enregistré */ }
@@ -108,6 +110,7 @@ export function FilmSession() {
             })}</div>}
       </fieldset>
       {task.photo && <label className="film-photo">{photos.preview && <img src={photos.preview} alt="Aperçu de ta photo" />}<span>{preparing ? <LoaderCircle size={20} className="animate-spin" /> : <Camera size={20} aria-hidden="true" />}{photos.preview ? 'Changer la photo' : 'Ajouter une photo (facultatif)'}</span><input type="file" accept="image/*" disabled={saving || preparing} onChange={(event) => { void pickPhoto(event.target.files?.[0]); event.target.value = '' }} /></label>}
+      {social && <SharePicker shared={draft.shared} note={social.note} disabled={saving} onChange={(shared) => { setError(''); change({ shared }) }} />}
       {(error || photos.error) && <p role="alert" className="film-error">{error || photos.error}</p>}
       <Button className="film-main" disabled={saving || preparing || photos.restoring} onClick={() => void finish()}>{saving ? <LoaderCircle className="animate-spin" /> : <Check />}{saving ? 'Enregistrement…' : 'J’ai terminé'}</Button>
     </>}

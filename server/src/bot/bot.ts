@@ -22,6 +22,7 @@ import { message } from 'telegraf/filters'
 import type { Config } from '../config.ts'
 import type { PrismaClient } from '../db.ts'
 import { attachBotPhoto } from '../services/completions.ts'
+import { moderateFilm } from '../services/filmPlayers.ts'
 import { adminIds, claimAdmin, exportCsv, globalStats, isAdmin, personalStats, recentFeedback, saveFeedback, type Notify } from '../services/feedback.ts'
 
 export const APP_BUTTON_LABEL = 'Ouvrir Scroll-up'
@@ -45,6 +46,7 @@ const ADMIN_HELP = [
   'Commandes d’admin :',
   '/stats : le test en chiffres (parcours, passions, notes, activités préférées)',
   '/avis : les derniers avis écrits (ils arrivent aussi ici en direct)',
+  '/retirer code, /remettre code : cacher ou laisser une réponse film signalée',
   '/export : les activités validées et les avis, en fichiers CSV',
 ].join('\n')
 
@@ -122,6 +124,17 @@ export function createBot(config: Pick<Config, 'botToken' | 'webAppUrl' | 'stora
     const intro = result === 'claimed' ? 'C’est fait\u00A0: tu es admin du test. Les avis des testeurs arriveront ici.' : 'Tu es déjà admin du test.'
     await ctx.reply([intro, '', ADMIN_HELP].join('\n'))
   })
+
+  // Modération des réponses film : la commande arrive toute prête avec chaque signalement.
+  for (const [command, hidden] of [['retirer', true], ['remettre', false]] as const) {
+    bot.command(command, async (ctx) => {
+      await welcome(ctx.from)
+      if (!(await isAdmin(prisma, config.adminIds, ctx.from.id))) return void (await ctx.reply('Cette commande est réservée à l’équipe de Scroll-up.'))
+      const id = ctx.message.text.trim().split(/\s+/)[1]
+      if (!id) return void (await ctx.reply(`Ajoute le code de la réponse\u00A0: /${command} code`))
+      await ctx.reply((await moderateFilm(prisma, id, hidden)) ? (hidden ? 'C’est fait\u00A0: plus aucun joueur ne voit cette réponse.' : 'C’est fait\u00A0: la réponse est de nouveau visible, et les signalements sont classés.') : 'Je ne trouve pas cette réponse.')
+    })
+  }
 
   bot.command('export', async (ctx) => {
     await welcome(ctx.from)

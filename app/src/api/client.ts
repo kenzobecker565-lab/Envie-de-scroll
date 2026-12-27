@@ -130,6 +130,11 @@ export const api = {
   updatePassions: (passions: PassionId[]) => call<UserResponse>('/me/passions', { method: 'PUT', body: JSON.stringify({ passions }) }),
 
   drawingSuggestions:(duration:import('@scroll-up/shared').Duration,style:import('@scroll-up/shared').DrawingStyle,recent:string[]=[])=>call<{items:import('@scroll-up/shared').DrawingActivity[]}>('/drawing/suggestions',{method:'POST',body:JSON.stringify({duration,style,recent})}),
+  filmPlayers: () => call<{ posts: import('@scroll-up/shared').FilmPostDTO[] }>('/film-players'),
+  filmEchoes: () => call<{ items: import('@scroll-up/shared').FilmEcho[] }>('/film-players/mine'),
+  shareFilm: (id: string, shared: boolean) => call<CompletionResponse>(`/film-players/mine/${encodeURIComponent(id)}`, { method: 'PUT', body: JSON.stringify({ shared }) }),
+  reactToFilm: (id: string, choice: string) => call<import('@scroll-up/shared').FilmPostResult>(`/film-players/${encodeURIComponent(id)}/reaction`, { method: 'POST', body: JSON.stringify({ choice }) }),
+  reportFilm: (id: string, block: boolean) => call<null>(`/film-players/${encodeURIComponent(id)}/report`, { method: 'POST', body: JSON.stringify({ block }) }),
   films: () => call<{ shelf: import('@scroll-up/shared').FilmShelf; titles: string[] }>('/films'),
   markFilms: (marks: { film: string; mark: import('@scroll-up/shared').FilmMark | null }[]) => call<{ shelf: import('@scroll-up/shared').FilmShelf }>('/films', { method: 'POST', body: JSON.stringify({ marks }), keepalive: true }),
   tastes: () => call<import('@scroll-up/shared').TasteState>('/tastes'),
@@ -140,7 +145,7 @@ export const api = {
   session:(id:string,action:'pause'|'resume'|'drop',keepalive=false)=>call<ProposalResponse>(`/proposals/${encodeURIComponent(id)}/session`,{method:'POST',body:JSON.stringify({action}),keepalive}),
   propose: (request: CreateProposalRequest) => call<ProposalResponse>('/proposals', { method: 'POST', body: JSON.stringify(request) }),
 
-  complete: ({ external, proposalId, text, exploredTitle, played, photo, projectId, workshop, sport, film }: { film?: import('@scroll-up/shared').FilmSubmission; external?: boolean; proposalId: string; text?: string; exploredTitle?: string; played?: boolean; photo?: Blob; projectId?: string; sport?: import('@scroll-up/shared').SportSubmission; workshop?: import('@scroll-up/shared').WorkshopSubmission }) => {
+  complete: ({ external, proposalId, text, exploredTitle, played, photo, projectId, workshop, sport, film, shared }: { shared?: boolean; film?: import('@scroll-up/shared').FilmSubmission; external?: boolean; proposalId: string; text?: string; exploredTitle?: string; played?: boolean; photo?: Blob; projectId?: string; sport?: import('@scroll-up/shared').SportSubmission; workshop?: import('@scroll-up/shared').WorkshopSubmission }) => {
     if (photo) {
       const form = new FormData()
       form.set('proposalId', proposalId)
@@ -149,10 +154,11 @@ export const api = {
       if(exploredTitle)form.set('exploredTitle',exploredTitle)
       if (projectId) form.set('projectId', projectId)
       if (film) form.set('film', JSON.stringify(film))
+      if (shared) form.set('shared', 'true')
       form.set('photo', photo, 'dessin.jpg')
       return call<CompleteResponse>('/completions', { method: 'POST', body: form })
     }
-    return call<CompleteResponse>('/completions', { method: 'POST', body: JSON.stringify({ external, proposalId, text, exploredTitle, played, projectId, workshop, sport, film }) })
+    return call<CompleteResponse>('/completions', { method: 'POST', body: JSON.stringify({ external, proposalId, text, exploredTitle, played, projectId, workshop, sport, film, shared }) })
   },
 
   completion: (id:string) => call<CompletionResponse>(`/completions/${encodeURIComponent(id)}`),

@@ -314,7 +314,13 @@ Autres travaux de cours ou perso dans les artifacts, sans lien avec Scroll-up : 
 
 Les personnages entrent aussi dans les « 3 idées pour toi » du dessin (`taste/ideas.ts` : un exercice et deux personnages), sur l'accueil comme dans Explorer. « Voir un modèle » (recherche d'images filtrée) est validé par Kenzo et présent sur la carte, la fiche et pendant le dessin.
 
-**Passion film (en réflexion, rien n'est codé, 27/12)**, maquette cliquable privée : https://claude.ai/artifact/STDEVyAXEHnX74cbmaXwrU
+**Passion film, étape 1 construite (27/12)** : les 35 activités, l'accueil de la passion et le carnet de tickets.
+- `shared/src/film.ts` contient les activités (consigne, exemple, cases, étapes et temps), le contrôle des réponses et leur mise en texte. L'identifiant interne de la passion reste `cinema` ; les anciennes activités « cinema-5-1 » ne servent plus qu'à l'historique.
+- Écrans : `FilmSpace.tsx` (accueil), `FilmSession.tsx` (préparer, regarder, répondre), `FilmTicket.tsx` (ticket et icônes). Une idée s'ouvre d'un seul toucher ; si on repart sans rien écrire, la séance est oubliée (action `drop`). Pendant qu'on regarde hors de l'app, le temps continue.
+- Minutons : les minutes réellement passées, au plus la durée choisie.
+- Reste à faire : étape 2, l'algorithme et le « plus de 30 min » en temps libre ; étape 3, les réactions entre joueurs.
+
+**Passion film, décisions (27/12)**, maquette cliquable privée : https://claude.ai/artifact/STDEVyAXEHnX74cbmaXwrU
 - Décidé par Kenzo : pas de film imposé à 5 et 15 min, des tournures générales et la personne choisit son film. 15 min : pas que des courts-métrages (épisodes, scènes, bandes-annonces). Une durée « plus de 30 min » en **temps libre** à ajouter **dans toutes les passions** ; au cinéma, elle suggère trois films avec l'algorithme de goûts.
 - Il adore les idées de 5 min (« Mal raconté », « Cinq mots »…) et veut que les autres joueurs y réagissent : **réactions simples** (deviner, voter, émotion), pas de commentaires libres. À 30 min, il aime surtout le mini-documentaire.
 - Proposé, pas encore validé : cinq réponses d'autres joueurs puis à toi, réponse privée par défaut, signaler et masquer (exigé par Google Play), 60 minutons au plus par séance libre, carnet en tickets de cinéma, pas d'affiches (droits d'auteur), base d'environ 1 500 films.

@@ -7,6 +7,9 @@ import {
   isBaseActivity,
   isFixedActivityId,
   validateWorkshop,
+  filmTask,
+  filmText,
+  validateFilm,
   workshopCoins,
   workshopSolved,
   getActivity,
@@ -33,6 +36,7 @@ export interface CompleteInput {
   external?: boolean
   sport?: unknown
   workshop?: unknown
+  film?: unknown
   proposalId: string
   text?: string
   exploredTitle?: string
@@ -55,7 +59,8 @@ function clean(value: string | undefined, max: number): string | null {
  *
  * - Dessin : avec une photo, ou sans photo une fois la durée écoulée.
  * - Écriture : avec le texte produit, ou sans texte une fois la durée écoulée.
- * - Musique, Cinéma, Piano : une fois la durée écoulée (garde-fou temporel léger),
+ * - Film : avec au moins une réponse ; les minutes réellement passées comptent.
+ * - Musique, Piano : une fois la durée écoulée (garde-fou temporel léger),
  *   avec, si on veut, le titre exploré.
  * - Leçon de piano (mode progression) : dès que la mélodie de la leçon a été
  *   jouée sur le clavier de l'appli, sans attendre ; son titre est gardé.
@@ -88,12 +93,18 @@ export async function completeProposal(
     try { sport=validateSport(proposal.activityId,input.sport) }
     catch(error){throw badRequest(error instanceof Error ? error.message : 'Séance invalide.')}
   }
+  const filmActivity = filmTask(proposal.activityId)
+  let film: ReturnType<typeof validateFilm> | undefined
+  if (filmActivity) {
+    try { film = validateFilm(proposal.activityId, input.film) }
+    catch (error) { throw badRequest(error instanceof Error ? error.message : 'Réponse invalide.') }
+  }
   const drawing=drawingActivity(proposal.activityId)
   const duration = proposal.duration as Duration
-  const text = passion.proof === 'texte'||drawing ? clean(input.text, MAX_TEXT_LENGTH) : null
+  const text = film ? filmText(proposal.activityId, film) : passion.proof === 'texte'||drawing ? clean(input.text, MAX_TEXT_LENGTH) : null
   const melody = input.played ? keyboardMelody(proposal.activityId) : undefined
-  const exploredTitle = passion.proof === 'titre'||drawing||external ? (sport?.summary ?? workshop?.summary ?? clean(input.exploredTitle, MAX_TITLE_LENGTH) ?? melody?.title ?? null) : null
-  const photo = passion.proof === 'photo' ? input.photo : undefined
+  const exploredTitle = film ? film.title : passion.proof === 'titre'||drawing||external ? (sport?.summary ?? workshop?.summary ?? clean(input.exploredTitle, MAX_TITLE_LENGTH) ?? melody?.title ?? null) : null
+  const photo = passion.proof === 'photo' || filmActivity?.photo ? input.photo : undefined
 
   const project = input.projectId ? await projectForPassion(prisma, user, input.projectId, proposal.passion) : null
 
@@ -109,14 +120,14 @@ export async function completeProposal(
 
   if((external||drawing)&&!text&&!photo&&activeSeconds<60)throw new ApiError(409,'too_early','Prends au moins une minute pour cette activité, ou garde-la pour plus tard.')
   const sawSolution = (input.workshop as { sawSolution?: unknown } | undefined)?.sawSolution === true
-  const coins = external || drawing ? Math.floor(activeSeconds/60) : workshop
+  const coins = external || drawing || film ? Math.floor(activeSeconds/60) : workshop
     ? workshopCoins(duration, { solved: !sawSolution && workshopSolved(workshop), elapsedMs: activeSeconds*1000 })
     : coinsFor(duration)
 
   let photoRef: string | null = null
   if (photo) {
     try {
-      photoRef = await photos.save(photo, `Dessin · utilisateur ${user.id} · ${proposal.activityId}`)
+      photoRef = await photos.save(photo, `${passion.label} · utilisateur ${user.id} · ${proposal.activityId}`)
     } catch (error) {
       console.error('[photos] Échec de l’enregistrement', error)
       throw new ApiError(502, 'photo_failed', 'La photo n’a pas pu être enregistrée. Réessaie dans un instant.')
@@ -138,7 +149,7 @@ export async function completeProposal(
           coins,
           text,
           exploredTitle,
-          workshopData: sport ? JSON.stringify(sport) : workshop ? JSON.stringify(workshop) : null,
+          workshopData: film ? JSON.stringify(film) : sport ? JSON.stringify(sport) : workshop ? JSON.stringify(workshop) : null,
           photoRef,
           photoPending: passion.proof === 'photo' && !photoRef,
           localDate: localDate(now, user.timezone),
@@ -174,7 +185,8 @@ export async function listCompletions(
 export function toCompletionDTO(completion: Completion, photoUrl: (completion: Completion) => string): CompletionDTO {
   return {
     sport: completion.passion==='sport' && completion.workshopData ? JSON.parse(completion.workshopData) : null,
-    workshop: completion.passion!=='sport' && completion.workshopData ? JSON.parse(completion.workshopData) : null,
+    film: completion.passion==='cinema' && completion.workshopData ? JSON.parse(completion.workshopData) : null,
+    workshop: completion.passion!=='sport' && completion.passion!=='cinema' && completion.workshopData ? JSON.parse(completion.workshopData) : null,
     id: completion.id,
     activityId: completion.activityId,
     passion: completion.passion as PassionId,

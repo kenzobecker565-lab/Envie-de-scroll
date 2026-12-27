@@ -17,6 +17,7 @@
  *      quand on est sous tension.
  */
 
+import { filmTask } from './film.ts'
 import { activitiesFor } from './activities.ts'
 import type { ActivityRating } from './feedback.ts'
 import type { Activity, Duration, Energy, PassionId, SkillLevel } from './types.ts'
@@ -105,7 +106,7 @@ export const QUIET_ACTIVITY_IDS: readonly string[] = [
 
 /** Les activités sans son d'une passion pour un temps donné (souvent aucune en Musique). */
 export function quietActivitiesFor(passion: PassionId, duration: Duration): Activity[] {
-  return activitiesFor(passion, duration).filter((activity) => QUIET_ACTIVITY_IDS.includes(activity.id))
+  return activitiesFor(passion, duration).filter((activity) => QUIET_ACTIVITY_IDS.includes(activity.id) || (activity.passion === 'cinema' && filmTask(activity.id) && !filmTask(activity.id)!.watch))
 }
 
 /** Poids d'une note : « J'ai adoré » revient plus souvent, « Pas pour moi » rarement. */

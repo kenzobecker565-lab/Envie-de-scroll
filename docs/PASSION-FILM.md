@@ -8,7 +8,7 @@ Règles : commencer par un verbe, dire quoi faire puis quoi écrire, toujours un
 
 | Activité | Ce qu'on fait | Ce qu'on garde | Les autres joueurs | Temps des étapes |
 |---|---|---|---|---|
-| Mal raconté | Résume un film de façon ridicule. Les autres devront le deviner. | Ton résumé ridicule, sans donner le titre | Les autres devinent ton film |  |
+| Mal raconté | Résume un film de façon ridicule, pour le faire deviner. | Ton résumé ridicule, sans donner le titre | Les autres devinent ton film |  |
 | Cinq mots | Fais deviner un film avec seulement cinq mots. | Tes cinq mots, sans donner le titre | Les autres devinent ton film |  |
 | SMS au personnage | Envoie un message à un personnage juste avant qu’il fasse une bêtise. | Ton message | Les autres réagissent avec une émotion |  |
 | L’avocat du méchant | Choisis un méchant et trouve trois raisons de lui pardonner. | Tes trois raisons | Les autres disent si tu les as convaincus |  |

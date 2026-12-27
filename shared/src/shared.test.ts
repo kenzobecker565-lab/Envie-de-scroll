@@ -97,7 +97,7 @@ describe('bibliothèque des 60 activités', () => {
     expect(ACTIVITIES.filter(a=>a.number<16&&!['rythme','sport','logique','francais'].includes(a.passion))).toHaveLength(75)
     expect(ACTIVITIES.filter((activity) => ['dessin','ecriture','musique','cinema'].includes(activity.passion))).toHaveLength(60)
     for (const passion of PASSION_IDS) {
-      for (const duration of DURATIONS) expect(activitiesFor(passion, duration)).toHaveLength(passion==='piano'?3:5)
+      for (const duration of DURATIONS) expect(activitiesFor(passion, duration)).toHaveLength(passion==='cinema'?{5:18,15:10,30:7}[duration]:passion==='piano'?3:5)
     }
   })
 
@@ -330,11 +330,11 @@ describe('progression par passion', () => {
     expect(levelCrossed('musique', 25, 130)?.title).toBe('Mélomane')
   })
 
-  it('a cinq titres par passion et une collection de 15 activités, 5 par temps', () => {
+  it('a cinq titres par passion et une collection complète', () => {
     for (const passion of PASSION_IDS) {
       expect(LEVEL_TITLES[passion]).toHaveLength(5)
-      expect(collectionSize(passion)).toBe(passion==='piano'?9:15)
-      expect(collection(passion).map((group) => group.activities.length)).toEqual(passion==='piano'?[3,3,3]:[5,5,5])
+      expect(collectionSize(passion)).toBe(passion==='cinema'?35:passion==='piano'?9:15)
+      expect(collection(passion).map((group) => group.activities.length)).toEqual(passion==='cinema'?[18,10,7]:passion==='piano'?[3,3,3]:[5,5,5])
     }
   })
 })

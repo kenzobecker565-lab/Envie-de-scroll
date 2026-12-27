@@ -9,7 +9,7 @@ const KNOWN_PASSIONS: readonly Passion[] = [
   { id: 'dessin', label: 'Dessin', tagline: 'Un crayon, une feuille, et c’est parti', proof: 'photo', timeGuard: false, tone: 'accent' },
   { id: 'ecriture', label: 'Écriture', tagline: 'Des mots pour dire, inventer, raconter', proof: 'texte', timeGuard: false, tone: 'warm' },
   { id: 'musique', label: 'Musique', tagline: 'Écouter vraiment, découvrir, creuser', proof: 'titre', timeGuard: true, tone: 'warm' },
-  { id: 'cinema', label: 'Cinéma / Animation', tagline: 'Films, animes, courts\u00A0: explorer', proof: 'titre', timeGuard: true, tone: 'accent' },
+  { id: 'cinema', label: 'Film', tagline: 'Raconte, devine, regarde, invente', proof: 'titre', timeGuard: false, tone: 'accent' },
   {
     id: 'piano',
     label: 'Piano',
@@ -32,11 +32,11 @@ const KNOWN_PASSIONS: readonly Passion[] = [
   { id: 'francais', label: 'Français', tagline: 'Orthographe, grammaire et conjugaison en pratique', proof: 'titre', timeGuard: false, tone: 'accent' },
 ]
 
-export const ACTIVE_PASSION_IDS: readonly PassionId[] = ['dessin', 'piano', 'ecriture', 'sport', 'logique', 'francais']
+export const ACTIVE_PASSION_IDS: readonly PassionId[] = ['dessin', 'piano', 'ecriture', 'sport', 'logique', 'francais', 'cinema']
 export const PASSIONS = ACTIVE_PASSION_IDS.map(id => KNOWN_PASSIONS.find(p => p.id === id)!)
 /** Remplace uniquement les préférences, jamais les identifiants de l’historique. */
 export function activePassions(ids: readonly PassionId[]): PassionId[] {
-  const selected = new Set<PassionId>(ids.map(id => id === 'musique' || id === 'rythme' ? 'sport' : id === 'cinema' ? 'logique' : id))
+  const selected = new Set<PassionId>(ids.map(id => id === 'musique' || id === 'rythme' ? 'sport' : id))
   return ACTIVE_PASSION_IDS.filter(id => selected.has(id))
 }
 
@@ -66,5 +66,5 @@ export function normalizePassions(value: unknown): PassionId[] | null {
   const unique = new Set(value)
   if (unique.size !== value.length) return null
   if (unique.size < MIN_PASSIONS || unique.size > MAX_PASSIONS) return null
-  return (value.includes('musique') || value.includes('cinema') || value.includes('rythme') ? KNOWN_PASSIONS : PASSIONS).map((passion) => passion.id).filter((id) => unique.has(id))
+  return (value.includes('musique') || value.includes('rythme') ? KNOWN_PASSIONS : PASSIONS).map((passion) => passion.id).filter((id) => unique.has(id))
 }

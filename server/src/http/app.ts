@@ -473,10 +473,16 @@ export function createApp({ prisma, config, photos, webhook, notify, botUsername
   }))
   api.post('/proposals/:id/session',asyncRoute(async(req,res)=>{
     const action=req.body?.action
-    if(action!=='pause'&&action!=='resume')throw badRequest('Action de séance invalide.')
+    if(action!=='pause'&&action!=='resume'&&action!=='drop')throw badRequest('Action de séance invalide.')
     const user=await currentUser(req,res),proposal=await updateSession(prisma,user,String(req.params.id),action,now())
     res.json({proposal:toProposalDTO(proposal),serverTime:now().toISOString()})
   }))
+
+  /** Avec une photo, le formulaire arrive en texte : la réponse film y est en JSON. */
+  const parseField = (value: unknown): unknown => {
+    if (typeof value !== 'string') return value
+    try { return JSON.parse(value) } catch { return undefined }
+  }
 
   const upload = multer({
     storage: multer.memoryStorage(),
@@ -509,6 +515,7 @@ export function createApp({ prisma, config, photos, webhook, notify, botUsername
           exploredTitle: typeof fields.exploredTitle === 'string' ? fields.exploredTitle : undefined,
           sport: fields.sport,
           workshop: fields.workshop,
+          film: parseField(fields.film),
           played: fields.played === true || fields.played === 'true',
           photo: req.file ? { buffer: req.file.buffer, mimetype: req.file.mimetype } : undefined,
           projectId: typeof fields.projectId === 'string' && fields.projectId ? fields.projectId : undefined,

@@ -1,3 +1,6 @@
+import { FilmSpace } from './FilmSpace.tsx'
+import { FilmIcon } from '../components/FilmTicket.tsx'
+import { useFilmStart } from '../lib/useFilmStart.ts'
 import { HomeCharacter } from '../components/HomeCharacter.tsx'
 import { CharacterTile } from '../components/CharacterTile.tsx'
 import { useTastes } from '../lib/useTastes.ts'
@@ -6,7 +9,7 @@ import {PassionIllustration} from '../components/PassionIllustration.tsx'
 import {useEffect,useMemo,useState,type CSSProperties} from 'react'
 import {AnimatePresence,motion,useReducedMotion} from 'motion/react'
 import {BookOpen,Check,ChevronDown,ChevronRight,Heart,Images,Pencil,Shuffle} from 'lucide-react'
-import {ACTIVE_PASSION_IDS,DURATIONS,LEARNING_LESSONS,LEARNING_LEVELS,getPassion,activityBrief,ideasFor,parseCharacterActivity,type Activity,type Duration,type PassionId,type Lesson} from '@scroll-up/shared'
+import {ACTIVE_PASSION_IDS,DURATIONS,LEARNING_LESSONS,LEARNING_LEVELS,getPassion,activityBrief,ideasFor,filmTask,parseCharacterActivity,type Activity,type Duration,type PassionId,type Lesson} from '@scroll-up/shared'
 import {CarnetHeader} from '../components/CarnetHeader.tsx'
 import {Screen} from '../components/Screen.tsx'
 import {Button} from '../components/ui/button.tsx'
@@ -17,9 +20,9 @@ import {api} from '../api/client.ts'
 import {haptics} from '../telegram/webApp.ts'
 import './ExplorerScreen.css'
 
-const LABELS:Partial<Record<PassionId,string>>={dessin:'le dessin',ecriture:'l’écriture',piano:'le piano',sport:'le sport',logique:'la logique',francais:'le français'}
-const GALLERY_LABELS:Partial<Record<PassionId,string>>={dessin:'mes dessins',ecriture:'mes textes',piano:'mon répertoire',sport:'mes séances',logique:'mes énigmes',francais:'mes pages de français'}
-const POSES={dessin:'gallery-drawing',ecriture:'gallery-writing',piano:'gallery-piano',sport:'gallery-sport',logique:'gallery-logic',francais:'gallery-reading'} as const
+const LABELS:Partial<Record<PassionId,string>>={dessin:'le dessin',ecriture:'l’écriture',piano:'le piano',sport:'le sport',logique:'la logique',francais:'le français',cinema:'les films'}
+const GALLERY_LABELS:Partial<Record<PassionId,string>>={dessin:'mes dessins',ecriture:'mes textes',piano:'mon répertoire',sport:'mes séances',logique:'mes énigmes',francais:'mes pages de français',cinema:'mon carnet de cinéma'}
+const POSES={dessin:'gallery-drawing',ecriture:'gallery-writing',piano:'gallery-piano',sport:'gallery-sport',logique:'gallery-logic',francais:'gallery-reading',cinema:'wait'} as const
 function ExplorerArt({passion,editorial=false}:{passion:PassionId;editorial?:boolean}){return <PassionIllustration passion={passion} variant={editorial?'editorial':'classic'} className="explore-passion-art"/>}
 const PASSION_COPY:Partial<Record<PassionId,{description:string;verb:string}>>={
  dessin:{description:'Donne forme à tes idées.',verb:'Dessiner'},
@@ -28,6 +31,7 @@ const PASSION_COPY:Partial<Record<PassionId,{description:string;verb:string}>>={
  sport:{description:'Fais une place au mouvement.',verb:'Bouger'},
  logique:{description:'Suis les indices, trouve le déclic.',verb:'Résoudre'},
  francais:{description:'Trouve les mots justes.',verb:'Progresser'},
+ cinema:{description:'Raconte, devine, regarde, invente.',verb:'Parler cinéma'},
 }
 function passionLabel(passion:PassionId){return passion==='logique'?'Logique':getPassion(passion).label}
 
@@ -42,7 +46,7 @@ export function ExplorerScreen({catalogue=false}:{catalogue?:boolean}){
  <div className="explore-section-title"><div><span className="explore-eyebrow">{catalogue?'TES FAVORIS, À TA FAÇON':'À TOI DE CHOISIR'}</span><h2>{catalogue?'Mes passions':'Quelque chose te tente ?'}</h2></div>{!catalogue&&<button type="button" aria-label="Gérer mes passions" onClick={()=>push({name:'exploreCatalogue'})}><Pencil size={16}/>Gérer</button>}</div>
  {catalogue&&<p className="explore-hub-intro">Un cœur pour retrouver une passion dans tes suggestions. Tu peux toujours toutes les explorer.</p>}
  {error&&<p className="explore-error" role="alert">{error}</p>}
- <div className="explore-passions" aria-label="Les six passions">{passions.map((id,index)=>{
+ <div className="explore-passions" aria-label="Les passions">{passions.map((id,index)=>{
   const selected=state.me.user.passions.includes(id),copy=PASSION_COPY[id]
   return <article key={id} className="explore-passion-card" data-passion={id} data-selected={selected} style={{'--card-order':index} as CSSProperties}>
    <button type="button" className="explore-passion-open" aria-label={`Explorer ${getPassion(id).label}`} onClick={()=>{haptics.selection();push({name:'passionSpace',passion:id})}}>
@@ -59,10 +63,14 @@ export function ExplorerScreen({catalogue=false}:{catalogue?:boolean}){
  </Screen>
 }
 export function ExplorerPassion({passion,mode}:{passion:PassionId;mode?:'practice'|'learn'}){
+ if(passion==='cinema'&&!mode)return <FilmSpace/>
+ return <ExplorerPassionPage passion={passion} mode={mode}/>
+}
+function ExplorerPassionPage({passion,mode}:{passion:PassionId;mode?:'practice'|'learn'}){
  const {push,reset}=useNavigation(),label=LABELS[passion]??getPassion(passion).label.toLocaleLowerCase('fr')
  const title=mode==='practice'?`Pratiquer ${label}`:mode==='learn'?`Apprendre ${label}`:passionLabel(passion)
  return <Screen tabs className="carnet-page explorer-screen"><CarnetHeader variant="banner" title={title} subtitle={mode==='practice'?'Un moment pour créer à ta façon.':mode==='learn'?'Comprendre, essayer, pratiquer.':'À toi de choisir ton élan.'} pose={mode==='learn'?'gallery-reading':POSES[passion as keyof typeof POSES]??'idea'} onBack={()=>mode?push({name:'passionSpace',passion}):reset([{name:'home'},{name:'passionHub'}])} backLabel={mode?`Retour à ${getPassion(passion).label}`:'Retour à Explorer'}/>
- {mode?<><div className="explore-modes" aria-label="Choisir entre pratiquer et apprendre"><button type="button" aria-pressed={mode==='practice'} onClick={()=>{if(mode!=='practice')push({name:'passionSpace',passion,mode:'practice'})}}><Pencil size={20}/>Pratiquer</button><button type="button" data-tour-target="learn" aria-pressed={mode==='learn'} onClick={()=>{if(mode!=='learn')push({name:'passionSpace',passion,mode:'learn'})}}><BookOpen size={20}/>Apprendre</button></div>{mode==='practice'?<ExplorerPractice passion={passion}/>:<ExplorerLessons passion={passion}/>}</>:<><h2 className="explore-choice-title">Comment veux-tu pratiquer ?</h2>{passion==='dessin'&&<HomeCharacter/>}<button type="button" className="explore-choice" onClick={()=>push({name:'passionSpace',passion,mode:'practice'})}><div><h3><Pencil/>Pratiquer</h3><p>Choisis ton temps et reçois 3 idées {passion==='dessin'?'de dessin':`pour ${label}`}.</p><small>{passion==='dessin'?'À ta façon, dans l’app ou sur papier':'À ta façon, dans l’app ou ailleurs'}</small></div>{passion==='dessin'?<img src="/art/explorer-practice.webp" alt="" width="420" height="420"/>:<ExplorerArt passion={passion}/>}<ChevronRight size={22}/></button><button type="button" data-tour-target="learn" className="explore-choice" onClick={()=>push({name:'passionSpace',passion,mode:'learn'})}><div><h3><BookOpen/>Apprendre</h3><p>Des leçons guidées pour progresser pas à pas.</p><small>Comprendre · Essayer · Pratiquer</small></div><img src="/art/explorer-learn.webp" alt="" width="420" height="420"/><ChevronRight size={22}/></button><button type="button" className="explore-gallery-link" onClick={()=>push({name:'gallery',passion})}><Images size={24}/><span>Voir {GALLERY_LABELS[passion]??'mes créations'} dans la galerie</span><ChevronRight size={20}/></button></>}
+ {mode?<><div className="explore-modes" hidden={passion==='cinema'} aria-label="Choisir entre pratiquer et apprendre"><button type="button" aria-pressed={mode==='practice'} onClick={()=>{if(mode!=='practice')push({name:'passionSpace',passion,mode:'practice'})}}><Pencil size={20}/>Pratiquer</button><button type="button" data-tour-target="learn" aria-pressed={mode==='learn'} onClick={()=>{if(mode!=='learn')push({name:'passionSpace',passion,mode:'learn'})}}><BookOpen size={20}/>Apprendre</button></div>{mode==='practice'?<ExplorerPractice passion={passion}/>:<ExplorerLessons passion={passion}/>}</>:<><h2 className="explore-choice-title">Comment veux-tu pratiquer ?</h2>{passion==='dessin'&&<HomeCharacter/>}<button type="button" className="explore-choice" onClick={()=>push({name:'passionSpace',passion,mode:'practice'})}><div><h3><Pencil/>Pratiquer</h3><p>Choisis ton temps et reçois 3 idées {passion==='dessin'?'de dessin':`pour ${label}`}.</p><small>{passion==='dessin'?'À ta façon, dans l’app ou sur papier':'À ta façon, dans l’app ou ailleurs'}</small></div>{passion==='dessin'?<img src="/art/explorer-practice.webp" alt="" width="420" height="420"/>:<ExplorerArt passion={passion}/>}<ChevronRight size={22}/></button><button type="button" data-tour-target="learn" className="explore-choice" onClick={()=>push({name:'passionSpace',passion,mode:'learn'})}><div><h3><BookOpen/>Apprendre</h3><p>Des leçons guidées pour progresser pas à pas.</p><small>Comprendre · Essayer · Pratiquer</small></div><img src="/art/explorer-learn.webp" alt="" width="420" height="420"/><ChevronRight size={22}/></button><button type="button" className="explore-gallery-link" onClick={()=>push({name:'gallery',passion})}><Images size={24}/><span>Voir {GALLERY_LABELS[passion]??'mes créations'} dans la galerie</span><ChevronRight size={20}/></button></>}
  </Screen>
 }
 function ExplorerPractice({passion}:{passion:PassionId}){
@@ -73,8 +81,9 @@ function ExplorerPractice({passion}:{passion:PassionId}){
  const [ideas,setIdeas]=useState(()=>ideasFor({passions:[passion],duration,tried,tastes}))
  const change=(value:Duration)=>{setDuration(value);setRecent([]);setIdeas(ideasFor({passions:[passion],duration:value,tried,tastes}));setBatch(v=>v+1);haptics.selection()}
  const another=()=>{const next=[...recent,...ideas.map(item=>item.id)].slice(-60);setRecent(next);for(const {id} of ideas){const seen=parseCharacterActivity(id);if(seen)signal(seen.character.id,'skip')}setIdeas(ideasFor({passions:[passion],duration,tried,recent:next,tastes}));setBatch(v=>v+1);haptics.selection()}
- const select=(activity:Activity)=>{dispatch({type:'newFlow',flow:{selectedActivity:activity.id,passion,duration,fixedPassion:passion,scrollFlow:true}});push({name:'activityBrief'})}
- return <><h2 className="explore-time-title">Combien de temps ?</h2><section className="explore-duration"><input type="range" min="0" max="2" step="1" value={DURATIONS.indexOf(duration)} aria-label="Durée de pratique" aria-valuetext={`${duration} minutes`} onChange={e=>change(DURATIONS[Number(e.target.value)]!)}/><div aria-hidden="true">{DURATIONS.map(d=><span key={d}>{d} min</span>)}</div><output>{duration} minutes</output></section><h2>3 idées pour toi</h2><AnimatePresence mode="wait" initial={false}><motion.div className="explore-ideas" key={batch} initial={{opacity:reduced?1:0,y:reduced?0:8}} animate={{opacity:1,y:0}} exit={{opacity:reduced?1:0,y:reduced?0:-6}} transition={{duration:reduced?0:.18}}>{ideas.map((activity,index)=>{const brief=activityBrief(activity);return <button type="button" className="explore-idea" key={activity.id} onClick={()=>select(activity)}>{parseCharacterActivity(activity.id)?<CharacterTile character={parseCharacterActivity(activity.id)!.character.id}/>:passion==='dessin'?<img src={index===2?'/art/explorer-learn.webp':'/art/explorer-practice.webp'} alt="" width="100" height="100"/>:<ExplorerArt passion={passion}/>}<span><strong>{brief?.title??activity.text}</strong><small>{brief?.outcome??activity.text}</small></span><ChevronRight size={19}/></button>})}</motion.div></AnimatePresence><Button variant="secondary" className="explore-all" onClick={another}><Shuffle size={20}/>Trois autres idées</Button><p className="explore-note">{passion==='dessin'?'Dans l’app ou sur papier, à toi de choisir.':'Dans l’app ou ailleurs, à toi de choisir.'}</p></>
+ const film=useFilmStart()
+ const select=(activity:Activity)=>{if(filmTask(activity.id)){void film.start(activity,passion);return}dispatch({type:'newFlow',flow:{selectedActivity:activity.id,passion,duration,fixedPassion:passion,scrollFlow:true}});push({name:'activityBrief'})}
+ return <><h2 className="explore-time-title">Combien de temps ?</h2><section className="explore-duration"><input type="range" min="0" max="2" step="1" value={DURATIONS.indexOf(duration)} aria-label="Durée de pratique" aria-valuetext={`${duration} minutes`} onChange={e=>change(DURATIONS[Number(e.target.value)]!)}/><div aria-hidden="true">{DURATIONS.map(d=><span key={d}>{d} min</span>)}</div><output>{duration} minutes</output></section><h2>3 idées pour toi</h2><AnimatePresence mode="wait" initial={false}><motion.div className="explore-ideas" key={batch} initial={{opacity:reduced?1:0,y:reduced?0:8}} animate={{opacity:1,y:0}} exit={{opacity:reduced?1:0,y:reduced?0:-6}} transition={{duration:reduced?0:.18}}>{ideas.map((activity,index)=>{const brief=activityBrief(activity);return <button type="button" className="explore-idea" key={activity.id} onClick={()=>select(activity)}>{parseCharacterActivity(activity.id)?<CharacterTile character={parseCharacterActivity(activity.id)!.character.id}/>:filmTask(activity.id)?<FilmIcon activityId={activity.id}/>:passion==='dessin'?<img src={index===2?'/art/explorer-learn.webp':'/art/explorer-practice.webp'} alt="" width="100" height="100"/>:<ExplorerArt passion={passion}/>}<span><strong>{brief?.title??activity.text}</strong><small>{brief?.outcome??activity.text}</small></span><ChevronRight size={19}/></button>})}</motion.div></AnimatePresence><Button variant="secondary" className="explore-all" onClick={another}><Shuffle size={20}/>Trois autres idées</Button><p className="explore-note">{passion==='dessin'?'Dans l’app ou sur papier, à toi de choisir.':'Dans l’app ou ailleurs, à toi de choisir.'}</p></>
 }
 function ExplorerLessons({passion}:{passion:PassionId}){
  const {push}=useNavigation(),{items,loading,error,reload}=useLearning()

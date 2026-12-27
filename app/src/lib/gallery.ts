@@ -1,6 +1,7 @@
 import { activityBrief, getActivity, keyboardMelody, type CompletionDTO } from '@scroll-up/shared'
 export function creationTitle(item:CompletionDTO){
  const activity=getActivity(item.activityId)
+ if(item.passion==='cinema'&&item.exploredTitle)return item.exploredTitle
  if(item.passion==='piano')return keyboardMelody(item.activityId)?.title??item.exploredTitle??item.activityText
  if(item.passion==='ecriture'&&item.text)return item.text.trim().split('\n').find(Boolean)!.slice(0,70)
  return (activity?activityBrief(activity)?.title:undefined)??item.activityText

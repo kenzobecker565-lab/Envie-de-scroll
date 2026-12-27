@@ -1,0 +1,1014 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 61.74,
+ "lines": [
+  {
+   "id": "01-savait",
+   "who": "narrateur",
+   "text": "Elle a sauvé deux enfants. Mais elle savait depuis trois semaines, et elle n'a rien dit à personne.",
+   "start": 0.25,
+   "dur": 4.0,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 0.25
+    },
+    {
+     "w": "a",
+     "t": 0.37
+    },
+    {
+     "w": "sauvé",
+     "t": 0.47
+    },
+    {
+     "w": "deux",
+     "t": 0.75
+    },
+    {
+     "w": "enfants.",
+     "t": 0.95
+    },
+    {
+     "w": "Mais",
+     "t": 1.49
+    },
+    {
+     "w": "elle",
+     "t": 1.57
+    },
+    {
+     "w": "savait",
+     "t": 1.63
+    },
+    {
+     "w": "depuis",
+     "t": 1.93
+    },
+    {
+     "w": "trois",
+     "t": 2.07
+    },
+    {
+     "w": "semaines,",
+     "t": 2.37
+    },
+    {
+     "w": "et",
+     "t": 2.63
+    },
+    {
+     "w": "elle",
+     "t": 2.97
+    },
+    {
+     "w": "n'a",
+     "t": 3.08
+    },
+    {
+     "w": "rien",
+     "t": 3.19
+    },
+    {
+     "w": "dit",
+     "t": 3.39
+    },
+    {
+     "w": "à",
+     "t": 3.55
+    },
+    {
+     "w": "personne.",
+     "t": 3.65
+    }
+   ]
+  },
+  {
+   "id": "02-resume",
+   "who": "narrateur",
+   "text": "Gaëlle conduit un car scolaire. Elle a emmené Nina à l'hôpital, sans prévenir son père. Elle l'a accusé d'empoisonner ses enfants. C'était faux : leur chaudière fuyait.",
+   "start": 4.5,
+   "dur": 7.104,
+   "words": [
+    {
+     "w": "Gaëlle",
+     "t": 4.5
+    },
+    {
+     "w": "conduit",
+     "t": 4.78
+    },
+    {
+     "w": "un",
+     "t": 5.1
+    },
+    {
+     "w": "car",
+     "t": 5.36
+    },
+    {
+     "w": "scolaire.",
+     "t": 5.62
+    },
+    {
+     "w": "Elle",
+     "t": 5.88
+    },
+    {
+     "w": "a",
+     "t": 5.96
+    },
+    {
+     "w": "emmené",
+     "t": 6.06
+    },
+    {
+     "w": "Nina",
+     "t": 6.3
+    },
+    {
+     "w": "à",
+     "t": 6.52
+    },
+    {
+     "w": "l'hôpital,",
+     "t": 6.79
+    },
+    {
+     "w": "sans",
+     "t": 7.06
+    },
+    {
+     "w": "prévenir",
+     "t": 7.44
+    },
+    {
+     "w": "son",
+     "t": 7.76
+    },
+    {
+     "w": "père.",
+     "t": 7.92
+    },
+    {
+     "w": "Elle",
+     "t": 8.3
+    },
+    {
+     "w": "l'a",
+     "t": 8.43
+    },
+    {
+     "w": "accusé",
+     "t": 8.56
+    },
+    {
+     "w": "d'empoisonner",
+     "t": 9.05
+    },
+    {
+     "w": "ses",
+     "t": 9.54
+    },
+    {
+     "w": "enfants.",
+     "t": 9.66
+    },
+    {
+     "w": "C'était",
+     "t": 10.0
+    },
+    {
+     "w": "faux :",
+     "t": 10.34
+    },
+    {
+     "w": "leur",
+     "t": 10.78
+    },
+    {
+     "w": "chaudière",
+     "t": 10.9
+    },
+    {
+     "w": "fuyait.",
+     "t": 11.2
+    }
+   ]
+  },
+  {
+   "id": "03-carnet",
+   "who": "narrateur",
+   "text": "Dans son carnet, on lit : lundi, Nina a mal à la tête. Jeudi, Nina s'endort dans le car. Vendredi, Nina vomit. Onze soirs. Onze lignes.",
+   "start": 11.854,
+   "dur": 7.64,
+   "words": [
+    {
+     "w": "Dans",
+     "t": 11.854
+    },
+    {
+     "w": "son",
+     "t": 11.994
+    },
+    {
+     "w": "carnet,",
+     "t": 12.134
+    },
+    {
+     "w": "on",
+     "t": 12.694
+    },
+    {
+     "w": "lit :",
+     "t": 12.754
+    },
+    {
+     "w": "lundi,",
+     "t": 13.174
+    },
+    {
+     "w": "Nina",
+     "t": 13.774
+    },
+    {
+     "w": "a",
+     "t": 13.934
+    },
+    {
+     "w": "mal",
+     "t": 14.114
+    },
+    {
+     "w": "à",
+     "t": 14.254
+    },
+    {
+     "w": "la",
+     "t": 14.314
+    },
+    {
+     "w": "tête.",
+     "t": 14.414
+    },
+    {
+     "w": "Jeudi,",
+     "t": 14.854
+    },
+    {
+     "w": "Nina",
+     "t": 15.474
+    },
+    {
+     "w": "s'endort",
+     "t": 15.764
+    },
+    {
+     "w": "dans",
+     "t": 16.054
+    },
+    {
+     "w": "le",
+     "t": 16.174
+    },
+    {
+     "w": "car.",
+     "t": 16.274
+    },
+    {
+     "w": "Vendredi,",
+     "t": 16.714
+    },
+    {
+     "w": "Nina",
+     "t": 17.434
+    },
+    {
+     "w": "vomit.",
+     "t": 17.721
+    },
+    {
+     "w": "Onze",
+     "t": 18.007
+    },
+    {
+     "w": "soirs.",
+     "t": 18.294
+    },
+    {
+     "w": "Onze",
+     "t": 18.644
+    },
+    {
+     "w": "lignes.",
+     "t": 18.994
+    }
+   ]
+  },
+  {
+   "id": "04-metre",
+   "who": "procureur",
+   "text": "Onze lignes ! Et le père, elle le voyait chaque soir, à un mètre d'elle. Elle ne lui a rien dit.",
+   "start": 19.744,
+   "dur": 4.65,
+   "words": [
+    {
+     "w": "Onze",
+     "t": 19.744
+    },
+    {
+     "w": "lignes !",
+     "t": 20.104
+    },
+    {
+     "w": "Et",
+     "t": 20.684
+    },
+    {
+     "w": "le",
+     "t": 20.744
+    },
+    {
+     "w": "père,",
+     "t": 20.864
+    },
+    {
+     "w": "elle",
+     "t": 21.324
+    },
+    {
+     "w": "le",
+     "t": 21.384
+    },
+    {
+     "w": "voyait",
+     "t": 21.504
+    },
+    {
+     "w": "chaque",
+     "t": 21.744
+    },
+    {
+     "w": "soir,",
+     "t": 21.924
+    },
+    {
+     "w": "à",
+     "t": 22.264
+    },
+    {
+     "w": "un",
+     "t": 22.504
+    },
+    {
+     "w": "mètre",
+     "t": 22.744
+    },
+    {
+     "w": "d'elle.",
+     "t": 22.964
+    },
+    {
+     "w": "Elle",
+     "t": 23.184
+    },
+    {
+     "w": "ne",
+     "t": 23.604
+    },
+    {
+     "w": "lui",
+     "t": 23.724
+    },
+    {
+     "w": "a",
+     "t": 23.824
+    },
+    {
+     "w": "rien",
+     "t": 23.884
+    },
+    {
+     "w": "dit.",
+     "t": 24.044
+    }
+   ]
+  },
+  {
+   "id": "05-ecole",
+   "who": "avocate",
+   "text": "Elle a appelé l'école. Deux fois. On lui a répondu : occupez-vous de votre volant.",
+   "start": 24.644,
+   "dur": 3.37,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 24.644
+    },
+    {
+     "w": "a",
+     "t": 24.764
+    },
+    {
+     "w": "appelé",
+     "t": 24.864
+    },
+    {
+     "w": "l'école.",
+     "t": 25.244
+    },
+    {
+     "w": "Deux",
+     "t": 25.624
+    },
+    {
+     "w": "fois.",
+     "t": 25.724
+    },
+    {
+     "w": "On",
+     "t": 26.164
+    },
+    {
+     "w": "lui",
+     "t": 26.204
+    },
+    {
+     "w": "a",
+     "t": 26.304
+    },
+    {
+     "w": "répondu :",
+     "t": 26.344
+    },
+    {
+     "w": "occupez-vous",
+     "t": 26.864
+    },
+    {
+     "w": "de",
+     "t": 27.384
+    },
+    {
+     "w": "votre",
+     "t": 27.444
+    },
+    {
+     "w": "volant.",
+     "t": 27.564
+    }
+   ]
+  },
+  {
+   "id": "06-phrase",
+   "who": "procureur",
+   "text": "Il suffisait d'une phrase. Monsieur, votre fille a mal à la tête. Il aurait appelé un médecin !",
+   "start": 28.264,
+   "dur": 3.89,
+   "words": [
+    {
+     "w": "Il",
+     "t": 28.264
+    },
+    {
+     "w": "suffisait",
+     "t": 28.364
+    },
+    {
+     "w": "d'une",
+     "t": 28.634
+    },
+    {
+     "w": "phrase.",
+     "t": 28.904
+    },
+    {
+     "w": "Monsieur,",
+     "t": 29.464
+    },
+    {
+     "w": "votre",
+     "t": 29.904
+    },
+    {
+     "w": "fille",
+     "t": 30.024
+    },
+    {
+     "w": "a",
+     "t": 30.324
+    },
+    {
+     "w": "mal",
+     "t": 30.444
+    },
+    {
+     "w": "à",
+     "t": 30.564
+    },
+    {
+     "w": "la",
+     "t": 30.624
+    },
+    {
+     "w": "tête.",
+     "t": 30.704
+    },
+    {
+     "w": "Il",
+     "t": 31.144
+    },
+    {
+     "w": "aurait",
+     "t": 31.224
+    },
+    {
+     "w": "appelé",
+     "t": 31.344
+    },
+    {
+     "w": "un",
+     "t": 31.644
+    },
+    {
+     "w": "médecin !",
+     "t": 31.644
+    }
+   ]
+  },
+  {
+   "id": "07-peur",
+   "who": "avocate",
+   "text": "Elle croyait que c'était lui. On ne prévient pas celui dont on a peur.",
+   "start": 32.404,
+   "dur": 2.67,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 32.404
+    },
+    {
+     "w": "croyait",
+     "t": 32.504
+    },
+    {
+     "w": "que",
+     "t": 32.804
+    },
+    {
+     "w": "c'était",
+     "t": 32.914
+    },
+    {
+     "w": "lui.",
+     "t": 33.024
+    },
+    {
+     "w": "On",
+     "t": 33.524
+    },
+    {
+     "w": "ne",
+     "t": 33.604
+    },
+    {
+     "w": "prévient",
+     "t": 33.684
+    },
+    {
+     "w": "pas",
+     "t": 33.944
+    },
+    {
+     "w": "celui",
+     "t": 34.104
+    },
+    {
+     "w": "dont",
+     "t": 34.304
+    },
+    {
+     "w": "on",
+     "t": 34.484
+    },
+    {
+     "w": "a",
+     "t": 34.584
+    },
+    {
+     "w": "peur.",
+     "t": 34.724
+    }
+   ]
+  },
+  {
+   "id": "08-malo",
+   "who": "procureur",
+   "text": "Malo a trois ans. Le gaz a abîmé son cerveau. Avant, il chantait. Aujourd'hui, il ne parle plus.",
+   "start": 35.324,
+   "dur": 5.25,
+   "words": [
+    {
+     "w": "Malo",
+     "t": 35.324
+    },
+    {
+     "w": "a",
+     "t": 35.704
+    },
+    {
+     "w": "trois",
+     "t": 35.904
+    },
+    {
+     "w": "ans.",
+     "t": 36.144
+    },
+    {
+     "w": "Le",
+     "t": 36.564
+    },
+    {
+     "w": "gaz",
+     "t": 36.584
+    },
+    {
+     "w": "a",
+     "t": 36.884
+    },
+    {
+     "w": "abîmé",
+     "t": 37.084
+    },
+    {
+     "w": "son",
+     "t": 37.424
+    },
+    {
+     "w": "cerveau.",
+     "t": 37.524
+    },
+    {
+     "w": "Avant,",
+     "t": 38.064
+    },
+    {
+     "w": "il",
+     "t": 38.524
+    },
+    {
+     "w": "chantait.",
+     "t": 38.604
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 39.204
+    },
+    {
+     "w": "il",
+     "t": 39.804
+    },
+    {
+     "w": "ne",
+     "t": 39.864
+    },
+    {
+     "w": "parle",
+     "t": 39.984
+    },
+    {
+     "w": "plus.",
+     "t": 40.104
+    }
+   ]
+  },
+  {
+   "id": "09-respire",
+   "who": "avocate",
+   "text": "Mais il respire. Une nuit de plus, et toute la famille y passait. Même le père !",
+   "start": 40.824,
+   "dur": 3.788,
+   "words": [
+    {
+     "w": "Mais",
+     "t": 40.824
+    },
+    {
+     "w": "il",
+     "t": 40.924
+    },
+    {
+     "w": "respire.",
+     "t": 41.044
+    },
+    {
+     "w": "Une",
+     "t": 41.644
+    },
+    {
+     "w": "nuit",
+     "t": 41.784
+    },
+    {
+     "w": "de",
+     "t": 41.944
+    },
+    {
+     "w": "plus,",
+     "t": 42.044
+    },
+    {
+     "w": "et",
+     "t": 42.304
+    },
+    {
+     "w": "toute",
+     "t": 42.624
+    },
+    {
+     "w": "la",
+     "t": 42.844
+    },
+    {
+     "w": "famille",
+     "t": 43.004
+    },
+    {
+     "w": "y",
+     "t": 43.264
+    },
+    {
+     "w": "passait.",
+     "t": 43.404
+    },
+    {
+     "w": "Même",
+     "t": 43.804
+    },
+    {
+     "w": "le",
+     "t": 43.984
+    },
+    {
+     "w": "père !",
+     "t": 44.164
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un homme a perdu un œil. Un enfant a perdu la parole. Je requiers deux ans avec sursis.",
+   "start": 44.862,
+   "dur": 4.49,
+   "words": [
+    {
+     "w": "Un",
+     "t": 44.862
+    },
+    {
+     "w": "homme",
+     "t": 44.962
+    },
+    {
+     "w": "a",
+     "t": 45.182
+    },
+    {
+     "w": "perdu",
+     "t": 45.382
+    },
+    {
+     "w": "un",
+     "t": 45.602
+    },
+    {
+     "w": "œil.",
+     "t": 45.782
+    },
+    {
+     "w": "Un",
+     "t": 46.202
+    },
+    {
+     "w": "enfant",
+     "t": 46.302
+    },
+    {
+     "w": "a",
+     "t": 46.602
+    },
+    {
+     "w": "perdu",
+     "t": 46.822
+    },
+    {
+     "w": "la",
+     "t": 47.022
+    },
+    {
+     "w": "parole.",
+     "t": 47.162
+    },
+    {
+     "w": "Je",
+     "t": 47.682
+    },
+    {
+     "w": "requiers",
+     "t": 47.922
+    },
+    {
+     "w": "deux",
+     "t": 48.162
+    },
+    {
+     "w": "ans",
+     "t": 48.402
+    },
+    {
+     "w": "avec",
+     "t": 48.602
+    },
+    {
+     "w": "sursis.",
+     "t": 48.802
+    }
+   ]
+  },
+  {
+   "id": "13-temoin",
+   "who": "avocate",
+   "text": "Quelqu'un a demandé à témoigner pour Gaëlle. C'est le père. Il a dit : grâce à elle, mes enfants sont vivants.",
+   "start": 49.602,
+   "dur": 4.62,
+   "words": [
+    {
+     "w": "Quelqu'un",
+     "t": 49.762
+    },
+    {
+     "w": "a",
+     "t": 49.922
+    },
+    {
+     "w": "demandé",
+     "t": 49.982
+    },
+    {
+     "w": "à",
+     "t": 50.222
+    },
+    {
+     "w": "témoigner",
+     "t": 50.362
+    },
+    {
+     "w": "pour",
+     "t": 50.722
+    },
+    {
+     "w": "Gaëlle.",
+     "t": 50.975
+    },
+    {
+     "w": "C'est",
+     "t": 51.229
+    },
+    {
+     "w": "le",
+     "t": 51.482
+    },
+    {
+     "w": "père.",
+     "t": 51.562
+    },
+    {
+     "w": "Il",
+     "t": 52.022
+    },
+    {
+     "w": "a",
+     "t": 52.062
+    },
+    {
+     "w": "dit :",
+     "t": 52.182
+    },
+    {
+     "w": "grâce",
+     "t": 52.602
+    },
+    {
+     "w": "à",
+     "t": 52.822
+    },
+    {
+     "w": "elle,",
+     "t": 52.922
+    },
+    {
+     "w": "mes",
+     "t": 53.322
+    },
+    {
+     "w": "enfants",
+     "t": 53.382
+    },
+    {
+     "w": "sont",
+     "t": 53.622
+    },
+    {
+     "w": "vivants.",
+     "t": 53.802
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "À toi de juger. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi : demain, un nouveau procès.",
+   "start": 54.822,
+   "dur": 5.52,
+   "words": [
+    {
+     "w": "À",
+     "t": 54.822
+    },
+    {
+     "w": "toi",
+     "t": 54.922
+    },
+    {
+     "w": "de",
+     "t": 55.042
+    },
+    {
+     "w": "juger.",
+     "t": 55.182
+    },
+    {
+     "w": "Coupable…",
+     "t": 55.662
+    },
+    {
+     "w": "ou",
+     "t": 56.022
+    },
+    {
+     "w": "non",
+     "t": 56.322
+    },
+    {
+     "w": "coupable ?",
+     "t": 56.482
+    },
+    {
+     "w": "Écris",
+     "t": 57.062
+    },
+    {
+     "w": "ton",
+     "t": 57.302
+    },
+    {
+     "w": "verdict",
+     "t": 57.362
+    },
+    {
+     "w": "en",
+     "t": 57.602
+    },
+    {
+     "w": "commentaire.",
+     "t": 57.782
+    },
+    {
+     "w": "Et",
+     "t": 58.442
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 58.762
+    },
+    {
+     "w": "demain,",
+     "t": 59.082
+    },
+    {
+     "w": "un",
+     "t": 59.542
+    },
+    {
+     "w": "nouveau",
+     "t": 59.622
+    },
+    {
+     "w": "procès.",
+     "t": 59.802
+    }
+   ]
+  }
+ ]
+}

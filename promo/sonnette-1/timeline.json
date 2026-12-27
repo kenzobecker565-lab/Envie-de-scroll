@@ -1,0 +1,1123 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 65.89,
+ "lines": [
+  {
+   "id": "01-jure",
+   "who": "narrateur",
+   "text": "Tu es le juré. Une conductrice de car a refusé de rendre une petite fille à son père. Prison, ou pas ?",
+   "start": 0.25,
+   "dur": 4.68,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 0.323
+    },
+    {
+     "w": "es",
+     "t": 0.397
+    },
+    {
+     "w": "le",
+     "t": 0.47
+    },
+    {
+     "w": "juré.",
+     "t": 0.59
+    },
+    {
+     "w": "Une",
+     "t": 1.03
+    },
+    {
+     "w": "conductrice",
+     "t": 1.11
+    },
+    {
+     "w": "de",
+     "t": 1.55
+    },
+    {
+     "w": "car",
+     "t": 1.67
+    },
+    {
+     "w": "a",
+     "t": 1.89
+    },
+    {
+     "w": "refusé",
+     "t": 2.26
+    },
+    {
+     "w": "de",
+     "t": 2.63
+    },
+    {
+     "w": "rendre",
+     "t": 2.73
+    },
+    {
+     "w": "une",
+     "t": 2.89
+    },
+    {
+     "w": "petite",
+     "t": 3.11
+    },
+    {
+     "w": "fille",
+     "t": 3.25
+    },
+    {
+     "w": "à",
+     "t": 3.49
+    },
+    {
+     "w": "son",
+     "t": 3.59
+    },
+    {
+     "w": "père.",
+     "t": 3.69
+    },
+    {
+     "w": "Prison,",
+     "t": 4.15
+    },
+    {
+     "w": "ou",
+     "t": 4.37
+    },
+    {
+     "w": "pas ?",
+     "t": 4.63
+    }
+   ]
+  },
+  {
+   "id": "02-code",
+   "who": "narrateur",
+   "text": "Nina a sept ans. Ce soir-là, à son arrêt, elle a sonné trois fois. C'était leur code. Un coup : je descends. Trois coups : j'ai peur. Alors la conductrice a refermé les portes, et elle a roulé.",
+   "start": 5.18,
+   "dur": 8.712,
+   "words": [
+    {
+     "w": "Nina",
+     "t": 5.18
+    },
+    {
+     "w": "a",
+     "t": 5.43
+    },
+    {
+     "w": "sept",
+     "t": 5.65
+    },
+    {
+     "w": "ans.",
+     "t": 5.87
+    },
+    {
+     "w": "Ce",
+     "t": 6.23
+    },
+    {
+     "w": "soir-là,",
+     "t": 6.54
+    },
+    {
+     "w": "à",
+     "t": 6.85
+    },
+    {
+     "w": "son",
+     "t": 6.93
+    },
+    {
+     "w": "arrêt,",
+     "t": 7.05
+    },
+    {
+     "w": "elle",
+     "t": 7.57
+    },
+    {
+     "w": "a",
+     "t": 7.59
+    },
+    {
+     "w": "sonné",
+     "t": 7.71
+    },
+    {
+     "w": "trois",
+     "t": 7.93
+    },
+    {
+     "w": "fois.",
+     "t": 8.15
+    },
+    {
+     "w": "C'était",
+     "t": 8.44
+    },
+    {
+     "w": "leur",
+     "t": 8.73
+    },
+    {
+     "w": "code.",
+     "t": 8.87
+    },
+    {
+     "w": "Un",
+     "t": 9.33
+    },
+    {
+     "w": "coup :",
+     "t": 9.41
+    },
+    {
+     "w": "je",
+     "t": 9.83
+    },
+    {
+     "w": "descends.",
+     "t": 9.91
+    },
+    {
+     "w": "Trois",
+     "t": 10.37
+    },
+    {
+     "w": "coups :",
+     "t": 10.59
+    },
+    {
+     "w": "j'ai",
+     "t": 10.83
+    },
+    {
+     "w": "peur.",
+     "t": 11.07
+    },
+    {
+     "w": "Alors",
+     "t": 11.59
+    },
+    {
+     "w": "la",
+     "t": 11.67
+    },
+    {
+     "w": "conductrice",
+     "t": 11.81
+    },
+    {
+     "w": "a",
+     "t": 12.29
+    },
+    {
+     "w": "refermé",
+     "t": 12.43
+    },
+    {
+     "w": "les",
+     "t": 12.81
+    },
+    {
+     "w": "portes,",
+     "t": 12.91
+    },
+    {
+     "w": "et",
+     "t": 13.31
+    },
+    {
+     "w": "elle",
+     "t": 13.47
+    },
+    {
+     "w": "a",
+     "t": 13.57
+    },
+    {
+     "w": "roulé.",
+     "t": 13.61
+    }
+   ]
+  },
+  {
+   "id": "03-gaelle",
+   "who": "narrateur",
+   "text": "Elle s'appelle Gaëlle. Quarante-quatre ans. Quinze ans de car scolaire, zéro accident. Jugée pour enlèvement, elle risque cinq ans de prison.",
+   "start": 14.342,
+   "dur": 5.89,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 14.342
+    },
+    {
+     "w": "s'appelle",
+     "t": 14.342
+    },
+    {
+     "w": "Gaëlle.",
+     "t": 14.732
+    },
+    {
+     "w": "Quarante-quatre",
+     "t": 15.152
+    },
+    {
+     "w": "ans.",
+     "t": 15.572
+    },
+    {
+     "w": "Quinze",
+     "t": 15.862
+    },
+    {
+     "w": "ans",
+     "t": 16.152
+    },
+    {
+     "w": "de",
+     "t": 16.272
+    },
+    {
+     "w": "car",
+     "t": 16.565
+    },
+    {
+     "w": "scolaire,",
+     "t": 16.859
+    },
+    {
+     "w": "zéro",
+     "t": 17.152
+    },
+    {
+     "w": "accident.",
+     "t": 17.392
+    },
+    {
+     "w": "Jugée",
+     "t": 17.802
+    },
+    {
+     "w": "pour",
+     "t": 18.212
+    },
+    {
+     "w": "enlèvement,",
+     "t": 18.352
+    },
+    {
+     "w": "elle",
+     "t": 18.952
+    },
+    {
+     "w": "risque",
+     "t": 19.032
+    },
+    {
+     "w": "cinq",
+     "t": 19.302
+    },
+    {
+     "w": "ans",
+     "t": 19.572
+    },
+    {
+     "w": "de",
+     "t": 19.692
+    },
+    {
+     "w": "prison.",
+     "t": 19.772
+    }
+   ]
+  },
+  {
+   "id": "04-pere",
+   "who": "procureur",
+   "text": "Son père était là, sur le trottoir. Il tendait les bras. Elle lui a fermé la porte au nez !",
+   "start": 20.482,
+   "dur": 3.94,
+   "words": [
+    {
+     "w": "Son",
+     "t": 20.482
+    },
+    {
+     "w": "père",
+     "t": 20.622
+    },
+    {
+     "w": "était",
+     "t": 20.802
+    },
+    {
+     "w": "là,",
+     "t": 20.962
+    },
+    {
+     "w": "sur",
+     "t": 21.342
+    },
+    {
+     "w": "le",
+     "t": 21.482
+    },
+    {
+     "w": "trottoir.",
+     "t": 21.562
+    },
+    {
+     "w": "Il",
+     "t": 22.162
+    },
+    {
+     "w": "tendait",
+     "t": 22.242
+    },
+    {
+     "w": "les",
+     "t": 22.602
+    },
+    {
+     "w": "bras.",
+     "t": 22.682
+    },
+    {
+     "w": "Elle",
+     "t": 22.922
+    },
+    {
+     "w": "lui",
+     "t": 23.162
+    },
+    {
+     "w": "a",
+     "t": 23.282
+    },
+    {
+     "w": "fermé",
+     "t": 23.382
+    },
+    {
+     "w": "la",
+     "t": 23.762
+    },
+    {
+     "w": "porte",
+     "t": 23.822
+    },
+    {
+     "w": "au",
+     "t": 24.002
+    },
+    {
+     "w": "nez !",
+     "t": 24.122
+    }
+   ]
+  },
+  {
+   "id": "05-jamais",
+   "who": "avocate",
+   "text": "Trois coups. En deux ans, Nina ne l'avait jamais fait. Pas une seule fois.",
+   "start": 24.672,
+   "dur": 3.22,
+   "words": [
+    {
+     "w": "Trois",
+     "t": 24.672
+    },
+    {
+     "w": "coups.",
+     "t": 24.962
+    },
+    {
+     "w": "En",
+     "t": 25.262
+    },
+    {
+     "w": "deux",
+     "t": 25.362
+    },
+    {
+     "w": "ans,",
+     "t": 25.562
+    },
+    {
+     "w": "Nina",
+     "t": 25.922
+    },
+    {
+     "w": "ne",
+     "t": 26.102
+    },
+    {
+     "w": "l'avait",
+     "t": 26.252
+    },
+    {
+     "w": "jamais",
+     "t": 26.402
+    },
+    {
+     "w": "fait.",
+     "t": 26.602
+    },
+    {
+     "w": "Pas",
+     "t": 27.002
+    },
+    {
+     "w": "une",
+     "t": 27.082
+    },
+    {
+     "w": "seule",
+     "t": 27.322
+    },
+    {
+     "w": "fois.",
+     "t": 27.502
+    }
+   ]
+  },
+  {
+   "id": "06-caprice",
+   "who": "procureur",
+   "text": "Une enfant de sept ans appuie sur un bouton, et on l'enlève à son père ? Pour un caprice ?",
+   "start": 28.142,
+   "dur": 3.83,
+   "words": [
+    {
+     "w": "Une",
+     "t": 28.142
+    },
+    {
+     "w": "enfant",
+     "t": 28.282
+    },
+    {
+     "w": "de",
+     "t": 28.482
+    },
+    {
+     "w": "sept",
+     "t": 28.662
+    },
+    {
+     "w": "ans",
+     "t": 28.842
+    },
+    {
+     "w": "appuie",
+     "t": 29.022
+    },
+    {
+     "w": "sur",
+     "t": 29.422
+    },
+    {
+     "w": "un",
+     "t": 29.522
+    },
+    {
+     "w": "bouton,",
+     "t": 29.642
+    },
+    {
+     "w": "et",
+     "t": 29.922
+    },
+    {
+     "w": "on",
+     "t": 30.142
+    },
+    {
+     "w": "l'enlève",
+     "t": 30.362
+    },
+    {
+     "w": "à",
+     "t": 30.582
+    },
+    {
+     "w": "son",
+     "t": 30.642
+    },
+    {
+     "w": "père ?",
+     "t": 30.762
+    },
+    {
+     "w": "Pour",
+     "t": 31.002
+    },
+    {
+     "w": "un",
+     "t": 31.262
+    },
+    {
+     "w": "caprice ?",
+     "t": 31.382
+    }
+   ]
+  },
+  {
+   "id": "07-blanche",
+   "who": "avocate",
+   "text": "Nina était toute blanche. Elle tenait à peine debout. Gaëlle l'a conduite tout droit à l'hôpital.",
+   "start": 32.222,
+   "dur": 4.18,
+   "words": [
+    {
+     "w": "Nina",
+     "t": 32.222
+    },
+    {
+     "w": "était",
+     "t": 32.442
+    },
+    {
+     "w": "toute",
+     "t": 32.662
+    },
+    {
+     "w": "blanche.",
+     "t": 32.902
+    },
+    {
+     "w": "Elle",
+     "t": 33.522
+    },
+    {
+     "w": "tenait",
+     "t": 33.602
+    },
+    {
+     "w": "à",
+     "t": 33.882
+    },
+    {
+     "w": "peine",
+     "t": 34.022
+    },
+    {
+     "w": "debout.",
+     "t": 34.182
+    },
+    {
+     "w": "Gaëlle",
+     "t": 34.475
+    },
+    {
+     "w": "l'a",
+     "t": 34.769
+    },
+    {
+     "w": "conduite",
+     "t": 35.062
+    },
+    {
+     "w": "tout",
+     "t": 35.382
+    },
+    {
+     "w": "droit",
+     "t": 35.582
+    },
+    {
+     "w": "à",
+     "t": 35.742
+    },
+    {
+     "w": "l'hôpital.",
+     "t": 36.122
+    }
+   ]
+  },
+  {
+   "id": "08-court",
+   "who": "procureur",
+   "text": "Pendant ce temps, lui, il courait derrière le car. Il est tombé. Poignet cassé. Il hurlait son prénom.",
+   "start": 36.652,
+   "dur": 5.01,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 36.652
+    },
+    {
+     "w": "ce",
+     "t": 36.912
+    },
+    {
+     "w": "temps,",
+     "t": 37.032
+    },
+    {
+     "w": "lui,",
+     "t": 37.472
+    },
+    {
+     "w": "il",
+     "t": 37.872
+    },
+    {
+     "w": "courait",
+     "t": 37.992
+    },
+    {
+     "w": "derrière",
+     "t": 38.352
+    },
+    {
+     "w": "le",
+     "t": 38.512
+    },
+    {
+     "w": "car.",
+     "t": 38.712
+    },
+    {
+     "w": "Il",
+     "t": 39.172
+    },
+    {
+     "w": "est",
+     "t": 39.252
+    },
+    {
+     "w": "tombé.",
+     "t": 39.332
+    },
+    {
+     "w": "Poignet",
+     "t": 39.772
+    },
+    {
+     "w": "cassé.",
+     "t": 40.032
+    },
+    {
+     "w": "Il",
+     "t": 40.532
+    },
+    {
+     "w": "hurlait",
+     "t": 40.652
+    },
+    {
+     "w": "son",
+     "t": 41.072
+    },
+    {
+     "w": "prénom.",
+     "t": 41.212
+    }
+   ]
+  },
+  {
+   "id": "09-cacher",
+   "who": "avocate",
+   "text": "Un père inquiet, ça court. Un père qui a quelque chose à cacher aussi.",
+   "start": 41.912,
+   "dur": 3.34,
+   "words": [
+    {
+     "w": "Un",
+     "t": 41.912
+    },
+    {
+     "w": "père",
+     "t": 42.072
+    },
+    {
+     "w": "inquiet,",
+     "t": 42.232
+    },
+    {
+     "w": "ça",
+     "t": 42.772
+    },
+    {
+     "w": "court.",
+     "t": 42.932
+    },
+    {
+     "w": "Un",
+     "t": 43.432
+    },
+    {
+     "w": "père",
+     "t": 43.572
+    },
+    {
+     "w": "qui",
+     "t": 43.792
+    },
+    {
+     "w": "a",
+     "t": 43.932
+    },
+    {
+     "w": "quelque",
+     "t": 44.032
+    },
+    {
+     "w": "chose",
+     "t": 44.172
+    },
+    {
+     "w": "à",
+     "t": 44.452
+    },
+    {
+     "w": "cacher",
+     "t": 44.552
+    },
+    {
+     "w": "aussi.",
+     "t": 44.812
+    }
+   ]
+  },
+  {
+   "id": "10-rien",
+   "who": "procureur",
+   "text": "Cet homme n'a rien fait. Aucune plainte, aucun signalement. Rien !",
+   "start": 45.502,
+   "dur": 3.24,
+   "words": [
+    {
+     "w": "Cet",
+     "t": 45.502
+    },
+    {
+     "w": "homme",
+     "t": 45.722
+    },
+    {
+     "w": "n'a",
+     "t": 45.852
+    },
+    {
+     "w": "rien",
+     "t": 45.982
+    },
+    {
+     "w": "fait.",
+     "t": 46.162
+    },
+    {
+     "w": "Aucune",
+     "t": 46.622
+    },
+    {
+     "w": "plainte,",
+     "t": 46.802
+    },
+    {
+     "w": "aucun",
+     "t": 47.402
+    },
+    {
+     "w": "signalement.",
+     "t": 47.562
+    },
+    {
+     "w": "Rien !",
+     "t": 48.302
+    }
+   ]
+  },
+  {
+   "id": "11-peur",
+   "who": "avocate",
+   "text": "Alors pourquoi sa fille avait peur de rentrer ?",
+   "start": 48.992,
+   "dur": 2.0,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 48.992
+    },
+    {
+     "w": "pourquoi",
+     "t": 49.172
+    },
+    {
+     "w": "sa",
+     "t": 49.592
+    },
+    {
+     "w": "fille",
+     "t": 49.852
+    },
+    {
+     "w": "avait",
+     "t": 50.072
+    },
+    {
+     "w": "peur",
+     "t": 50.212
+    },
+    {
+     "w": "de",
+     "t": 50.412
+    },
+    {
+     "w": "rentrer ?",
+     "t": 50.532
+    }
+   ]
+  },
+  {
+   "id": "20-fenetre",
+   "who": "narrateur",
+   "text": "La réponse est sur la caméra du car. Regarde bien Nina. Elle ne regarde pas son père. Elle regarde la fenêtre, derrière lui. Son petit frère est là. Et il ne bouge plus.",
+   "start": 51.392,
+   "dur": 7.61,
+   "words": [
+    {
+     "w": "La",
+     "t": 51.392
+    },
+    {
+     "w": "réponse",
+     "t": 51.512
+    },
+    {
+     "w": "est",
+     "t": 51.792
+    },
+    {
+     "w": "sur",
+     "t": 52.052
+    },
+    {
+     "w": "la",
+     "t": 52.172
+    },
+    {
+     "w": "caméra",
+     "t": 52.272
+    },
+    {
+     "w": "du",
+     "t": 52.612
+    },
+    {
+     "w": "car.",
+     "t": 52.752
+    },
+    {
+     "w": "Regarde",
+     "t": 53.232
+    },
+    {
+     "w": "bien",
+     "t": 53.532
+    },
+    {
+     "w": "Nina.",
+     "t": 53.772
+    },
+    {
+     "w": "Elle",
+     "t": 54.232
+    },
+    {
+     "w": "ne",
+     "t": 54.312
+    },
+    {
+     "w": "regarde",
+     "t": 54.412
+    },
+    {
+     "w": "pas",
+     "t": 54.612
+    },
+    {
+     "w": "son",
+     "t": 54.892
+    },
+    {
+     "w": "père.",
+     "t": 55.072
+    },
+    {
+     "w": "Elle",
+     "t": 55.512
+    },
+    {
+     "w": "regarde",
+     "t": 55.532
+    },
+    {
+     "w": "la",
+     "t": 55.812
+    },
+    {
+     "w": "fenêtre,",
+     "t": 55.992
+    },
+    {
+     "w": "derrière",
+     "t": 56.432
+    },
+    {
+     "w": "lui.",
+     "t": 56.752
+    },
+    {
+     "w": "Son",
+     "t": 57.292
+    },
+    {
+     "w": "petit",
+     "t": 57.372
+    },
+    {
+     "w": "frère",
+     "t": 57.532
+    },
+    {
+     "w": "est",
+     "t": 57.852
+    },
+    {
+     "w": "là.",
+     "t": 57.912
+    },
+    {
+     "w": "Et",
+     "t": 58.032
+    },
+    {
+     "w": "il",
+     "t": 58.272
+    },
+    {
+     "w": "ne",
+     "t": 58.352
+    },
+    {
+     "w": "bouge",
+     "t": 58.452
+    },
+    {
+     "w": "plus.",
+     "t": 58.652
+    }
+   ]
+  },
+  {
+   "id": "14-suite",
+   "who": "narrateur",
+   "text": "Qu'est-ce qui se passe dans cette maison ? Écris ta théorie en commentaire. Et abonne-toi : la réponse est dans la partie deux, demain.",
+   "start": 59.452,
+   "dur": 5.04,
+   "words": [
+    {
+     "w": "Qu'est-ce",
+     "t": 59.592
+    },
+    {
+     "w": "qui",
+     "t": 59.732
+    },
+    {
+     "w": "se",
+     "t": 59.812
+    },
+    {
+     "w": "passe",
+     "t": 59.912
+    },
+    {
+     "w": "dans",
+     "t": 60.072
+    },
+    {
+     "w": "cette",
+     "t": 60.212
+    },
+    {
+     "w": "maison ?",
+     "t": 60.352
+    },
+    {
+     "w": "Écris",
+     "t": 60.812
+    },
+    {
+     "w": "ta",
+     "t": 61.052
+    },
+    {
+     "w": "théorie",
+     "t": 61.152
+    },
+    {
+     "w": "en",
+     "t": 61.432
+    },
+    {
+     "w": "commentaire.",
+     "t": 61.532
+    },
+    {
+     "w": "Et",
+     "t": 62.172
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 62.452
+    },
+    {
+     "w": "la",
+     "t": 62.732
+    },
+    {
+     "w": "réponse",
+     "t": 62.812
+    },
+    {
+     "w": "est",
+     "t": 63.072
+    },
+    {
+     "w": "dans",
+     "t": 63.312
+    },
+    {
+     "w": "la",
+     "t": 63.412
+    },
+    {
+     "w": "partie",
+     "t": 63.492
+    },
+    {
+     "w": "deux,",
+     "t": 63.822
+    },
+    {
+     "w": "demain.",
+     "t": 64.152
+    }
+   ]
+  }
+ ]
+}

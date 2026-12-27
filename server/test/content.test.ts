@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import request from 'supertest'
-import { QUIET_ACTIVITY_IDS, type CompleteResponse, type MeResponse, type ProposalResponse } from '@scroll-up/shared'
+import { filmTask, type CompleteResponse, type MeResponse, type ProposalResponse } from '@scroll-up/shared'
 import type { PrismaClient } from '../src/db.ts'
 import { createApp } from '../src/http/app.ts'
 import { createPhotoService } from '../src/photos/photos.ts'
@@ -91,7 +91,8 @@ describe('pas de son autour de toi', () => {
     await onboard(['cinema', 'musique'])
     for (let i = 0; i < 6; i++) {
       const { proposal } = await propose({ passion: 'cinema', mood: 'stress', duration: 5, quiet: true })
-      expect(QUIET_ACTIVITY_IDS).toContain(proposal.activityId)
+      expect(filmTask(proposal.activityId)).toMatchObject({ duration: 5 })
+      expect(filmTask(proposal.activityId)!.watch).toBeUndefined()
     }
     const none = await propose({ passion: 'musique', mood: 'stress', duration: 5, quiet: true }, 409)
     expect(none.error).toMatchObject({ code: 'no_quiet' })
@@ -104,10 +105,10 @@ describe('notes et tirage', () => {
   it('garde le tirage possible pour une activité notée « Pas pour moi »', async () => {
     await onboard(['cinema'])
     const seen = new Set<string>()
-    for (let i = 0; i < 40; i++) {
+    for (let i = 0; i < 250; i++) {
       const { proposal } = await propose({ passion: 'cinema', mood: 'ennui', duration: 5 })
       seen.add(proposal.activityId)
     }
-    expect(seen.size).toBe(5)
+    expect(seen.size).toBe(18)
   })
 })

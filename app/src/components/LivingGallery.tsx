@@ -12,11 +12,11 @@ import {suppressAmbient} from '../lib/ambient.ts'
 import './LivingGallery.css'
 
 export function GalleryWorkPreview({item}:{item:CompletionDTO}){
- return <span className="gallery-preview" data-passion={item.passion}>{item.photoUrl?<img src={item.photoUrl} alt="" loading="lazy" decoding="async" width="300" height="300"/>:item.text?<span className="gallery-text-preview">{item.text}</span>:<PassionIllustration passion={item.passion}/>}</span>
+ return <span className="gallery-preview" data-passion={item.passion}>{item.photoUrl?<img src={item.photoUrl} alt="" loading="lazy" decoding="async" width="300" height="300"/>:item.passion==='cinema'?<PassionIllustration passion="cinema"/>:item.text?<span className="gallery-text-preview">{item.text}</span>:<PassionIllustration passion={item.passion}/>}</span>
 }
 export function GalleryStudio({items,rows,loading,onPassion,onOpen,onExhibition,onArchive}:{items:CompletionDTO[];rows:PassionStatsDTO[];loading:boolean;onPassion:(passion:PassionId)=>void;onOpen:(item:CompletionDTO)=>void;onExhibition:()=>void;onArchive:()=>void}){
  const latest=items.find(hasCreation)??items[0],drawing=items.find(item=>item.passion==='dessin'&&item.photoUrl)
- return <section className="living-studio" aria-label="Ton atelier et ses six univers"><div className="living-studio-room">
+ return <section className="living-studio" aria-label="Ton atelier et ses univers"><div className="living-studio-room">
  {drawing&&<img className="living-easel-drawing" src={drawing.photoUrl!} alt=""/>}
  <div className="gallery-passions living-room-links" aria-label="Les espaces de la galerie">{ACTIVE_PASSION_IDS.map(id=>{const count=rows.find(row=>row.passion===id)?.activities??0;return <button type="button" key={id} data-passion={id} onClick={()=>onPassion(id)} aria-label={`Ouvrir la galerie ${getPassion(id).label}`}><strong>{getPassion(id).label}</strong><small>{loading?'…':`${count} pause${count===1?'':'s'}`}</small></button>})}</div>
  <MinutonFigure pose="gallery-drawing" size={112} animated={false}/><span className="living-window-light" aria-hidden="true"/>

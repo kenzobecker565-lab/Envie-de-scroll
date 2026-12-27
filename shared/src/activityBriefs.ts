@@ -1,3 +1,4 @@
+import { filmBrief } from './film.ts'
 import { characterBrief } from './taste/drawing.ts'
 import type { Activity } from './types.ts'
 import { keyboardMelody } from './guides.ts'
@@ -49,6 +50,8 @@ const WRITING: readonly CreativeBrief[] = [
 
 /** Presentation only: stable activity IDs, canonical instructions and grading stay intact. */
 export function activityBrief(activity:Activity):ActivityBrief|undefined {
+ const film=filmBrief(activity.id)
+ if(film)return film
  const character=characterBrief(activity.id)
  if(character)return character
  const creative=(activity.passion==='dessin'?DRAWING:activity.passion==='ecriture'?WRITING:undefined)

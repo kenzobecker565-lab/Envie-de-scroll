@@ -1,5 +1,8 @@
 import { FlightCraft, useFlightJourney } from '../components/FlightJourney.tsx'
-import { ideasFor, parseCharacterActivity } from '@scroll-up/shared'
+import { filmTask, ideasFor, parseCharacterActivity } from '@scroll-up/shared'
+import { FilmSession } from './FilmSession.tsx'
+import { FilmIcon } from '../components/FilmTicket.tsx'
+import { useFilmStart } from '../lib/useFilmStart.ts'
 import { flushTastes, forgetTastes, useTastes } from '../lib/useTastes.ts'
 import { CharacterReference } from '../components/CharacterReference.tsx'
 import { CharacterTile } from '../components/CharacterTile.tsx'
@@ -52,10 +55,12 @@ export function IdeasScreen() {
  const {tastes,signal}=useTastes(state.me.user.id)
  const [ideas,setIdeas]=useState(()=>ideasFor({passions:preferred,duration,tried,tastes}))
  const [batch,setBatch]=useState(0)
+ const film=useFilmStart()
  const reduced=useReducedMotion()
  const another=()=>{const nextRecent=[...recent,...ideas.map(a=>a.id)].slice(-60);setRecent(nextRecent);for(const {id} of ideas){const seen=parseCharacterActivity(id);if(seen)signal(seen.character.id,'skip')}setIdeas(ideasFor({passions:preferred,duration,tried,recent:nextRecent,tastes}));setBatch(v=>v+1);haptics.selection()}
  return <Screen className="scroll-flow carnet-page ideas-page"><FlowHeader step={2} duration={duration}/><section className="ideas-intro"><MinutonFigure pose="idea" size={90} animated={false}/><div><h1 className="scroll-flow-heading">Tes 3 idées</h1><p>Choisis ce qui te fait envie.</p></div></section>
-  <AnimatePresence mode="wait" initial={false}><motion.div key={batch} className="scroll-ideas" initial={{opacity:0,y:reduced?0:12}} animate={{opacity:1,y:0}} exit={{opacity:0,y:reduced?0:-8}} transition={{duration:reduced?0:.22}}>{ideas.map((activity,index)=><motion.button type="button" className="scroll-idea" data-passion={activity.passion} key={activity.id} initial={{opacity:0,y:reduced?0:14}} animate={{opacity:1,y:0}} transition={{delay:reduced?0:index*.06,duration:.24}} onClick={()=>{dispatch({type:'flow',flow:{selectedActivity:activity.id,passion:activity.passion,duration,scrollFlow:true,proposal:undefined,fixedStep:undefined}});push({name:'activityBrief'})}}>{parseCharacterActivity(activity.id)?<CharacterTile character={parseCharacterActivity(activity.id)!.character.id}/>:<ScrollPassionIcon passion={activity.passion}/>}<span className="scroll-idea-copy"><small>{getPassion(activity.passion).label}</small><strong>{activityBrief(activity)?.title??activity.text}</strong><em>{activityBrief(activity)?.outcome??MATERIALS[activity.passion]}</em></span><ChevronRight size={20} aria-hidden="true"/></motion.button>)}</motion.div></AnimatePresence>
+  <AnimatePresence mode="wait" initial={false}><motion.div key={batch} className="scroll-ideas" initial={{opacity:0,y:reduced?0:12}} animate={{opacity:1,y:0}} exit={{opacity:0,y:reduced?0:-8}} transition={{duration:reduced?0:.22}}>{ideas.map((activity,index)=><motion.button type="button" className="scroll-idea" data-passion={activity.passion} key={activity.id} disabled={film.starting!==undefined} initial={{opacity:0,y:reduced?0:14}} animate={{opacity:1,y:0}} transition={{delay:reduced?0:index*.06,duration:.24}} onClick={()=>{if(filmTask(activity.id)){void film.start(activity);return}dispatch({type:'flow',flow:{selectedActivity:activity.id,passion:activity.passion,duration,scrollFlow:true,proposal:undefined,fixedStep:undefined}});push({name:'activityBrief'})}}>{parseCharacterActivity(activity.id)?<CharacterTile character={parseCharacterActivity(activity.id)!.character.id}/>:filmTask(activity.id)?<FilmIcon activityId={activity.id}/>:<ScrollPassionIcon passion={activity.passion}/>}<span className="scroll-idea-copy"><small>{getPassion(activity.passion).label}</small><strong>{activityBrief(activity)?.title??activity.text}</strong><em>{activityBrief(activity)?.outcome??MATERIALS[activity.passion]}</em></span><ChevronRight size={20} aria-hidden="true"/></motion.button>)}</motion.div></AnimatePresence>
+  {film.error&&<p role="alert">{film.error}</p>}
   {!ideas.length&&<p role="status">Aucune idée pour ce temps. Choisis une autre durée.</p>}
   <Button variant="secondary" onClick={another}><Shuffle size={19}/>Trois autres idées</Button><button type="button" className="scroll-text-button" onClick={()=>{if(state.stack.at(-2)?.name==='home')push({name:'signal'});else back()}}>Modifier mon temps</button>
  </Screen>
@@ -99,7 +104,12 @@ function BriefSteps({activity,steps}:{activity:Activity;steps:NonNullable<Return
  return <section className="brief-program" aria-label="Comment te lancer"><ol>{steps.map((step,index)=>{const Icon=icons[index]??Check;return <li key={step.title}><span className="brief-step-number" aria-hidden="true">{index+1}</span><span className="brief-step-icon" aria-hidden="true"><Icon size={28} strokeWidth={1.8}/></span><div><h3>{step.title}{step.minutes!==undefined&&<small>{step.minutes} min</small>}</h3><p>{step.text}</p></div></li>})}</ol>{steps.some(step=>step.minutes!==undefined)&&<p className="brief-pace">Un rythme indicatif, à ton rythme.</p>}</section>
 }
 
+/** La passion film a sa propre séance : on regarde ailleurs, puis on répond. */
 export function CreativeSessionScreen() {
+ const {state}=useAppState()
+ return filmTask(state.flow.proposal?.activityId??'')?<FilmSession key={state.flow.proposal!.id}/>:<PaperSession/>
+}
+function PaperSession() {
  const {state,dispatch}=useAppState(),{reset}=useNavigation(),proposal=state.flow.proposal
  const [external,setExternal]=useState(()=>readSessionSupport(state.me.user.id,proposal?.id,Boolean(state.flow.external??proposal?.external))),[hasInk,setHasInk]=useState(false),[saving,setSaving]=useState(false),[error,setError]=useState(''),[preparing,setPreparing]=useState(false)
  useEffect(()=>{if(proposal)saveSessionSupport(state.me.user.id,proposal.id,external)},[state.me.user.id,proposal?.id,external])

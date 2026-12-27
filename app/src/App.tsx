@@ -199,7 +199,7 @@ function Router({ onTone }: { onTone: (tone: DecorTone) => void }) {
   const tone = toneFor(route, state.flow)
   useEffect(() => onTone(tone), [tone, onTone])
   // Pendant une activité Musique, Cinéma ou Piano, on écoute, regarde ou joue autre chose : la musique d'ambiance se retire.
-  const elsewhere = (route.name === 'learningLesson' && route.lessonId.startsWith('learn-v1-piano-')) || (route.name === 'activity' || route.name === 'proof') && (state.flow.passion === 'musique' || state.flow.passion === 'cinema' || state.flow.passion === 'piano')
+  const elsewhere = (route.name === 'learningLesson' && route.lessonId.startsWith('learn-v1-piano-')) || (route.name === 'activity' || route.name === 'proof' || (route.name === 'creativeSession' && state.flow.passion === 'cinema')) && (state.flow.passion === 'musique' || state.flow.passion === 'cinema' || state.flow.passion === 'piano')
   useEffect(() => (elsewhere ? suppressAmbient('activité') : undefined), [elsewhere])
   // Bouton retour natif de Telegram dès qu'on n'est plus sur le premier écran.
   useBackButton(canGoBack ? back : undefined)

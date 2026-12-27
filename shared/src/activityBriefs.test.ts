@@ -4,11 +4,11 @@ import { ACTIVE_PASSION_IDS } from './passions.ts'
 import { activityBrief } from './activityBriefs.ts'
 
 describe('les repères des activités proposées',()=>{
- it('accompagne les 90 activités actives sans modifier leurs consignes',()=>{
+ it('accompagne toutes les activités actives sans modifier leurs consignes',()=>{
   const titles=new Set<string>()
   for(const passion of ACTIVE_PASSION_IDS)for(const duration of [5,15,30] as const){
    const activities=activitiesFor(passion,duration)
-   expect(activities).toHaveLength(passion==='piano'?3:5)
+   expect(activities).toHaveLength(passion==='cinema'?{5:18,15:10,30:7}[duration]:passion==='piano'?3:5)
    for(const activity of activities){
     const original=JSON.stringify(activity),brief=activityBrief(activity)
     expect(brief,activity.id).toBeDefined()

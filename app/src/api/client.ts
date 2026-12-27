@@ -135,10 +135,10 @@ export const api = {
   tasteSignals: (signals: { item: string; signal: import('@scroll-up/shared').TasteSignal }[]) => call<null>('/tastes/signals', { method: 'POST', body: JSON.stringify({ signals }), keepalive: true }),
   finishGuide:(id:import('@scroll-up/shared').DiscoveryGuide)=>call<UserResponse>(`/me/guides/${id}`,{method:'POST'}),
   savedSessions:()=>call<{items:import('@scroll-up/shared').ProposalDTO[];serverTime:string}>('/proposals/saved'),
-  session:(id:string,action:'pause'|'resume',keepalive=false)=>call<ProposalResponse>(`/proposals/${encodeURIComponent(id)}/session`,{method:'POST',body:JSON.stringify({action}),keepalive}),
+  session:(id:string,action:'pause'|'resume'|'drop',keepalive=false)=>call<ProposalResponse>(`/proposals/${encodeURIComponent(id)}/session`,{method:'POST',body:JSON.stringify({action}),keepalive}),
   propose: (request: CreateProposalRequest) => call<ProposalResponse>('/proposals', { method: 'POST', body: JSON.stringify(request) }),
 
-  complete: ({ external, proposalId, text, exploredTitle, played, photo, projectId, workshop, sport }: { external?: boolean; proposalId: string; text?: string; exploredTitle?: string; played?: boolean; photo?: Blob; projectId?: string; sport?: import('@scroll-up/shared').SportSubmission; workshop?: import('@scroll-up/shared').WorkshopSubmission }) => {
+  complete: ({ external, proposalId, text, exploredTitle, played, photo, projectId, workshop, sport, film }: { film?: import('@scroll-up/shared').FilmSubmission; external?: boolean; proposalId: string; text?: string; exploredTitle?: string; played?: boolean; photo?: Blob; projectId?: string; sport?: import('@scroll-up/shared').SportSubmission; workshop?: import('@scroll-up/shared').WorkshopSubmission }) => {
     if (photo) {
       const form = new FormData()
       form.set('proposalId', proposalId)
@@ -146,10 +146,11 @@ export const api = {
       if(text)form.set('text',text)
       if(exploredTitle)form.set('exploredTitle',exploredTitle)
       if (projectId) form.set('projectId', projectId)
+      if (film) form.set('film', JSON.stringify(film))
       form.set('photo', photo, 'dessin.jpg')
       return call<CompleteResponse>('/completions', { method: 'POST', body: form })
     }
-    return call<CompleteResponse>('/completions', { method: 'POST', body: JSON.stringify({ external, proposalId, text, exploredTitle, played, projectId, workshop, sport }) })
+    return call<CompleteResponse>('/completions', { method: 'POST', body: JSON.stringify({ external, proposalId, text, exploredTitle, played, projectId, workshop, sport, film }) })
   },
 
   completion: (id:string) => call<CompletionResponse>(`/completions/${encodeURIComponent(id)}`),

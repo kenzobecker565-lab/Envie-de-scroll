@@ -27,20 +27,24 @@ function shareLink(text: string, url: string): void {
 }
 
 export const INVITE_TEXT =
-  'Quand ton pouce te démange, Scroll-up te propose une petite activité créative à la place (dessin, écriture, musique, cinéma, piano). Je teste, essaie aussi :'
+  'Quand ton pouce te démange, Scroll-up te propose une petite activité créative à la place (dessin, écriture, piano, sport, film). Je teste, essaie aussi :'
 
 export function invite(botUsername: string | null): void {
   shareLink(INVITE_TEXT, appLink(botUsername))
 }
 
+const RIDDLES: readonly string[] = ['film-5-mal-raconte', 'film-5-cinq-mots']
+
 /** « J'ai transformé une envie de scroller en 15 min de dessin. » */
-export function creationText(item: Pick<CompletionDTO, 'duration' | 'passion'>): string {
+export function creationText(item: Pick<CompletionDTO, 'duration' | 'passion'> & Partial<Pick<CompletionDTO, 'activityId' | 'text'>>): string {
+  // Une devinette se partage sans sa réponse : le titre reste dans le carnet.
+  if (item.text && RIDDLES.includes(item.activityId ?? '')) return `Devine le film\u00A0: «\u00A0${item.text}\u00A0»`
   const passion = getPassion(item.passion).label.toLowerCase().replace(' / animation', '')
   const of = /^[aeiouyéèê]/.test(passion) ? 'd’' : 'de '
   return `J’ai transformé une envie de scroller en ${item.duration} min ${of}${passion}. Et toi ?`
 }
 
-export function shareCreation(item: Pick<CompletionDTO, 'duration' | 'passion'>, botUsername: string | null): void {
+export function shareCreation(item: Parameters<typeof creationText>[0], botUsername: string | null): void {
   shareLink(creationText(item), appLink(botUsername))
 }
 

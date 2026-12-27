@@ -166,10 +166,10 @@ describe('authentification', () => {
 describe('profil', () => {
   it('enregistre autant de passions qu’on veut (au moins une)', async () => {
     const response = await request(app).put('/api/me/passions').set(as()).send({ passions: ['cinema', 'dessin'] }).expect(200)
-    expect(response.body.user).toMatchObject({ passions: ['dessin', 'logique'], onboarded: true })
+    expect(response.body.user).toMatchObject({ passions: ['dessin', 'cinema'], onboarded: true })
     await request(app).put('/api/me/passions').set(as()).send({ passions: [] }).expect(400)
     const all = await request(app).put('/api/me/passions').set(as()).send({ passions: ['piano', 'dessin', 'ecriture', 'musique', 'cinema'] }).expect(200)
-    expect(all.body.user.passions).toEqual(['dessin', 'piano', 'ecriture', 'sport', 'logique'])
+    expect(all.body.user.passions).toEqual(['dessin', 'piano', 'ecriture', 'sport', 'cinema'])
   })
 })
 
@@ -342,7 +342,7 @@ describe('galerie', () => {
     for (const passion of ['musique', 'cinema', 'musique', 'cinema']) {
       const proposal = await propose({ passion, duration: 5 })
       clock.advanceMinutes(6)
-      await request(app).post('/api/completions').set(as()).send({ proposalId: proposal.id, exploredTitle: passion }).expect(201)
+      await request(app).post('/api/completions').set(as()).send({ proposalId: proposal.id, exploredTitle: passion, film: { answers: ['Un film'] } }).expect(201)
     }
     const first = (await request(app).get('/api/completions?limit=1&passion=musique').set(as()).expect(200)).body as CompletionsPage
     expect(first.items.map((item) => item.passion)).toEqual(['musique'])

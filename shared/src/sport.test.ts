@@ -5,7 +5,7 @@ import { SPORT_ACTIVITIES,SPORT_EXERCISES,SPORT_LESSONS,sportPosition,sportProgr
 describe('Sport V1',()=>{
  it('propose cinq séances distinctes pour chaque durée et six leçons libres',()=>{
   for(const duration of [5,15,30])expect(new Set(SPORT_ACTIVITIES.filter(a=>a.duration===duration&&a.number<16).map(a=>a.text)).size).toBe(5)
-  expect(SPORT_LESSONS).toHaveLength(6);expect(ACTIVE_PASSION_IDS).toHaveLength(6);expect(ACTIVE_PASSION_IDS).not.toContain('rythme')
+  expect(SPORT_LESSONS).toHaveLength(6);expect(ACTIVE_PASSION_IDS).toHaveLength(7);expect(ACTIVE_PASSION_IDS).not.toContain('rythme')
   expect(activePassions(['rythme','musique','sport'])).toEqual(['sport'])
  })
  it('respecte exactement les durées avec les pauses, sans retour au calme',()=>{

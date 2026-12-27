@@ -317,7 +317,7 @@ export async function createLocalApi() {
   route('GET', '/proposals/saved', async (c) => ({ items: (await listSavedProposals(db, await currentUser(c))).map(toProposalDTO), serverTime: now().toISOString() }))
   route('POST', '/proposals/:id/session', async (c) => {
     const action = c.body.action
-    if (action !== 'pause' && action !== 'resume') throw badRequest('Action de séance invalide.')
+    if (action !== 'pause' && action !== 'resume' && action !== 'drop') throw badRequest('Action de séance invalide.')
     const proposal = await updateSession(db, await currentUser(c), c.params.id!, action, now())
     return { proposal: toProposalDTO(proposal), serverTime: now().toISOString() }
   })
@@ -334,6 +334,7 @@ export async function createLocalApi() {
       exploredTitle: typeof fields.exploredTitle === 'string' ? fields.exploredTitle : undefined,
       sport: fields.sport,
       workshop: fields.workshop,
+      film: typeof fields.film === 'string' ? JSON.parse(fields.film) : fields.film,
       played: fields.played === true || fields.played === 'true',
       photo: c.file ? ({ buffer: c.file, mimetype: c.file.type } as Any) : undefined,
       projectId: typeof fields.projectId === 'string' && fields.projectId ? fields.projectId : undefined,

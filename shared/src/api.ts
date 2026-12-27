@@ -94,6 +94,7 @@ export interface ProposalDTO {
 export interface CompletionDTO {
   sport?: import('./sport.ts').SportResult | null
   workshop?: import('./workshops.ts').WorkshopResult | null
+  film?: import('./film.ts').FilmResult | null
   id: string
   activityId: string
   passion: PassionId
@@ -199,6 +200,7 @@ export interface CompleteRequest {
   external?: boolean
   sport?: import('./sport.ts').SportSubmission
   workshop?: import('./workshops.ts').WorkshopSubmission
+  film?: import('./film.ts').FilmSubmission
   proposalId: string
   text?: string
   exploredTitle?: string

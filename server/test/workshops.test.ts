@@ -29,9 +29,9 @@ it('corrige les exercices côté serveur et garde les règles à revoir',async()
 })
 it('les préférences héritées ouvrent les nouveaux ateliers et gardent les anciens identifiants',async()=>{
  await request(app).put('/api/me/passions').set(auth).send({passions:['musique','cinema']}).expect(200)
- const me=await request(app).get('/api/me').set(auth).expect(200);expect(me.body.user.passions).toEqual(['sport','logique'])
+ const me=await request(app).get('/api/me').set(auth).expect(200);expect(me.body.user.passions).toEqual(['sport','cinema'])
  expect(JSON.parse((await db.prisma.user.findUniqueOrThrow({where:{id:42n}})).passions)).toEqual(['musique','cinema'])
- await request(app).post('/api/proposals').set(auth).send({passion:'logique',duration:5}).expect(201)
+ await request(app).post('/api/proposals').set(auth).send({passion:'cinema',duration:5}).expect(201)
 })
 it('valide une énigme sans solution trouvée, conserve les réponses et calcule le résultat sans faire confiance au client',async()=>{
  await request(app).put('/api/me/passions').set(auth).send({passions:['logique']}).expect(200)

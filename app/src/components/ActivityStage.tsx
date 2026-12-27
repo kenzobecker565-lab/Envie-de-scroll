@@ -7,8 +7,8 @@ import {Screen} from './Screen.tsx'
 import {useNavigation} from '../state/AppState.tsx'
 import type {useCreativeClock} from '../lib/useCreativeClock.ts'
 import './ActivityStage.css'
-const HEADINGS:Partial<Record<PassionId,string>>={piano:'Au piano',dessin:'À toi de dessiner',ecriture:'Laisse venir les mots',sport:'Un moment pour bouger',logique:'À toi de trouver',francais:'Joue avec les mots'}
-const POSES={piano:'gallery-piano',dessin:'gallery-drawing',ecriture:'gallery-writing',sport:'gallery-sport',logique:'gallery-logic',francais:'gallery-reading'} as const
+const HEADINGS:Partial<Record<PassionId,string>>={piano:'Au piano',dessin:'À toi de dessiner',ecriture:'Laisse venir les mots',sport:'Un moment pour bouger',logique:'À toi de trouver',francais:'Joue avec les mots',cinema:'Parlons cinéma'}
+const POSES={piano:'gallery-piano',dessin:'gallery-drawing',ecriture:'gallery-writing',sport:'gallery-sport',logique:'gallery-logic',francais:'gallery-reading',cinema:'wait'} as const
 export function ActivityStage({passion,children,clock,className=''}:{passion:PassionId;children:ReactNode;clock?:ReactNode;className?:string}){
  const {back,canGoBack}=useNavigation()
  return <Screen className={`scroll-flow activity-stage stage-${passion} ${className}`}><header className="activity-stage-cover"><div className="activity-stage-brand">{canGoBack&&<button type="button" aria-label="Retour" onClick={back}><ArrowLeft size={23}/></button>}<Logo height={30}/></div><div className="activity-stage-heading"><h1>{HEADINGS[passion]??'À toi de jouer'}</h1><MinutonFigure pose={POSES[passion as keyof typeof POSES]??'idea'} size={140} animated={false}/></div></header>{clock&&<div className="activity-stage-clock">{clock}</div>}<div className="activity-stage-content">{children}</div></Screen>

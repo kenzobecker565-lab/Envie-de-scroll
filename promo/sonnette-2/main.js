@@ -42,7 +42,7 @@ window.__promo = await jouer(({ S, E, Wd, SEC, gOuv, FF }) => {
       } else {
         voir('fac')
         const arr = t > T.pere - 0.3
-        V.fac.update(t, { sh, police: arr ? 1 : clamp((t - T.pol + 0.1) / 0.8), menottes: arr, pere: arr ? { x: 540, y: 1560, s: 1.02, bras: [[-22, -238], [22, -238]], tete: { brows: 'worried', look: [0, 0.2], mouth: 0.3 } } : null,
+        V.fac.update(t, { sh, police: arr ? 1 : t > T.malo ? 0 : clamp((t - T.pol + 0.1) / 0.8), menottes: arr, pere: arr ? { x: 540, y: 1560, s: 1.02, bras: [[-22, -238], [22, -238]], tete: { brows: 'worried', look: [0, 0.2], mouth: 0.3 } } : null,
           c: chemin(t, [[T.pol - 0.1, { cx: 540, cy: 1150, z: 1.0 }], [T.malo - 0.15, { cx: 560, cy: 1120, z: 1.05 }], [T.malo + 0.15, { cx: 745, cy: 960, z: 2.6 }], [T.pere - 0.32, { cx: 745, cy: 960, z: 2.8 }], [T.pere - 0.05, { cx: 540, cy: 1300, z: 1.3 }], [E('03') + 0.3, { cx: 540, cy: 1300, z: 1.42 }]]) })
       }
     },

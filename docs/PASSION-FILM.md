@@ -1,4 +1,4 @@
-# Passion film : les activités (validées par Kenzo le 27/12, pas encore codées)
+# Passion film : les activités (validées par Kenzo le 27/12, dans l'app)
 
 Classées selon le temps réel de la tâche. Maquette : https://claude.ai/artifact/STDEVyAXEHnX74cbmaXwrU
 
@@ -53,3 +53,7 @@ Règles : commencer par un verbe, dire quoi faire puis quoi écrire, toujours un
 | L’affiche | Dessine l’affiche d’un film que tu aimes, sur une feuille. | Explique ton affiche | Les autres devinent le film | 4 + 18 + 8 |
 | La première scène | Écris le début d’un film que tu inventes. | Ta scène | Les autres disent s’ils verraient la suite | 5 + 20 + 5 |
 | Ta journée en six dessins | Raconte un moment de ta journée en six petits dessins, comme une BD. | Raconte ta BD en une phrase | Les autres réagissent avec une émotion | 4 + 20 + 6 |
+
+## Temps libre (plus de 30 min)
+
+Un film en entier. Cinq façons de choisir : selon mon humeur, selon mes films préférés, surprends-moi, on regarde à deux, je sais déjà quoi regarder. Trois films proposés, chacun avec sa raison. Après le film : une note sur 5, une émotion et une phrase si on veut, et le ticket rejoint le carnet.

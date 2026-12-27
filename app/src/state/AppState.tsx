@@ -4,7 +4,7 @@
  */
 
 import { createContext, useCallback, useContext, useMemo, useReducer, type ReactNode } from 'react'
-import type { CompleteResponse, Duration, MeResponse, MoodId, PassionId, ProjectDTO, ProposalDTO, StatsDTO, UserDTO } from '@scroll-up/shared'
+import type { CompleteResponse, Duration, SessionDuration, MeResponse, MoodId, PassionId, ProjectDTO, ProposalDTO, StatsDTO, UserDTO } from '@scroll-up/shared'
 
 export type Route =
   | { name: 'welcome' }
@@ -17,6 +17,8 @@ export type Route =
   | { name: 'time' }
   | { name: 'ideas' }
   | { name: 'characters' }
+  /** Un film en entier : le choisir, ou en lancer un de la liste « À voir ». */
+  | { name: 'filmFinder'; film?: string }
   | { name: 'activityBrief' }
   | { name: 'creativeSession' }
   | { name: 'passion' }
@@ -48,7 +50,7 @@ export interface Flow {
   scrollFlow?: boolean
   external?: boolean
   mood?: MoodId
-  duration?: Duration
+  duration?: SessionDuration
   passion?: PassionId
   /** Passion imposée d'avance (« Une activité Dessin » depuis la progression) : pas d'écran de choix. */
   fixedPassion?: PassionId

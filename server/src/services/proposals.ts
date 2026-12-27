@@ -28,6 +28,11 @@ import {
   type ActivityRating,
   type CreateProposalRequest,
   type Duration,
+  type SessionDuration,
+  FREE_FILM_ID,
+  MAX_FILM_TITLE,
+  isFilmId,
+  isFreeDuration,
   type PassionId,
   type ProposalDTO,
 } from '@scroll-up/shared'
@@ -50,7 +55,7 @@ export function parseExtra(value: string | null): ActivityExtra | null {
 
 export function toProposalDTO(proposal: Proposal): ProposalDTO {
   const activity = getActivity(proposal.activityId)
-  const duration = proposal.duration as Duration
+  const duration = proposal.duration as SessionDuration
   return {
     timerTracked: proposal.timerTracked,
     activeSeconds: proposal.activeSeconds,
@@ -86,7 +91,7 @@ export async function createProposal(
   request: CreateProposalRequest,
   { random = Math.random, now = new Date() }: { random?: () => number; now?: Date } = {},
 ): Promise<Proposal> {
-  const { passion, mood, duration } = request
+  const { passion, mood } = request, duration = request.duration as Duration
   if (![...parsePassions(user), ...activePassions(parsePassions(user))].includes(passion)) throw badRequest('Cette passion ne fait pas partie de ton profil')
 
   let currentId: string | undefined
@@ -127,6 +132,8 @@ export async function createProposal(
     const steps = done.map((row) => row.activityId).filter(isPathStepId)
     if (!canPlayStep(step, steps, level, parseSkills(user.skills)[passion])) throw new ApiError(409, 'locked', 'Cette étape n’est pas encore débloquée\u00A0: réussis d’abord la précédente.')
     activity = step
+  } else if (isFreeDuration(duration)) {
+    throw badRequest('Choisis ce que tu veux faire de ton temps libre.')
   } else {
     // Dernières activités proposées pour cette passion et ce temps.
     const recent = await prisma.proposal.findMany({
@@ -155,7 +162,12 @@ export async function createProposal(
     }
     activity = pickActivity({ passion, duration, recentIds: recent.map((row) => row.activityId), currentId: currentId ?? recent[0]?.activityId, ratings, energy: mood ? getMood(mood).energy : undefined, allowedIds, random })
   }
-  const extra = activity.extra ? drawExtra(activity.extra, random) : null
+  let extra: ActivityExtra | null = activity.extra ? drawExtra(activity.extra, random) : null
+  if (activity.id === FREE_FILM_ID) {
+    const title = typeof request.film?.title === 'string' ? request.film.title.trim() : ''
+    if (!title || title.length > MAX_FILM_TITLE || (request.film?.id !== undefined && !isFilmId(request.film.id))) throw badRequest('Choisis un film.')
+    extra = { kind: 'film', label: 'Le film choisi', items: [title], ...(request.film?.id ? { ref: request.film.id } : {}) }
+  }
 
   const proposal = await prisma.$transaction(async tx => {
     await preserveOpenSessions(tx, user.id, now, request.replacing)
@@ -189,7 +201,8 @@ export async function findOpenProposal(prisma: PrismaClient, user: User, now = n
 /** Freeze the running counter before putting a session aside. Never discard its creation. */
 export function activeSessionSeconds(proposal: {timerTracked:boolean;activeSeconds:number;activeSince:Date|null;createdAt:Date;duration:number}, now:Date):number {
   const seconds = proposal.timerTracked ? proposal.activeSeconds + (proposal.activeSince ? Math.max(0, (now.getTime()-proposal.activeSince.getTime())/1000) : 0) : Math.max(0,(now.getTime()-proposal.createdAt.getTime())/1000)
-  return Math.min(proposal.duration*60,seconds)
+  // En temps libre, on suit jusqu'à six heures ; les minutons, eux, restent plafonnés.
+  return Math.min(isFreeDuration(proposal.duration)?6*3600:proposal.duration*60,seconds)
 }
 async function preserveOpenSessions(db:Pick<PrismaClient,'proposal'>,userId:bigint,now:Date,replacing?:string) {
   const open=await db.proposal.findMany({where:{userId,status:'open'}})

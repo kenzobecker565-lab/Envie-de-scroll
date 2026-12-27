@@ -3,7 +3,7 @@ import { SavedSessions } from '../components/SavedSessions.tsx'
 import {sessionFlow,sessionStack} from '../lib/resumeSession.ts'
 import {api} from '../api/client.ts'
 import { Clock3, Compass, ChevronRight, Images } from 'lucide-react'
-import { getPassion } from '@scroll-up/shared'
+import { durationLabel, getPassion } from '@scroll-up/shared'
 import { Screen } from '../components/Screen.tsx'
 import { Logo, BrandMark } from '../components/Brand.tsx'
 import { ScrollCallToAction } from '../components/ScrollCallToAction.tsx'
@@ -56,7 +56,7 @@ export function HomeScreen() {
   {(openProposal||learning)&&<section className="grand-geste-resume" aria-label="Reprendre une activité">
    <button type="button" onClick={openProposal?resume:()=>learning&&push({name:'learningLesson',lessonId:learning.lessonId,entryId:learning.id})}>
     {resumePassion&&<PassionArtwork passion={resumePassion}/>}
-    <span><strong>{openProposal&&resumePassion==='dessin'?'Reprendre mon dessin':openProposal?'Reprendre l’activité':'Reprendre la leçon'}</strong><small>{resumePassion?getPassion(resumePassion).label:'Apprendre'}{openProposal?` · ${openProposal.duration} min`:''}</small></span>
+    <span><strong>{openProposal&&resumePassion==='dessin'?'Reprendre mon dessin':openProposal?.extra?.kind==='film'?openProposal.extra.items[0]:openProposal?'Reprendre l’activité':'Reprendre la leçon'}</strong><small>{resumePassion?getPassion(resumePassion).label:'Apprendre'}{openProposal?` · ${durationLabel(openProposal.duration)}`:''}</small></span>
     <ChevronRight size={20} aria-hidden="true"/>
    </button>
   </section>}

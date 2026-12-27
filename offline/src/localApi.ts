@@ -17,6 +17,7 @@ import {
   ATELIER_DECORS,
   ATELIER_FRAMES,
   DURATIONS,
+  isSessionDuration,
   MAX_PHOTO_BYTES,
   asksSkill,
   drawingSuggestions,
@@ -37,12 +38,12 @@ import {
   parseSkills,
   validateLearning,
   type ApiErrorBody,
-  type Duration,
   type LearningWork,
   type MeResponse,
 } from '@scroll-up/shared'
 import { ApiError, badRequest } from '../../server/src/http/errors.ts'
 import { completeProposal, listCompletions, toCompletionDTO } from '../../server/src/services/completions.ts'
+import { getShelf, mentionedTitles, setFilmMarks } from '../../server/src/services/films.ts'
 import { addTasteSignals, getTastes, setTastePicks } from '../../server/src/services/tastes.ts'
 import { cleanEventData, rateCompletion, recordEvent, saveFeedback } from '../../server/src/services/feedback.ts'
 import { assignProject, createProject, deleteProject, listProjects, passionDetail, projectDetail, updateProject } from '../../server/src/services/projects.ts'
@@ -281,6 +282,8 @@ export async function createLocalApi() {
   })
 
   // Activités.
+  route('GET', '/films', async (c) => { const user = await currentUser(c); return { shelf: await getShelf(db, user), titles: await mentionedTitles(db, user) } })
+  route('POST', '/films', async (c) => ({ shelf: await setFilmMarks(db, await currentUser(c), c.body.marks) }))
   route('GET', '/tastes', async (c) => getTastes(db, await currentUser(c)))
   route('PUT', '/tastes', async (c) => setTastePicks(db, await currentUser(c), c.body.picks))
   route('POST', '/tastes/signals', async (c) => {
@@ -296,14 +299,14 @@ export async function createLocalApi() {
     return { items: drawingSuggestions(duration, style, done.map((row: Any) => row.activityId), recent ?? [], Math.random) }
   })
   route('POST', '/proposals', async (c) => {
-    const { passion, mood, duration, replacing, step, quiet, external } = c.body
-    if (!isPassionId(passion) || (mood !== undefined && !isMoodId(mood)) || !DURATIONS.includes(duration as Duration)) throw badRequest('Passion, mood ou temps invalide.')
+    const { passion, mood, duration, replacing, step, quiet, external, film } = c.body
+    if (!isPassionId(passion) || (mood !== undefined && !isMoodId(mood)) || !isSessionDuration(duration)) throw badRequest('Passion, mood ou temps invalide.')
     if (replacing !== undefined && typeof replacing !== 'string') throw badRequest('Proposition à remplacer invalide.')
     if (step !== undefined && typeof step !== 'string') throw badRequest('Étape de parcours invalide.')
     const user = await currentUser(c)
     if (external !== undefined && typeof external !== 'boolean') throw badRequest('Mode de réalisation invalide.')
     if (quiet !== undefined && typeof quiet !== 'boolean') throw badRequest('Option « sans son » invalide.')
-    const proposal = await createProposal(db, user, { passion, mood: isMoodId(mood) ? mood : undefined, duration: duration as Duration, replacing, step, quiet, external: external as boolean | undefined }, { random: Math.random, now: now() })
+    const proposal = await createProposal(db, user, { passion, mood: isMoodId(mood) ? mood : undefined, duration, replacing, step, quiet, film: film as { title: string; id?: string } | undefined, external: external as boolean | undefined }, { random: Math.random, now: now() })
     return { status: 201, body: { proposal: toProposalDTO(proposal), serverTime: now().toISOString() } }
   })
   route('POST', '/me/guides/:id', async (c) => {

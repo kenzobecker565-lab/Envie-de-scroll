@@ -5,7 +5,8 @@
   "type": "module",
   "description": "Types, contenus (passions, moods, 60 activités) et règles partagés par la Mini App et le serveur.",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./filmCatalogue": "./src/taste/filmCatalogue.ts"
   },
   "scripts": {
     "test": "vitest run",

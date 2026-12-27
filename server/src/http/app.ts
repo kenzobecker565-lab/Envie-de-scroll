@@ -37,6 +37,7 @@ import multer from 'multer'
 import {
   activePassions,
   DURATIONS,
+  isSessionDuration,
   parseAtelierAppearance,
   ATELIER_AMBIANCES,
   ATELIER_FRAMES,
@@ -57,7 +58,6 @@ import {
   type CompleteResponse,
   type CompletionResponse,
   type CompletionsPage,
-  type Duration,
   type MeResponse,
   type PassionDetailResponse,
   type ProjectDetailResponse,
@@ -74,6 +74,7 @@ import { createProposal, findOpenProposal, toProposalDTO, listSavedProposals, up
 import { isAdmin, cleanEventData, rateCompletion, recordEvent, saveFeedback, type Notify } from '../services/feedback.ts'
 import { assignProject, createProject, deleteProject, listProjects, passionDetail, projectDetail, updateProject } from '../services/projects.ts'
 import { deleteUserData, getStats, parsePassions, toUserDTO, upsertFromTelegram } from '../services/users.ts'
+import { getShelf, mentionedTitles, setFilmMarks } from '../services/films.ts'
 import { addTasteSignals, getTastes, setTastePicks } from '../services/tastes.ts'
 import { getShop, buyItem, equipItem, bonusMelody, claimShopTestCredit, redeemSkinCode } from '../services/shop.ts'
 import { ApiError, badRequest } from './errors.ts'
@@ -424,6 +425,8 @@ export function createApp({ prisma, config, photos, webhook, notify, botUsername
     res.json({user:toUserDTO(updated)})
   }))
 
+  api.get('/films', asyncRoute(async (req, res) => { const user = await currentUser(req, res); res.json({ shelf: await getShelf(prisma, user), titles: await mentionedTitles(prisma, user) }) }))
+  api.post('/films', asyncRoute(async (req, res) => { res.json({ shelf: await setFilmMarks(prisma, await currentUser(req, res), req.body?.marks) }) }))
   api.get('/tastes', asyncRoute(async (req, res) => { res.json(await getTastes(prisma, await currentUser(req, res))) }))
   api.put('/tastes', asyncRoute(async (req, res) => { res.json(await setTastePicks(prisma, await currentUser(req, res), req.body?.picks)) }))
   api.post('/tastes/signals', asyncRoute(async (req, res) => {
@@ -441,9 +444,9 @@ export function createApp({ prisma, config, photos, webhook, notify, botUsername
   api.post(
     '/proposals',
     asyncRoute(async (req, res) => {
-      const { passion, mood, duration, replacing, step, quiet, external } = (req.body ?? {}) as Record<string, unknown>
+      const { passion, mood, duration, replacing, step, quiet, external, film } = (req.body ?? {}) as Record<string, unknown>
       // L’humeur est facultative, y compris pour le parcours envie de scroller.
-      if (!isPassionId(passion) || (mood !== undefined && !isMoodId(mood)) || !DURATIONS.includes(duration as Duration)) {
+      if (!isPassionId(passion) || (mood !== undefined && !isMoodId(mood)) || !isSessionDuration(duration)) {
         throw badRequest('Passion, mood ou temps invalide.')
       }
       if (replacing !== undefined && typeof replacing !== 'string') throw badRequest('Proposition à remplacer invalide.')
@@ -451,7 +454,7 @@ export function createApp({ prisma, config, photos, webhook, notify, botUsername
       const user = await currentUser(req, res)
       if (external !== undefined && typeof external !== 'boolean')throw badRequest('Mode de réalisation invalide.')
       if (quiet !== undefined && typeof quiet !== 'boolean') throw badRequest('Option « sans son » invalide.')
-      const proposal = await createProposal(prisma, user, { passion, mood: isMoodId(mood) ? mood : undefined, duration: duration as Duration, replacing, step, quiet, external:external as boolean|undefined }, { random, now: now() })
+      const proposal = await createProposal(prisma, user, { passion, mood: isMoodId(mood) ? mood : undefined, duration, replacing, step, quiet, film: film as { title: string; id?: string } | undefined, external:external as boolean|undefined }, { random, now: now() })
       const body: ProposalResponse = { proposal: toProposalDTO(proposal), serverTime: now().toISOString() }
       res.status(201).json(body)
     }),

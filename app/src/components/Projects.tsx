@@ -1,7 +1,7 @@
 import { ArrowRight, Check, FolderOpen, Play, Plus, RotateCcw, Share2, Trash2 } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { getPassion, type CompletionDTO, type PassionId, type ProjectDetailResponse, type ProjectDTO } from '@scroll-up/shared'
+import { durationLabel, getPassion, type CompletionDTO, type PassionId, type ProjectDetailResponse, type ProjectDTO } from '@scroll-up/shared'
 import { Alert, AlertDescription } from '@/components/ui/alert'
 import { Button, PRESSED } from '@/components/ui/button'
 import { Card } from '@/components/ui/card'
@@ -318,7 +318,7 @@ export function ProjectSheet({ id, onClose }: { id: string; onClose: () => void 
                 <span className="flex min-w-0 flex-1 flex-col gap-0.5">
                   <span className="line-clamp-2 text-13 font-semibold text-ink">{item.exploredTitle ?? item.text ?? item.activityText}</span>
                   <span className="text-12 text-ink-soft">
-                    {formatDay(item.createdAt)} · {item.duration}&nbsp;min
+                    {formatDay(item.createdAt)} · {durationLabel(item.duration)}
                   </span>
                 </span>
               </li>

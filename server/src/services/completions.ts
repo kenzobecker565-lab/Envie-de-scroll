@@ -8,6 +8,10 @@ import {
   isFixedActivityId,
   validateWorkshop,
   filmTask,
+  FREE_FILM_ID,
+  markFromRating,
+  validateFreeFilm,
+  type SessionDuration,
   filmText,
   validateFilm,
   workshopCoins,
@@ -22,13 +26,13 @@ import {
   UNLOCK_TOLERANCE_MS,
   unlockTime,
   type CompletionDTO,
-  type Duration,
   type PassionId,
 } from '@scroll-up/shared'
 import type { Completion, PrismaClient, User } from '../db.ts'
 import { ApiError, badRequest } from '../http/errors.ts'
 import { localDate } from '../lib/time.ts'
 import type { IncomingPhoto, PhotoService } from '../photos/photos.ts'
+import { markOneFilm } from './films.ts'
 import { projectForPassion } from './projects.ts'
 import { activeSessionSeconds, parseExtra } from './proposals.ts'
 
@@ -95,13 +99,14 @@ export async function completeProposal(
   }
   const filmActivity = filmTask(proposal.activityId)
   let film: ReturnType<typeof validateFilm> | undefined
-  if (filmActivity) {
-    try { film = validateFilm(proposal.activityId, input.film) }
+  const freeFilm = proposal.activityId === FREE_FILM_ID ? parseExtra(proposal.extra) : null
+  if (filmActivity || freeFilm) {
+    try { film = freeFilm ? validateFreeFilm(freeFilm.items[0] ?? 'Mon film', input.film) : validateFilm(proposal.activityId, input.film) }
     catch (error) { throw badRequest(error instanceof Error ? error.message : 'Réponse invalide.') }
   }
   const drawing=drawingActivity(proposal.activityId)
-  const duration = proposal.duration as Duration
-  const text = film ? filmText(proposal.activityId, film) : passion.proof === 'texte'||drawing ? clean(input.text, MAX_TEXT_LENGTH) : null
+  const duration = proposal.duration as SessionDuration
+  const text = film ? filmText(proposal.activityId, film) || null : passion.proof === 'texte'||drawing ? clean(input.text, MAX_TEXT_LENGTH) : null
   const melody = input.played ? keyboardMelody(proposal.activityId) : undefined
   const exploredTitle = film ? film.title : passion.proof === 'titre'||drawing||external ? (sport?.summary ?? workshop?.summary ?? clean(input.exploredTitle, MAX_TITLE_LENGTH) ?? melody?.title ?? null) : null
   const photo = passion.proof === 'photo' || filmActivity?.photo ? input.photo : undefined
@@ -109,7 +114,7 @@ export async function completeProposal(
   const project = input.projectId ? await projectForPassion(prisma, user, input.projectId, proposal.passion) : null
 
   const activeSeconds=activeSessionSeconds(proposal,now)
-  const hasProof = Boolean(text || photo || melody || workshop)
+  const hasProof = Boolean(film || text || photo || melody || workshop)
   const unlocked = proposal.timerTracked ? activeSeconds*1000>=duration*60000-UNLOCK_TOLERANCE_MS : now.getTime() >= unlockTime(proposal.createdAt, duration).getTime() - UNLOCK_TOLERANCE_MS
   if (!external && isPianoPracticeActivity(proposal.activityId) && !unlocked) throw new ApiError(409, 'too_early', 'Continue à pratiquer jusqu’à la fin de la séance.')
   if (!external && !drawing && !hasProof && !unlocked) {
@@ -120,7 +125,7 @@ export async function completeProposal(
 
   if((external||drawing)&&!text&&!photo&&activeSeconds<60)throw new ApiError(409,'too_early','Prends au moins une minute pour cette activité, ou garde-la pour plus tard.')
   const sawSolution = (input.workshop as { sawSolution?: unknown } | undefined)?.sawSolution === true
-  const coins = external || drawing || film ? Math.floor(activeSeconds/60) : workshop
+  const coins = external || drawing || film ? Math.min(duration, Math.floor(activeSeconds/60)) : workshop
     ? workshopCoins(duration, { solved: !sawSolution && workshopSolved(workshop), elapsedMs: activeSeconds*1000 })
     : coinsFor(duration)
 
@@ -159,6 +164,7 @@ export async function completeProposal(
       }),
       prisma.proposal.update({ where: { id: proposal.id }, data: { status: 'completed', activeSeconds:Math.floor(activeSeconds), activeSince:null } }),
     ])
+    if (freeFilm?.ref && film?.rating) await markOneFilm(prisma, user, freeFilm.ref, markFromRating(film.rating))
     return completion
   } catch (error) {
     // Double appui sur « Enregistrer » : la contrainte d'unicité protège.
@@ -191,7 +197,7 @@ export function toCompletionDTO(completion: Completion, photoUrl: (completion: C
     activityId: completion.activityId,
     passion: completion.passion as PassionId,
     mood: isMoodId(completion.mood) ? completion.mood : null,
-    duration: completion.duration as Duration,
+    duration: completion.duration as SessionDuration,
     activityText: completion.activityText,
     extra: parseExtra(completion.extra),
     coins: completion.coins,

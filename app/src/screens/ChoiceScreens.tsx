@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { getPassion, type PassionId } from '@scroll-up/shared'
+import { FREE_DURATION, getPassion, type PassionId } from '@scroll-up/shared'
 import { ToggleGroup } from '@/components/ui/toggle-group'
 import { track } from '../api/client.ts'
 import { PassionCard } from '../components/PassionCard.tsx'
@@ -32,7 +32,7 @@ export function PassionPickScreen() {
     track('passion', { passion })
     setSelected(passion)
     dispatch({ type: 'flow', flow: { passion } })
-    advance(()=>push(passion==='dessin'?{name:'drawing',duration:state.flow.duration}:{name:'activity'}))
+    advance(()=>push(passion==='dessin'?{name:'drawing',duration:state.flow.duration===FREE_DURATION?30:state.flow.duration}:{name:'activity'}))
   }
 
   return (

@@ -65,4 +65,47 @@ describe('passion film', () => {
     expect((await request(app).get('/api/proposals/saved').set(as()).expect(200)).body.items).toEqual([])
     await request(app).post('/api/completions').set(as()).send({ proposalId: proposal.id, film: { answers: ['a'] } }).expect(409)
   })
+
+  const openFilm = (film: unknown, duration = 60, step: string | undefined = 'film-libre') => request(app).post('/api/proposals').set(as()).send({ passion: 'cinema', duration, ...(step ? { step } : {}), film })
+  it('lance un film entier en temps libre, le note et s’en souvient', async () => {
+    const { body } = await openFilm({ title: 'Le Voyage de Chihiro', id: 'le-voyage-de-chihiro-2001' }).expect(201)
+    expect(body.proposal).toMatchObject({ duration: 60, activityId: 'film-libre', extra: { items: ['Le Voyage de Chihiro'], ref: 'le-voyage-de-chihiro-2001' } })
+    clock.advanceMinutes(125)
+    await request(app).post('/api/completions').set(as()).send({ proposalId: body.proposal.id, film: { answers: ['Beau'] } }).expect(400)
+    const done = await request(app).post('/api/completions').set(as()).send({ proposalId: body.proposal.id, film: { rating: 5, emotion: 'wow', answers: ['Le train sur l’eau.'] } }).expect(201)
+    // Deux heures de film, mais jamais plus de 60 minutons.
+    expect(done.body.coinsEarned).toBe(60)
+    expect(done.body.completion).toMatchObject({ duration: 60, exploredTitle: 'Le Voyage de Chihiro', film: { rating: 5, emotion: 'wow', title: 'Le Voyage de Chihiro' } })
+    expect((await request(app).get('/api/films').set(as()).expect(200)).body.shelf).toEqual([['le-voyage-de-chihiro-2001', 'love']])
+  })
+  it('accepte un titre hors de la base et une note sans phrase', async () => {
+    const { body } = await openFilm({ title: 'Le film de mon cousin' }).expect(201)
+    clock.advanceMinutes(20)
+    expect((await request(app).post('/api/completions').set(as()).send({ proposalId: body.proposal.id, film: { rating: 2, answers: [] } }).expect(201)).body.coinsEarned).toBe(20)
+    expect((await request(app).get('/api/films').set(as())).body.shelf).toEqual([])
+  })
+  it('refuse le temps libre sans film, un mauvais titre ou une mauvaise note', async () => {
+    for (const film of [undefined, {}, { title: '  ' }, { title: 'a'.repeat(81) }, { title: 'Coco', id: '../x' }, 'Coco', null]) await openFilm(film).expect(400)
+    await openFilm({ title: 'Coco' }, 60, '').expect(400)
+    await openFilm({ title: 'Coco' }, 30).expect(400)
+    const { body } = await openFilm({ title: 'Coco' }).expect(201)
+    for (const film of [{ rating: 6, answers: [] }, { rating: 3, emotion: 'constructor', answers: [] }, { rating: '4', answers: [] }]) await request(app).post('/api/completions').set(as()).send({ proposalId: body.proposal.id, film }).expect(400)
+  })
+  it('range les films par personne, sans toucher aux goûts de dessin', async () => {
+    const send = (marks: unknown, id = 42) => request(app).post('/api/films').set(as(id)).send({ marks })
+    await request(app).post('/api/tastes/signals').set(as()).send({ signals: [{ item: 'naruto', signal: 'like' }] })
+    const before = (await request(app).get('/api/tastes').set(as()).expect(200)).body
+    await send([{ film: 'coco-2017', mark: 'love' }, { film: 'shrek-2001', mark: 'want' }]).expect(200)
+    expect((await send([{ film: 'coco-2017', mark: 'meh' }, { film: 'shrek-2001', mark: null }]).expect(200)).body.shelf).toEqual([['coco-2017', 'meh']])
+    expect((await request(app).get('/api/tastes').set(as())).body).toEqual(before)
+    expect((await request(app).get('/api/films').set(as(43))).body.shelf).toEqual([])
+    for (const marks of [undefined, [], [{ film: 'Coco !', mark: 'love' }], [{ film: 'coco-2017', mark: 'adore' }], [null]]) await send(marks).expect(400)
+  })
+  it('cite les films dont on a parlé, sauf ceux qu’on critique', async () => {
+    for (const [step, title] of [['film-5-film-doudou', 'Paddington'], ['film-5-avis-qui-fache', 'Titanic']] as const) {
+      const proposal = await open(step, 5)
+      await request(app).post('/api/completions').set(as()).send({ proposalId: proposal.id, film: { title, answers: ['Voilà.'] } }).expect(201)
+    }
+    expect((await request(app).get('/api/films').set(as())).body.titles).toEqual(['Paddington'])
+  })
 })

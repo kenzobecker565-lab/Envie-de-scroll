@@ -3,12 +3,12 @@
  */
 
 import { getPassion } from './passions.ts'
-import type { Duration, PassionId } from './types.ts'
+import type { PassionId, SessionDuration } from './types.ts'
 
 /** 1 minute d'activité complétée = 1 minuton (la monnaie de l'app). */
 export const COINS_PER_MINUTE = 1
 
-export function coinsFor(duration: Duration): number {
+export function coinsFor(duration: SessionDuration): number {
   return duration * COINS_PER_MINUTE
 }
 
@@ -18,7 +18,7 @@ export function coinsFor(duration: Duration): number {
  * - Dessin, Écriture : valider avec une photo ou un texte est toujours
  *   possible ; « enregistrer sans » suit le même garde-fou temporel.
  */
-export function unlockTime(proposedAt: Date, duration: Duration): Date {
+export function unlockTime(proposedAt: Date, duration: SessionDuration): Date {
   return new Date(proposedAt.getTime() + duration * 60_000)
 }
 

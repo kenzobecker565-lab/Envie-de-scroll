@@ -48,6 +48,7 @@ import {
   resolveAmbiance,
   activitiesFor,
   DURATIONS,
+  type Duration,
   drawExtra,
   frenchTypography,
   isActivityRating,
@@ -111,7 +112,7 @@ describe('bibliothèque des 60 activités', () => {
 
   it('garde le texte d’origine, seule la typographie change', () => {
     for (const activity of ACTIVITIES.filter(a=>a.number<16)) {
-      const raw = RAW_ACTIVITIES[activity.passion][activity.duration][(activity.number - 1) % 5]
+      const raw = RAW_ACTIVITIES[activity.passion][activity.duration as Duration][(activity.number - 1) % 5]
       const text = typeof raw === 'string' ? raw : raw?.[0]
       expect(activity.text).toBe(frenchTypography(text ?? ''))
     }

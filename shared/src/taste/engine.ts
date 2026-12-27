@@ -73,7 +73,7 @@ export function tasteProfile(items: ReadonlyMap<string, TasteItem>, picks: reado
 }
 
 /** Le score d'un élément et le trait qui pèse le plus dedans. */
-function affinity(item: TasteItem, profile: TasteProfile): { score: number; best: string | undefined } {
+export function affinity(item: TasteItem, profile: TasteProfile): { score: number; best: string | undefined } {
   let total = 0, weight = 0, best: string | undefined, top = 0.12
   for (const [trait, importance] of Object.entries(item.traits)) {
     const part = (profile.traits.get(trait) ?? 0) * importance

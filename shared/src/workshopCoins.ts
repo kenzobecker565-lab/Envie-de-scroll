@@ -8,7 +8,7 @@
  */
 
 import { coinsFor } from './rules.ts'
-import type { Duration } from './types.ts'
+import type { SessionDuration } from './types.ts'
 import type { WorkshopResult } from './workshops.ts'
 
 /**
@@ -25,7 +25,7 @@ export function workshopSolved(result: WorkshopResult): boolean {
   return result.passion === 'rythme'
 }
 
-export function workshopCoins(duration: Duration, { solved, elapsedMs }: { solved: boolean; elapsedMs: number }): number {
+export function workshopCoins(duration: SessionDuration, { solved, elapsedMs }: { solved: boolean; elapsedMs: number }): number {
   const full = coinsFor(duration)
   if (solved) return full
   return Math.max(0, Math.min(full, Math.floor(elapsedMs / 60_000)))

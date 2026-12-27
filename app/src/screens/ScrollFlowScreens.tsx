@@ -1,6 +1,7 @@
 import { FlightCraft, useFlightJourney } from '../components/FlightJourney.tsx'
-import { filmTask, ideasFor, parseCharacterActivity } from '@scroll-up/shared'
+import { FREE_DURATION, FREE_FILM_ID, type SessionDuration, durationLabel, filmTask, ideasFor, parseCharacterActivity } from '@scroll-up/shared'
 import { FilmSession } from './FilmSession.tsx'
+import { FilmWatch } from './FilmWatch.tsx'
 import { FilmIcon } from '../components/FilmTicket.tsx'
 import { useFilmStart } from '../lib/useFilmStart.ts'
 import { flushTastes, forgetTastes, useTastes } from '../lib/useTastes.ts'
@@ -30,25 +31,28 @@ import { haptics } from '../telegram/webApp.ts'
 import './ScrollFlow.css'
 
 const MATERIALS:Record<string,string>={dessin:'Papier et crayon, ou feuille numérique',ecriture:'Un carnet, ou l’éditeur de l’app',piano:'Ton piano, ou le clavier de l’app',sport:'Un peu d’espace, sans matériel',logique:'De quoi noter, ou les outils de l’app',francais:'Un carnet, ou les exercices de l’app'}
-function FlowHeader({step, duration, passion}:{step:number;duration?:number;passion?:PassionId}) {
+function FlowHeader({step, duration, passion}:{step:number;duration?:SessionDuration;passion?:PassionId}) {
  const {back,canGoBack}=useNavigation()
- return <header className="scroll-flow-header">{canGoBack&&<button type="button" className="scroll-back" onClick={back} aria-label="Retour"><ArrowLeft size={23}/></button>}{passion?<span className="scroll-passion-label" data-passion={passion}>{getPassion(passion).label}</span>:<Logo height={26}/>}<span className="flow-step" aria-label={`Étape ${step} sur 3`}>{[1,2,3].map(i=><i key={i} data-active={i<=step}/>)}</span>{duration!==undefined&&<span className="scroll-duration-chip"><Clock3 size={15}/>{duration} min</span>}</header>
+ return <header className="scroll-flow-header">{canGoBack&&<button type="button" className="scroll-back" onClick={back} aria-label="Retour"><ArrowLeft size={23}/></button>}{passion?<span className="scroll-passion-label" data-passion={passion}>{getPassion(passion).label}</span>:<Logo height={26}/>}<span className="flow-step" aria-label={`Étape ${step} sur 3`}>{[1,2,3].map(i=><i key={i} data-active={i<=step}/>)}</span>{duration!==undefined&&<span className="scroll-duration-chip"><Clock3 size={15}/>{durationLabel(duration)}</span>}</header>
 }
 export function DurationScreen() {
  const {state,dispatch}=useAppState(),{push}=useNavigation()
- const [index,setIndex]=useState(DURATIONS.indexOf(state.flow.duration??15))
- const duration=DURATIONS[index]!
+ const [index,setIndex]=useState(()=>Math.max(0,([...DURATIONS,FREE_DURATION] as SessionDuration[]).indexOf(state.flow.duration??15)))
+ // Le temps libre n'existe pour l'instant que pour le film : les autres passions suivront.
+ const free=(state.flow.fixedPassion?[state.flow.fixedPassion]:state.me.user.passions).includes('cinema')
+ const stops:readonly SessionDuration[]=free?[...DURATIONS,FREE_DURATION]:DURATIONS
+ const duration=stops[Math.min(index,stops.length-1)]!,isFree=duration===FREE_DURATION
  const {flying}=useFlightJourney()
  return <Screen className={`scroll-flow carnet-page duration-page ${flying?'duration-in-flight':''}`}>
   <FlowHeader step={1}/>
   <h1 className="scroll-flow-heading duration-heading duration-reveal">Tu as combien<br/>de temps ?</h1>
   <div className="duration-sky" aria-hidden="true"><div className="duration-air-trail"/><div className="duration-aircraft" data-flight-landing><FlightCraft/></div></div>
-  <section className="duration-choice duration-reveal" aria-label="Choisir mon temps"><output htmlFor="duration-gauge"><strong>{duration}</strong> min</output><div className="duration-gauge" data-index={index}><input id="duration-gauge" disabled={flying} type="range" min="0" max="2" step="1" value={index} aria-label="Durée disponible" aria-valuetext={`${duration} minutes`} onChange={e=>{setIndex(Number(e.target.value));haptics.selection()}}/><div className="duration-ticks" aria-hidden="true">{DURATIONS.map(value=><span key={value} data-active={value===duration}>{value} min</span>)}</div></div><p>Un moment pour toi.</p></section>
-  <Button disabled={flying} className="scroll-primary duration-reveal" onClick={()=>{track('time',{duration});dispatch({type:'flow',flow:{duration,scrollFlow:true}});push({name:'ideas'})}}>Découvrir mes 3 idées<ArrowUpRight size={23}/></Button><p className="scroll-note duration-reveal">Selon tes passions enregistrées</p>
+  <section className="duration-choice duration-reveal" aria-label="Choisir mon temps"><output htmlFor="duration-gauge" data-free={isFree||undefined}>{isFree?<strong>Temps libre</strong>:<><strong>{duration}</strong> min</>}</output><div className="duration-gauge" data-index={index} style={{'--fill':`${index/(stops.length-1)*100}%`} as React.CSSProperties}><input id="duration-gauge" disabled={flying} type="range" min="0" max={stops.length-1} step="1" value={index} aria-label="Durée disponible" aria-valuetext={isFree?'Temps libre, plus de 30 minutes':`${duration} minutes`} onChange={e=>{setIndex(Number(e.target.value));haptics.selection()}}/><div className="duration-ticks" aria-hidden="true">{stops.map(value=><span key={value} data-active={value===duration}>{value===FREE_DURATION?'+ de 30':`${value} min`}</span>)}</div></div><p>{isFree?'Le temps d’un film en entier.':'Un moment pour toi.'}</p></section>
+  <Button disabled={flying} className="scroll-primary duration-reveal" onClick={()=>{track('time',{duration});dispatch({type:'flow',flow:{duration,scrollFlow:true}});push({name:isFree?'filmFinder':'ideas'})}}>{isFree?'Trouver mon film':'Découvrir mes 3 idées'}<ArrowUpRight size={23}/></Button><p className="scroll-note duration-reveal">{isFree?'Trois films proposés selon tes goûts':'Selon tes passions enregistrées'}</p>
  </Screen>
 }
 export function IdeasScreen() {
- const {state,dispatch}=useAppState(),{push,back}=useNavigation(),duration=state.flow.duration??15
+ const {state,dispatch}=useAppState(),{push,back}=useNavigation(),duration=state.flow.duration===FREE_DURATION?30:state.flow.duration??15
  const preferred=state.flow.fixedPassion?[state.flow.fixedPassion]:state.me.user.passions
  const tried=state.me.stats.byPassion.flatMap(row=>row.tried)
  const [recent,setRecent]=useState<string[]>([])
@@ -107,6 +111,7 @@ function BriefSteps({activity,steps}:{activity:Activity;steps:NonNullable<Return
 /** La passion film a sa propre séance : on regarde ailleurs, puis on répond. */
 export function CreativeSessionScreen() {
  const {state}=useAppState()
+ if(state.flow.proposal?.activityId===FREE_FILM_ID)return <FilmWatch key={state.flow.proposal.id}/>
  return filmTask(state.flow.proposal?.activityId??'')?<FilmSession key={state.flow.proposal!.id}/>:<PaperSession/>
 }
 function PaperSession() {

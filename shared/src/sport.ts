@@ -61,7 +61,7 @@ export type SportSegment={kind:'warmup'|'exercise'|'rest';seconds:number;title:s
 export function sportProgram(activityId:string){
  const activity=SPORT_ACTIVITIES.find(a=>a.id===activityId);if(!activity)return undefined
  const lesson=activity.id.includes('-lesson-')?activity.number-16:undefined
- const session:SportSession=lesson===undefined?SPORT_SESSIONS[activity.duration][(activity.number-1)%5]!:{title:SPORT_LESSONS[lesson]!.title,exercises:SPORT_LESSONS[lesson]!.practice}
+ const session:SportSession=lesson===undefined?SPORT_SESSIONS[activity.duration as Duration][(activity.number-1)%5]!:{title:SPORT_LESSONS[lesson]!.title,exercises:SPORT_LESSONS[lesson]!.practice}
  const warm=activity.duration===5?1:activity.duration===15?2:3,rounds=activity.duration===5?1:activity.duration===15?3:4
  const segments:SportSegment[]=[]
  const prep:SportExerciseId[]=['march','shoulders','squat']

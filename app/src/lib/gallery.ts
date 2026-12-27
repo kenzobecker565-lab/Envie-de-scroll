@@ -6,7 +6,7 @@ export function creationTitle(item:CompletionDTO){
  if(item.passion==='ecriture'&&item.text)return item.text.trim().split('\n').find(Boolean)!.slice(0,70)
  return (activity?activityBrief(activity)?.title:undefined)??item.activityText
 }
-export function hasCreation(item:CompletionDTO){return Boolean(item.photoUrl||item.text?.trim()||item.workshop||item.sport||item.passion==='piano')}
+export function hasCreation(item:CompletionDTO){return Boolean(item.photoUrl||item.film||item.text?.trim()||item.workshop||item.sport||item.passion==='piano')}
 /** Lossless pagination: no trimmed words, no dropped whitespace, no UTF-16 surrogate splits. */
 export function paginateText(text:string,limit=650):string[]{
  if(!text)return ['']

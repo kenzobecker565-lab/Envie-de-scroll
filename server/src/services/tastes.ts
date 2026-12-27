@@ -20,7 +20,7 @@ export async function getTastes(prisma: PrismaClient, user: User): Promise<Taste
 async function save(prisma: PrismaClient, user: User, change: (state: TasteState) => TasteState): Promise<void> {
   await prisma.$transaction(async (tx) => {
     const { tastes } = await tx.user.findUniqueOrThrow({ where: { id: user.id }, select: { tastes: true } })
-    await tx.user.update({ where: { id: user.id }, data: { tastes: serializeTastes(change(parseTastes(tastes))) } })
+    await tx.user.update({ where: { id: user.id }, data: { tastes: serializeTastes(change(parseTastes(tastes)), tastes) } })
   })
 }
 

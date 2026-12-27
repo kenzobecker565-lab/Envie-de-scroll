@@ -1,6 +1,6 @@
 import {useRef,useState} from 'react'
 import {Check} from 'lucide-react'
-import {isPianoPracticeActivity,activityBrief,getActivity,guideFor,keyboardMelody,type ProposalDTO} from '@scroll-up/shared'
+import {isPianoPracticeActivity,activityBrief,getActivity,guideFor,keyboardMelody,type Duration,type ProposalDTO} from '@scroll-up/shared'
 import {ActivityStage,ActivityClock} from '../components/ActivityStage.tsx'
 import {PianoPractice} from '../components/PianoPractice.tsx'
 import {PianoKeyboard} from '../components/PianoKeyboard.tsx'
@@ -22,7 +22,7 @@ export function PianoActivity({proposal}:{proposal:ProposalDTO}){
  }catch(e){setError((e as Error).message);lock.current=false;setSaving(false)}}
  return <ActivityStage passion="piano" clock={<ActivityClock clock={clock}/>}>
   {!melody&&<section className="stage-task-heading"><h2>{brief?.title??'Joue librement'}</h2><p>{proposal.text}</p></section>}
-  {memoryMode&&melody?<PianoPractice key={proposal.id} melody={melody} duration={proposal.duration} draftKey={draftKey+':memory'} onProgress={setPractice}/>:<PianoKeyboard key={proposal.id} melody={melody} layout="activity" draftKey={draftKey} onComplete={()=>setPlayed(true)} help={<><p>{proposal.text}</p>{help?.tips.map(tip=><p key={tip}>{tip}</p>)}{brief?.steps.map(step=><p key={step.title}><strong>{step.title}.</strong> {step.text}</p>)}</>}/>}
+  {memoryMode&&melody?<PianoPractice key={proposal.id} melody={melody} duration={proposal.duration as Duration} draftKey={draftKey+':memory'} onProgress={setPractice}/>:<PianoKeyboard key={proposal.id} melody={melody} layout="activity" draftKey={draftKey} onComplete={()=>setPlayed(true)} help={<><p>{proposal.text}</p>{help?.tips.map(tip=><p key={tip}>{tip}</p>)}{brief?.steps.map(step=><p key={step.title}><strong>{step.title}.</strong> {step.text}</p>)}</>}/>}
   <footer className="stage-actions">{error&&<p role="alert">{error}</p>}<Button className="scroll-primary" disabled={saving||clock.busy||(melody?!enoughPractice:clock.elapsed<proposal.duration*60)} onClick={()=>void finish()}><Check/>{saving?'Enregistrement…':'J’ai terminé'}</Button>
   {melody&&<p className="scroll-note">{memoryMode?(practice.mastered?'Tu as retrouvé les notes sans aide. Continue à les rejouer jusqu’à la fin de la séance.':'La séance peut être terminée à la fin du temps prévu, même si tu as encore besoin d’aide.'):!played?'Joue chaque partie pour valider le morceau.':''}</p>}
   <button type="button" className="scroll-text-button" disabled={saving||clock.busy} onClick={async()=>{if(await clock.pause())reset([{name:'home'}])}}>Garder pour plus tard</button></footer>

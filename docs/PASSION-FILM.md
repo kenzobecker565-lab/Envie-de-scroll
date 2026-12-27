@@ -1,4 +1,4 @@
-# Passion film : les activités (proposition du 27/12, rien n'est codé)
+# Passion film : les activités (validées par Kenzo le 27/12, pas encore codées)
 
 Classées selon le temps réel de la tâche. Maquette : https://claude.ai/artifact/STDEVyAXEHnX74cbmaXwrU
 
@@ -50,7 +50,6 @@ Règles : commencer par un verbe, dire quoi faire puis quoi écrire, toujours un
 | Un premier épisode | Regarde le premier épisode d’une série ou d’un animé que tu ne connais pas. | Tu continues la série, ou tu arrêtes ? | Les autres peuvent l’ajouter à leur liste « À voir » | 2 + 24 + 4 |
 | Trois petits films | Regarde trois courts-métrages de 7 minutes environ, puis classe-les. | Ton classement | Les autres voient ton classement | 4 + 21 + 5 |
 | Devine l’épisode | Écris ce qui va se passer dans un épisode. Regarde-le, puis vérifie. | Alors, tu avais deviné ? | privé | 3 + 23 + 4 |
-| Ton mini-film | Tourne un film de 30 secondes avec ton téléphone. | Présente ton film | privé | 5 + 18 + 7 |
 | L’affiche | Dessine l’affiche d’un film que tu aimes, sur une feuille. | Explique ton affiche | Les autres devinent le film | 4 + 18 + 8 |
 | La première scène | Écris le début d’un film que tu inventes. | Ta scène | Les autres disent s’ils verraient la suite | 5 + 20 + 5 |
 | Ta journée en six dessins | Raconte un moment de ta journée en six petits dessins, comme une BD. | Raconte ta BD en une phrase | Les autres réagissent avec une émotion | 4 + 20 + 6 |

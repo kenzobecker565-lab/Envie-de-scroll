@@ -318,7 +318,7 @@ Les personnages entrent aussi dans les « 3 idées pour toi » du dessin (`taste
 - Décidé par Kenzo : pas de film imposé à 5 et 15 min, des tournures générales et la personne choisit son film. 15 min : pas que des courts-métrages (épisodes, scènes, bandes-annonces). Une durée « plus de 30 min » en **temps libre** à ajouter **dans toutes les passions** ; au cinéma, elle suggère trois films avec l'algorithme de goûts.
 - Il adore les idées de 5 min (« Mal raconté », « Cinq mots »…) et veut que les autres joueurs y réagissent : **réactions simples** (deviner, voter, émotion), pas de commentaires libres. À 30 min, il aime surtout le mini-documentaire.
 - Proposé, pas encore validé : cinq réponses d'autres joueurs puis à toi, réponse privée par défaut, signaler et masquer (exigé par Google Play), 60 minutons au plus par séance libre, carnet en tickets de cinéma, pas d'affiches (droits d'auteur), base d'environ 1 500 films.
-- Retours de Kenzo sur la maquette : consignes trop floues (réécrites en clair, avec étapes et exemple), puis durées trop longues pour la tâche (reclassées selon le temps réel). Liste à jour : `docs/PASSION-FILM.md`. Règle à garder pour les prochaines passions.
+- Retours de Kenzo sur la maquette : consignes trop floues (réécrites en clair, avec étapes et exemple), puis durées trop longues pour la tâche (reclassées selon le temps réel). Liste **validée par Kenzo** (35 activités, sans le mini-film au téléphone) : `docs/PASSION-FILM.md`. Règle à garder pour les prochaines passions.
 - Kenzo veut réfléchir au concept **avec lui** avant tout code.
 
 **À savoir** : chaque passion n'a que 5 activités par durée (3 au piano). Un essai d'app Android (Capacitor, sans serveur) a été commencé puis mis en pause ; il n'est pas sur GitHub.

@@ -77,7 +77,7 @@ window.__promo = await jouer(({ S, E, Wd, SEC, gOuv, FF }) => {
     fin: {
       titre: ['quest', 'QUE SE PASSE-T-IL ICI ?', 76],
       tags: [['theorie', 0, 'TA THÉORIE ?', 'vote red', 452, -3, 96], ['partie', 0, 'PARTIE 2 : DEMAIN', 'stamp', 616, 2, 84]],
-      scene(t, sh) { voir('fac'); V.fac.update(t, { sh, c: chemin(t, [[S('14') - 0.2, { cx: 540, cy: 900, z: 1.0 }], [E('14') + 1.6, { cx: 590, cy: 900, z: 1.16 }]]), cible: 1 }) },
+      scene(t, sh) { voir('fac'); V.fac.update(t, { sh, c: chemin(t, [[S('14') - 0.2, { cx: 540, cy: 1010, z: 1.0 }], [Wd('14', 'theorie'), { cx: 560, cy: 1060, z: 1.02 }], [E('14') + 1.6, { cx: 590, cy: 1055, z: 1.06 }]]), cible: 1 }) },
     },
     cartons: [
       [[[0, 'TU ES LE JURÉ', 'pill', 96], [T.ref - 0.1, 'ELLE A REFUSÉ', 'stamp', 92], [T.fille - 0.05, 'DE RENDRE L’ENFANT', 'white', 70], [T.pri - 0.05, 'PRISON OU PAS ?', 'stamp', 86]], SEC.accueil.t1 - 0.05],

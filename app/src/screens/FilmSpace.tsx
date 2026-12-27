@@ -23,6 +23,7 @@ export function FilmSpace() {
       <div className="film-hero-copy"><h1>On parle cinéma&nbsp;?</h1><p>Raconte, devine, regarde, invente.</p><button type="button" className="film-go" onClick={() => go()}>Je me lance<ArrowUpRight size={22} aria-hidden="true" /></button></div>
     </section>
     <button type="button" className="film-quick" onClick={() => go(5)}><span><strong>Juste 5 minutes&nbsp;?</strong><small>Parle d’un film que tu connais déjà.</small></span><ChevronRight size={22} aria-hidden="true" /></button>
+    <button type="button" className="film-tonight" onClick={() => { haptics.impact('light'); track('cta', { source: 'film-libre' }); dispatch({ type: 'newFlow', flow: { fixedPassion: 'cinema', scrollFlow: true } }); push({ name: 'filmFinder' }) }}><img src="/art/landscapes/city-hunter.webp" alt="" /><span><strong>Un film, ce soir&nbsp;?</strong><small>Trois propositions selon tes goûts.</small></span><ChevronRight size={22} aria-hidden="true" /></button>
     <section className="film-list" aria-label="Mon carnet de cinéma">
       <div className="film-row"><h2>Mon carnet</h2>{gallery.items.length > 0 && <button type="button" className="film-link" onClick={() => push({ name: 'gallery', passion: 'cinema' })}>Tout voir</button>}</div>
       {gallery.items.slice(0, 3).map((item) => <FilmTicket key={item.id} item={item} onOpen={() => push({ name: 'gallery', passion: 'cinema', focus: item.id })} />)}

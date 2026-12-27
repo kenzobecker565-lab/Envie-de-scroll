@@ -130,6 +130,8 @@ export const api = {
   updatePassions: (passions: PassionId[]) => call<UserResponse>('/me/passions', { method: 'PUT', body: JSON.stringify({ passions }) }),
 
   drawingSuggestions:(duration:import('@scroll-up/shared').Duration,style:import('@scroll-up/shared').DrawingStyle,recent:string[]=[])=>call<{items:import('@scroll-up/shared').DrawingActivity[]}>('/drawing/suggestions',{method:'POST',body:JSON.stringify({duration,style,recent})}),
+  films: () => call<{ shelf: import('@scroll-up/shared').FilmShelf; titles: string[] }>('/films'),
+  markFilms: (marks: { film: string; mark: import('@scroll-up/shared').FilmMark | null }[]) => call<{ shelf: import('@scroll-up/shared').FilmShelf }>('/films', { method: 'POST', body: JSON.stringify({ marks }), keepalive: true }),
   tastes: () => call<import('@scroll-up/shared').TasteState>('/tastes'),
   setTastes: (picks: string[]) => call<import('@scroll-up/shared').TasteState>('/tastes', { method: 'PUT', body: JSON.stringify({ picks }) }),
   tasteSignals: (signals: { item: string; signal: import('@scroll-up/shared').TasteSignal }[]) => call<null>('/tastes/signals', { method: 'POST', body: JSON.stringify({ signals }), keepalive: true }),

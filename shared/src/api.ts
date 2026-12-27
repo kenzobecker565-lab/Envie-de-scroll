@@ -10,7 +10,7 @@ import type { ActivityRating, AppEventName } from './feedback.ts'
 import type { ScrollMoment } from './reminders.ts'
 import type { Skills } from './skills.ts'
 import type { AppTheme } from './themes.ts'
-import type { ActivityExtra, Duration, MoodId, PassionId, SkillLevel } from './types.ts'
+import type { ActivityExtra, SessionDuration, MoodId, PassionId, SkillLevel } from './types.ts'
 
 export interface UserDTO {
   atelier?: import('./scrollFlow.ts').AtelierAppearance
@@ -80,7 +80,7 @@ export interface ProposalDTO {
   passion: PassionId
   /** L’humeur éventuellement choisie ; null pour les parcours sans humeur. */
   mood: MoodId | null
-  duration: Duration
+  duration: SessionDuration
   /** Texte de l'activité (typographie française appliquée). */
   text: string
   /** Introduction dont le ton dépend du mood (pour une leçon : une phrase d'encouragement). */
@@ -99,7 +99,7 @@ export interface CompletionDTO {
   activityId: string
   passion: PassionId
   mood: MoodId | null
-  duration: Duration
+  duration: SessionDuration
   activityText: string
   extra: ActivityExtra | null
   coins: number
@@ -181,7 +181,7 @@ export interface CreateProposalRequest {
   passion: PassionId
   /** Facultatif : le parcours envie de scroller ne demande plus l’humeur. */
   mood?: MoodId
-  duration: Duration
+  duration: SessionDuration
   /** « Une autre idée » : la proposition affichée, à remplacer. */
   replacing?: string
   /** Une étape de parcours à jouer (sa passion et sa durée doivent correspondre). */
@@ -189,6 +189,8 @@ export interface CreateProposalRequest {
   step?: string
   /** « Pas de son autour de toi » : seulement des activités qui se font sans écouter. */
   quiet?: boolean
+  /** Séance libre au cinéma : le film qu'on va regarder. */
+  film?: { title: string; id?: string }
 }
 
 /**

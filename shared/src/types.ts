@@ -12,6 +12,16 @@ export type PassionId = (typeof PASSION_IDS)[number]
 /** Les trois temps proposés dans cette V1 (en minutes). */
 export const DURATIONS = [5, 15, 30] as const
 export type Duration = (typeof DURATIONS)[number]
+/**
+ * « Plus de 30 min » : temps libre. Le chrono monte et on s'arrête quand on
+ * veut. La valeur sert aussi de plafond : 60 minutons par séance au plus.
+ */
+export const FREE_DURATION = 60
+export type SessionDuration = Duration | typeof FREE_DURATION
+export const isFreeDuration = (duration: number): boolean => duration === FREE_DURATION
+export const isSessionDuration = (value: unknown): value is SessionDuration => value === FREE_DURATION || (DURATIONS as readonly unknown[]).includes(value)
+/** « 15 min », ou « Temps libre ». */
+export const durationLabel = (duration: number): string => (isFreeDuration(duration) ? 'Temps libre' : `${duration} min`)
 
 export const MOOD_IDS = [
   'ennui',
@@ -91,7 +101,7 @@ export interface Activity {
   /** Identifiant stable : `<passion>-<durée>-<numéro>` (ex. `dessin-15-7`). */
   id: string
   passion: PassionId
-  duration: Duration
+  duration: SessionDuration
   /** Numéro de 1 à 15 dans la liste validée de la passion. */
   number: number
   text: string
@@ -105,4 +115,6 @@ export interface ActivityExtra {
   /** Ex. « Tes 3 mots », « Le film proposé ». */
   label: string
   items: string[]
+  /** Le film choisi dans la base, s'il en vient. */
+  ref?: string
 }

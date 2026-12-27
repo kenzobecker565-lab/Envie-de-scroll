@@ -93,6 +93,7 @@ interface TransitionContext { direction:1|-1; flight:boolean; reduced:boolean }
 const ExplorerScreen=lazy(()=>import('./screens/ExplorerScreen.tsx').then(module=>({default:module.ExplorerScreen})))
 const ExplorerPassion=lazy(()=>import('./screens/ExplorerScreen.tsx').then(module=>({default:module.ExplorerPassion})))
 const PersonalGallery=lazy(()=>import('./screens/PersonalGallery.tsx').then(module=>({default:module.PersonalGallery})))
+const FilmFinder=lazy(()=>import('./screens/FilmFinder.tsx').then(module=>({default:module.FilmFinder})))
 const AtelierScreen=lazy(()=>import('./screens/AtelierScreen.tsx').then(module=>({default:module.AtelierScreen})))
 
 const screenVariants: Variants = {
@@ -155,6 +156,7 @@ function screenFor(route: Route) {
       return <TimeScreen />
     case 'ideas': return <IdeasScreen/>
     case 'characters': return <CharacterFeed/>
+    case 'filmFinder': return <FilmFinder film={route.film}/>
     case 'activityBrief': return <ActivityBriefScreen/>
     case 'creativeSession': return <CreativeSessionScreen/>
     case 'passion':

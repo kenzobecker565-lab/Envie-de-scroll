@@ -320,6 +320,13 @@ Les personnages entrent aussi dans les « 3 idées pour toi » du dessin (`taste
 - Minutons : les minutes réellement passées, au plus la durée choisie.
 - Reste à faire : étape 2, l'algorithme et le « plus de 30 min » en temps libre ; étape 3, les réactions entre joueurs.
 
+**Passion film, étape 2 construite (27/12)** : le temps libre (« + de 30 ») et l'algorithme de films.
+- **Base** : environ 1 980 films et animés dans `shared/src/taste/filmData.ts` (une ligne par film, modifiable à la main : titre, année, minutes, genres, ambiances, notoriété, pays, réalisateur, âge, film précédent). Source Wikidata (CC0), relue à la main. Une notoriété de 1 veut dire « peu aimé, presque jamais proposé ». Un film « 16 » se cherche et compte dans les goûts, mais n'est jamais proposé ; les films les plus durs et les films de 2026 sont absents. Elle est chargée à la demande (`@scroll-up/shared/filmCatalogue`), jamais importée depuis `index.ts`.
+- **Algorithme** : `shared/src/taste/films.ts`. Trois rôles : très aimé, dans tes goûts, pour changer, avec une raison écrite. Il apprend de « Déjà vu », « Pour plus tard », « Pas pour moi », des notes et des films cités dans les activités. Une suite n'est pas proposée avant le film précédent. Les marques sont dans `User.tastes` (clé `films`, à côté de `dessin`) ; routes `GET` et `POST /api/films`.
+- **Séance libre** : durée `60` (`FREE_DURATION`, affichée « Temps libre » avec `durationLabel`), activité unique `film-libre`, film gardé dans `proposal.extra`. Le temps suit jusqu'à 6 h, mais une séance rapporte 60 minutons au plus.
+- **Écrans** : `FilmFinder.tsx` (cinq façons de choisir), `FilmWatch.tsx` (temps qui monte, puis note, émotion, phrase), `FilmWatchlist.tsx` (onglet « À voir » du carnet). Le cran « + de 30 » n'apparaît que si Film fait partie des passions : les autres passions l'auront quand leur contenu sera écrit avec Kenzo.
+- Reste l'étape 3 : les réactions entre joueurs.
+
 **Passion film, décisions (27/12)**, maquette cliquable privée : https://claude.ai/artifact/STDEVyAXEHnX74cbmaXwrU
 - Décidé par Kenzo : pas de film imposé à 5 et 15 min, des tournures générales et la personne choisit son film. 15 min : pas que des courts-métrages (épisodes, scènes, bandes-annonces). Une durée « plus de 30 min » en **temps libre** à ajouter **dans toutes les passions** ; au cinéma, elle suggère trois films avec l'algorithme de goûts.
 - Il adore les idées de 5 min (« Mal raconté », « Cinq mots »…) et veut que les autres joueurs y réagissent : **réactions simples** (deviner, voter, émotion), pas de commentaires libres. À 30 min, il aime surtout le mini-documentaire.

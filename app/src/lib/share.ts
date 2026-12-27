@@ -36,9 +36,10 @@ export function invite(botUsername: string | null): void {
 const RIDDLES: readonly string[] = ['film-5-mal-raconte', 'film-5-cinq-mots']
 
 /** « J'ai transformé une envie de scroller en 15 min de dessin. » */
-export function creationText(item: Pick<CompletionDTO, 'duration' | 'passion'> & Partial<Pick<CompletionDTO, 'activityId' | 'text'>>): string {
+export function creationText(item: Pick<CompletionDTO, 'duration' | 'passion'> & Partial<Pick<CompletionDTO, 'activityId' | 'text' | 'film'>>): string {
   // Une devinette se partage sans sa réponse : le titre reste dans le carnet.
   if (item.text && RIDDLES.includes(item.activityId ?? '')) return `Devine le film\u00A0: «\u00A0${item.text}\u00A0»`
+  if (item.film?.rating && item.film.title) return `J’ai posé mon téléphone pour regarder «\u00A0${item.film.title}\u00A0». Ma note\u00A0: ${item.film.rating} sur 5. Et toi ?`
   const passion = getPassion(item.passion).label.toLowerCase().replace(' / animation', '')
   const of = /^[aeiouyéèê]/.test(passion) ? 'd’' : 'de '
   return `J’ai transformé une envie de scroller en ${item.duration} min ${of}${passion}. Et toi ?`

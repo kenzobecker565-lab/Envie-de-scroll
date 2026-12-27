@@ -1,6 +1,6 @@
-import {useEffect,useMemo,useState} from 'react'
+import {lazy,Suspense,useEffect,useMemo,useState} from 'react'
 import {ArrowLeft,ArrowUpRight,BookOpen,ChevronLeft,ChevronRight,FileText,Pin,Search,Download} from 'lucide-react'
-import {ACTIVE_PASSION_IDS,getPassion,LEARNING_PASSIONS,parseAtelierAppearance,type CompletionDTO,type PassionId,type LearningPassion} from '@scroll-up/shared'
+import {ACTIVE_PASSION_IDS,durationLabel,getPassion,LEARNING_PASSIONS,parseAtelierAppearance,type CompletionDTO,type PassionId,type LearningPassion} from '@scroll-up/shared'
 import {Screen} from '../components/Screen.tsx'
 import {CarnetHeader} from '../components/CarnetHeader.tsx'
 import {MinutonFigure} from '../components/Mascot.tsx'
@@ -19,10 +19,11 @@ import {DrawingRoom,LogicRoom} from '../components/PassionRooms.tsx'
 import {FilmTicket} from '../components/FilmTicket.tsx'
 import {GalleryStudio,PianoFolios,GalleryWorkPreview} from '../components/LivingGallery.tsx'
 
+const FilmWatchlist=lazy(()=>import('../components/FilmWatchlist.tsx').then(module=>({default:module.FilmWatchlist})))
 const TITLES:Partial<Record<PassionId,[string,string]>>={dessin:['Ton atelier dessin','Un mur pour tes idées.'],ecriture:['Tes pages à toi','Tes idées prennent vie ici.'],piano:['Ton salon musical','Des morceaux qui racontent ton histoire.'],sport:['Tes pauses actives','La trace de tes moments actifs.'],logique:['Ton bureau d’enquête','Tes pistes et tes déclics.'],francais:['Ton cabinet des mots','Les mots que tu apprivoises.'],cinema:['Ton carnet de cinéma','Un ticket pour chaque idée.']}
 export function PersonalGallery({passion,focus}:{passion?:PassionId;focus?:string}){
  const {state,dispatch}=useAppState(),{push,reset,back}=useNavigation(),gallery=useGallery(passion)
- const [archive,setArchive]=useState(false)
+ const [archive,setArchive]=useState(false),[later,setLater]=useState(false)
  const [query,setQuery]=useState(''),[filter,setFilter]=useState<PassionId|'all'>('all'),[sessions,setSessions]=useState(false),[opened,setOpened]=useState<CompletionDTO>(),[focusError,setFocusError]=useState(''),[ascending,setAscending]=useState(false),[mode,setMode]=useState<'wall'|'list'>('wall')
  const appearance=parseAtelierAppearance(state.me.user.atelier)
  useEffect(()=>{if(!focus)return;let live=true;api.completion(focus).then(({completion})=>{if(live)setOpened(completion)}).catch(()=>{if(live)setFocusError('Cette création n’a pas pu être ouverte.')});return()=>{live=false}},[focus])
@@ -45,7 +46,8 @@ export function PersonalGallery({passion,focus}:{passion?:PassionId;focus?:strin
  {passion==='dessin'&&<><div className="gallery-segment"><button type="button" aria-pressed={mode==='wall'} onClick={()=>setMode('wall')}>Mon mur</button><button type="button" aria-pressed={mode==='list'} onClick={()=>setMode('list')}>Tous mes dessins</button></div>{mode==='wall'&&<><DrawingRoom items={chosen} onOpen={setOpened} onChoose={()=>push({name:'atelier'})} onStart={start}/><button className="gallery-text-button" onClick={()=>push({name:'atelier'})}>Personnaliser mon exposition<ChevronRight size={16}/></button></>}</>}
  {passion==='piano'&&<div className="gallery-segment"><button type="button" aria-pressed={!sessions} onClick={()=>setSessions(false)}>Mes morceaux</button><button type="button" aria-pressed={sessions} onClick={()=>setSessions(true)}>Mes séances</button></div>}
  {passion==='sport'&&<section className="passion-room sport-room"><div className="room-intro"><small>UN PEU DE MOUVEMENT</small><h2>Chaque pause compte</h2></div><SportCalendar items={gallery.items} more={!!gallery.cursor} onOpen={setOpened}/><MinutonFigure pose="gallery-sport" size={125} animated={false}/>{!gallery.loading&&!gallery.error&&!gallery.items.length&&<div className="gallery-empty-copy"><h3>Ta première pause t’attend</h3><p>Tes séances apparaîtront ici, à ton rythme.</p></div>}<button type="button" className="room-action" onClick={start}>Bouger à nouveau<ArrowUpRight size={18}/></button></section>}
- {(passion!=='dessin'||mode==='list')&&<>
+ {passion==='cinema'&&<><div className="gallery-segment"><button type="button" aria-pressed={!later} onClick={()=>setLater(false)}>Mes tickets</button><button type="button" aria-pressed={later} onClick={()=>setLater(true)}>À voir</button></div>{later&&<Suspense fallback={<p role="status">Minuton ouvre ta liste…</p>}><FilmWatchlist/></Suspense>}</>}
+ {(passion!=='dessin'||mode==='list')&&!(passion==='cinema'&&later)&&<>
  {passion==='piano'?<details className="living-music-tools"><summary>Rechercher et trier</summary><button type="button" className="gallery-text-button" onClick={()=>setAscending(v=>!v)} aria-label="Changer l’ordre des créations">{ascending?'Plus anciennes':'Plus récentes'}</button><label className="gallery-search"><Search size={19}/><input aria-label="Rechercher dans la galerie" placeholder="Rechercher un morceau…" value={query} onChange={e=>setQuery(e.target.value)}/></label></details>:<> <div className="gallery-list-heading"><h2>{passion==='sport'?'Mes dernières séances':passion==='logique'?'Mes dossiers':passion==='dessin'?'Mes dessins':passion==='cinema'?'Mes tickets':'Mes créations'}</h2><button type="button" onClick={()=>setAscending(v=>!v)} aria-label="Changer l’ordre des créations">{ascending?'Plus anciennes':'Plus récentes'}</button></div>
  <label className="gallery-search"><Search size={19}/><input aria-label="Rechercher dans la galerie" placeholder="Rechercher une création, une séance…" value={query} onChange={e=>setQuery(e.target.value)}/></label></>}
 
@@ -66,7 +68,7 @@ export function PersonalGallery({passion,focus}:{passion?:PassionId;focus?:strin
 function GalleryEmpty({start,passion}:{start:()=>void;passion?:PassionId}){const copy=passion==='piano'?{pose:'gallery-piano' as const,title:'Ton premier morceau t’attend',text:'Retrouve ici les morceaux que tu as travaillés.',action:'Jouer au piano'}:passion==='dessin'?{pose:'draw' as const,title:'Ton premier dessin t’attend',text:'Sur papier ou dans l’app, donne une place à ton idée.',action:'Créer un dessin'}:passion==='cinema'?{pose:'wait' as const,title:'Ton premier ticket t’attend',text:'Parle d’un film que tu aimes : ton ticket viendra se ranger ici.',action:'Parler cinéma'}:{pose:'idea' as const,title:'Tes premières créations t’attendent',text:'Choisis une passion pour commencer à remplir ta galerie.',action:'Trouver une activité'};return <section className="gallery-empty"><MinutonFigure pose={copy.pose} size={100} animated={false}/><h2>{copy.title}</h2><p>{copy.text}</p><Button onClick={start}>{copy.action}<ArrowUpRight size={19}/></Button></section>}
 
 export function CreationPreview({item}:{item:CompletionDTO}){return <GalleryWorkPreview item={item}/>}
-function SessionRow({item,open}:{item:CompletionDTO;open:(item:CompletionDTO)=>void}){return <button type="button" className="gallery-session-row" onClick={()=>open(item)}><CreationPreview item={item}/><span><strong>{creationTitle(item)}</strong><small>{formatDay(item.createdAt)} · {item.duration} min</small>{item.passion==='piano'&&<small>Travaillé</small>}{['sport','logique'].includes(item.passion)&&item.exploredTitle&&<small>{item.exploredTitle}</small>}</span><ChevronRight size={19}/></button>}
+function SessionRow({item,open}:{item:CompletionDTO;open:(item:CompletionDTO)=>void}){return <button type="button" className="gallery-session-row" onClick={()=>open(item)}><CreationPreview item={item}/><span><strong>{creationTitle(item)}</strong><small>{formatDay(item.createdAt)} · {durationLabel(item.duration)}</small>{item.passion==='piano'&&<small>Travaillé</small>}{['sport','logique'].includes(item.passion)&&item.exploredTitle&&<small>{item.exploredTitle}</small>}</span><ChevronRight size={19}/></button>}
 function SportCalendar({items,more,onOpen}:{items:CompletionDTO[];more:boolean;onOpen:(item:CompletionDTO)=>void}){
  const [month,setMonth]=useState(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),1)}),[day,setDay]=useState<number>()
  const rows=items.filter(item=>{const d=new Date(item.createdAt);return d.getFullYear()===month.getFullYear()&&d.getMonth()===month.getMonth()})

@@ -9,7 +9,7 @@ import {PassionIllustration} from '../components/PassionIllustration.tsx'
 import {useEffect,useMemo,useState,type CSSProperties} from 'react'
 import {AnimatePresence,motion,useReducedMotion} from 'motion/react'
 import {BookOpen,Check,ChevronDown,ChevronRight,Heart,Images,Pencil,Shuffle} from 'lucide-react'
-import {ACTIVE_PASSION_IDS,DURATIONS,LEARNING_LESSONS,LEARNING_LEVELS,getPassion,activityBrief,ideasFor,filmTask,parseCharacterActivity,type Activity,type Duration,type PassionId,type Lesson} from '@scroll-up/shared'
+import {ACTIVE_PASSION_IDS,DURATIONS,FREE_DURATION,LEARNING_LESSONS,LEARNING_LEVELS,getPassion,activityBrief,ideasFor,filmTask,parseCharacterActivity,type Activity,type Duration,type PassionId,type Lesson} from '@scroll-up/shared'
 import {CarnetHeader} from '../components/CarnetHeader.tsx'
 import {Screen} from '../components/Screen.tsx'
 import {Button} from '../components/ui/button.tsx'
@@ -75,7 +75,7 @@ function ExplorerPassionPage({passion,mode}:{passion:PassionId;mode?:'practice'|
 }
 function ExplorerPractice({passion}:{passion:PassionId}){
  const {state,dispatch}=useAppState(),{push}=useNavigation(),reduced=useReducedMotion()
- const [duration,setDuration]=useState<Duration>(state.flow.duration??15),[recent,setRecent]=useState<string[]>([]),[batch,setBatch]=useState(0)
+ const [duration,setDuration]=useState<Duration>(state.flow.duration===FREE_DURATION?30:state.flow.duration??15),[recent,setRecent]=useState<string[]>([]),[batch,setBatch]=useState(0)
  const tried=state.me.stats.byPassion.find(item=>item.passion===passion)?.tried??[]
  const {tastes,signal}=useTastes(state.me.user.id)
  const [ideas,setIdeas]=useState(()=>ideasFor({passions:[passion],duration,tried,tastes}))

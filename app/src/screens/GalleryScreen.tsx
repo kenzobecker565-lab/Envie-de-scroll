@@ -4,7 +4,7 @@ import { WorkshopGalleryDetail } from './InteractiveWorkshop.tsx'
 import { BookOpen, ArrowRight, ChevronDown, Clapperboard, Clock3, Maximize2, RotateCcw, Send, Share2 } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { Fragment, type ReactNode, useCallback, useEffect, useRef, useState } from 'react'
-import { getPassion, isChallengeId, type PassionId, type CompletionDTO } from '@scroll-up/shared'
+import { durationLabel, getPassion, isChallengeId, type PassionId, type CompletionDTO } from '@scroll-up/shared'
 import { Alert, AlertDescription } from '@/components/ui/alert'
 import { Badge } from '@/components/ui/badge'
 import { Button, PRESSED } from '@/components/ui/button'
@@ -398,7 +398,7 @@ function TicketCard({ item }: { item: CompletionDTO }) {
         <div className="flex w-20 shrink-0 flex-col items-center justify-center gap-1 border-l-[2.5px] border-dashed border-outline/60 px-2 text-center">
           <Clapperboard size={22} strokeWidth={2.3} aria-hidden="true" />
           <span className="text-11 font-extrabold tracking-wider uppercase">Entrée</span>
-          <span className="font-numbers text-15 font-extrabold">{item.duration}&nbsp;min</span>
+          <span className="font-numbers text-15 font-extrabold">{durationLabel(item.duration)}</span>
         </div>
         {/* Les encoches du ticket, en haut et en bas du talon. */}
         <span aria-hidden="true" className="absolute -top-3 right-[68px] h-6 w-6 rounded-pill border-[2.5px] border-outline bg-canvas" />
@@ -460,7 +460,7 @@ export function GalleryDetail({ item, clean = false, titleOverride }: { item: Co
           </Badge>
           <Badge variant="warm" tilt="right">
             <Clock3 aria-hidden="true" />
-            <span className="font-numbers">{item.duration} min</span>
+            <span className="font-numbers">{durationLabel(item.duration)}</span>
           </Badge>
         </div>
         <DialogTitle>{titleOverride ?? title ?? fallbackTitle}</DialogTitle>

@@ -6,7 +6,7 @@
  * toujours son film. La durée suit le temps réel de la tâche.
  */
 import type { ActivityBrief } from './activityBriefs.ts'
-import type { Activity, Duration } from './types.ts'
+import { FREE_DURATION, type Activity, type Duration } from './types.ts'
 
 export interface FilmTask {
   /** Stable : il est gardé avec chaque création. */
@@ -83,7 +83,10 @@ const sentence = (text: string) => (/[.!?]$/.test(text) ? text : `${text}.`)
 export const FILM_ACTIVITIES: readonly Activity[] = FILM_TASKS.map((task, index) => ({
   id: task.id, passion: 'cinema', duration: task.duration, number: 101 + index, text: `${sentence(task.what)} ${sentence(task.ask)}`,
 }))
-const ACTIVITY_BY_ID = new Map(FILM_ACTIVITIES.map((activity) => [activity.id, activity]))
+/** Un film en entier, en temps libre : le film choisi est gardé avec la séance. */
+export const FREE_FILM_ID = 'film-libre'
+const FREE_FILM: Activity = { id: FREE_FILM_ID, passion: 'cinema', duration: FREE_DURATION, number: 200, text: 'Regarde un film en entier, à ton rythme.' }
+const ACTIVITY_BY_ID = new Map([...FILM_ACTIVITIES, FREE_FILM].map((activity) => [activity.id, activity]))
 export const filmActivity = (id: string): Activity | undefined => ACTIVITY_BY_ID.get(id)
 
 /** Les étapes affichées, avec leur temps : regarder puis répondre, ou créer. */
@@ -95,6 +98,7 @@ export function filmSteps(task: FilmTask): { text: string; minutes?: number }[] 
 }
 
 export function filmBrief(id: string): ActivityBrief | undefined {
+  if (id === FREE_FILM_ID) return { title: 'Un film en entier', outcome: 'Regarde un film, puis donne-lui une note.', materials: 'Une télé, un ordinateur ou un téléphone.', steps: [{ title: 'Choisir', text: 'Choisis un film qui te tente.' }, { title: 'Regarder', text: 'Regarde-le jusqu’au bout, sans toucher à ton téléphone.' }, { title: 'Noter', text: 'Donne une note et garde ton ticket.' }] }
   const task = filmTask(id)
   if (!task) return undefined
   const steps = filmSteps(task)
@@ -110,9 +114,15 @@ export function filmBrief(id: string): ActivityBrief | undefined {
 
 /* ------------------------------ La réponse ------------------------------ */
 
-export interface FilmSubmission { title?: string; answers: string[]; guess?: string }
+/** Dans ces activités, on parle d'un film qu'on a vu et plutôt aimé : l'app s'en sert pour les propositions. */
+export const FILM_MENTIONS: readonly string[] = ['film-5-mal-raconte', 'film-5-cinq-mots', 'film-5-la-scene-inoubliable', 'film-5-la-replique-culte', 'film-5-film-doudou', 'film-5-le-bon-conseil', 'film-5-une-scene-en-anglais', 'film-5-une-scene-sans-le-son', 'film-5-une-musique-de-film', 'film-15-la-scene-inventee', 'film-15-invente-la-suite', 'film-15-la-photo-de-film', 'film-30-l-affiche']
+
+export const FILM_EMOTIONS = { drole: 'Drôle', touche: 'Touché', wow: 'Wow', enerve: 'Énervé', bof: 'Bof' } as const
+export type FilmEmotion = keyof typeof FILM_EMOTIONS
+
+export interface FilmSubmission { title?: string; answers: string[]; guess?: string; rating?: number; emotion?: FilmEmotion }
 /** Ce qui est gardé avec la création. `answers` suit l'ordre des cases de l'activité. */
-export interface FilmResult { version: 1; title: string | null; answers: string[]; guess?: string }
+export interface FilmResult { version: 1; title: string | null; answers: string[]; guess?: string; rating?: number; emotion?: FilmEmotion }
 
 export const MAX_FILM_TITLE = 80
 export const MAX_FILM_ANSWER = 1500
@@ -136,6 +146,15 @@ export function validateFilm(id: string, input: unknown): FilmResult {
   if (!answers.some(Boolean)) throw new Error('Écris au moins un petit quelque chose.')
   const guess = task.guess ? clean(raw.guess, 300, 'Pari') : ''
   return { version: 1, title: (task.about ? clean(raw.title, MAX_FILM_TITLE, 'Titre') : '') || null, answers, ...(guess ? { guess } : {}) }
+}
+
+/** Après un film entier : une note, et si on veut une émotion et une phrase. */
+export function validateFreeFilm(title: string, input: unknown): FilmResult {
+  const raw = (input ?? {}) as Partial<Record<keyof FilmSubmission, unknown>>
+  if (!Number.isInteger(raw.rating) || (raw.rating as number) < 1 || (raw.rating as number) > 5) throw new Error('Donne une note au film.')
+  if (raw.emotion !== undefined && !(typeof raw.emotion === 'string' && Object.hasOwn(FILM_EMOTIONS, raw.emotion))) throw new Error('Émotion inconnue.')
+  const phrase = clean(Array.isArray(raw.answers) ? raw.answers[0] : undefined, MAX_FILM_ANSWER, 'Phrase')
+  return { version: 1, title, answers: phrase ? [phrase] : [], rating: raw.rating as number, ...(raw.emotion ? { emotion: raw.emotion as FilmEmotion } : {}) }
 }
 
 /** Les cases remplies, avec leur nom quand elles en ont un. */

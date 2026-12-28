@@ -54,7 +54,7 @@ export function Museum({items,pinned,more,loading,onPassion,onOpen,onExhibition,
         <div className="museum-dots">{featured.length>1 && featured.map((item,n)=>
           <button type="button" key={item.id} aria-label={'Exposer '+creationTitle(item)} aria-pressed={n===index} onClick={()=>setSlide(n)}/>)}</div>
       </div>
-      <img src="/art/museum-guide.webp" alt="" className="museum-guide"/>
+      <img src="/art/museum-guide.webp?v=2" alt="" className="museum-guide"/>
     </div>
     <div className="museum-rooms">
       <h2>Mes univers</h2>

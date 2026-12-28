@@ -1,8 +1,9 @@
+import { ActionIcon } from '../components/ActionIcon.tsx'
 import { useState } from 'react'
 import { SavedSessions } from '../components/SavedSessions.tsx'
 import {sessionFlow,sessionStack} from '../lib/resumeSession.ts'
 import {api} from '../api/client.ts'
-import { Clock3, Compass, ChevronRight, Images } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
 import { durationLabel, getPassion } from '@scroll-up/shared'
 import { Screen } from '../components/Screen.tsx'
 import { Logo, BrandMark } from '../components/Brand.tsx'
@@ -52,7 +53,7 @@ export function HomeScreen() {
   </div>
   <div className="flight-content">
   {state.me.user.passions.includes('dessin')&&<HomeCharacter/>}
-  <button type="button" className="grand-geste-quick" onClick={quickStart}><Clock3 size={25} aria-hidden="true"/><span>Juste 5 minutes ?</span><ChevronRight size={20} aria-hidden="true"/></button>
+  <button type="button" className="grand-geste-quick" onClick={quickStart}><ActionIcon name="time" size={30}/><span>Juste 5 minutes ?</span><ChevronRight size={20} aria-hidden="true"/></button>
   {(openProposal||learning)&&<section className="grand-geste-resume" aria-label="Reprendre une activité">
    <button type="button" onClick={openProposal?resume:()=>learning&&push({name:'learningLesson',lessonId:learning.lessonId,entryId:learning.id})}>
     {resumePassion&&<PassionArtwork passion={resumePassion}/>}
@@ -62,8 +63,8 @@ export function HomeScreen() {
   </section>}
   {resumeError&&<p role="alert">{resumeError}</p>}<SavedSessions/>
   <div className="grand-geste-shortcuts">
-   <button type="button" data-tour-target="passions" onClick={()=>push({name:'passionHub'})}><Compass size={23} aria-hidden="true"/><span><strong>Mes passions</strong></span><ChevronRight size={17} aria-hidden="true"/></button>
-   <button type="button" data-tour-target="atelier" onClick={()=>push({name:'atelier'})}><Images size={23} aria-hidden="true"/><span><strong>Mes créations</strong></span><ChevronRight size={17} aria-hidden="true"/></button>
+   <button type="button" data-tour-target="passions" onClick={()=>push({name:'passionHub'})}><ActionIcon name="explore" size={30}/><span><strong>Mes passions</strong></span><ChevronRight size={17} aria-hidden="true"/></button>
+   <button type="button" data-tour-target="atelier" onClick={()=>push({name:'atelier'})}><ActionIcon name="gallery" size={30}/><span><strong>Mes créations</strong></span><ChevronRight size={17} aria-hidden="true"/></button>
   </div>
   </div>
  </Screen>

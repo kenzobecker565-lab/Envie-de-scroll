@@ -1,3 +1,4 @@
+import { ActionIcon } from '../components/ActionIcon.tsx'
 import { FlightCraft, useFlightJourney } from '../components/FlightJourney.tsx'
 import { FREE_DURATION, FREE_FILM_ID, type SessionDuration, durationLabel, filmTask, ideasFor, parseCharacterActivity } from '@scroll-up/shared'
 import { FilmSession } from './FilmSession.tsx'
@@ -9,7 +10,7 @@ import { CharacterReference } from '../components/CharacterReference.tsx'
 import { CharacterTile } from '../components/CharacterTile.tsx'
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
-import { ArrowLeft, ArrowUpRight, Check, LoaderCircle, Shuffle, ChevronRight, Clock3, Eye, Pencil, BookOpen, Ear, Piano, Footprints, Wind, Lightbulb, ListChecks, Package, Smartphone, NotebookPen, type LucideIcon } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, Check, LoaderCircle, ChevronRight, Clock3, Eye, Pencil, BookOpen, Ear, Piano, Footprints, Wind, Lightbulb, ListChecks, Package, Smartphone, NotebookPen, type LucideIcon } from 'lucide-react'
 import { activityBrief, type Activity, type PassionId, DURATIONS, SPORT_EXERCISES, studioConfig, sportProgram, getActivity, getPassion, guideFor, keyboardMelody } from '@scroll-up/shared'
 import { StudioTaskPlayer } from './StudioSession.tsx'
 import { SportInstructions } from '../components/SportMovement.tsx'
@@ -66,7 +67,7 @@ export function IdeasScreen() {
   <AnimatePresence mode="wait" initial={false}><motion.div key={batch} className="scroll-ideas" initial={{opacity:0,y:reduced?0:12}} animate={{opacity:1,y:0}} exit={{opacity:0,y:reduced?0:-8}} transition={{duration:reduced?0:.22}}>{ideas.map((activity,index)=><motion.button type="button" className="scroll-idea" data-passion={activity.passion} key={activity.id} disabled={film.starting!==undefined} initial={{opacity:0,y:reduced?0:14}} animate={{opacity:1,y:0}} transition={{delay:reduced?0:index*.06,duration:.24}} onClick={()=>{if(filmTask(activity.id)){void film.start(activity);return}dispatch({type:'flow',flow:{selectedActivity:activity.id,passion:activity.passion,duration,scrollFlow:true,proposal:undefined,fixedStep:undefined}});push({name:'activityBrief'})}}>{parseCharacterActivity(activity.id)?<CharacterTile character={parseCharacterActivity(activity.id)!.character.id}/>:filmTask(activity.id)?<FilmIcon activityId={activity.id}/>:<ScrollPassionIcon passion={activity.passion}/>}<span className="scroll-idea-copy"><small>{getPassion(activity.passion).label}</small><strong>{activityBrief(activity)?.title??activity.text}</strong><em>{activityBrief(activity)?.outcome??MATERIALS[activity.passion]}</em></span><ChevronRight size={20} aria-hidden="true"/></motion.button>)}</motion.div></AnimatePresence>
   {film.error&&<p role="alert">{film.error}</p>}
   {!ideas.length&&<p role="status">Aucune idée pour ce temps. Choisis une autre durée.</p>}
-  <Button variant="secondary" onClick={another}><Shuffle size={19}/>Trois autres idées</Button><button type="button" className="scroll-text-button" onClick={()=>{if(state.stack.at(-2)?.name==='home')push({name:'signal'});else back()}}>Modifier mon temps</button>
+  <Button variant="secondary" onClick={another}><ActionIcon name="shuffle" size={25}/>Trois autres idées</Button><button type="button" className="scroll-text-button" onClick={()=>{if(state.stack.at(-2)?.name==='home')push({name:'signal'});else back()}}>Modifier mon temps</button>
  </Screen>
 }
 export function ActivityBriefScreen() {

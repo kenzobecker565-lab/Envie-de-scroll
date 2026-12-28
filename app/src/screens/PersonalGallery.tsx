@@ -1,5 +1,6 @@
+import { ActionIcon } from '../components/ActionIcon.tsx'
 import {lazy,Suspense,useEffect,useMemo,useState} from 'react'
-import {ArrowLeft,ArrowUpRight,BookOpen,ChevronLeft,ChevronRight,FileText,Pin,Search,Download} from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, ChevronLeft, ChevronRight, FileText, Pin, Search, Download } from 'lucide-react'
 import {ACTIVE_PASSION_IDS,durationLabel,getPassion,LEARNING_PASSIONS,parseAtelierAppearance,type CompletionDTO,type PassionId,type LearningPassion} from '@scroll-up/shared'
 import {Screen} from '../components/Screen.tsx'
 import {CarnetHeader} from '../components/CarnetHeader.tsx'
@@ -61,7 +62,7 @@ export function PersonalGallery({passion,focus}:{passion?:PassionId;focus?:strin
  </>}
  </>}
  </>}
- <button className="gallery-text-button" type="button" onClick={()=>push({name:'learningNotebooks',...(passion&&LEARNING_PASSIONS.includes(passion as LearningPassion)?{passion:passion as LearningPassion}:{})})}><BookOpen size={18}/>Mes carnets d’apprentissage</button>
+ <button className="gallery-text-button" type="button" onClick={()=>push({name:'learningNotebooks',...(passion&&LEARNING_PASSIONS.includes(passion as LearningPassion)?{passion:passion as LearningPassion}:{})})}><ActionIcon name="book" size={24}/>Mes carnets d’apprentissage</button>
  <CreationDialog item={opened} close={()=>setOpened(undefined)} onUpdate={item=>{gallery.update(item);setOpened(item);setOpenedBook(v=>v+1)}}/>
  </Screen>
 }

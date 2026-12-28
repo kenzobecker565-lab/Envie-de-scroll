@@ -18,7 +18,8 @@ import {useGallery} from './useGallery.ts'
 import './PersonalGallery.css'
 import {DrawingRoom,LogicRoom} from '../components/PassionRooms.tsx'
 import {FilmTicket} from '../components/FilmTicket.tsx'
-import {GalleryStudio,PianoFolios,GalleryWorkPreview} from '../components/LivingGallery.tsx'
+import {Museum} from '../components/Museum.tsx'
+import {PianoFolios,GalleryWorkPreview} from '../components/LivingGallery.tsx'
 
 const FilmWatchlist=lazy(()=>import('../components/FilmWatchlist.tsx').then(module=>({default:module.FilmWatchlist})))
 const TITLES:Partial<Record<PassionId,[string,string]>>={dessin:['Ton atelier dessin','Un mur pour tes idées.'],ecriture:['Tes pages à toi','Tes idées prennent vie ici.'],piano:['Ton salon musical','Des morceaux qui racontent ton histoire.'],sport:['Tes pauses actives','La trace de tes moments actifs.'],logique:['Ton bureau d’enquête','Tes pistes et tes déclics.'],francais:['Ton cabinet des mots','Les mots que tu apprivoises.'],cinema:['Mon carnet','Un ticket pour chaque idée.']}
@@ -35,9 +36,9 @@ export function PersonalGallery({passion,focus}:{passion?:PassionId;focus?:strin
  const notebook=passion==='ecriture'||passion==='francais'
  const [openedBook,setOpenedBook]=useState(0)
  const chosen=useMemo(()=>{const ids=appearance.exposed;const eligible=gallery.items.filter(item=>item.photoUrl);return ids?eligible.filter(item=>ids.includes(item.id)):eligible.slice(0,4)},[appearance.exposed,gallery.items])
- return <Screen tabs className={`carnet-page personal-gallery living-gallery living-gallery-${passion??'home'}`}><CarnetHeader title={title} subtitle={passion==='cinema' ? gallery.items.length+(gallery.cursor?'+':'')+' ticket'+(gallery.items.length===1?'':'s') : subtitle} variant="banner" pose={passion==='piano'?'gallery-piano':passion==='ecriture'?'gallery-writing':passion==='sport'?'gallery-sport':passion==='logique'?'gallery-logic':passion==='francais'?'gallery-reading':passion==='cinema'?'cheer':'gallery-drawing'}/>
+ return <Screen tabs className={`carnet-page personal-gallery living-gallery living-gallery-${passion??'home'}`}>{passion&&<CarnetHeader title={title} subtitle={passion==='cinema' ? gallery.items.length+(gallery.cursor?'+':'')+' ticket'+(gallery.items.length===1?'':'s') : subtitle} variant="banner" pose={passion==='piano'?'gallery-piano':passion==='ecriture'?'gallery-writing':passion==='sport'?'gallery-sport':passion==='logique'?'gallery-logic':passion==='francais'?'gallery-reading':passion==='cinema'?'cheer':'gallery-drawing'}/>}
  {passion&&<button type="button" className="gallery-back" onClick={()=>{if(state.stack.at(-2)?.name==='gallery')back();else reset([{name:'home'},{name:'gallery'}])}}><ArrowLeft size={18}/>Galerie</button>}
- {!passion&&<><div className="gallery-segment"><button type="button" aria-pressed={!archive} onClick={()=>setArchive(false)}>Mes univers</button><button type="button" onClick={()=>push({name:'atelier'})}>Mon exposition</button></div><GalleryStudio items={gallery.items} rows={state.me.stats.byPassion} loading={gallery.loading} onPassion={id=>push({name:'gallery',passion:id})} onOpen={setOpened} onExhibition={()=>push({name:'atelier'})} onArchive={()=>{setArchive(true);setTimeout(()=>document.querySelector('.gallery-list-heading')?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),60)}}/></>}
+ {!passion&&<Museum pinned={chosen} more={!!gallery.cursor} onStart={start} items={gallery.items} loading={gallery.loading} onPassion={id=>push({name:'gallery',passion:id})} onOpen={setOpened} onExhibition={()=>push({name:'atelier'})} onArchive={()=>{setArchive(true);setTimeout(()=>document.querySelector('.gallery-list-heading')?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),60)}}/>}
 
  {focusError&&<p role="alert">{focusError}</p>}
  {gallery.loading&&!gallery.items.length&&<p role="status">Minuton ouvre ta galerie…</p>}

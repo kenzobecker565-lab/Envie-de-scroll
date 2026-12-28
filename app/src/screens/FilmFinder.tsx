@@ -7,7 +7,7 @@ import { ArrowLeft, Bookmark, Check, ChevronRight, Clock3, Eye, LoaderCircle, Pl
 import { FILM_GENRES, FREE_DURATION, FREE_FILM_ID, MAX_FILM_TITLE, filmLength, normalizeTitle, pickFilms, understoodTastes, type Film, type FilmMark, type FilmMood, type FilmPick } from '@scroll-up/shared'
 import { FILMS, filmById, searchFilms } from '@scroll-up/shared/filmCatalogue'
 import { Screen } from '../components/Screen.tsx'
-import { Logo } from '../components/Brand.tsx'
+import { CinemaArt } from '../components/FilmTicket.tsx'
 import { MinutonFigure } from '../components/Mascot.tsx'
 import { Button } from '../components/ui/button.tsx'
 import { filmScene } from '../lib/filmScene.ts'
@@ -44,6 +44,7 @@ export function FilmFinder({ film: chosen }: { film?: string }) {
   const { state, dispatch } = useAppState(), { back, push } = useNavigation()
   const { films, mark } = useFilms(state.me.user.id)
   const [views, setViews] = useState<View[]>(() => { const film = chosen ? filmById(chosen) : undefined; return [film ? { name: 'ready', title: film.title, film } : { name: 'doors' }] }), view = views.at(-1)!
+  const [expanded, setExpanded] = useState<string>()
   const [picks, setPicks] = useState<FilmPick[]>([]), [out, setOut] = useState<string[]>([]), [asking, setAsking] = useState<string>()
   const [query, setQuery] = useState(''), [status, setStatus] = useState(''), [error, setError] = useState(''), [busy, setBusy] = useState(false)
   const [base] = useState(starters), [hint] = useState(() => HINTS[Math.floor(Math.random() * HINTS.length)]!)
@@ -62,7 +63,7 @@ export function FilmFinder({ film: chosen }: { film?: string }) {
   const find = (mode: Mode, mood?: FilmMood) => {
     const list = pickFilms(FILMS, { ...taste, ...(mood ? { mood } : {}), avoid: shown.current, ...(mode === 'surprise' ? { roles: ['autre'] as const } : {}) })
     shown.current = [...shown.current, ...list.map(({ film }) => film.id)].slice(-60)
-    setPicks(list); setOut([]); setAsking(undefined)
+    setExpanded(undefined); setPicks(list); setOut([]); setAsking(undefined)
   }
   const open = (mode: Mode, mood?: FilmMood) => { find(mode, mood); track('cta', { source: `film-${mood ?? mode}` }); go({ name: 'picks', mode, ...(mood ? { mood } : {}) }) }
   /** La réponse change tout de suite la proposition : c'est comme ça qu'on voit que l'app apprend. */
@@ -97,15 +98,15 @@ export function FilmFinder({ film: chosen }: { film?: string }) {
   const left = view.name === 'picks' && view.mode === 'duo' ? picks.filter(({ film }) => !out.includes(film.id)) : picks
 
   return <Screen className="scroll-flow carnet-page film-finder">
-    <header className="scroll-flow-header"><button type="button" className="scroll-back" onClick={leave} aria-label="Retour"><ArrowLeft size={23} /></button><Logo height={26} /><span className="scroll-duration-chip" style={{ marginLeft: 'auto' }}><Clock3 size={15} />Temps libre</span></header>
+    <header className="scroll-flow-header"><button type="button" className="scroll-back" onClick={leave} aria-label="Retour"><ArrowLeft size={23} /></button><strong>Film</strong><span className="scroll-duration-chip" style={{ marginLeft: 'auto' }}><Clock3 size={15} />{view.name === 'picks' && view.mood ? MOODS.find(([id]) => id === view.mood)?.[2] : 'Temps libre'}</span></header>
 
     {view.name === 'doors' && <>
-      <h1>Comment choisir ton film&nbsp;?</h1>
-      <div className="film-doors">{DOORS.map(([id, scene, title, text]) => <button key={id} type="button" className="film-door" disabled={!films} onClick={() => {
+      <h1 className="cinema-projector">Un film,<br/>ce soir ?</h1>
+      <div className="film-doors">{DOORS.map(([id, , title, text], i) => <button key={id} type="button" className="film-door" disabled={!films} onClick={() => {
         if (id === 'moods' || id === 'own') go({ name: id })
         else if (id === 'love' && loved.length < 3) go({ name: 'love' })
         else open(id)
-      }}><img src={`/art/landscapes/${scene}.webp`} alt="" /><span><strong>{title}</strong><small>{id === 'love' && loved.length >= 3 ? 'L’app connaît déjà tes goûts' : text}</small></span><ChevronRight size={20} aria-hidden="true" /></button>)}</div>
+      }}><CinemaArt cell={4+i}/><span><strong>{title}</strong><small>{id === 'love' && loved.length >= 3 ? 'L’app connaît déjà tes goûts' : text}</small></span><ChevronRight size={20} aria-hidden="true" /></button>)}</div>
     </>}
 
     {view.name === 'moods' && <>
@@ -131,16 +132,22 @@ export function FilmFinder({ film: chosen }: { film?: string }) {
     {view.name === 'picks' && <>
       <h1>{view.mode === 'duo' ? ['', 'Il reste celui-là', 'À l’autre : enlève un film', 'Le premier : enlève un film'][left.length] ?? 'Trois films' : view.mode === 'surprise' ? 'Ta surprise' : 'Tes trois films'}</h1>
       <p className="film-status" role="status">{status}</p>
-      {left.map((pick) => { const { film, label, reason } = pick; return <article key={film.id} className="film-card">
-        <div className="film-card-art"><img src={`/art/landscapes/${filmScene(film)}.webp`} alt="" /><span>{view.mode === 'surprise' ? 'Surprise' : label}</span><h2>{film.title}</h2></div>
-        <div className="film-card-body"><p>{facts(film)}</p><p className="film-why"><Sparkles size={19} aria-hidden="true" />{reason}</p>
+      {left.map((pick) => { const { film, label, reason } = pick; const show = view.mode === "duo" || film.id === (left.find(p => p.film.id === expanded) ?? left[0])?.film.id; return <article key={film.id} className="film-card">
+        <div className="cinema-summary">
+          <button type="button" aria-expanded={show} onClick={() => {setExpanded(film.id); setAsking(undefined)}}>
+            <img src={`/art/landscapes/${filmScene(film)}.webp`} alt="" />
+            <span><strong>{film.title}</strong><small>{facts(film)}</small><b>{view.mode === 'surprise' ? 'Surprise' : label}</b></span>
+          </button>
+          {view.mode !== 'duo' && <button type="button" aria-label={'Pour plus tard : '+film.title} onClick={() => answer(pick, 'want', 'Rangé dans « Pour plus tard ».')}><Bookmark size={22}/></button>}
+        </div>
+        {show && <div className="film-card-body"><p className="film-why"><Sparkles size={19} aria-hidden="true" />{reason}</p>
           {view.mode === 'duo' && left.length > 1
             ? <Button variant="secondary" onClick={() => { haptics.impact('light'); setOut((all) => [...all, film.id]); window.scrollTo({ top: 0 }) }}><X size={19} />J’enlève celui-là</Button>
             : <><Button className="film-main" onClick={() => go({ name: 'ready', title: film.title, film })}><Play size={19} />Je le regarde</Button>
               {view.mode !== 'duo' && (asking === film.id
                 ? <div className="film-asked"><p>Et tu avais aimé&nbsp;?</p><div className="film-answers" data-two><button type="button" onClick={() => answer(pick, 'love', 'Noté. L’app s’en sert déjà.')}>Oui, beaucoup</button><button type="button" onClick={() => answer(pick, 'meh', 'Noté. Moins de films comme ça.')}>Bof</button></div></div>
-                : <div className="film-answers"><button type="button" onClick={() => { haptics.selection(); setAsking(film.id) }}>Déjà vu</button><button type="button" onClick={() => answer(pick, 'want', 'Rangé dans « À voir ».')}>Pour plus tard</button><button type="button" onClick={() => answer(pick, 'no', 'Compris. Moins de films comme ça.')}>Pas pour moi</button></div>)}</>}
-        </div>
+                : <div className="film-answers" data-two><button type="button" onClick={() => { haptics.selection(); setAsking(film.id) }}>Déjà vu</button><button type="button" onClick={() => answer(pick, 'no', 'Compris. Moins de films comme ça.')}>Pas pour moi</button></div>)}</>}
+        </div>}
       </article> })}
       {!picks.length && <p className="film-note">Plus de film à proposer ici. Essaie une autre porte.</p>}
       <Button variant="secondary" onClick={() => { haptics.selection(); setStatus(''); find(view.mode, view.mood); window.scrollTo({ top: 0 }) }}><Shuffle size={19} />{view.mode === 'surprise' ? 'Une autre surprise' : 'Trois autres films'}</Button>
@@ -154,7 +161,7 @@ export function FilmFinder({ film: chosen }: { film?: string }) {
       <div className="film-wait"><MinutonFigure pose="wait" size={150} animated={false} /></div>
       <div className="film-tip"><Eye size={22} aria-hidden="true" /><p><b>Pendant le film, cherche ça</b>{hint}</p></div>
       <Button className="film-main" disabled={busy} onClick={() => void start(view.title, view.film)}>{busy ? <LoaderCircle className="animate-spin" /> : <Play size={20} />}{busy ? 'On ouvre ta séance…' : 'C’est parti'}</Button>
-      {view.film && shelf.find(([id]) => id === view.film!.id)?.[1] !== 'want' && <button type="button" className="scroll-text-button" disabled={busy} onClick={() => { void mark(view.film!.id, 'want').then(() => setStatus('Rangé dans « À voir ».')).catch(() => setError('Ce film n’a pas pu être gardé. Vérifie ta connexion.')) }}><Bookmark size={17} aria-hidden="true" />Pour plus tard</button>}
+      {view.film && shelf.find(([id]) => id === view.film!.id)?.[1] !== 'want' && <button type="button" className="scroll-text-button" disabled={busy} onClick={() => { void mark(view.film!.id, 'want').then(() => setStatus('Rangé dans « Pour plus tard ».')).catch(() => setError('Ce film n’a pas pu être gardé. Vérifie ta connexion.')) }}><Bookmark size={17} aria-hidden="true" />Pour plus tard</button>}
       {status && <p className="film-status" role="status">{status}</p>}
       <p className="film-note">Prépare ton film, puis lance le temps. Une séance rapporte 60 minutons au maximum.</p>
     </>}

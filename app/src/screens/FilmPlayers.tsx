@@ -47,11 +47,11 @@ export function FilmPlayers() {
     : result.total === 1 ? 'Première réaction : la tienne.' : same === 0 ? 'Personne d’autre n’a répondu comme toi.' : same === 1 ? 'Un autre joueur a répondu comme toi.' : `${same} autres joueurs ont répondu comme toi.`
   const last = filmTask([...(posts ?? [])].reverse().find((item) => item.kind === 'guess')?.activityId ?? 'film-5-mal-raconte')!
 
-  return <Screen className="scroll-flow carnet-page film-finder">
-    <header className="scroll-flow-header"><button type="button" className="scroll-back" onClick={back} aria-label="Retour"><ArrowLeft size={23} /></button>{posts && posts.length > 0 && <span className="film-progress" role="img" aria-label={`Réponse ${Math.min(index + 1, posts.length)} sur ${posts.length}`}>{posts.map((item, i) => <i key={item.id} data-on={i <= index} />)}</span>}</header>
+  return <Screen className="scroll-flow carnet-page film-finder cinema-players">
+    <header className="scroll-flow-header"><button type="button" className="scroll-back" onClick={back} aria-label="Retour"><ArrowLeft size={23} /></button><strong>Les autres joueurs</strong>{posts && posts.length > 0 && <span className="film-progress" role="img" aria-label={`Réponse ${Math.min(index + 1, posts.length)} sur ${posts.length}`}>{posts.map((item, i) => <i key={item.id} data-on={i <= index} />)}</span>}</header>
     {!posts && <p className="film-note" role="status">Minuton cherche des réponses…</p>}
     {post && <>
-      <section className="film-said"><div><span>{filmTask(post.activityId)?.title}</span>{post.fromApp && <small>Écrit par Minuton</small>}</div><p>{post.intro}</p>{post.title && <h1>{post.title}</h1>}
+      <section key={post.id} className="film-said"><div><span>{filmTask(post.activityId)?.title}</span>{post.fromApp && <small>Écrit par Minuton</small>}</div><p>{post.intro}</p>{post.title && <h1>{post.title}</h1>}
         {post.kind !== 'top' && <blockquote data-long={post.lines.reduce((sum, line) => sum + line.text.length, 0) > 150 || undefined}>{post.activityId === 'film-5-cinq-mots' ? post.lines.map((line) => line.text).join(', ') : post.lines.map((line, i) => <p key={i}>{line.label && <b>{line.label}</b>}{line.text}</p>)}</blockquote>}
         {!post.fromApp && <button type="button" aria-label="Signaler ou masquer cette réponse" onClick={() => setAsking(true)}><Flag size={19} aria-hidden="true" /></button>}</section>
       <h2 className="film-question">{post.question}</h2>

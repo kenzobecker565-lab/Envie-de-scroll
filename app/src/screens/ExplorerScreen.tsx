@@ -22,7 +22,7 @@ import './ExplorerScreen.css'
 
 const LABELS:Partial<Record<PassionId,string>>={dessin:'le dessin',ecriture:'l’écriture',piano:'le piano',sport:'le sport',logique:'la logique',francais:'le français',cinema:'les films'}
 const GALLERY_LABELS:Partial<Record<PassionId,string>>={dessin:'mes dessins',ecriture:'mes textes',piano:'mon répertoire',sport:'mes séances',logique:'mes énigmes',francais:'mes pages de français',cinema:'mon carnet de cinéma'}
-const POSES={dessin:'gallery-drawing',ecriture:'gallery-writing',piano:'gallery-piano',sport:'gallery-sport',logique:'gallery-logic',francais:'gallery-reading',cinema:'wait'} as const
+const POSES={dessin:'gallery-drawing',ecriture:'gallery-writing',piano:'gallery-piano',sport:'gallery-sport',logique:'gallery-logic',francais:'gallery-reading',cinema:'gallery-cinema'} as const
 function ExplorerArt({passion,editorial=false}:{passion:PassionId;editorial?:boolean}){return <PassionIllustration passion={passion} variant={editorial?'editorial':'classic'} className="explore-passion-art"/>}
 const PASSION_COPY:Partial<Record<PassionId,{description:string;verb:string}>>={
  dessin:{description:'Donne forme à tes idées.',verb:'Dessiner'},

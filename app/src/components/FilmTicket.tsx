@@ -1,12 +1,10 @@
 /** Un ticket de cinéma par activité film : c'est ce qui remplit le carnet. */
-import { Calendar, Camera, Clapperboard, Cloud, Dice5, Flame, Gift, Globe, Grid3X3, Headphones, Heart, Hourglass, Laugh, Languages, ListOrdered, MessageCircle, Palette, PencilLine, Play, Popcorn, Quote, Scale, Scissors, Send, Shuffle, Sparkles, Star, Swords, Ticket, Trophy, Tv, VolumeX, WandSparkles, type LucideIcon } from 'lucide-react'
-import { filmLines, FREE_FILM_ID, FILM_TASKS, filmTask, type CompletionDTO } from '@scroll-up/shared'
+import { Star } from 'lucide-react'
+import { filmLines, FREE_FILM_ID, filmTask, type CompletionDTO } from '@scroll-up/shared'
 import { creationTitle } from '../lib/gallery.ts'
 import { formatDay } from '../lib/format.ts'
 import './Film.css'
 
-const ICONS: Readonly<Record<string, LucideIcon>> = { laugh: Laugh, 'message-circle': MessageCircle, send: Send, scale: Scale, flame: Flame, heart: Heart, quote: Quote, cloud: Cloud, clapperboard: Clapperboard, gift: Gift, 'list-ordered': ListOrdered, swords: Swords, popcorn: Popcorn, languages: Languages, 'volume-x': VolumeX, calendar: Calendar, headphones: Headphones, play: Play, ticket: Ticket, tv: Tv, hourglass: Hourglass, trophy: Trophy, 'wand-sparkles': WandSparkles, shuffle: Shuffle, scissors: Scissors, sparkles: Sparkles, 'pencil-line': PencilLine, camera: Camera, globe: Globe, 'dice-5': Dice5, palette: Palette, 'grid-3x3': Grid3X3 }
-const TONES = ['#6a30e0', '#b51f3b', '#13707a', '#b34d08', '#35449e', '#8a2f8f'] as const
 /** Des décors de l'app, sans lien avec une œuvre : jamais d'affiche ni d'image de film. */
 const SCENES = ['cinema-culte', 'classiques-anime', 'series', 'ghibli', 'looney', 'pixar', 'marvel', 'comics-autres', 'dc', 'disney', 'evangelion', 'mythologie'] as const
 
@@ -14,12 +12,33 @@ export function CinemaArt({ cell }: { cell: number }) {
   return <i aria-hidden="true" className="cinema-art" style={{ backgroundPosition: (cell % 4) * 100 / 3 + '% ' + Math.floor(cell / 4) * 100 / 3 + '%' }}/>
 }
 
+// Each row of the atlas is keyed by stable activity IDs, independent of title or sorting.
+const artCells = [
+  'film-5-mal-raconte', 'film-5-cinq-mots', 'film-5-sms-au-personnage',
+  'film-5-l-avocat-du-mechant', 'film-5-avis-qui-fache', 'film-5-la-scene-inoubliable',
+  'film-5-la-replique-culte', 'film-5-film-doudou', 'film-5-le-film-de-ta-vie',
+  'film-5-le-bon-conseil', 'film-5-ton-top-5', 'film-5-le-match',
+  'film-5-ta-soiree-cine', 'film-5-une-scene-en-anglais', 'film-5-une-scene-sans-le-son',
+  'film-5-une-scene-d-un-vieux-film', 'film-5-une-musique-de-film', 'film-5-un-generique-de-debut',
+  'film-15-un-petit-film', 'film-15-un-episode-court', 'film-15-le-debut-d-un-film',
+  'film-15-trois-bandes-annonces', 'film-15-les-secrets-du-tournage', 'film-15-change-la-fin',
+  'film-15-la-scene-inventee', 'film-15-invente-la-suite', 'film-15-ta-critique',
+  'film-15-la-photo-de-film', 'film-30-un-court-documentaire', 'film-30-un-premier-episode',
+  'film-30-trois-petits-films', 'film-30-devine-l-episode', 'film-30-l-affiche',
+  'film-30-la-premiere-scene', 'film-30-ta-journee-en-six-dessins',
+]
+
 export function FilmIcon({ activityId }: { activityId: string }) {
-  const index = Math.max(0, FILM_TASKS.findIndex((task) => task.id === activityId)), Icon = ICONS[FILM_TASKS[index]!.icon] ?? Clapperboard
-  const title = filmTask(activityId)?.title ?? ''
-  const art = /match/i.test(title) ? 9 : /top 5/i.test(title) ? 10 : /SMS/i.test(title) ? 11 : undefined
-  if (art !== undefined) return <span className="film-icon"><CinemaArt cell={art}/></span>
-  return <span className="film-icon" aria-hidden="true" style={{ background: TONES[index % TONES.length] }}><Icon size={30} strokeWidth={2} /></span>
+  const index = artCells.indexOf(activityId)
+  const cell = index < 0 ? 35 : index
+  return <span className="film-icon" aria-hidden="true">
+    <i className="cinema-art" style={{
+      width: '100%',
+      backgroundImage: 'url(/art/film-tasks-' + Math.floor(cell / 9) + '.webp)',
+      backgroundSize: '300% 300%',
+      backgroundPosition: (cell % 3) * 50 + '% ' + (Math.floor(cell / 3) % 3) * 50 + '%',
+    }}/>
+  </span>
 }
 
 export function FilmStars({ rating }: { rating: number }) {

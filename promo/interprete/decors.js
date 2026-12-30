@@ -2,7 +2,7 @@
  * Les décors de « L'interprète ».
  *   plateau   le journal télé : le présentateur, et Élodie dans sa bulle
  *   gros      Élodie de près : ses mains, et ce qu'elles disent
- *   chambre   Zoé devant la télé, la porte aux trois verrous, la fenêtre
+ *   chambre   Romy devant la télé, la porte aux trois verrous, la fenêtre
  *   dehors    la maison la nuit : la fenêtre, le camion de déménagement
  *   puis les plans du duel (fenêtre 1120 × 720, centrée sur 0, 0)
  */
@@ -138,7 +138,7 @@ export function gros(p) {
   } }
 }
 
-/** La chambre de Zoé. verrou : 0…1 par verrou ; fen : la fenêtre s'ouvre. */
+/** La chambre de Romy. verrou : 0…1 par verrou ; fen : la fenêtre s'ouvre. */
 export function chambre(p) {
   const g = svg('g', {}, p)
   box(g, -900, -600, 3600, 2060, lg([[0, '#4a3ac0'], [0.6, '#7a5ae0'], [1, '#a884f0']])); for (let k = 0; k < 16; k++) for (let j = 0; j < 7; j++) svg('circle', { cx: -800 + k * 220 + (j % 2) * 110, cy: 160 + j * 190, r: 13, fill: '#ffe27a', opacity: 0.35 }, g)

@@ -1,7 +1,7 @@
 /**
  * « Affaire Classée ? » — L'interprète (1080 × 1920, 60 images/s).
  *   Au journal télé, en direct, Élodie ne traduit pas l'alerte : elle parle à
- *   Zoé, enfermée chez elle. Neuf secondes. Un bébé a bu l'eau.
+ *   Romy, enfermée chez elle. Neuf secondes. Un bébé a bu l'eau.
  */
 import { clamp, ease, lerp } from '../engine.js'
 import { svg } from './kit.js'
@@ -14,9 +14,9 @@ window.__promo = await jouer(({ S, E, Wd, SEC, gOuv, FF }) => {
   const V = { pla: plateau(calque()), gro: gros(calque()), cha: chambre(calque()) }
   /** Une seule vue à la fois. */
   const voir = (nom) => { for (const [k, v] of Object.entries(V)) v.g.parentNode.setAttribute('display', k === nom ? 'inline' : 'none') }
-  const T = { fem: Wd('01', 'cette'), sourds: Wd('01', 'sourds'), soir: Wd('01', 'ce', 1), dir: Wd('01', 'direct'), autre: Wd('01', 'tout'), zoe: Wd('02', 'zoe'), ouvre: Wd('02', 'ouvre'), arr: Wd('02', 'jarrive'), neuf: Wd('02', 'zoe', 1), sourde: Wd('02', 'sourde'), bp: Wd('02', 'son'), enf: Wd('02', 'lenfermait'), tele: Wd('02', 'avec', 1) }
+  const T = { fem: Wd('01', 'cette'), sourds: Wd('01', 'sourds'), soir: Wd('01', 'ce', 1), dir: Wd('01', 'direct'), autre: Wd('01', 'tout'), zoe: Wd('02', 'romy'), ouvre: Wd('02', 'ouvre'), arr: Wd('02', 'jarrive'), neuf: Wd('02', 'romy', 1), sourde: Wd('02', 'sourde'), bp: Wd('02', 'son'), enf: Wd('02', 'lenfermait'), tele: Wd('02', 'avec', 1) }
   const verrou = [T.enf - 0.05, T.enf + 0.27, T.enf + 0.59]
-  V.gro.mots([[T.zoe, 'ZOÉ', 170, '#2456d8'], [T.ouvre, 'OUVRE TA FENÊTRE', 78, '#8a3ae0'], [T.arr, 'J’ARRIVE', 140, '#e5344e']])
+  V.gro.mots([[T.zoe, 'ROMY', 170, '#2456d8'], [T.ouvre, 'OUVRE TA FENÊTRE', 78, '#8a3ae0'], [T.arr, 'J’ARRIVE', 140, '#e5344e']])
   /** Le plateau (04) et la maison (11, 13) en plein écran, au tribunal. */
   const scPlateau = (p) => { const q = plateau(p); return { g: p, update(t) {
     const a = Wd('04', 'alerte'); const non = Wd('04', 'elle', 1)
@@ -48,13 +48,13 @@ window.__promo = await jouer(({ S, E, Wd, SEC, gOuv, FF }) => {
     fin: { titre: ['toi', 'TU ES LE JURÉ', 116], tags: [['coupable', 0, 'COUPABLE', 'vote red', 434, -3], ['coupable', 1, 'NON COUPABLE', 'vote blue', 628, 2]] },
     cartons: [
       [[[0, 'TU ES LE JURÉ', 'pill', 96], [T.fem - 0.1, 'L’INTERPRÈTE', 'white', 96], [T.soir - 0.1, 'EN DIRECT', 'pill', 104], [T.autre - 0.1, 'ELLE DIT AUTRE CHOSE', 'stamp', 66]], SEC.accueil.t1 - 0.05],
-      [[[S('02') + 0.05, 'AVEC SES MAINS', 'pill', 84], [T.zoe - 0.05, 'MESSAGE SECRET', 'stamp', 82], [T.neuf - 0.05, 'ZOÉ, 9 ANS', 'pill', 100], [T.sourde - 0.05, 'ELLE EST SOURDE', 'white', 84], [T.enf - 0.1, 'ENFERMÉE', 'stamp', 112], [T.tele - 0.05, 'JUSTE UNE TÉLÉ', 'pill', 84]], SEC.ecran.t1 - 0.1],
+      [[[S('02') + 0.05, 'AVEC SES MAINS', 'pill', 84], [T.zoe - 0.05, 'MESSAGE SECRET', 'stamp', 82], [T.neuf - 0.05, 'ROMY, 9 ANS', 'pill', 100], [T.sourde - 0.05, 'ELLE EST SOURDE', 'white', 84], [T.enf - 0.1, 'ENFERMÉE', 'stamp', 112], [T.tele - 0.05, 'JUSTE UNE TÉLÉ', 'pill', 84]], SEC.ecran.t1 - 0.1],
     ],
     duel: {
       '04': [[null, 'CE SOIR-LÀ', 'pill', 96], ['alerte', 'UNE ALERTE', 'stamp', 104], ['empoisonnee', 'EAU EMPOISONNÉE', 'white', 78], [['elle', 1], 'PAS TRADUITE', 'stamp', 92]],
       '05': [[null, '9 SECONDES', 'stamp', 100], ['douze', 'EN 12 ANS', 'pill', 96], ['seule', 'LA SEULE FOIS', 'white', 92]],
       '06': [[null, 'JUSTINE, SOURDE', 'pill', 80], ['biberon', 'LE BIBERON', 'white', 98], ['bebe', 'SON BÉBÉ', 'pill', 104], ['vie', 'À VIE', 'stamp', 130]],
-      '07': [[null, 'ET ZOÉ ?', 'pill', 104], ['mangeait', 'ELLE NE MANGE PLUS', 'stamp', 70], ['porte', 'ENFERMÉE À CLÉ', 'white', 82]],
+      '07': [[null, 'ET ROMY ?', 'pill', 104], ['mangeait', 'ELLE NE MANGE PLUS', 'stamp', 70], ['porte', 'ENFERMÉE À CLÉ', 'white', 82]],
       '08': [[null, 'ET LA POLICE ?', 'stamp', 88]],
       '09': [[null, 'ELLE A APPELÉ', 'pill', 86], ['repondu', 'IL MENT', 'stamp', 120], ['repartie', 'ILS REPARTENT', 'white', 84]],
       10: [[null, 'JUSTE APRÈS ?', 'pill', 88], [['elle', 1], 'ELLE A CHOISI', 'stamp', 88]],
@@ -71,7 +71,7 @@ window.__promo = await jouer(({ S, E, Wd, SEC, gOuv, FF }) => {
       '06': [[S('06') - 0.1, 'biberon'], [Wd('06', 'son') - 0.1, 'bebe']], '07': [[S('07') - 0.1, 'riz'], [Wd('07', 'derriere') - 0.1, 'porte', FF]], '08': [[S('08') - 0.1, 'appel']], '09': [[S('09') - 0.1, 'tante']], 10: [[S('10') - 0.1, 'bande']],
       11: [[S('11') - 0.1, 'mire'], [Wd('11', 'camion') - 0.45, 'maison', FF, [Wd('11', 'camion') - 0.3, E('11') + 1], FF]],
       12: [[S('12') - 0.1, 'bebe'], [Wd('12', 'requiers') - 0.12, 'peine']],
-      13: [[S('13') - 0.1, 'maison', FF, [S('13') + 0.15, Wd('13', 'zoe') - 0.35], FF], [Wd('13', 'pesait') - 0.25, 'poids'], [Wd('13', 'neuf') - 0.1, 'calin']],
+      13: [[S('13') - 0.1, 'maison', FF, [S('13') + 0.15, Wd('13', 'romy') - 0.35], FF], [Wd('13', 'pesait') - 0.25, 'poids'], [Wd('13', 'neuf') - 0.1, 'calin']],
     },
     TABARGS: {
       plateau: () => [], maison: (t, id) => [id], porte: () => [],
@@ -80,7 +80,7 @@ window.__promo = await jouer(({ S, E, Wd, SEC, gOuv, FF }) => {
       bebe: (t, id) => [id === '12' ? { a: 1e9, b: Wd('12', 'toute') } : { a: Wd('06', 'reins') - 0.1, b: Wd('06', 'vie') - 0.05 }],
       riz: () => [{ a: S('07') - 0.1, b: Wd('07', 'bol') }],
       appel: () => [{}],
-      tante: () => [{ a: Wd('09', 'deux') - 0.05, b: Wd('09', 'zoe') - 0.1, c: Wd('09', 'repartie') - 0.15 }],
+      tante: () => [{ a: Wd('09', 'deux') - 0.05, b: Wd('09', 'romy') - 0.1, c: Wd('09', 'repartie') - 0.15 }],
       bande: () => [{ t0: S('10'), a: Wd('10', 'juste') - 0.1, b: Wd('10', 'elle', 1) }],
       mire: () => [{}],
       peine: () => [{ a: Wd('12', 'un', 1) - 0.05 }],

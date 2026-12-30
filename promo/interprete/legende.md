@@ -8,4 +8,4 @@ Affaire fictive, inspirée de situations réelles.
 
 **Commentaire épinglé**
 
-Zoé ou le bébé de Justine : à sa place, tu signes quoi pendant ces 9 secondes ? Je compte les votes demain.
+Romy ou le bébé de Justine : à sa place, tu signes quoi pendant ces 9 secondes ? Je compte les votes demain.

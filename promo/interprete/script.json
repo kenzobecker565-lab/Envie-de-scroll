@@ -14,7 +14,7 @@
     {
       "id": "02-mains",
       "who": "narrateur",
-      "text": "Avec ses mains, elle a dit : Zoé, ouvre ta fenêtre, j'arrive. Zoé a neuf ans. Elle est sourde. Son beau-père l'enfermait depuis trois semaines, avec une télé."
+      "text": "Avec ses mains, elle a dit : Romy, ouvre ta fenêtre, j'arrive. Romy a neuf ans. Elle est sourde. Son beau-père l'enfermait depuis trois semaines, avec une télé."
     },
     {
       "id": "03-elodie",
@@ -40,7 +40,7 @@
     {
       "id": "07-riz",
       "who": "avocate",
-      "text": "C'est terrible. Mais Zoé, elle, ne mangeait plus. Un bol de riz par jour, derrière une porte fermée à clé."
+      "text": "C'est terrible. Mais Romy, elle, ne mangeait plus. Un bol de riz par jour, derrière une porte fermée à clé."
     },
     {
       "id": "08-police",
@@ -51,7 +51,7 @@
     {
       "id": "09-tante",
       "who": "avocate",
-      "text": "Elle a appelé. Deux fois. Le beau-père a répondu : Zoé est chez sa tante. Et la police est repartie.",
+      "text": "Elle a appelé. Deux fois. Le beau-père a répondu : Romy est chez sa tante. Et la police est repartie.",
       "gap": 0.15
     },
     {
@@ -72,7 +72,7 @@
     {
       "id": "13-kilos",
       "who": "avocate",
-      "text": "Cette nuit-là, la fenêtre s'est ouverte. Zoé pesait dix-huit kilos. Neuf secondes, c'était sa dernière chance."
+      "text": "Cette nuit-là, la fenêtre s'est ouverte. Romy pesait dix-huit kilos. Neuf secondes, c'était sa dernière chance."
     },
     {
       "id": "14-jury",

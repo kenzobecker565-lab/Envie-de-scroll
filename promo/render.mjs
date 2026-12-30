@@ -86,6 +86,7 @@ const ADS = {
   vol: { page: 'promo/vol/index.html', audio: './vol/audio.mjs', build: 'build/vol', out: 'vol.mp4' },
   grue: { page: 'promo/grue/index.html', audio: './grue/audio.mjs', build: 'build/grue', out: 'grue.mp4' },
   barrage: { page: 'promo/barrage/index.html', audio: './barrage/audio.mjs', build: 'build/barrage', out: 'barrage.mp4' },
+  interprete: { page: 'promo/interprete/index.html', audio: './interprete/audio.mjs', build: 'build/interprete', out: 'interprete.mp4' },
   'sonnette-1': { page: 'promo/sonnette-1/index.html', audio: './sonnette-1/audio.mjs', build: 'build/sonnette-1', out: 'sonnette-1.mp4' },
   'sonnette-2': { page: 'promo/sonnette-2/index.html', audio: './sonnette-2/audio.mjs', build: 'build/sonnette-2', out: 'sonnette-2.mp4' },
   'sonnette-3': { page: 'promo/sonnette-3/index.html', audio: './sonnette-3/audio.mjs', build: 'build/sonnette-3', out: 'sonnette-3.mp4' },

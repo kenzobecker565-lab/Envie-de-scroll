@@ -1,0 +1,1124 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 65.24,
+ "lines": [
+  {
+   "id": "01-enfant",
+   "who": "narrateur",
+   "text": "Un petit garçon de six ans s'est ouvert le bras. La nuit, les urgences de sa ville sont fermées. Alors sa mère a couru chez la vétérinaire.",
+   "start": 0.25,
+   "dur": 5.75,
+   "words": [
+    {
+     "w": "Un",
+     "t": 0.25
+    },
+    {
+     "w": "petit",
+     "t": 0.37
+    },
+    {
+     "w": "garçon",
+     "t": 0.53
+    },
+    {
+     "w": "de",
+     "t": 0.85
+    },
+    {
+     "w": "six",
+     "t": 0.93
+    },
+    {
+     "w": "ans",
+     "t": 1.13
+    },
+    {
+     "w": "s'est",
+     "t": 1.31
+    },
+    {
+     "w": "ouvert",
+     "t": 1.49
+    },
+    {
+     "w": "le",
+     "t": 1.65
+    },
+    {
+     "w": "bras.",
+     "t": 1.83
+    },
+    {
+     "w": "La",
+     "t": 2.23
+    },
+    {
+     "w": "nuit,",
+     "t": 2.31
+    },
+    {
+     "w": "les",
+     "t": 2.79
+    },
+    {
+     "w": "urgences",
+     "t": 2.87
+    },
+    {
+     "w": "de",
+     "t": 3.23
+    },
+    {
+     "w": "sa",
+     "t": 3.29
+    },
+    {
+     "w": "ville",
+     "t": 3.43
+    },
+    {
+     "w": "sont",
+     "t": 3.55
+    },
+    {
+     "w": "fermées.",
+     "t": 3.73
+    },
+    {
+     "w": "Alors",
+     "t": 4.23
+    },
+    {
+     "w": "sa",
+     "t": 4.39
+    },
+    {
+     "w": "mère",
+     "t": 4.63
+    },
+    {
+     "w": "a",
+     "t": 4.79
+    },
+    {
+     "w": "couru",
+     "t": 4.89
+    },
+    {
+     "w": "chez",
+     "t": 5.17
+    },
+    {
+     "w": "la",
+     "t": 5.25
+    },
+    {
+     "w": "vétérinaire.",
+     "t": 5.35
+    }
+   ]
+  },
+  {
+   "id": "02-labrador",
+   "who": "narrateur",
+   "text": "Elle l'a opéré sur la table des chiens. Et dans le dossier, elle a écrit : labrador, vingt-deux kilos.",
+   "start": 6.25,
+   "dur": 4.21,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 6.25
+    },
+    {
+     "w": "l'a",
+     "t": 6.37
+    },
+    {
+     "w": "opéré",
+     "t": 6.49
+    },
+    {
+     "w": "sur",
+     "t": 6.79
+    },
+    {
+     "w": "la",
+     "t": 6.95
+    },
+    {
+     "w": "table",
+     "t": 7.05
+    },
+    {
+     "w": "des",
+     "t": 7.23
+    },
+    {
+     "w": "chiens.",
+     "t": 7.39
+    },
+    {
+     "w": "Et",
+     "t": 7.63
+    },
+    {
+     "w": "dans",
+     "t": 7.85
+    },
+    {
+     "w": "le",
+     "t": 7.95
+    },
+    {
+     "w": "dossier,",
+     "t": 8.01
+    },
+    {
+     "w": "elle",
+     "t": 8.37
+    },
+    {
+     "w": "a",
+     "t": 8.53
+    },
+    {
+     "w": "écrit :",
+     "t": 8.61
+    },
+    {
+     "w": "labrador,",
+     "t": 9.078
+    },
+    {
+     "w": "vingt-deux",
+     "t": 9.546
+    },
+    {
+     "w": "kilos.",
+     "t": 10.014
+    }
+   ]
+  },
+  {
+   "id": "03-elsa",
+   "who": "narrateur",
+   "text": "Elle s'appelle Elsa. Quarante et un ans. Vétérinaire depuis quinze ans. Jugée pour exercice illégal de la médecine, elle risque deux ans de prison.",
+   "start": 10.71,
+   "dur": 5.96,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.71
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.9
+    },
+    {
+     "w": "Elsa.",
+     "t": 11.09
+    },
+    {
+     "w": "Quarante",
+     "t": 11.295
+    },
+    {
+     "w": "et",
+     "t": 11.5
+    },
+    {
+     "w": "un",
+     "t": 11.705
+    },
+    {
+     "w": "ans.",
+     "t": 11.91
+    },
+    {
+     "w": "Vétérinaire",
+     "t": 12.33
+    },
+    {
+     "w": "depuis",
+     "t": 12.71
+    },
+    {
+     "w": "quinze",
+     "t": 12.97
+    },
+    {
+     "w": "ans.",
+     "t": 13.23
+    },
+    {
+     "w": "Jugée",
+     "t": 13.51
+    },
+    {
+     "w": "pour",
+     "t": 13.79
+    },
+    {
+     "w": "exercice",
+     "t": 13.93
+    },
+    {
+     "w": "illégal",
+     "t": 14.37
+    },
+    {
+     "w": "de",
+     "t": 14.71
+    },
+    {
+     "w": "la",
+     "t": 14.79
+    },
+    {
+     "w": "médecine,",
+     "t": 14.87
+    },
+    {
+     "w": "elle",
+     "t": 15.45
+    },
+    {
+     "w": "risque",
+     "t": 15.53
+    },
+    {
+     "w": "deux",
+     "t": 15.8
+    },
+    {
+     "w": "ans",
+     "t": 16.07
+    },
+    {
+     "w": "de",
+     "t": 16.17
+    },
+    {
+     "w": "prison.",
+     "t": 16.23
+    }
+   ]
+  },
+  {
+   "id": "04-chien",
+   "who": "procureur",
+   "text": "Elle a déclaré un enfant comme un chien. Pour cacher qu'elle n'avait pas le droit de l'opérer.",
+   "start": 16.92,
+   "dur": 3.4,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 16.92
+    },
+    {
+     "w": "a",
+     "t": 17.04
+    },
+    {
+     "w": "déclaré",
+     "t": 17.1
+    },
+    {
+     "w": "un",
+     "t": 17.48
+    },
+    {
+     "w": "enfant",
+     "t": 17.58
+    },
+    {
+     "w": "comme",
+     "t": 17.86
+    },
+    {
+     "w": "un",
+     "t": 18.06
+    },
+    {
+     "w": "chien.",
+     "t": 18.2
+    },
+    {
+     "w": "Pour",
+     "t": 18.44
+    },
+    {
+     "w": "cacher",
+     "t": 18.68
+    },
+    {
+     "w": "qu'elle",
+     "t": 18.907
+    },
+    {
+     "w": "n'avait",
+     "t": 19.133
+    },
+    {
+     "w": "pas",
+     "t": 19.36
+    },
+    {
+     "w": "le",
+     "t": 19.52
+    },
+    {
+     "w": "droit",
+     "t": 19.58
+    },
+    {
+     "w": "de",
+     "t": 19.74
+    },
+    {
+     "w": "l'opérer.",
+     "t": 20.054
+    }
+   ]
+  },
+  {
+   "id": "05-armoire",
+   "who": "avocate",
+   "text": "Pour ouvrir l'armoire ! Sans nom d'animal, impossible de prendre l'anesthésiant.",
+   "start": 20.57,
+   "dur": 3.66,
+   "words": [
+    {
+     "w": "Pour",
+     "t": 20.57
+    },
+    {
+     "w": "ouvrir",
+     "t": 20.73
+    },
+    {
+     "w": "l'armoire !",
+     "t": 21.24
+    },
+    {
+     "w": "Sans",
+     "t": 21.75
+    },
+    {
+     "w": "nom",
+     "t": 21.97
+    },
+    {
+     "w": "d'animal,",
+     "t": 22.3
+    },
+    {
+     "w": "impossible",
+     "t": 22.63
+    },
+    {
+     "w": "de",
+     "t": 23.07
+    },
+    {
+     "w": "prendre",
+     "t": 23.33
+    },
+    {
+     "w": "l'anesthésiant.",
+     "t": 23.801
+    }
+   ]
+  },
+  {
+   "id": "06-oslo",
+   "who": "procureur",
+   "text": "Ce soir-là, elle devait opérer Oslo. Le chien guide de Julie Morel, qui est aveugle. Il est mort dans la salle d'attente.",
+   "start": 24.48,
+   "dur": 5.0,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 24.48
+    },
+    {
+     "w": "soir-là,",
+     "t": 24.84
+    },
+    {
+     "w": "elle",
+     "t": 25.2
+    },
+    {
+     "w": "devait",
+     "t": 25.28
+    },
+    {
+     "w": "opérer",
+     "t": 25.5
+    },
+    {
+     "w": "Oslo.",
+     "t": 25.76
+    },
+    {
+     "w": "Le",
+     "t": 26.26
+    },
+    {
+     "w": "chien",
+     "t": 26.36
+    },
+    {
+     "w": "guide",
+     "t": 26.56
+    },
+    {
+     "w": "de",
+     "t": 26.76
+    },
+    {
+     "w": "Julie",
+     "t": 26.88
+    },
+    {
+     "w": "Morel,",
+     "t": 27.06
+    },
+    {
+     "w": "qui",
+     "t": 27.68
+    },
+    {
+     "w": "est",
+     "t": 27.68
+    },
+    {
+     "w": "aveugle.",
+     "t": 27.8
+    },
+    {
+     "w": "Il",
+     "t": 28.26
+    },
+    {
+     "w": "est",
+     "t": 28.34
+    },
+    {
+     "w": "mort",
+     "t": 28.42
+    },
+    {
+     "w": "dans",
+     "t": 28.56
+    },
+    {
+     "w": "la",
+     "t": 28.7
+    },
+    {
+     "w": "salle",
+     "t": 28.8
+    },
+    {
+     "w": "d'attente.",
+     "t": 29.144
+    }
+   ]
+  },
+  {
+   "id": "07-mains",
+   "who": "avocate",
+   "text": "Elle avait deux mains. Un chien, et un enfant de six ans. Vous auriez pris lequel ?",
+   "start": 29.93,
+   "dur": 3.21,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 29.93
+    },
+    {
+     "w": "avait",
+     "t": 30.05
+    },
+    {
+     "w": "deux",
+     "t": 30.21
+    },
+    {
+     "w": "mains.",
+     "t": 30.39
+    },
+    {
+     "w": "Un",
+     "t": 30.73
+    },
+    {
+     "w": "chien,",
+     "t": 30.83
+    },
+    {
+     "w": "et",
+     "t": 31.13
+    },
+    {
+     "w": "un",
+     "t": 31.39
+    },
+    {
+     "w": "enfant",
+     "t": 31.49
+    },
+    {
+     "w": "de",
+     "t": 31.67
+    },
+    {
+     "w": "six",
+     "t": 31.79
+    },
+    {
+     "w": "ans.",
+     "t": 31.97
+    },
+    {
+     "w": "Vous",
+     "t": 32.21
+    },
+    {
+     "w": "auriez",
+     "t": 32.29
+    },
+    {
+     "w": "pris",
+     "t": 32.47
+    },
+    {
+     "w": "lequel ?",
+     "t": 32.59
+    }
+   ]
+  },
+  {
+   "id": "08-attente",
+   "who": "procureur",
+   "text": "Sans Oslo, Julie Morel ne sort plus seule. Un nouveau chien guide, c'est deux ans d'attente.",
+   "start": 33.39,
+   "dur": 4.276,
+   "words": [
+    {
+     "w": "Sans",
+     "t": 33.39
+    },
+    {
+     "w": "Oslo,",
+     "t": 33.57
+    },
+    {
+     "w": "Julie",
+     "t": 34.13
+    },
+    {
+     "w": "Morel",
+     "t": 34.37
+    },
+    {
+     "w": "ne",
+     "t": 34.67
+    },
+    {
+     "w": "sort",
+     "t": 34.79
+    },
+    {
+     "w": "plus",
+     "t": 34.91
+    },
+    {
+     "w": "seule.",
+     "t": 35.24
+    },
+    {
+     "w": "Un",
+     "t": 35.57
+    },
+    {
+     "w": "nouveau",
+     "t": 35.67
+    },
+    {
+     "w": "chien",
+     "t": 35.85
+    },
+    {
+     "w": "guide,",
+     "t": 36.11
+    },
+    {
+     "w": "c'est",
+     "t": 36.44
+    },
+    {
+     "w": "deux",
+     "t": 36.77
+    },
+    {
+     "w": "ans",
+     "t": 36.97
+    },
+    {
+     "w": "d'attente.",
+     "t": 37.318
+    }
+   ]
+  },
+  {
+   "id": "09-route",
+   "who": "avocate",
+   "text": "Et les urgences les plus proches ? Une heure dix de route. Le petit tenait vingt minutes.",
+   "start": 37.916,
+   "dur": 3.18,
+   "words": [
+    {
+     "w": "Et",
+     "t": 37.916
+    },
+    {
+     "w": "les",
+     "t": 37.996
+    },
+    {
+     "w": "urgences",
+     "t": 38.116
+    },
+    {
+     "w": "les",
+     "t": 38.416
+    },
+    {
+     "w": "plus",
+     "t": 38.496
+    },
+    {
+     "w": "proches ?",
+     "t": 38.556
+    },
+    {
+     "w": "Une",
+     "t": 39.016
+    },
+    {
+     "w": "heure",
+     "t": 39.136
+    },
+    {
+     "w": "dix",
+     "t": 39.236
+    },
+    {
+     "w": "de",
+     "t": 39.396
+    },
+    {
+     "w": "route.",
+     "t": 39.476
+    },
+    {
+     "w": "Le",
+     "t": 39.936
+    },
+    {
+     "w": "petit",
+     "t": 39.996
+    },
+    {
+     "w": "tenait",
+     "t": 40.216
+    },
+    {
+     "w": "vingt",
+     "t": 40.406
+    },
+    {
+     "w": "minutes.",
+     "t": 40.596
+    }
+   ]
+  },
+  {
+   "id": "10-appel",
+   "who": "procureur",
+   "text": "Elle n'a même pas appelé les secours. Pas un appel. J'ai ses relevés.",
+   "start": 41.346,
+   "dur": 3.07,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 41.346
+    },
+    {
+     "w": "n'a",
+     "t": 41.476
+    },
+    {
+     "w": "même",
+     "t": 41.606
+    },
+    {
+     "w": "pas",
+     "t": 41.826
+    },
+    {
+     "w": "appelé",
+     "t": 42.086
+    },
+    {
+     "w": "les",
+     "t": 42.346
+    },
+    {
+     "w": "secours.",
+     "t": 42.446
+    },
+    {
+     "w": "Pas",
+     "t": 42.826
+    },
+    {
+     "w": "un",
+     "t": 42.946
+    },
+    {
+     "w": "appel.",
+     "t": 43.206
+    },
+    {
+     "w": "J'ai",
+     "t": 43.526
+    },
+    {
+     "w": "ses",
+     "t": 43.846
+    },
+    {
+     "w": "relevés.",
+     "t": 44.165
+    }
+   ]
+  },
+  {
+   "id": "11-mere",
+   "who": "avocate",
+   "text": "C'est la mère qui les a appelés. Ils ont mis cinquante minutes. Le bras était déjà recousu.",
+   "start": 44.666,
+   "dur": 3.41,
+   "words": [
+    {
+     "w": "C'est",
+     "t": 44.756
+    },
+    {
+     "w": "la",
+     "t": 44.846
+    },
+    {
+     "w": "mère",
+     "t": 44.926
+    },
+    {
+     "w": "qui",
+     "t": 45.066
+    },
+    {
+     "w": "les",
+     "t": 45.226
+    },
+    {
+     "w": "a",
+     "t": 45.306
+    },
+    {
+     "w": "appelés.",
+     "t": 45.446
+    },
+    {
+     "w": "Ils",
+     "t": 45.786
+    },
+    {
+     "w": "ont",
+     "t": 45.846
+    },
+    {
+     "w": "mis",
+     "t": 45.986
+    },
+    {
+     "w": "cinquante",
+     "t": 46.176
+    },
+    {
+     "w": "minutes.",
+     "t": 46.366
+    },
+    {
+     "w": "Le",
+     "t": 46.946
+    },
+    {
+     "w": "bras",
+     "t": 47.026
+    },
+    {
+     "w": "était",
+     "t": 47.186
+    },
+    {
+     "w": "déjà",
+     "t": 47.326
+    },
+    {
+     "w": "recousu.",
+     "t": 47.566
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Elle soigne des chiens, pas des enfants. Je requiers un an avec sursis, et l'interdiction d'exercer.",
+   "start": 48.326,
+   "dur": 4.08,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 48.439
+    },
+    {
+     "w": "soigne",
+     "t": 48.553
+    },
+    {
+     "w": "des",
+     "t": 48.666
+    },
+    {
+     "w": "chiens,",
+     "t": 48.786
+    },
+    {
+     "w": "pas",
+     "t": 49.186
+    },
+    {
+     "w": "des",
+     "t": 49.266
+    },
+    {
+     "w": "enfants.",
+     "t": 49.426
+    },
+    {
+     "w": "Je",
+     "t": 49.826
+    },
+    {
+     "w": "requiers",
+     "t": 50.056
+    },
+    {
+     "w": "un",
+     "t": 50.286
+    },
+    {
+     "w": "an",
+     "t": 50.466
+    },
+    {
+     "w": "avec",
+     "t": 50.626
+    },
+    {
+     "w": "sursis,",
+     "t": 50.746
+    },
+    {
+     "w": "et",
+     "t": 51.146
+    },
+    {
+     "w": "l'interdiction",
+     "t": 51.58
+    },
+    {
+     "w": "d'exercer.",
+     "t": 52.015
+    }
+   ]
+  },
+  {
+   "id": "13-kilos",
+   "who": "avocate",
+   "text": "Vingt-deux kilos. C'est le poids d'un labrador. C'est aussi le poids de Sacha. Et il est vivant.",
+   "start": 52.656,
+   "dur": 3.61,
+   "words": [
+    {
+     "w": "Vingt-deux",
+     "t": 52.816
+    },
+    {
+     "w": "kilos.",
+     "t": 52.976
+    },
+    {
+     "w": "C'est",
+     "t": 53.296
+    },
+    {
+     "w": "le",
+     "t": 53.616
+    },
+    {
+     "w": "poids",
+     "t": 53.676
+    },
+    {
+     "w": "d'un",
+     "t": 53.816
+    },
+    {
+     "w": "labrador.",
+     "t": 53.956
+    },
+    {
+     "w": "C'est",
+     "t": 54.286
+    },
+    {
+     "w": "aussi",
+     "t": 54.616
+    },
+    {
+     "w": "le",
+     "t": 54.796
+    },
+    {
+     "w": "poids",
+     "t": 54.896
+    },
+    {
+     "w": "de",
+     "t": 55.076
+    },
+    {
+     "w": "Sacha.",
+     "t": 55.116
+    },
+    {
+     "w": "Et",
+     "t": 55.476
+    },
+    {
+     "w": "il",
+     "t": 55.616
+    },
+    {
+     "w": "est",
+     "t": 55.736
+    },
+    {
+     "w": "vivant.",
+     "t": 55.836
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 56.916,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 56.916
+    },
+    {
+     "w": "es",
+     "t": 57.056
+    },
+    {
+     "w": "le",
+     "t": 57.136
+    },
+    {
+     "w": "juré.",
+     "t": 57.216
+    },
+    {
+     "w": "Coupable…",
+     "t": 57.656
+    },
+    {
+     "w": "ou",
+     "t": 57.976
+    },
+    {
+     "w": "non",
+     "t": 58.336
+    },
+    {
+     "w": "coupable ?",
+     "t": 58.516
+    },
+    {
+     "w": "Écris",
+     "t": 59.136
+    },
+    {
+     "w": "ton",
+     "t": 59.316
+    },
+    {
+     "w": "verdict",
+     "t": 59.396
+    },
+    {
+     "w": "en",
+     "t": 59.616
+    },
+    {
+     "w": "commentaire,",
+     "t": 59.776
+    },
+    {
+     "w": "et",
+     "t": 60.276
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 60.626
+    },
+    {
+     "w": "le",
+     "t": 60.976
+    },
+    {
+     "w": "verdict",
+     "t": 61.016
+    },
+    {
+     "w": "tombe",
+     "t": 61.296
+    },
+    {
+     "w": "demain.",
+     "t": 61.696
+    }
+   ]
+  }
+ ]
+}

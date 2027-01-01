@@ -1,0 +1,1284 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 71.17,
+ "lines": [
+  {
+   "id": "01-boites",
+   "who": "narrateur",
+   "text": "Pendant onze mois, une employée de supermarché a donné trois cent neuf boîtes de lait infantile. Elle les perçait avant.",
+   "start": 0.25,
+   "dur": 5.247,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "onze",
+     "t": 0.48
+    },
+    {
+     "w": "mois,",
+     "t": 0.73
+    },
+    {
+     "w": "une",
+     "t": 1.21
+    },
+    {
+     "w": "employée",
+     "t": 1.31
+    },
+    {
+     "w": "de",
+     "t": 1.65
+    },
+    {
+     "w": "supermarché",
+     "t": 1.71
+    },
+    {
+     "w": "a",
+     "t": 2.35
+    },
+    {
+     "w": "donné",
+     "t": 2.41
+    },
+    {
+     "w": "trois",
+     "t": 2.64
+    },
+    {
+     "w": "cent",
+     "t": 2.87
+    },
+    {
+     "w": "neuf",
+     "t": 3.1
+    },
+    {
+     "w": "boîtes",
+     "t": 3.33
+    },
+    {
+     "w": "de",
+     "t": 3.65
+    },
+    {
+     "w": "lait",
+     "t": 3.75
+    },
+    {
+     "w": "infantile.",
+     "t": 3.89
+    },
+    {
+     "w": "Elle",
+     "t": 4.51
+    },
+    {
+     "w": "les",
+     "t": 4.703
+    },
+    {
+     "w": "perçait",
+     "t": 4.897
+    },
+    {
+     "w": "avant.",
+     "t": 5.09
+    }
+   ]
+  },
+  {
+   "id": "02-epingle",
+   "who": "narrateur",
+   "text": "Une épingle dans le couvercle. Une boîte percée, c'est de la casse. Et la casse, on la jette. Sur les bons, toujours le même mot : percée.",
+   "start": 5.747,
+   "dur": 5.2,
+   "words": [
+    {
+     "w": "Une",
+     "t": 5.747
+    },
+    {
+     "w": "épingle",
+     "t": 5.887
+    },
+    {
+     "w": "dans",
+     "t": 6.187
+    },
+    {
+     "w": "le",
+     "t": 6.287
+    },
+    {
+     "w": "couvercle.",
+     "t": 6.307
+    },
+    {
+     "w": "Une",
+     "t": 6.827
+    },
+    {
+     "w": "boîte",
+     "t": 6.927
+    },
+    {
+     "w": "percée,",
+     "t": 7.127
+    },
+    {
+     "w": "c'est",
+     "t": 7.407
+    },
+    {
+     "w": "de",
+     "t": 7.687
+    },
+    {
+     "w": "la",
+     "t": 7.727
+    },
+    {
+     "w": "casse.",
+     "t": 7.787
+    },
+    {
+     "w": "Et",
+     "t": 8.207
+    },
+    {
+     "w": "la",
+     "t": 8.247
+    },
+    {
+     "w": "casse,",
+     "t": 8.327
+    },
+    {
+     "w": "on",
+     "t": 8.707
+    },
+    {
+     "w": "la",
+     "t": 8.787
+    },
+    {
+     "w": "jette.",
+     "t": 8.887
+    },
+    {
+     "w": "Sur",
+     "t": 9.227
+    },
+    {
+     "w": "les",
+     "t": 9.367
+    },
+    {
+     "w": "bons,",
+     "t": 9.487
+    },
+    {
+     "w": "toujours",
+     "t": 9.787
+    },
+    {
+     "w": "le",
+     "t": 9.987
+    },
+    {
+     "w": "même",
+     "t": 10.147
+    },
+    {
+     "w": "mot :",
+     "t": 10.287
+    },
+    {
+     "w": "percée.",
+     "t": 10.527
+    }
+   ]
+  },
+  {
+   "id": "03-josiane",
+   "who": "narrateur",
+   "text": "Elle s'appelle Josiane. Cinquante-huit ans. Vingt et un ans au même rayon. Aujourd'hui, elle risque cinq ans de prison.",
+   "start": 11.197,
+   "dur": 4.89,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.197
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.387
+    },
+    {
+     "w": "Josiane.",
+     "t": 11.577
+    },
+    {
+     "w": "Cinquante-huit",
+     "t": 12.087
+    },
+    {
+     "w": "ans.",
+     "t": 12.597
+    },
+    {
+     "w": "Vingt",
+     "t": 12.752
+    },
+    {
+     "w": "et",
+     "t": 12.907
+    },
+    {
+     "w": "un",
+     "t": 13.062
+    },
+    {
+     "w": "ans",
+     "t": 13.217
+    },
+    {
+     "w": "au",
+     "t": 13.517
+    },
+    {
+     "w": "même",
+     "t": 13.677
+    },
+    {
+     "w": "rayon.",
+     "t": 13.817
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 14.337
+    },
+    {
+     "w": "elle",
+     "t": 14.857
+    },
+    {
+     "w": "risque",
+     "t": 14.937
+    },
+    {
+     "w": "cinq",
+     "t": 15.207
+    },
+    {
+     "w": "ans",
+     "t": 15.477
+    },
+    {
+     "w": "de",
+     "t": 15.597
+    },
+    {
+     "w": "prison.",
+     "t": 15.657
+    }
+   ]
+  },
+  {
+   "id": "04-blouse",
+   "who": "procureur",
+   "text": "Trois cent neuf boîtes. Six mille huit cents euros. Et une épingle qu'elle gardait dans la poche de sa blouse.",
+   "start": 16.337,
+   "dur": 4.63,
+   "words": [
+    {
+     "w": "Trois",
+     "t": 16.532
+    },
+    {
+     "w": "cent",
+     "t": 16.747
+    },
+    {
+     "w": "neuf",
+     "t": 16.962
+    },
+    {
+     "w": "boîtes.",
+     "t": 17.177
+    },
+    {
+     "w": "Six",
+     "t": 17.381
+    },
+    {
+     "w": "mille",
+     "t": 17.585
+    },
+    {
+     "w": "huit",
+     "t": 17.789
+    },
+    {
+     "w": "cents",
+     "t": 17.993
+    },
+    {
+     "w": "euros.",
+     "t": 18.197
+    },
+    {
+     "w": "Et",
+     "t": 18.677
+    },
+    {
+     "w": "une",
+     "t": 18.777
+    },
+    {
+     "w": "épingle",
+     "t": 18.917
+    },
+    {
+     "w": "qu'elle",
+     "t": 19.237
+    },
+    {
+     "w": "gardait",
+     "t": 19.557
+    },
+    {
+     "w": "dans",
+     "t": 19.877
+    },
+    {
+     "w": "la",
+     "t": 19.977
+    },
+    {
+     "w": "poche",
+     "t": 20.077
+    },
+    {
+     "w": "de",
+     "t": 20.297
+    },
+    {
+     "w": "sa",
+     "t": 20.377
+    },
+    {
+     "w": "blouse.",
+     "t": 20.497
+    }
+   ]
+  },
+  {
+   "id": "05-dixneuf",
+   "who": "avocate",
+   "text": "Pas une seule boîte n'est repartie chez elle. Dix-neuf mères, toutes clientes du magasin, toutes avec un bébé de moins d'un an.",
+   "start": 21.217,
+   "dur": 4.98,
+   "words": [
+    {
+     "w": "Pas",
+     "t": 21.217
+    },
+    {
+     "w": "une",
+     "t": 21.337
+    },
+    {
+     "w": "seule",
+     "t": 21.577
+    },
+    {
+     "w": "boîte",
+     "t": 21.757
+    },
+    {
+     "w": "n'est",
+     "t": 21.947
+    },
+    {
+     "w": "repartie",
+     "t": 22.137
+    },
+    {
+     "w": "chez",
+     "t": 22.457
+    },
+    {
+     "w": "elle.",
+     "t": 22.557
+    },
+    {
+     "w": "Dix-neuf",
+     "t": 22.885
+    },
+    {
+     "w": "mères,",
+     "t": 23.213
+    },
+    {
+     "w": "toutes",
+     "t": 23.541
+    },
+    {
+     "w": "clientes",
+     "t": 23.869
+    },
+    {
+     "w": "du",
+     "t": 24.197
+    },
+    {
+     "w": "magasin,",
+     "t": 24.257
+    },
+    {
+     "w": "toutes",
+     "t": 24.577
+    },
+    {
+     "w": "avec",
+     "t": 24.897
+    },
+    {
+     "w": "un",
+     "t": 25.157
+    },
+    {
+     "w": "bébé",
+     "t": 25.297
+    },
+    {
+     "w": "de",
+     "t": 25.517
+    },
+    {
+     "w": "moins",
+     "t": 25.597
+    },
+    {
+     "w": "d'un",
+     "t": 25.787
+    },
+    {
+     "w": "an.",
+     "t": 25.977
+    }
+   ]
+  },
+  {
+   "id": "06-delcroix",
+   "who": "procureur",
+   "text": "La casse du rayon a triplé. Monsieur Delcroix, le chef de rayon, a été licencié en avril. Il n'avait rien fait.",
+   "start": 26.447,
+   "dur": 4.78,
+   "words": [
+    {
+     "w": "La",
+     "t": 26.447
+    },
+    {
+     "w": "casse",
+     "t": 26.597
+    },
+    {
+     "w": "du",
+     "t": 26.747
+    },
+    {
+     "w": "rayon",
+     "t": 26.907
+    },
+    {
+     "w": "a",
+     "t": 27.167
+    },
+    {
+     "w": "triplé.",
+     "t": 27.267
+    },
+    {
+     "w": "Monsieur",
+     "t": 27.717
+    },
+    {
+     "w": "Delcroix,",
+     "t": 28.167
+    },
+    {
+     "w": "le",
+     "t": 28.527
+    },
+    {
+     "w": "chef",
+     "t": 28.607
+    },
+    {
+     "w": "de",
+     "t": 28.747
+    },
+    {
+     "w": "rayon,",
+     "t": 28.867
+    },
+    {
+     "w": "a",
+     "t": 29.287
+    },
+    {
+     "w": "été",
+     "t": 29.347
+    },
+    {
+     "w": "licencié",
+     "t": 29.467
+    },
+    {
+     "w": "en",
+     "t": 29.927
+    },
+    {
+     "w": "avril.",
+     "t": 29.967
+    },
+    {
+     "w": "Il",
+     "t": 30.427
+    },
+    {
+     "w": "n'avait",
+     "t": 30.547
+    },
+    {
+     "w": "rien",
+     "t": 30.667
+    },
+    {
+     "w": "fait.",
+     "t": 30.887
+    }
+   ]
+  },
+  {
+   "id": "07-perimees",
+   "who": "avocate",
+   "text": "Le même magasin a jeté deux mille cent boîtes cette année-là. Périmées de trois jours. Personne n'a été licencié pour ça.",
+   "start": 31.477,
+   "dur": 4.59,
+   "words": [
+    {
+     "w": "Le",
+     "t": 31.477
+    },
+    {
+     "w": "même",
+     "t": 31.597
+    },
+    {
+     "w": "magasin",
+     "t": 31.777
+    },
+    {
+     "w": "a",
+     "t": 32.237
+    },
+    {
+     "w": "jeté",
+     "t": 32.357
+    },
+    {
+     "w": "deux",
+     "t": 32.552
+    },
+    {
+     "w": "mille",
+     "t": 32.747
+    },
+    {
+     "w": "cent",
+     "t": 32.942
+    },
+    {
+     "w": "boîtes",
+     "t": 33.137
+    },
+    {
+     "w": "cette",
+     "t": 33.397
+    },
+    {
+     "w": "année-là.",
+     "t": 33.657
+    },
+    {
+     "w": "Périmées",
+     "t": 33.917
+    },
+    {
+     "w": "de",
+     "t": 34.177
+    },
+    {
+     "w": "trois",
+     "t": 34.257
+    },
+    {
+     "w": "jours.",
+     "t": 34.457
+    },
+    {
+     "w": "Personne",
+     "t": 34.817
+    },
+    {
+     "w": "n'a",
+     "t": 34.997
+    },
+    {
+     "w": "été",
+     "t": 35.177
+    },
+    {
+     "w": "licencié",
+     "t": 35.277
+    },
+    {
+     "w": "pour",
+     "t": 35.657
+    },
+    {
+     "w": "ça.",
+     "t": 35.757
+    }
+   ]
+  },
+  {
+   "id": "08-maya",
+   "who": "procureur",
+   "text": "Une boîte percée n'est plus stérile. Maya, cinq mois, a passé trois jours à l'hôpital. On n'a jamais su d'où venait le germe.",
+   "start": 36.317,
+   "dur": 5.08,
+   "words": [
+    {
+     "w": "Une",
+     "t": 36.317
+    },
+    {
+     "w": "boîte",
+     "t": 36.457
+    },
+    {
+     "w": "percée",
+     "t": 36.717
+    },
+    {
+     "w": "n'est",
+     "t": 36.947
+    },
+    {
+     "w": "plus",
+     "t": 37.177
+    },
+    {
+     "w": "stérile.",
+     "t": 37.297
+    },
+    {
+     "w": "Maya,",
+     "t": 37.797
+    },
+    {
+     "w": "cinq",
+     "t": 38.257
+    },
+    {
+     "w": "mois,",
+     "t": 38.397
+    },
+    {
+     "w": "a",
+     "t": 38.757
+    },
+    {
+     "w": "passé",
+     "t": 38.837
+    },
+    {
+     "w": "trois",
+     "t": 39.037
+    },
+    {
+     "w": "jours",
+     "t": 39.257
+    },
+    {
+     "w": "à",
+     "t": 39.417
+    },
+    {
+     "w": "l'hôpital.",
+     "t": 39.727
+    },
+    {
+     "w": "On",
+     "t": 40.037
+    },
+    {
+     "w": "n'a",
+     "t": 40.127
+    },
+    {
+     "w": "jamais",
+     "t": 40.217
+    },
+    {
+     "w": "su",
+     "t": 40.377
+    },
+    {
+     "w": "d'où",
+     "t": 40.577
+    },
+    {
+     "w": "venait",
+     "t": 40.777
+    },
+    {
+     "w": "le",
+     "t": 40.937
+    },
+    {
+     "w": "germe.",
+     "t": 40.977
+    }
+   ]
+  },
+  {
+   "id": "09-eau",
+   "who": "avocate",
+   "text": "Percée ? Oui. Et vous savez ce que faisait sa mère avant ? Elle coupait le lait avec de l'eau du robinet pour tenir la semaine. Ça aussi, ça envoie un bébé à l'hôpital.",
+   "start": 41.647,
+   "dur": 5.629,
+   "words": [
+    {
+     "w": "Percée ?",
+     "t": 41.837
+    },
+    {
+     "w": "Oui.",
+     "t": 42.027
+    },
+    {
+     "w": "Et",
+     "t": 42.387
+    },
+    {
+     "w": "vous",
+     "t": 42.447
+    },
+    {
+     "w": "savez",
+     "t": 42.587
+    },
+    {
+     "w": "ce",
+     "t": 42.747
+    },
+    {
+     "w": "que",
+     "t": 42.847
+    },
+    {
+     "w": "faisait",
+     "t": 42.927
+    },
+    {
+     "w": "sa",
+     "t": 43.107
+    },
+    {
+     "w": "mère",
+     "t": 43.227
+    },
+    {
+     "w": "avant ?",
+     "t": 43.347
+    },
+    {
+     "w": "Elle",
+     "t": 43.647
+    },
+    {
+     "w": "coupait",
+     "t": 43.707
+    },
+    {
+     "w": "le",
+     "t": 44.007
+    },
+    {
+     "w": "lait",
+     "t": 44.067
+    },
+    {
+     "w": "avec",
+     "t": 44.207
+    },
+    {
+     "w": "de",
+     "t": 44.307
+    },
+    {
+     "w": "l'eau",
+     "t": 44.447
+    },
+    {
+     "w": "du",
+     "t": 44.587
+    },
+    {
+     "w": "robinet",
+     "t": 44.647
+    },
+    {
+     "w": "pour",
+     "t": 44.907
+    },
+    {
+     "w": "tenir",
+     "t": 45.027
+    },
+    {
+     "w": "la",
+     "t": 45.207
+    },
+    {
+     "w": "semaine.",
+     "t": 45.347
+    },
+    {
+     "w": "Ça",
+     "t": 45.707
+    },
+    {
+     "w": "aussi,",
+     "t": 45.847
+    },
+    {
+     "w": "ça",
+     "t": 46.227
+    },
+    {
+     "w": "envoie",
+     "t": 46.307
+    },
+    {
+     "w": "un",
+     "t": 46.487
+    },
+    {
+     "w": "bébé",
+     "t": 46.547
+    },
+    {
+     "w": "à",
+     "t": 46.767
+    },
+    {
+     "w": "l'hôpital.",
+     "t": 47.022
+    }
+   ]
+  },
+  {
+   "id": "10-notice",
+   "who": "procureur",
+   "text": "C'est écrit sur chaque boîte : couvercle endommagé, ne pas consommer. Elle l'a lu trois cent neuf fois.",
+   "start": 47.526,
+   "dur": 4.27,
+   "words": [
+    {
+     "w": "C'est",
+     "t": 47.616
+    },
+    {
+     "w": "écrit",
+     "t": 47.706
+    },
+    {
+     "w": "sur",
+     "t": 47.886
+    },
+    {
+     "w": "chaque",
+     "t": 48.046
+    },
+    {
+     "w": "boîte :",
+     "t": 48.226
+    },
+    {
+     "w": "couvercle",
+     "t": 48.626
+    },
+    {
+     "w": "endommagé,",
+     "t": 49.166
+    },
+    {
+     "w": "ne",
+     "t": 49.706
+    },
+    {
+     "w": "pas",
+     "t": 49.746
+    },
+    {
+     "w": "consommer.",
+     "t": 49.926
+    },
+    {
+     "w": "Elle",
+     "t": 50.446
+    },
+    {
+     "w": "l'a",
+     "t": 50.556
+    },
+    {
+     "w": "lu",
+     "t": 50.666
+    },
+    {
+     "w": "trois",
+     "t": 50.856
+    },
+    {
+     "w": "cent",
+     "t": 51.046
+    },
+    {
+     "w": "neuf",
+     "t": 51.236
+    },
+    {
+     "w": "fois.",
+     "t": 51.426
+    }
+   ]
+  },
+  {
+   "id": "11-septmois",
+   "who": "avocate",
+   "text": "Elle les donnait le soir même, jamais d'avance. Ces mères attendaient une aide depuis sept mois. Sept mois, pour un bébé de cinq mois.",
+   "start": 52.046,
+   "dur": 4.97,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 52.046
+    },
+    {
+     "w": "les",
+     "t": 52.166
+    },
+    {
+     "w": "donnait",
+     "t": 52.266
+    },
+    {
+     "w": "le",
+     "t": 52.506
+    },
+    {
+     "w": "soir",
+     "t": 52.506
+    },
+    {
+     "w": "même,",
+     "t": 52.646
+    },
+    {
+     "w": "jamais",
+     "t": 53.066
+    },
+    {
+     "w": "d'avance.",
+     "t": 53.359
+    },
+    {
+     "w": "Ces",
+     "t": 53.653
+    },
+    {
+     "w": "mères",
+     "t": 53.946
+    },
+    {
+     "w": "attendaient",
+     "t": 54.106
+    },
+    {
+     "w": "une",
+     "t": 54.386
+    },
+    {
+     "w": "aide",
+     "t": 54.486
+    },
+    {
+     "w": "depuis",
+     "t": 54.626
+    },
+    {
+     "w": "sept",
+     "t": 54.876
+    },
+    {
+     "w": "mois.",
+     "t": 55.126
+    },
+    {
+     "w": "Sept",
+     "t": 55.406
+    },
+    {
+     "w": "mois,",
+     "t": 55.686
+    },
+    {
+     "w": "pour",
+     "t": 55.886
+    },
+    {
+     "w": "un",
+     "t": 56.106
+    },
+    {
+     "w": "bébé",
+     "t": 56.206
+    },
+    {
+     "w": "de",
+     "t": 56.406
+    },
+    {
+     "w": "cinq",
+     "t": 56.536
+    },
+    {
+     "w": "mois.",
+     "t": 56.666
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Trois cent neuf vols. Un homme licencié. Un bébé à l'hôpital. Je requiers cinq ans.",
+   "start": 57.266,
+   "dur": 3.61,
+   "words": [
+    {
+     "w": "Trois",
+     "t": 57.446
+    },
+    {
+     "w": "cent",
+     "t": 57.626
+    },
+    {
+     "w": "neuf",
+     "t": 57.806
+    },
+    {
+     "w": "vols.",
+     "t": 57.986
+    },
+    {
+     "w": "Un",
+     "t": 58.266
+    },
+    {
+     "w": "homme",
+     "t": 58.386
+    },
+    {
+     "w": "licencié.",
+     "t": 58.546
+    },
+    {
+     "w": "Un",
+     "t": 59.126
+    },
+    {
+     "w": "bébé",
+     "t": 59.186
+    },
+    {
+     "w": "à",
+     "t": 59.426
+    },
+    {
+     "w": "l'hôpital.",
+     "t": 59.686
+    },
+    {
+     "w": "Je",
+     "t": 59.946
+    },
+    {
+     "w": "requiers",
+     "t": 60.166
+    },
+    {
+     "w": "cinq",
+     "t": 60.386
+    },
+    {
+     "w": "ans.",
+     "t": 60.606
+    }
+   ]
+  },
+  {
+   "id": "13-faim",
+   "who": "avocate",
+   "text": "Cinq ans de prison. Pour dix-neuf bébés qui ont mangé à leur faim.",
+   "start": 61.126,
+   "dur": 2.83,
+   "words": [
+    {
+     "w": "Cinq",
+     "t": 61.126
+    },
+    {
+     "w": "ans",
+     "t": 61.486
+    },
+    {
+     "w": "de",
+     "t": 61.506
+    },
+    {
+     "w": "prison.",
+     "t": 61.586
+    },
+    {
+     "w": "Pour",
+     "t": 61.866
+    },
+    {
+     "w": "dix-neuf",
+     "t": 62.196
+    },
+    {
+     "w": "bébés",
+     "t": 62.526
+    },
+    {
+     "w": "qui",
+     "t": 62.926
+    },
+    {
+     "w": "ont",
+     "t": 63.026
+    },
+    {
+     "w": "mangé",
+     "t": 63.126
+    },
+    {
+     "w": "à",
+     "t": 63.426
+    },
+    {
+     "w": "leur",
+     "t": 63.486
+    },
+    {
+     "w": "faim.",
+     "t": 63.736
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures.",
+   "start": 64.206,
+   "dur": 3.763,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 64.206
+    },
+    {
+     "w": "es",
+     "t": 64.326
+    },
+    {
+     "w": "le",
+     "t": 64.406
+    },
+    {
+     "w": "juré.",
+     "t": 64.466
+    },
+    {
+     "w": "Coupable…",
+     "t": 64.846
+    },
+    {
+     "w": "ou",
+     "t": 65.166
+    },
+    {
+     "w": "non",
+     "t": 65.486
+    },
+    {
+     "w": "coupable ?",
+     "t": 65.706
+    },
+    {
+     "w": "Le",
+     "t": 66.226
+    },
+    {
+     "w": "vrai",
+     "t": 66.266
+    },
+    {
+     "w": "verdict",
+     "t": 66.426
+    },
+    {
+     "w": "tombe",
+     "t": 66.626
+    },
+    {
+     "w": "demain,",
+     "t": 67.006
+    },
+    {
+     "w": "vingt",
+     "t": 67.327
+    },
+    {
+     "w": "heures.",
+     "t": 67.648
+    }
+   ]
+  }
+ ]
+}

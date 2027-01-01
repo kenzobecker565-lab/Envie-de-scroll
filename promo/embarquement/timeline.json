@@ -1,0 +1,1236 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 72.98,
+ "lines": [
+  {
+   "id": "01-aeroport",
+   "who": "narrateur",
+   "text": "À l'aéroport, une adolescente de seize ans a chuchoté à l'agente d'embarquement : « Là-bas, ils vont me marier. »",
+   "start": 0.25,
+   "dur": 4.32,
+   "words": [
+    {
+     "w": "À",
+     "t": 0.25
+    },
+    {
+     "w": "l'aéroport,",
+     "t": 0.64
+    },
+    {
+     "w": "une",
+     "t": 1.03
+    },
+    {
+     "w": "adolescente",
+     "t": 1.13
+    },
+    {
+     "w": "de",
+     "t": 1.53
+    },
+    {
+     "w": "seize",
+     "t": 1.68
+    },
+    {
+     "w": "ans",
+     "t": 1.83
+    },
+    {
+     "w": "a",
+     "t": 2.01
+    },
+    {
+     "w": "chuchoté",
+     "t": 2.17
+    },
+    {
+     "w": "à",
+     "t": 2.53
+    },
+    {
+     "w": "l'agente",
+     "t": 2.855
+    },
+    {
+     "w": "d'embarquement : «",
+     "t": 3.18
+    },
+    {
+     "w": "Là-bas,",
+     "t": 3.505
+    },
+    {
+     "w": "ils",
+     "t": 3.83
+    },
+    {
+     "w": "vont",
+     "t": 3.91
+    },
+    {
+     "w": "me",
+     "t": 4.05
+    },
+    {
+     "w": "marier. »",
+     "t": 4.15
+    }
+   ]
+  },
+  {
+   "id": "02-ecran",
+   "who": "narrateur",
+   "text": "Alors l'agente a tapé sur son écran : « passeport non valide ». Il était parfaitement valide. La famille n'a jamais pris l'avion.",
+   "start": 4.82,
+   "dur": 4.73,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 4.82
+    },
+    {
+     "w": "l'agente",
+     "t": 5.08
+    },
+    {
+     "w": "a",
+     "t": 5.34
+    },
+    {
+     "w": "tapé",
+     "t": 5.42
+    },
+    {
+     "w": "sur",
+     "t": 5.6
+    },
+    {
+     "w": "son",
+     "t": 5.68
+    },
+    {
+     "w": "écran : «",
+     "t": 5.8
+    },
+    {
+     "w": "passeport",
+     "t": 6.14
+    },
+    {
+     "w": "non",
+     "t": 6.54
+    },
+    {
+     "w": "valide ».",
+     "t": 6.74
+    },
+    {
+     "w": "Il",
+     "t": 7.2
+    },
+    {
+     "w": "était",
+     "t": 7.28
+    },
+    {
+     "w": "parfaitement",
+     "t": 7.44
+    },
+    {
+     "w": "valide.",
+     "t": 7.92
+    },
+    {
+     "w": "La",
+     "t": 8.36
+    },
+    {
+     "w": "famille",
+     "t": 8.44
+    },
+    {
+     "w": "n'a",
+     "t": 8.63
+    },
+    {
+     "w": "jamais",
+     "t": 8.82
+    },
+    {
+     "w": "pris",
+     "t": 8.96
+    },
+    {
+     "w": "l'avion.",
+     "t": 9.264
+    }
+   ]
+  },
+  {
+   "id": "03-coralie",
+   "who": "narrateur",
+   "text": "Elle s'appelle Coralie. Trente-huit ans. Agente d'embarquement depuis onze ans. Jugée pour faux et usage de faux, elle risque trois ans de prison.",
+   "start": 9.8,
+   "dur": 5.37,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 9.8
+    },
+    {
+     "w": "s'appelle",
+     "t": 9.97
+    },
+    {
+     "w": "Coralie.",
+     "t": 10.14
+    },
+    {
+     "w": "Trente-huit",
+     "t": 10.51
+    },
+    {
+     "w": "ans.",
+     "t": 10.88
+    },
+    {
+     "w": "Agente",
+     "t": 11.213
+    },
+    {
+     "w": "d'embarquement",
+     "t": 11.547
+    },
+    {
+     "w": "depuis",
+     "t": 11.88
+    },
+    {
+     "w": "onze",
+     "t": 12.09
+    },
+    {
+     "w": "ans.",
+     "t": 12.3
+    },
+    {
+     "w": "Jugée",
+     "t": 12.55
+    },
+    {
+     "w": "pour",
+     "t": 12.8
+    },
+    {
+     "w": "faux",
+     "t": 12.92
+    },
+    {
+     "w": "et",
+     "t": 13.14
+    },
+    {
+     "w": "usage",
+     "t": 13.3
+    },
+    {
+     "w": "de",
+     "t": 13.5
+    },
+    {
+     "w": "faux,",
+     "t": 13.68
+    },
+    {
+     "w": "elle",
+     "t": 14.04
+    },
+    {
+     "w": "risque",
+     "t": 14.14
+    },
+    {
+     "w": "trois",
+     "t": 14.38
+    },
+    {
+     "w": "ans",
+     "t": 14.62
+    },
+    {
+     "w": "de",
+     "t": 14.72
+    },
+    {
+     "w": "prison.",
+     "t": 14.78
+    }
+   ]
+  },
+  {
+   "id": "04-billets",
+   "who": "procureur",
+   "text": "Un passeport valide, déclaré faux. Cinq billets perdus : trois mille deux cents euros. Une famille bloquée à l'aéroport toute la nuit.",
+   "start": 15.42,
+   "dur": 5.63,
+   "words": [
+    {
+     "w": "Un",
+     "t": 15.42
+    },
+    {
+     "w": "passeport",
+     "t": 15.54
+    },
+    {
+     "w": "valide,",
+     "t": 15.88
+    },
+    {
+     "w": "déclaré",
+     "t": 16.35
+    },
+    {
+     "w": "faux.",
+     "t": 16.82
+    },
+    {
+     "w": "Cinq",
+     "t": 17.08
+    },
+    {
+     "w": "billets",
+     "t": 17.34
+    },
+    {
+     "w": "perdus :",
+     "t": 17.543
+    },
+    {
+     "w": "trois",
+     "t": 17.747
+    },
+    {
+     "w": "mille",
+     "t": 17.95
+    },
+    {
+     "w": "deux",
+     "t": 18.153
+    },
+    {
+     "w": "cents",
+     "t": 18.357
+    },
+    {
+     "w": "euros.",
+     "t": 18.56
+    },
+    {
+     "w": "Une",
+     "t": 19.1
+    },
+    {
+     "w": "famille",
+     "t": 19.2
+    },
+    {
+     "w": "bloquée",
+     "t": 19.46
+    },
+    {
+     "w": "à",
+     "t": 19.86
+    },
+    {
+     "w": "l'aéroport",
+     "t": 20.14
+    },
+    {
+     "w": "toute",
+     "t": 20.42
+    },
+    {
+     "w": "la",
+     "t": 20.58
+    },
+    {
+     "w": "nuit.",
+     "t": 20.76
+    }
+   ]
+  },
+  {
+   "id": "05-cuillere",
+   "who": "avocate",
+   "text": "Toute la nuit ? Au contrôle de sécurité, le portique avait sonné. Sous ses vêtements, la jeune fille avait caché une cuillère. C'est ce qu'on apprend aux filles en danger.",
+   "start": 21.3,
+   "dur": 5.69,
+   "words": [
+    {
+     "w": "Toute",
+     "t": 21.3
+    },
+    {
+     "w": "la",
+     "t": 21.48
+    },
+    {
+     "w": "nuit ?",
+     "t": 21.62
+    },
+    {
+     "w": "Au",
+     "t": 21.88
+    },
+    {
+     "w": "contrôle",
+     "t": 21.94
+    },
+    {
+     "w": "de",
+     "t": 22.12
+    },
+    {
+     "w": "sécurité,",
+     "t": 22.24
+    },
+    {
+     "w": "le",
+     "t": 22.88
+    },
+    {
+     "w": "portique",
+     "t": 22.96
+    },
+    {
+     "w": "avait",
+     "t": 23.24
+    },
+    {
+     "w": "sonné.",
+     "t": 23.38
+    },
+    {
+     "w": "Sous",
+     "t": 23.8
+    },
+    {
+     "w": "ses",
+     "t": 23.9
+    },
+    {
+     "w": "vêtements,",
+     "t": 24.02
+    },
+    {
+     "w": "la",
+     "t": 24.5
+    },
+    {
+     "w": "jeune",
+     "t": 24.56
+    },
+    {
+     "w": "fille",
+     "t": 24.7
+    },
+    {
+     "w": "avait",
+     "t": 24.86
+    },
+    {
+     "w": "caché",
+     "t": 24.98
+    },
+    {
+     "w": "une",
+     "t": 25.26
+    },
+    {
+     "w": "cuillère.",
+     "t": 25.32
+    },
+    {
+     "w": "C'est",
+     "t": 25.63
+    },
+    {
+     "w": "ce",
+     "t": 25.94
+    },
+    {
+     "w": "qu'on",
+     "t": 26.0
+    },
+    {
+     "w": "apprend",
+     "t": 26.06
+    },
+    {
+     "w": "aux",
+     "t": 26.3
+    },
+    {
+     "w": "filles",
+     "t": 26.38
+    },
+    {
+     "w": "en",
+     "t": 26.6
+    },
+    {
+     "w": "danger.",
+     "t": 26.6
+    }
+   ]
+  },
+  {
+   "id": "06-enquete",
+   "who": "procureur",
+   "text": "L'enquête a duré quatre mois. Aucun mariage prévu. Aucun fiancé. Le voyage, c'était pour voir la grand-mère, malade.",
+   "start": 27.24,
+   "dur": 5.28,
+   "words": [
+    {
+     "w": "L'enquête",
+     "t": 27.42
+    },
+    {
+     "w": "a",
+     "t": 27.6
+    },
+    {
+     "w": "duré",
+     "t": 27.66
+    },
+    {
+     "w": "quatre",
+     "t": 27.9
+    },
+    {
+     "w": "mois.",
+     "t": 28.06
+    },
+    {
+     "w": "Aucun",
+     "t": 28.52
+    },
+    {
+     "w": "mariage",
+     "t": 28.76
+    },
+    {
+     "w": "prévu.",
+     "t": 29.08
+    },
+    {
+     "w": "Aucun",
+     "t": 29.46
+    },
+    {
+     "w": "fiancé.",
+     "t": 29.74
+    },
+    {
+     "w": "Le",
+     "t": 30.24
+    },
+    {
+     "w": "voyage,",
+     "t": 30.32
+    },
+    {
+     "w": "c'était",
+     "t": 30.7
+    },
+    {
+     "w": "pour",
+     "t": 31.08
+    },
+    {
+     "w": "voir",
+     "t": 31.22
+    },
+    {
+     "w": "la",
+     "t": 31.38
+    },
+    {
+     "w": "grand-mère,",
+     "t": 31.7
+    },
+    {
+     "w": "malade.",
+     "t": 32.02
+    }
+   ]
+  },
+  {
+   "id": "07-juge",
+   "who": "avocate",
+   "text": "Aucun mariage ? La jeune fille a dit le contraire, trois fois, devant le juge des enfants. Aujourd'hui, elle vit en foyer, à sa demande.",
+   "start": 32.77,
+   "dur": 5.05,
+   "words": [
+    {
+     "w": "Aucun",
+     "t": 32.77
+    },
+    {
+     "w": "mariage ?",
+     "t": 32.99
+    },
+    {
+     "w": "La",
+     "t": 33.51
+    },
+    {
+     "w": "jeune",
+     "t": 33.59
+    },
+    {
+     "w": "fille",
+     "t": 33.71
+    },
+    {
+     "w": "a",
+     "t": 33.87
+    },
+    {
+     "w": "dit",
+     "t": 33.97
+    },
+    {
+     "w": "le",
+     "t": 34.03
+    },
+    {
+     "w": "contraire,",
+     "t": 34.07
+    },
+    {
+     "w": "trois",
+     "t": 34.57
+    },
+    {
+     "w": "fois,",
+     "t": 34.73
+    },
+    {
+     "w": "devant",
+     "t": 35.11
+    },
+    {
+     "w": "le",
+     "t": 35.23
+    },
+    {
+     "w": "juge",
+     "t": 35.37
+    },
+    {
+     "w": "des",
+     "t": 35.55
+    },
+    {
+     "w": "enfants.",
+     "t": 35.65
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 36.1
+    },
+    {
+     "w": "elle",
+     "t": 36.55
+    },
+    {
+     "w": "vit",
+     "t": 36.63
+    },
+    {
+     "w": "en",
+     "t": 36.837
+    },
+    {
+     "w": "foyer,",
+     "t": 37.043
+    },
+    {
+     "w": "à",
+     "t": 37.25
+    },
+    {
+     "w": "sa",
+     "t": 37.31
+    },
+    {
+     "w": "demande.",
+     "t": 37.41
+    }
+   ]
+  },
+  {
+   "id": "08-vasseur",
+   "who": "procureur",
+   "text": "Et son père, Monsieur Vasseur, n'a plus revu sa fille depuis. Quatre mois. Pas un appel. Sans aucune condamnation.",
+   "start": 38.07,
+   "dur": 5.15,
+   "words": [
+    {
+     "w": "Et",
+     "t": 38.07
+    },
+    {
+     "w": "son",
+     "t": 38.19
+    },
+    {
+     "w": "père,",
+     "t": 38.29
+    },
+    {
+     "w": "Monsieur",
+     "t": 38.75
+    },
+    {
+     "w": "Vasseur,",
+     "t": 38.93
+    },
+    {
+     "w": "n'a",
+     "t": 39.29
+    },
+    {
+     "w": "plus",
+     "t": 39.65
+    },
+    {
+     "w": "revu",
+     "t": 39.77
+    },
+    {
+     "w": "sa",
+     "t": 40.03
+    },
+    {
+     "w": "fille",
+     "t": 40.15
+    },
+    {
+     "w": "depuis.",
+     "t": 40.31
+    },
+    {
+     "w": "Quatre",
+     "t": 40.53
+    },
+    {
+     "w": "mois.",
+     "t": 40.87
+    },
+    {
+     "w": "Pas",
+     "t": 41.27
+    },
+    {
+     "w": "un",
+     "t": 41.37
+    },
+    {
+     "w": "appel.",
+     "t": 41.55
+    },
+    {
+     "w": "Sans",
+     "t": 41.99
+    },
+    {
+     "w": "aucune",
+     "t": 42.15
+    },
+    {
+     "w": "condamnation.",
+     "t": 42.51
+    }
+   ]
+  },
+  {
+   "id": "09-avion",
+   "who": "avocate",
+   "text": "Le foyer, ce n'est pas elle qui l'a décidé. C'est un juge. Elle, elle a seulement retenu un avion.",
+   "start": 43.47,
+   "dur": 3.86,
+   "words": [
+    {
+     "w": "Le",
+     "t": 43.47
+    },
+    {
+     "w": "foyer,",
+     "t": 43.57
+    },
+    {
+     "w": "ce",
+     "t": 44.07
+    },
+    {
+     "w": "n'est",
+     "t": 44.17
+    },
+    {
+     "w": "pas",
+     "t": 44.27
+    },
+    {
+     "w": "elle",
+     "t": 44.37
+    },
+    {
+     "w": "qui",
+     "t": 44.49
+    },
+    {
+     "w": "l'a",
+     "t": 44.59
+    },
+    {
+     "w": "décidé.",
+     "t": 44.69
+    },
+    {
+     "w": "C'est",
+     "t": 44.99
+    },
+    {
+     "w": "un",
+     "t": 45.29
+    },
+    {
+     "w": "juge.",
+     "t": 45.43
+    },
+    {
+     "w": "Elle,",
+     "t": 45.83
+    },
+    {
+     "w": "elle",
+     "t": 46.17
+    },
+    {
+     "w": "a",
+     "t": 46.29
+    },
+    {
+     "w": "seulement",
+     "t": 46.35
+    },
+    {
+     "w": "retenu",
+     "t": 46.57
+    },
+    {
+     "w": "un",
+     "t": 46.91
+    },
+    {
+     "w": "avion.",
+     "t": 46.99
+    }
+   ]
+  },
+  {
+   "id": "10-police",
+   "who": "procureur",
+   "text": "Elle n'avait qu'à appeler la police. La police aux frontières est à trente mètres de la porte d'embarquement.",
+   "start": 47.58,
+   "dur": 3.87,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 47.58
+    },
+    {
+     "w": "n'avait",
+     "t": 47.733
+    },
+    {
+     "w": "qu'à",
+     "t": 47.887
+    },
+    {
+     "w": "appeler",
+     "t": 48.04
+    },
+    {
+     "w": "la",
+     "t": 48.2
+    },
+    {
+     "w": "police.",
+     "t": 48.34
+    },
+    {
+     "w": "La",
+     "t": 48.8
+    },
+    {
+     "w": "police",
+     "t": 48.92
+    },
+    {
+     "w": "aux",
+     "t": 49.12
+    },
+    {
+     "w": "frontières",
+     "t": 49.24
+    },
+    {
+     "w": "est",
+     "t": 49.6
+    },
+    {
+     "w": "à",
+     "t": 49.76
+    },
+    {
+     "w": "trente",
+     "t": 49.93
+    },
+    {
+     "w": "mètres",
+     "t": 50.1
+    },
+    {
+     "w": "de",
+     "t": 50.38
+    },
+    {
+     "w": "la",
+     "t": 50.48
+    },
+    {
+     "w": "porte",
+     "t": 50.58
+    },
+    {
+     "w": "d'embarquement.",
+     "t": 51.048
+    }
+   ]
+  },
+  {
+   "id": "11-minutes",
+   "who": "avocate",
+   "text": "Trente mètres ? L'embarquement fermait dans quatre minutes. Le policier est arrivé en douze. L'avion serait parti.",
+   "start": 51.7,
+   "dur": 4.22,
+   "words": [
+    {
+     "w": "Trente",
+     "t": 51.81
+    },
+    {
+     "w": "mètres ?",
+     "t": 51.92
+    },
+    {
+     "w": "L'embarquement",
+     "t": 52.33
+    },
+    {
+     "w": "fermait",
+     "t": 52.74
+    },
+    {
+     "w": "dans",
+     "t": 53.0
+    },
+    {
+     "w": "quatre",
+     "t": 53.14
+    },
+    {
+     "w": "minutes.",
+     "t": 53.28
+    },
+    {
+     "w": "Le",
+     "t": 53.84
+    },
+    {
+     "w": "policier",
+     "t": 53.92
+    },
+    {
+     "w": "est",
+     "t": 54.26
+    },
+    {
+     "w": "arrivé",
+     "t": 54.32
+    },
+    {
+     "w": "en",
+     "t": 54.52
+    },
+    {
+     "w": "douze.",
+     "t": 54.787
+    },
+    {
+     "w": "L'avion",
+     "t": 55.053
+    },
+    {
+     "w": "serait",
+     "t": 55.32
+    },
+    {
+     "w": "parti.",
+     "t": 55.46
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un faux document. Une famille brisée sur une seule phrase. Je requiers un an avec sursis.",
+   "start": 56.17,
+   "dur": 4.02,
+   "words": [
+    {
+     "w": "Un",
+     "t": 56.17
+    },
+    {
+     "w": "faux",
+     "t": 56.3
+    },
+    {
+     "w": "document.",
+     "t": 56.5
+    },
+    {
+     "w": "Une",
+     "t": 57.0
+    },
+    {
+     "w": "famille",
+     "t": 57.06
+    },
+    {
+     "w": "brisée",
+     "t": 57.28
+    },
+    {
+     "w": "sur",
+     "t": 57.66
+    },
+    {
+     "w": "une",
+     "t": 57.86
+    },
+    {
+     "w": "seule",
+     "t": 58.08
+    },
+    {
+     "w": "phrase.",
+     "t": 58.22
+    },
+    {
+     "w": "Je",
+     "t": 58.72
+    },
+    {
+     "w": "requiers",
+     "t": 58.93
+    },
+    {
+     "w": "un",
+     "t": 59.14
+    },
+    {
+     "w": "an",
+     "t": 59.36
+    },
+    {
+     "w": "avec",
+     "t": 59.52
+    },
+    {
+     "w": "sursis.",
+     "t": 59.7
+    }
+   ]
+  },
+  {
+   "id": "13-france",
+   "who": "avocate",
+   "text": "Un an avec sursis… pour une fille de seize ans qui a dormi en France ce soir-là.",
+   "start": 60.44,
+   "dur": 3.96,
+   "words": [
+    {
+     "w": "Un",
+     "t": 60.44
+    },
+    {
+     "w": "an",
+     "t": 60.6
+    },
+    {
+     "w": "avec",
+     "t": 60.78
+    },
+    {
+     "w": "sursis…",
+     "t": 61.0
+    },
+    {
+     "w": "pour",
+     "t": 61.46
+    },
+    {
+     "w": "une",
+     "t": 61.9
+    },
+    {
+     "w": "fille",
+     "t": 62.02
+    },
+    {
+     "w": "de",
+     "t": 62.2
+    },
+    {
+     "w": "seize",
+     "t": 62.39
+    },
+    {
+     "w": "ans",
+     "t": 62.58
+    },
+    {
+     "w": "qui",
+     "t": 62.78
+    },
+    {
+     "w": "a",
+     "t": 62.96
+    },
+    {
+     "w": "dormi",
+     "t": 63.08
+    },
+    {
+     "w": "en",
+     "t": 63.36
+    },
+    {
+     "w": "France",
+     "t": 63.44
+    },
+    {
+     "w": "ce",
+     "t": 63.72
+    },
+    {
+     "w": "soir-là.",
+     "t": 64.061
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 64.65,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 64.65
+    },
+    {
+     "w": "es",
+     "t": 64.79
+    },
+    {
+     "w": "le",
+     "t": 64.87
+    },
+    {
+     "w": "juré.",
+     "t": 64.95
+    },
+    {
+     "w": "Coupable…",
+     "t": 65.39
+    },
+    {
+     "w": "ou",
+     "t": 65.71
+    },
+    {
+     "w": "non",
+     "t": 66.07
+    },
+    {
+     "w": "coupable ?",
+     "t": 66.25
+    },
+    {
+     "w": "Écris",
+     "t": 66.87
+    },
+    {
+     "w": "ton",
+     "t": 67.05
+    },
+    {
+     "w": "verdict",
+     "t": 67.13
+    },
+    {
+     "w": "en",
+     "t": 67.35
+    },
+    {
+     "w": "commentaire,",
+     "t": 67.51
+    },
+    {
+     "w": "et",
+     "t": 68.01
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 68.36
+    },
+    {
+     "w": "le",
+     "t": 68.71
+    },
+    {
+     "w": "verdict",
+     "t": 68.75
+    },
+    {
+     "w": "tombe",
+     "t": 69.03
+    },
+    {
+     "w": "demain.",
+     "t": 69.43
+    }
+   ]
+  }
+ ]
+}

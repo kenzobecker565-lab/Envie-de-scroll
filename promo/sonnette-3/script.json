@@ -1,0 +1,71 @@
+{
+  "_doc": "La sonnette, partie 3 : le carnet, et le vote. Innocents : le père de Nina, qui a perdu un œil, et Malo, trois ans, qui ne parle plus.",
+  "voices": {
+    "narrateur": "O31r762Gb3WFygrEOGh0",
+    "procureur": "aQROLel5sQbj1vuIVi6B",
+    "avocate": "Qrl71rx6Yg8RvyPYRGCQ"
+  },
+  "lines": [
+    {
+      "id": "01-savait",
+      "who": "narrateur",
+      "text": "Elle a sauvé deux enfants. Mais elle savait depuis trois semaines, et elle n'a rien dit à personne."
+    },
+    {
+      "id": "02-resume",
+      "who": "narrateur",
+      "text": "Gaëlle conduit un car scolaire. Elle a emmené Nina à l'hôpital, sans prévenir son père. Elle l'a accusé d'empoisonner ses enfants. C'était faux : leur chaudière fuyait."
+    },
+    {
+      "id": "03-carnet",
+      "who": "narrateur",
+      "text": "Dans son carnet, on lit : lundi, Nina a mal à la tête. Jeudi, Nina s'endort dans le car. Vendredi, Nina vomit. Onze soirs. Onze lignes."
+    },
+    {
+      "id": "04-metre",
+      "who": "procureur",
+      "text": "Onze lignes ! Et le père, elle le voyait chaque soir, à un mètre d'elle. Elle ne lui a rien dit."
+    },
+    {
+      "id": "05-ecole",
+      "who": "avocate",
+      "text": "Elle a appelé l'école. Deux fois. On lui a répondu : occupez-vous de votre volant."
+    },
+    {
+      "id": "06-phrase",
+      "who": "procureur",
+      "text": "Il suffisait d'une phrase. Monsieur, votre fille a mal à la tête. Il aurait appelé un médecin !"
+    },
+    {
+      "id": "07-peur",
+      "who": "avocate",
+      "text": "Elle croyait que c'était lui. On ne prévient pas celui dont on a peur."
+    },
+    {
+      "id": "08-malo",
+      "who": "procureur",
+      "text": "Malo a trois ans. Le gaz a abîmé son cerveau. Avant, il chantait. Aujourd'hui, il ne parle plus."
+    },
+    {
+      "id": "09-respire",
+      "who": "avocate",
+      "text": "Mais il respire. Une nuit de plus, et toute la famille y passait. Même le père !"
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Un homme a perdu un œil. Un enfant a perdu la parole. Je requiers deux ans avec sursis."
+    },
+    {
+      "id": "13-temoin",
+      "who": "avocate",
+      "text": "Quelqu'un a demandé à témoigner pour Gaëlle. C'est le père. Il a dit : grâce à elle, mes enfants sont vivants."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "gap": 0.6,
+      "text": "À toi de juger. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi : demain, un nouveau procès."
+    }
+  ]
+}

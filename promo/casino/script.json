@@ -1,0 +1,114 @@
+{
+ "_doc": "« Le casse du Grand-Phare » (affaire fictive). Format « le vice de procédure » : le casse joué en entier, le carton, puis la faille. Voix ElevenLabs : Nicolas (narrateur), Paul K (procureur), Sandra (avocate).",
+ "voices": {
+  "narrateur": {
+   "name": "narrateur",
+   "file": "media/narrateur.wav"
+  },
+  "procureur": {
+   "name": "procureur",
+   "file": "media/procureur.wav"
+  },
+  "avocate": {
+   "name": "avocate",
+   "file": "media/avocate.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "01-ferme",
+   "who": "narrateur",
+   "text": "Vingt-trois heures quarante. Le casino du Grand-Phare ferme ses tables."
+  },
+  {
+   "id": "02-quai",
+   "who": "narrateur",
+   "text": "Six personnes entrent par le quai de livraison. Elles ont les codes."
+  },
+  {
+   "id": "03-machines",
+   "who": "narrateur",
+   "text": "Elles traversent la salle des machines sans courir."
+  },
+  {
+   "id": "04-coffres",
+   "who": "narrateur",
+   "text": "La salle des coffres est au sous-sol. Deux clés et un code."
+  },
+  {
+   "id": "05-cles",
+   "who": "narrateur",
+   "text": "Elles avaient les deux clés."
+  },
+  {
+   "id": "06-millions",
+   "who": "narrateur",
+   "text": "Douze millions d'euros, chargés dans une camionnette de blanchisserie."
+  },
+  {
+   "id": "07-parties",
+   "who": "narrateur",
+   "text": "À zéro heure onze, elles sont parties."
+  },
+  {
+   "id": "08-cameras",
+   "who": "narrateur",
+   "text": "Et quarante-six caméras les ont filmées du début à la fin."
+  },
+  {
+   "id": "09-oriane",
+   "who": "narrateur",
+   "text": "Six interpellations en onze jours. Oriane Vasseur, trente-quatre ans, chef d'équipe. Elle risquait dix ans."
+  },
+  {
+   "id": "10-simple",
+   "who": "procureur",
+   "text": "Quarante-six caméras. Deux cent dix minutes d'images. On voit son visage à la septième minute, sans masque. C'est le dossier le plus simple de ma carrière."
+  },
+  {
+   "id": "11-combien",
+   "who": "avocate",
+   "text": "Combien de temps dure une autorisation de vidéoprotection, monsieur le procureur ?"
+  },
+  {
+   "id": "12-cinqans",
+   "who": "procureur",
+   "text": "Cinq ans."
+  },
+  {
+   "id": "13-expire",
+   "who": "avocate",
+   "text": "Celle du Grand-Phare a expiré le trois février de l'année dernière. Personne ne l'a renouvelée."
+  },
+  {
+   "id": "14-quatorze",
+   "who": "avocate",
+   "text": "Quatorze mois. Quarante-six caméras ont tourné quatorze mois sans autorisation. Y compris cette nuit-là."
+  },
+  {
+   "id": "15-victime",
+   "who": "procureur",
+   "text": "C'est une négligence du casino. De la victime. Pas d'elle."
+  },
+  {
+   "id": "16-illegal",
+   "who": "avocate",
+   "text": "C'est un système illégal. On ne condamne personne avec des preuves illégales. Même quand on sait."
+  },
+  {
+   "id": "17-formulaire",
+   "who": "procureur",
+   "text": "Douze millions. Et tout le monde rentre chez soi à cause d'un formulaire."
+  },
+  {
+   "id": "18-libre",
+   "who": "narrateur",
+   "text": "Oriane Vasseur est sortie libre. Les douze millions n'ont jamais été retrouvés."
+  },
+  {
+   "id": "19-scandale",
+   "who": "narrateur",
+   "text": "Justice, ou scandale ?"
+  }
+ ]
+}

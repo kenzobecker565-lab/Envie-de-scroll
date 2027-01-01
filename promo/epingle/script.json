@@ -1,0 +1,92 @@
+{
+  "_doc": "« L'épingle » (affaire fictive). Retour à la formule qui marche : une femme protège des bébés sur un besoin vital (manger), avec un truc concret et nouveau — elle perce le couvercle des boîtes de lait pour qu'elles partent à la casse. Le procureur gagne deux manches avec des innocents nommés : M. Delcroix, licencié pour la casse du rayon, et Maya, cinq mois, hospitalisée après une boîte qui n'était plus stérile. Voix ElevenLabs (Eleven v4) : Nicolas (narrateur), Paul K (procureur), Ilan (défense).",
+  "voices": {
+    "narrateur": {
+      "name": "Nicolas - Narrator",
+      "voice_id": "aQROLel5sQbj1vuIVi6B",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "Paul K — Deep French Narrator",
+      "voice_id": "5l4ttmr4SKNgi0HnOelT",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "Ilan - Amical et professionnel",
+      "voice_id": "ozVFcYMzEYF561D1IKA0",
+      "file": "media/avocate.wav"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-boites",
+      "who": "narrateur",
+      "text": "Pendant onze mois, une employée de supermarché a donné trois cent neuf boîtes de lait infantile. Elle les perçait avant."
+    },
+    {
+      "id": "02-epingle",
+      "who": "narrateur",
+      "text": "Une épingle dans le couvercle. Une boîte percée, c'est de la casse. Et la casse, on la jette. Sur les bons, toujours le même mot : percée."
+    },
+    {
+      "id": "03-josiane",
+      "who": "narrateur",
+      "text": "Elle s'appelle Josiane. Cinquante-huit ans. Vingt et un ans au même rayon. Aujourd'hui, elle risque cinq ans de prison."
+    },
+    {
+      "id": "04-blouse",
+      "who": "procureur",
+      "text": "Trois cent neuf boîtes. Six mille huit cents euros. Et une épingle qu'elle gardait dans la poche de sa blouse."
+    },
+    {
+      "id": "05-dixneuf",
+      "who": "avocate",
+      "text": "Pas une seule boîte n'est repartie chez elle. Dix-neuf mères, toutes clientes du magasin, toutes avec un bébé de moins d'un an."
+    },
+    {
+      "id": "06-delcroix",
+      "who": "procureur",
+      "text": "La casse du rayon a triplé. Monsieur Delcroix, le chef de rayon, a été licencié en avril. Il n'avait rien fait."
+    },
+    {
+      "id": "07-perimees",
+      "who": "avocate",
+      "text": "Le même magasin a jeté deux mille cent boîtes cette année-là. Périmées de trois jours. Personne n'a été licencié pour ça."
+    },
+    {
+      "id": "08-maya",
+      "who": "procureur",
+      "text": "Une boîte percée n'est plus stérile. Maya, cinq mois, a passé trois jours à l'hôpital. On n'a jamais su d'où venait le germe."
+    },
+    {
+      "id": "09-eau",
+      "who": "avocate",
+      "text": "Percée ? Oui. Et vous savez ce que faisait sa mère avant ? Elle coupait le lait avec de l'eau du robinet pour tenir la semaine. Ça aussi, ça envoie un bébé à l'hôpital."
+    },
+    {
+      "id": "10-notice",
+      "who": "procureur",
+      "text": "C'est écrit sur chaque boîte : couvercle endommagé, ne pas consommer. Elle l'a lu trois cent neuf fois."
+    },
+    {
+      "id": "11-septmois",
+      "who": "avocate",
+      "text": "Elle les donnait le soir même, jamais d'avance. Ces mères attendaient une aide depuis sept mois. Sept mois, pour un bébé de cinq mois."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Trois cent neuf vols. Un homme licencié. Un bébé à l'hôpital. Je requiers cinq ans."
+    },
+    {
+      "id": "13-faim",
+      "who": "avocate",
+      "text": "Cinq ans de prison. Pour dix-neuf bébés qui ont mangé à leur faim."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures."
+    }
+  ]
+}

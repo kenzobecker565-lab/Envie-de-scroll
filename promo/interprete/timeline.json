@@ -1,0 +1,1144 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 69.66,
+ "lines": [
+  {
+   "id": "01-tele",
+   "who": "narrateur",
+   "text": "Tu es le juré. Cette femme traduit le journal télé pour les sourds. Ce soir-là, en direct, elle a dit tout autre chose.",
+   "start": 0.25,
+   "dur": 5.28,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 0.323
+    },
+    {
+     "w": "es",
+     "t": 0.397
+    },
+    {
+     "w": "le",
+     "t": 0.47
+    },
+    {
+     "w": "juré.",
+     "t": 0.57
+    },
+    {
+     "w": "Cette",
+     "t": 1.03
+    },
+    {
+     "w": "femme",
+     "t": 1.17
+    },
+    {
+     "w": "traduit",
+     "t": 1.39
+    },
+    {
+     "w": "le",
+     "t": 1.75
+    },
+    {
+     "w": "journal",
+     "t": 1.83
+    },
+    {
+     "w": "télé",
+     "t": 2.05
+    },
+    {
+     "w": "pour",
+     "t": 2.33
+    },
+    {
+     "w": "les",
+     "t": 2.49
+    },
+    {
+     "w": "sourds.",
+     "t": 2.63
+    },
+    {
+     "w": "Ce",
+     "t": 3.05
+    },
+    {
+     "w": "soir-là,",
+     "t": 3.39
+    },
+    {
+     "w": "en",
+     "t": 3.73
+    },
+    {
+     "w": "direct,",
+     "t": 3.79
+    },
+    {
+     "w": "elle",
+     "t": 4.35
+    },
+    {
+     "w": "a",
+     "t": 4.47
+    },
+    {
+     "w": "dit",
+     "t": 4.55
+    },
+    {
+     "w": "tout",
+     "t": 4.65
+    },
+    {
+     "w": "autre",
+     "t": 4.81
+    },
+    {
+     "w": "chose.",
+     "t": 5.03
+    }
+   ]
+  },
+  {
+   "id": "02-mains",
+   "who": "narrateur",
+   "text": "Avec ses mains, elle a dit : Romy, ouvre ta fenêtre, j'arrive. Romy a neuf ans. Elle est sourde. Son beau-père l'enfermait depuis trois semaines, avec une télé.",
+   "start": 5.78,
+   "dur": 7.399,
+   "words": [
+    {
+     "w": "Avec",
+     "t": 5.78
+    },
+    {
+     "w": "ses",
+     "t": 5.96
+    },
+    {
+     "w": "mains,",
+     "t": 6.16
+    },
+    {
+     "w": "elle",
+     "t": 6.54
+    },
+    {
+     "w": "a",
+     "t": 6.6
+    },
+    {
+     "w": "dit :",
+     "t": 6.72
+    },
+    {
+     "w": "Romy,",
+     "t": 7.1
+    },
+    {
+     "w": "ouvre",
+     "t": 7.48
+    },
+    {
+     "w": "ta",
+     "t": 7.7
+    },
+    {
+     "w": "fenêtre,",
+     "t": 7.8
+    },
+    {
+     "w": "j'arrive.",
+     "t": 8.273
+    },
+    {
+     "w": "Romy",
+     "t": 8.747
+    },
+    {
+     "w": "a",
+     "t": 9.22
+    },
+    {
+     "w": "neuf",
+     "t": 9.36
+    },
+    {
+     "w": "ans.",
+     "t": 9.5
+    },
+    {
+     "w": "Elle",
+     "t": 9.8
+    },
+    {
+     "w": "est",
+     "t": 9.88
+    },
+    {
+     "w": "sourde.",
+     "t": 9.96
+    },
+    {
+     "w": "Son",
+     "t": 10.44
+    },
+    {
+     "w": "beau-père",
+     "t": 10.707
+    },
+    {
+     "w": "l'enfermait",
+     "t": 10.973
+    },
+    {
+     "w": "depuis",
+     "t": 11.24
+    },
+    {
+     "w": "trois",
+     "t": 11.38
+    },
+    {
+     "w": "semaines,",
+     "t": 11.66
+    },
+    {
+     "w": "avec",
+     "t": 11.96
+    },
+    {
+     "w": "une",
+     "t": 12.28
+    },
+    {
+     "w": "télé.",
+     "t": 12.48
+    }
+   ]
+  },
+  {
+   "id": "03-elodie",
+   "who": "narrateur",
+   "text": "Elle s'appelle Élodie. Trente-six ans. Interprète depuis douze ans, zéro erreur. Jugée pour avoir mis un bébé en danger, elle risque trois ans de prison.",
+   "start": 13.629,
+   "dur": 6.81,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 13.629
+    },
+    {
+     "w": "s'appelle",
+     "t": 13.974
+    },
+    {
+     "w": "Élodie.",
+     "t": 14.319
+    },
+    {
+     "w": "Trente-six",
+     "t": 14.664
+    },
+    {
+     "w": "ans.",
+     "t": 15.009
+    },
+    {
+     "w": "Interprète",
+     "t": 15.289
+    },
+    {
+     "w": "depuis",
+     "t": 15.789
+    },
+    {
+     "w": "douze",
+     "t": 16.019
+    },
+    {
+     "w": "ans,",
+     "t": 16.249
+    },
+    {
+     "w": "zéro",
+     "t": 16.629
+    },
+    {
+     "w": "erreur.",
+     "t": 16.929
+    },
+    {
+     "w": "Jugée",
+     "t": 17.319
+    },
+    {
+     "w": "pour",
+     "t": 17.709
+    },
+    {
+     "w": "avoir",
+     "t": 17.849
+    },
+    {
+     "w": "mis",
+     "t": 17.989
+    },
+    {
+     "w": "un",
+     "t": 18.189
+    },
+    {
+     "w": "bébé",
+     "t": 18.309
+    },
+    {
+     "w": "en",
+     "t": 18.589
+    },
+    {
+     "w": "danger,",
+     "t": 18.669
+    },
+    {
+     "w": "elle",
+     "t": 19.169
+    },
+    {
+     "w": "risque",
+     "t": 19.269
+    },
+    {
+     "w": "trois",
+     "t": 19.539
+    },
+    {
+     "w": "ans",
+     "t": 19.809
+    },
+    {
+     "w": "de",
+     "t": 19.929
+    },
+    {
+     "w": "prison.",
+     "t": 20.009
+    }
+   ]
+  },
+  {
+   "id": "04-alerte",
+   "who": "procureur",
+   "text": "Ce soir-là, le journal donnait une alerte : ne buvez plus l'eau du robinet, elle est empoisonnée. Elle ne l'a pas traduite !",
+   "start": 20.689,
+   "dur": 5.36,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 20.689
+    },
+    {
+     "w": "soir-là,",
+     "t": 21.019
+    },
+    {
+     "w": "le",
+     "t": 21.349
+    },
+    {
+     "w": "journal",
+     "t": 21.449
+    },
+    {
+     "w": "donnait",
+     "t": 21.689
+    },
+    {
+     "w": "une",
+     "t": 22.049
+    },
+    {
+     "w": "alerte :",
+     "t": 22.129
+    },
+    {
+     "w": "ne",
+     "t": 22.709
+    },
+    {
+     "w": "buvez",
+     "t": 22.769
+    },
+    {
+     "w": "plus",
+     "t": 23.109
+    },
+    {
+     "w": "l'eau",
+     "t": 23.289
+    },
+    {
+     "w": "du",
+     "t": 23.469
+    },
+    {
+     "w": "robinet,",
+     "t": 23.549
+    },
+    {
+     "w": "elle",
+     "t": 24.149
+    },
+    {
+     "w": "est",
+     "t": 24.209
+    },
+    {
+     "w": "empoisonnée.",
+     "t": 24.329
+    },
+    {
+     "w": "Elle",
+     "t": 25.049
+    },
+    {
+     "w": "ne",
+     "t": 25.129
+    },
+    {
+     "w": "l'a",
+     "t": 25.229
+    },
+    {
+     "w": "pas",
+     "t": 25.329
+    },
+    {
+     "w": "traduite !",
+     "t": 25.449
+    }
+   ]
+  },
+  {
+   "id": "05-neuf",
+   "who": "avocate",
+   "text": "Neuf secondes. En douze ans, c'est la seule phrase qu'elle n'a pas traduite.",
+   "start": 26.299,
+   "dur": 3.21,
+   "words": [
+    {
+     "w": "Neuf",
+     "t": 26.399
+    },
+    {
+     "w": "secondes.",
+     "t": 26.499
+    },
+    {
+     "w": "En",
+     "t": 27.059
+    },
+    {
+     "w": "douze",
+     "t": 27.219
+    },
+    {
+     "w": "ans,",
+     "t": 27.379
+    },
+    {
+     "w": "c'est",
+     "t": 27.679
+    },
+    {
+     "w": "la",
+     "t": 27.979
+    },
+    {
+     "w": "seule",
+     "t": 28.059
+    },
+    {
+     "w": "phrase",
+     "t": 28.259
+    },
+    {
+     "w": "qu'elle",
+     "t": 28.452
+    },
+    {
+     "w": "n'a",
+     "t": 28.646
+    },
+    {
+     "w": "pas",
+     "t": 28.839
+    },
+    {
+     "w": "traduite.",
+     "t": 28.919
+    }
+   ]
+  },
+  {
+   "id": "06-justine",
+   "who": "procureur",
+   "text": "Justine est sourde. Elle n'a rien su. Elle a fait un biberon avec cette eau. Son bébé a les reins abîmés, à vie.",
+   "start": 29.759,
+   "dur": 5.325,
+   "words": [
+    {
+     "w": "Justine",
+     "t": 29.759
+    },
+    {
+     "w": "est",
+     "t": 30.179
+    },
+    {
+     "w": "sourde.",
+     "t": 30.279
+    },
+    {
+     "w": "Elle",
+     "t": 30.819
+    },
+    {
+     "w": "n'a",
+     "t": 30.919
+    },
+    {
+     "w": "rien",
+     "t": 31.019
+    },
+    {
+     "w": "su.",
+     "t": 31.199
+    },
+    {
+     "w": "Elle",
+     "t": 31.659
+    },
+    {
+     "w": "a",
+     "t": 31.739
+    },
+    {
+     "w": "fait",
+     "t": 31.799
+    },
+    {
+     "w": "un",
+     "t": 31.919
+    },
+    {
+     "w": "biberon",
+     "t": 31.999
+    },
+    {
+     "w": "avec",
+     "t": 32.379
+    },
+    {
+     "w": "cette",
+     "t": 32.499
+    },
+    {
+     "w": "eau.",
+     "t": 32.719
+    },
+    {
+     "w": "Son",
+     "t": 33.079
+    },
+    {
+     "w": "bébé",
+     "t": 33.179
+    },
+    {
+     "w": "a",
+     "t": 33.559
+    },
+    {
+     "w": "les",
+     "t": 33.809
+    },
+    {
+     "w": "reins",
+     "t": 34.059
+    },
+    {
+     "w": "abîmés,",
+     "t": 34.309
+    },
+    {
+     "w": "à",
+     "t": 34.559
+    },
+    {
+     "w": "vie.",
+     "t": 34.639
+    }
+   ]
+  },
+  {
+   "id": "07-riz",
+   "who": "avocate",
+   "text": "C'est terrible. Mais Romy, elle, ne mangeait plus. Un bol de riz par jour, derrière une porte fermée à clé.",
+   "start": 35.334,
+   "dur": 5.0,
+   "words": [
+    {
+     "w": "C'est",
+     "t": 35.414
+    },
+    {
+     "w": "terrible.",
+     "t": 35.494
+    },
+    {
+     "w": "Mais",
+     "t": 36.014
+    },
+    {
+     "w": "Romy,",
+     "t": 36.324
+    },
+    {
+     "w": "elle,",
+     "t": 36.634
+    },
+    {
+     "w": "ne",
+     "t": 37.094
+    },
+    {
+     "w": "mangeait",
+     "t": 37.174
+    },
+    {
+     "w": "plus.",
+     "t": 37.434
+    },
+    {
+     "w": "Un",
+     "t": 37.834
+    },
+    {
+     "w": "bol",
+     "t": 37.954
+    },
+    {
+     "w": "de",
+     "t": 38.094
+    },
+    {
+     "w": "riz",
+     "t": 38.214
+    },
+    {
+     "w": "par",
+     "t": 38.374
+    },
+    {
+     "w": "jour,",
+     "t": 38.474
+    },
+    {
+     "w": "derrière",
+     "t": 38.914
+    },
+    {
+     "w": "une",
+     "t": 39.114
+    },
+    {
+     "w": "porte",
+     "t": 39.314
+    },
+    {
+     "w": "fermée",
+     "t": 39.534
+    },
+    {
+     "w": "à",
+     "t": 39.914
+    },
+    {
+     "w": "clé.",
+     "t": 39.994
+    }
+   ]
+  },
+  {
+   "id": "08-police",
+   "who": "procureur",
+   "text": "Alors on appelle la police !",
+   "start": 40.454,
+   "dur": 1.17,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 40.454
+    },
+    {
+     "w": "on",
+     "t": 40.594
+    },
+    {
+     "w": "appelle",
+     "t": 40.774
+    },
+    {
+     "w": "la",
+     "t": 40.914
+    },
+    {
+     "w": "police !",
+     "t": 41.054
+    }
+   ]
+  },
+  {
+   "id": "09-tante",
+   "who": "avocate",
+   "text": "Elle a appelé. Deux fois. Le beau-père a répondu : Romy est chez sa tante. Et la police est repartie.",
+   "start": 41.774,
+   "dur": 4.127,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 41.774
+    },
+    {
+     "w": "a",
+     "t": 41.874
+    },
+    {
+     "w": "appelé.",
+     "t": 41.954
+    },
+    {
+     "w": "Deux",
+     "t": 42.294
+    },
+    {
+     "w": "fois.",
+     "t": 42.534
+    },
+    {
+     "w": "Le",
+     "t": 42.954
+    },
+    {
+     "w": "beau-père",
+     "t": 43.104
+    },
+    {
+     "w": "a",
+     "t": 43.254
+    },
+    {
+     "w": "répondu :",
+     "t": 43.314
+    },
+    {
+     "w": "Romy",
+     "t": 43.784
+    },
+    {
+     "w": "est",
+     "t": 44.254
+    },
+    {
+     "w": "chez",
+     "t": 44.334
+    },
+    {
+     "w": "sa",
+     "t": 44.414
+    },
+    {
+     "w": "tante.",
+     "t": 44.594
+    },
+    {
+     "w": "Et",
+     "t": 44.834
+    },
+    {
+     "w": "la",
+     "t": 45.074
+    },
+    {
+     "w": "police",
+     "t": 45.174
+    },
+    {
+     "w": "est",
+     "t": 45.334
+    },
+    {
+     "w": "repartie.",
+     "t": 45.474
+    }
+   ]
+  },
+  {
+   "id": "10-apres",
+   "who": "procureur",
+   "text": "Elle pouvait traduire l'alerte juste après. Elle ne l'a pas fait !",
+   "start": 46.151,
+   "dur": 2.652,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 46.151
+    },
+    {
+     "w": "pouvait",
+     "t": 46.231
+    },
+    {
+     "w": "traduire",
+     "t": 46.411
+    },
+    {
+     "w": "l'alerte",
+     "t": 46.731
+    },
+    {
+     "w": "juste",
+     "t": 47.051
+    },
+    {
+     "w": "après.",
+     "t": 47.311
+    },
+    {
+     "w": "Elle",
+     "t": 47.871
+    },
+    {
+     "w": "ne",
+     "t": 47.971
+    },
+    {
+     "w": "l'a",
+     "t": 48.091
+    },
+    {
+     "w": "pas",
+     "t": 48.211
+    },
+    {
+     "w": "fait !",
+     "t": 48.311
+    }
+   ]
+  },
+  {
+   "id": "11-camion",
+   "who": "avocate",
+   "text": "Juste après, le journal était fini. Et le camion de déménagement était déjà devant la maison.",
+   "start": 49.053,
+   "dur": 3.89,
+   "words": [
+    {
+     "w": "Juste",
+     "t": 49.053
+    },
+    {
+     "w": "après,",
+     "t": 49.313
+    },
+    {
+     "w": "le",
+     "t": 49.753
+    },
+    {
+     "w": "journal",
+     "t": 49.913
+    },
+    {
+     "w": "était",
+     "t": 50.133
+    },
+    {
+     "w": "fini.",
+     "t": 50.293
+    },
+    {
+     "w": "Et",
+     "t": 50.593
+    },
+    {
+     "w": "le",
+     "t": 50.833
+    },
+    {
+     "w": "camion",
+     "t": 50.913
+    },
+    {
+     "w": "de",
+     "t": 51.153
+    },
+    {
+     "w": "déménagement",
+     "t": 51.233
+    },
+    {
+     "w": "était",
+     "t": 51.693
+    },
+    {
+     "w": "déjà",
+     "t": 51.913
+    },
+    {
+     "w": "devant",
+     "t": 52.253
+    },
+    {
+     "w": "la",
+     "t": 52.433
+    },
+    {
+     "w": "maison.",
+     "t": 52.553
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un bébé ira à l'hôpital toute sa vie. Je requiers un an de prison.",
+   "start": 53.193,
+   "dur": 3.257,
+   "words": [
+    {
+     "w": "Un",
+     "t": 53.193
+    },
+    {
+     "w": "bébé",
+     "t": 53.313
+    },
+    {
+     "w": "ira",
+     "t": 53.633
+    },
+    {
+     "w": "à",
+     "t": 53.913
+    },
+    {
+     "w": "l'hôpital",
+     "t": 54.103
+    },
+    {
+     "w": "toute",
+     "t": 54.293
+    },
+    {
+     "w": "sa",
+     "t": 54.553
+    },
+    {
+     "w": "vie.",
+     "t": 54.773
+    },
+    {
+     "w": "Je",
+     "t": 55.053
+    },
+    {
+     "w": "requiers",
+     "t": 55.323
+    },
+    {
+     "w": "un",
+     "t": 55.593
+    },
+    {
+     "w": "an",
+     "t": 55.793
+    },
+    {
+     "w": "de",
+     "t": 55.893
+    },
+    {
+     "w": "prison.",
+     "t": 55.953
+    }
+   ]
+  },
+  {
+   "id": "13-kilos",
+   "who": "avocate",
+   "text": "Cette nuit-là, la fenêtre s'est ouverte. Romy pesait dix-huit kilos. Neuf secondes, c'était sa dernière chance.",
+   "start": 56.7,
+   "dur": 5.37,
+   "words": [
+    {
+     "w": "Cette",
+     "t": 56.7
+    },
+    {
+     "w": "nuit-là,",
+     "t": 56.82
+    },
+    {
+     "w": "la",
+     "t": 57.29
+    },
+    {
+     "w": "fenêtre",
+     "t": 57.77
+    },
+    {
+     "w": "s'est",
+     "t": 57.98
+    },
+    {
+     "w": "ouverte.",
+     "t": 58.19
+    },
+    {
+     "w": "Romy",
+     "t": 58.63
+    },
+    {
+     "w": "pesait",
+     "t": 59.07
+    },
+    {
+     "w": "dix-huit",
+     "t": 59.41
+    },
+    {
+     "w": "kilos.",
+     "t": 59.75
+    },
+    {
+     "w": "Neuf",
+     "t": 60.07
+    },
+    {
+     "w": "secondes,",
+     "t": 60.39
+    },
+    {
+     "w": "c'était",
+     "t": 60.76
+    },
+    {
+     "w": "sa",
+     "t": 61.13
+    },
+    {
+     "w": "dernière",
+     "t": 61.29
+    },
+    {
+     "w": "chance.",
+     "t": 61.47
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "À toi de juger. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi, pour juger la prochaine affaire.",
+   "start": 62.67,
+   "dur": 5.59,
+   "words": [
+    {
+     "w": "À",
+     "t": 62.67
+    },
+    {
+     "w": "toi",
+     "t": 62.77
+    },
+    {
+     "w": "de",
+     "t": 62.89
+    },
+    {
+     "w": "juger.",
+     "t": 63.03
+    },
+    {
+     "w": "Coupable…",
+     "t": 63.51
+    },
+    {
+     "w": "ou",
+     "t": 63.87
+    },
+    {
+     "w": "non",
+     "t": 64.19
+    },
+    {
+     "w": "coupable ?",
+     "t": 64.43
+    },
+    {
+     "w": "Écris",
+     "t": 65.03
+    },
+    {
+     "w": "ton",
+     "t": 65.23
+    },
+    {
+     "w": "verdict",
+     "t": 65.33
+    },
+    {
+     "w": "en",
+     "t": 65.53
+    },
+    {
+     "w": "commentaire.",
+     "t": 65.75
+    },
+    {
+     "w": "Et",
+     "t": 66.29
+    },
+    {
+     "w": "abonne-toi,",
+     "t": 66.57
+    },
+    {
+     "w": "pour",
+     "t": 66.85
+    },
+    {
+     "w": "juger",
+     "t": 67.11
+    },
+    {
+     "w": "la",
+     "t": 67.39
+    },
+    {
+     "w": "prochaine",
+     "t": 67.45
+    },
+    {
+     "w": "affaire.",
+     "t": 67.71
+    }
+   ]
+  }
+ ]
+}

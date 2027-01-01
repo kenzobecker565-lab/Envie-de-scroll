@@ -1,0 +1,993 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 65.44,
+ "lines": [
+  {
+   "id": "01-hiver",
+   "who": "narrateur",
+   "text": "Pendant tout un hiver, une employée de laverie a lavé les affaires de deux enfants qui dormaient dans une voiture.",
+   "start": 0.25,
+   "dur": 5.32,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "tout",
+     "t": 0.55
+    },
+    {
+     "w": "un",
+     "t": 0.67
+    },
+    {
+     "w": "hiver,",
+     "t": 0.83
+    },
+    {
+     "w": "une",
+     "t": 1.45
+    },
+    {
+     "w": "employée",
+     "t": 1.57
+    },
+    {
+     "w": "de",
+     "t": 1.93
+    },
+    {
+     "w": "laverie",
+     "t": 2.16
+    },
+    {
+     "w": "a",
+     "t": 2.39
+    },
+    {
+     "w": "lavé",
+     "t": 2.63
+    },
+    {
+     "w": "les",
+     "t": 2.83
+    },
+    {
+     "w": "affaires",
+     "t": 2.95
+    },
+    {
+     "w": "de",
+     "t": 3.29
+    },
+    {
+     "w": "deux",
+     "t": 3.41
+    },
+    {
+     "w": "enfants",
+     "t": 3.67
+    },
+    {
+     "w": "qui",
+     "t": 4.03
+    },
+    {
+     "w": "dormaient",
+     "t": 4.23
+    },
+    {
+     "w": "dans",
+     "t": 4.65
+    },
+    {
+     "w": "une",
+     "t": 4.77
+    },
+    {
+     "w": "voiture.",
+     "t": 4.91
+    }
+   ]
+  },
+  {
+   "id": "02-horsservice",
+   "who": "narrateur",
+   "text": "Sur deux machines, elle collait un papier : « hors service ». Elles tournaient quand même. Tous les mardis soir.",
+   "start": 5.82,
+   "dur": 4.592,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 5.82
+    },
+    {
+     "w": "deux",
+     "t": 6.02
+    },
+    {
+     "w": "machines,",
+     "t": 6.2
+    },
+    {
+     "w": "elle",
+     "t": 6.8
+    },
+    {
+     "w": "collait",
+     "t": 6.9
+    },
+    {
+     "w": "un",
+     "t": 7.18
+    },
+    {
+     "w": "papier : «",
+     "t": 7.4
+    },
+    {
+     "w": "hors",
+     "t": 7.62
+    },
+    {
+     "w": "service ».",
+     "t": 7.94
+    },
+    {
+     "w": "Elles",
+     "t": 8.32
+    },
+    {
+     "w": "tournaient",
+     "t": 8.7
+    },
+    {
+     "w": "quand",
+     "t": 9.08
+    },
+    {
+     "w": "même.",
+     "t": 9.16
+    },
+    {
+     "w": "Tous",
+     "t": 9.56
+    },
+    {
+     "w": "les",
+     "t": 9.64
+    },
+    {
+     "w": "mardis",
+     "t": 9.76
+    },
+    {
+     "w": "soir.",
+     "t": 10.086
+    }
+   ]
+  },
+  {
+   "id": "03-nathalie",
+   "who": "narrateur",
+   "text": "Elle s'appelle Nathalie. Cinquante et un ans. Employée depuis huit ans. Aujourd'hui, elle est jugée pour vol.",
+   "start": 10.662,
+   "dur": 4.91,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.662
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.862
+    },
+    {
+     "w": "Nathalie.",
+     "t": 11.062
+    },
+    {
+     "w": "Cinquante",
+     "t": 11.312
+    },
+    {
+     "w": "et",
+     "t": 11.562
+    },
+    {
+     "w": "un",
+     "t": 11.812
+    },
+    {
+     "w": "ans.",
+     "t": 12.062
+    },
+    {
+     "w": "Employée",
+     "t": 12.602
+    },
+    {
+     "w": "depuis",
+     "t": 12.982
+    },
+    {
+     "w": "huit",
+     "t": 13.232
+    },
+    {
+     "w": "ans.",
+     "t": 13.482
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 13.982
+    },
+    {
+     "w": "elle",
+     "t": 14.482
+    },
+    {
+     "w": "est",
+     "t": 14.582
+    },
+    {
+     "w": "jugée",
+     "t": 14.682
+    },
+    {
+     "w": "pour",
+     "t": 14.962
+    },
+    {
+     "w": "vol.",
+     "t": 15.122
+    }
+   ]
+  },
+  {
+   "id": "04-gerant",
+   "who": "procureur",
+   "text": "L'eau, l'électricité, les machines : tout appartenait au gérant. Mille neuf cents euros.",
+   "start": 15.822,
+   "dur": 4.43,
+   "words": [
+    {
+     "w": "L'eau,",
+     "t": 16.302
+    },
+    {
+     "w": "l'électricité,",
+     "t": 16.782
+    },
+    {
+     "w": "les",
+     "t": 17.262
+    },
+    {
+     "w": "machines :",
+     "t": 17.342
+    },
+    {
+     "w": "tout",
+     "t": 18.002
+    },
+    {
+     "w": "appartenait",
+     "t": 18.082
+    },
+    {
+     "w": "au",
+     "t": 18.642
+    },
+    {
+     "w": "gérant.",
+     "t": 18.762
+    },
+    {
+     "w": "Mille",
+     "t": 18.972
+    },
+    {
+     "w": "neuf",
+     "t": 19.182
+    },
+    {
+     "w": "cents",
+     "t": 19.392
+    },
+    {
+     "w": "euros.",
+     "t": 19.602
+    }
+   ]
+  },
+  {
+   "id": "05-voiture",
+   "who": "avocate",
+   "text": "Ces deux enfants ont six et neuf ans. Ils dormaient dans une voiture. Leur mère travaille.",
+   "start": 20.502,
+   "dur": 3.94,
+   "words": [
+    {
+     "w": "Ces",
+     "t": 20.502
+    },
+    {
+     "w": "deux",
+     "t": 20.682
+    },
+    {
+     "w": "enfants",
+     "t": 20.802
+    },
+    {
+     "w": "ont",
+     "t": 21.142
+    },
+    {
+     "w": "six",
+     "t": 21.412
+    },
+    {
+     "w": "et",
+     "t": 21.682
+    },
+    {
+     "w": "neuf",
+     "t": 21.882
+    },
+    {
+     "w": "ans.",
+     "t": 22.082
+    },
+    {
+     "w": "Ils",
+     "t": 22.362
+    },
+    {
+     "w": "dormaient",
+     "t": 22.442
+    },
+    {
+     "w": "dans",
+     "t": 22.762
+    },
+    {
+     "w": "une",
+     "t": 22.842
+    },
+    {
+     "w": "voiture.",
+     "t": 22.962
+    },
+    {
+     "w": "Leur",
+     "t": 23.582
+    },
+    {
+     "w": "mère",
+     "t": 23.722
+    },
+    {
+     "w": "travaille.",
+     "t": 23.822
+    }
+   ]
+  },
+  {
+   "id": "06-douches",
+   "who": "procureur",
+   "text": "Il existe des douches municipales. Des associations. Des services sociaux.",
+   "start": 24.692,
+   "dur": 3.73,
+   "words": [
+    {
+     "w": "Il",
+     "t": 24.692
+    },
+    {
+     "w": "existe",
+     "t": 24.822
+    },
+    {
+     "w": "des",
+     "t": 25.182
+    },
+    {
+     "w": "douches",
+     "t": 25.362
+    },
+    {
+     "w": "municipales.",
+     "t": 25.642
+    },
+    {
+     "w": "Des",
+     "t": 26.462
+    },
+    {
+     "w": "associations.",
+     "t": 26.542
+    },
+    {
+     "w": "Des",
+     "t": 27.462
+    },
+    {
+     "w": "services",
+     "t": 27.542
+    },
+    {
+     "w": "sociaux.",
+     "t": 27.802
+    }
+   ]
+  },
+  {
+   "id": "07-mot",
+   "who": "avocate",
+   "text": "La maîtresse avait envoyé un mot. « Votre fils sent mauvais. » Il avait six ans.",
+   "start": 28.672,
+   "dur": 3.36,
+   "words": [
+    {
+     "w": "La",
+     "t": 28.672
+    },
+    {
+     "w": "maîtresse",
+     "t": 28.812
+    },
+    {
+     "w": "avait",
+     "t": 29.132
+    },
+    {
+     "w": "envoyé",
+     "t": 29.312
+    },
+    {
+     "w": "un",
+     "t": 29.672
+    },
+    {
+     "w": "mot. «",
+     "t": 29.752
+    },
+    {
+     "w": "Votre",
+     "t": 30.092
+    },
+    {
+     "w": "fils",
+     "t": 30.332
+    },
+    {
+     "w": "sent",
+     "t": 30.562
+    },
+    {
+     "w": "mauvais. »",
+     "t": 30.792
+    },
+    {
+     "w": "Il",
+     "t": 31.292
+    },
+    {
+     "w": "avait",
+     "t": 31.372
+    },
+    {
+     "w": "six",
+     "t": 31.532
+    },
+    {
+     "w": "ans.",
+     "t": 31.772
+    }
+   ]
+  },
+  {
+   "id": "08-dire",
+   "who": "procureur",
+   "text": "Alors il fallait le dire au gérant. Pas coller un faux papier.",
+   "start": 32.282,
+   "dur": 2.7,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 32.282
+    },
+    {
+     "w": "il",
+     "t": 32.502
+    },
+    {
+     "w": "fallait",
+     "t": 32.702
+    },
+    {
+     "w": "le",
+     "t": 32.902
+    },
+    {
+     "w": "dire",
+     "t": 33.022
+    },
+    {
+     "w": "au",
+     "t": 33.202
+    },
+    {
+     "w": "gérant.",
+     "t": 33.342
+    },
+    {
+     "w": "Pas",
+     "t": 33.802
+    },
+    {
+     "w": "coller",
+     "t": 33.902
+    },
+    {
+     "w": "un",
+     "t": 34.202
+    },
+    {
+     "w": "faux",
+     "t": 34.302
+    },
+    {
+     "w": "papier.",
+     "t": 34.442
+    }
+   ]
+  },
+  {
+   "id": "09-charite",
+   "who": "avocate",
+   "text": "Elle lui a dit. Il a répondu : « ce n'est pas une œuvre de charité ».",
+   "start": 35.232,
+   "dur": 2.98,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 35.232
+    },
+    {
+     "w": "lui",
+     "t": 35.372
+    },
+    {
+     "w": "a",
+     "t": 35.492
+    },
+    {
+     "w": "dit.",
+     "t": 35.612
+    },
+    {
+     "w": "Il",
+     "t": 36.032
+    },
+    {
+     "w": "a",
+     "t": 36.092
+    },
+    {
+     "w": "répondu : «",
+     "t": 36.172
+    },
+    {
+     "w": "ce",
+     "t": 36.752
+    },
+    {
+     "w": "n'est",
+     "t": 36.922
+    },
+    {
+     "w": "pas",
+     "t": 37.092
+    },
+    {
+     "w": "une",
+     "t": 37.212
+    },
+    {
+     "w": "œuvre",
+     "t": 37.392
+    },
+    {
+     "w": "de",
+     "t": 37.572
+    },
+    {
+     "w": "charité ».",
+     "t": 37.672
+    }
+   ]
+  },
+  {
+   "id": "10-clients",
+   "who": "procureur",
+   "text": "Un faux panneau, c'est deux machines en moins pour les clients. Pendant quatre mois.",
+   "start": 38.462,
+   "dur": 3.6,
+   "words": [
+    {
+     "w": "Un",
+     "t": 38.462
+    },
+    {
+     "w": "faux",
+     "t": 38.622
+    },
+    {
+     "w": "panneau,",
+     "t": 38.782
+    },
+    {
+     "w": "c'est",
+     "t": 39.152
+    },
+    {
+     "w": "deux",
+     "t": 39.522
+    },
+    {
+     "w": "machines",
+     "t": 39.702
+    },
+    {
+     "w": "en",
+     "t": 39.982
+    },
+    {
+     "w": "moins",
+     "t": 40.142
+    },
+    {
+     "w": "pour",
+     "t": 40.302
+    },
+    {
+     "w": "les",
+     "t": 40.462
+    },
+    {
+     "w": "clients.",
+     "t": 40.582
+    },
+    {
+     "w": "Pendant",
+     "t": 40.842
+    },
+    {
+     "w": "quatre",
+     "t": 41.162
+    },
+    {
+     "w": "mois.",
+     "t": 41.522
+    }
+   ]
+  },
+  {
+   "id": "11-vide",
+   "who": "avocate",
+   "text": "Le mardi soir, la laverie était vide. Toujours.",
+   "start": 42.312,
+   "dur": 2.57,
+   "words": [
+    {
+     "w": "Le",
+     "t": 42.312
+    },
+    {
+     "w": "mardi",
+     "t": 42.432
+    },
+    {
+     "w": "soir,",
+     "t": 42.672
+    },
+    {
+     "w": "la",
+     "t": 43.292
+    },
+    {
+     "w": "laverie",
+     "t": 43.372
+    },
+    {
+     "w": "était",
+     "t": 43.692
+    },
+    {
+     "w": "vide.",
+     "t": 43.812
+    },
+    {
+     "w": "Toujours.",
+     "t": 44.272
+    }
+   ]
+  },
+  {
+   "id": "12-peine",
+   "who": "procureur",
+   "text": "Elle risque trois ans de prison et quarante-cinq mille euros d'amende.",
+   "start": 45.132,
+   "dur": 2.99,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 45.132
+    },
+    {
+     "w": "risque",
+     "t": 45.272
+    },
+    {
+     "w": "trois",
+     "t": 45.552
+    },
+    {
+     "w": "ans",
+     "t": 45.832
+    },
+    {
+     "w": "de",
+     "t": 46.012
+    },
+    {
+     "w": "prison",
+     "t": 46.072
+    },
+    {
+     "w": "et",
+     "t": 46.412
+    },
+    {
+     "w": "quarante-cinq",
+     "t": 46.732
+    },
+    {
+     "w": "mille",
+     "t": 47.052
+    },
+    {
+     "w": "euros",
+     "t": 47.372
+    },
+    {
+     "w": "d'amende.",
+     "t": 47.777
+    }
+   ]
+  },
+  {
+   "id": "13-propres",
+   "who": "avocate",
+   "text": "Les deux enfants ont un appartement depuis juin. Et ils sont retournés à l'école propres.",
+   "start": 48.372,
+   "dur": 3.55,
+   "words": [
+    {
+     "w": "Les",
+     "t": 48.372
+    },
+    {
+     "w": "deux",
+     "t": 48.532
+    },
+    {
+     "w": "enfants",
+     "t": 48.672
+    },
+    {
+     "w": "ont",
+     "t": 48.992
+    },
+    {
+     "w": "un",
+     "t": 49.212
+    },
+    {
+     "w": "appartement",
+     "t": 49.312
+    },
+    {
+     "w": "depuis",
+     "t": 49.732
+    },
+    {
+     "w": "juin.",
+     "t": 49.932
+    },
+    {
+     "w": "Et",
+     "t": 50.272
+    },
+    {
+     "w": "ils",
+     "t": 50.492
+    },
+    {
+     "w": "sont",
+     "t": 50.592
+    },
+    {
+     "w": "retournés",
+     "t": 50.732
+    },
+    {
+     "w": "à",
+     "t": 51.112
+    },
+    {
+     "w": "l'école",
+     "t": 51.412
+    },
+    {
+     "w": "propres.",
+     "t": 51.712
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
+   "start": 52.172,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 52.172
+    },
+    {
+     "w": "es",
+     "t": 52.312
+    },
+    {
+     "w": "le",
+     "t": 52.392
+    },
+    {
+     "w": "juré.",
+     "t": 52.492
+    },
+    {
+     "w": "Coupable…",
+     "t": 52.992
+    },
+    {
+     "w": "ou",
+     "t": 53.352
+    },
+    {
+     "w": "non",
+     "t": 53.752
+    },
+    {
+     "w": "coupable ?",
+     "t": 53.892
+    },
+    {
+     "w": "Écris",
+     "t": 54.532
+    },
+    {
+     "w": "ton",
+     "t": 54.752
+    },
+    {
+     "w": "verdict",
+     "t": 54.852
+    },
+    {
+     "w": "en",
+     "t": 55.072
+    },
+    {
+     "w": "commentaire.",
+     "t": 55.292
+    }
+   ]
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
+   "start": 56.182,
+   "dur": 5.856,
+   "words": [
+    {
+     "w": "Le",
+     "t": 56.182
+    },
+    {
+     "w": "verdict",
+     "t": 56.322
+    },
+    {
+     "w": "tombe",
+     "t": 56.602
+    },
+    {
+     "w": "dans",
+     "t": 57.162
+    },
+    {
+     "w": "la",
+     "t": 57.322
+    },
+    {
+     "w": "prochaine",
+     "t": 57.442
+    },
+    {
+     "w": "vidéo.",
+     "t": 57.722
+    },
+    {
+     "w": "Appuie",
+     "t": 58.262
+    },
+    {
+     "w": "sur",
+     "t": 58.522
+    },
+    {
+     "w": "le",
+     "t": 58.602
+    },
+    {
+     "w": "plus",
+     "t": 58.702
+    },
+    {
+     "w": "pour",
+     "t": 58.922
+    },
+    {
+     "w": "devenir",
+     "t": 59.162
+    },
+    {
+     "w": "juré",
+     "t": 59.442
+    },
+    {
+     "w": "officiel…",
+     "t": 59.862
+    },
+    {
+     "w": "sinon,",
+     "t": 60.582
+    },
+    {
+     "w": "tu",
+     "t": 60.822
+    },
+    {
+     "w": "ne",
+     "t": 61.242
+    },
+    {
+     "w": "sauras",
+     "t": 61.422
+    },
+    {
+     "w": "jamais.",
+     "t": 61.602
+    }
+   ]
+  }
+ ]
+}

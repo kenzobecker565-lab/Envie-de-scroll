@@ -1,0 +1,84 @@
+{
+  "_doc": "L'interprète : au journal télé, elle signe un message secret à une fillette sourde enfermée, et saute l'alerte à l'eau empoisonnée. Innocent : le bébé de Justine.",
+  "voices": {
+    "narrateur": "O31r762Gb3WFygrEOGh0",
+    "procureur": "aQROLel5sQbj1vuIVi6B",
+    "avocate": "Qrl71rx6Yg8RvyPYRGCQ"
+  },
+  "lines": [
+    {
+      "id": "01-tele",
+      "who": "narrateur",
+      "text": "Tu es le juré. Cette femme traduit le journal télé pour les sourds. Ce soir-là, en direct, elle a dit tout autre chose."
+    },
+    {
+      "id": "02-mains",
+      "who": "narrateur",
+      "text": "Avec ses mains, elle a dit : Romy, ouvre ta fenêtre, j'arrive. Romy a neuf ans. Elle est sourde. Son beau-père l'enfermait depuis trois semaines, avec une télé."
+    },
+    {
+      "id": "03-elodie",
+      "who": "narrateur",
+      "text": "Elle s'appelle Élodie. Trente-six ans. Interprète depuis douze ans, zéro erreur. Jugée pour avoir mis un bébé en danger, elle risque trois ans de prison.",
+      "gap": 0.45
+    },
+    {
+      "id": "04-alerte",
+      "who": "procureur",
+      "text": "Ce soir-là, le journal donnait une alerte : ne buvez plus l'eau du robinet, elle est empoisonnée. Elle ne l'a pas traduite !"
+    },
+    {
+      "id": "05-neuf",
+      "who": "avocate",
+      "text": "Neuf secondes. En douze ans, c'est la seule phrase qu'elle n'a pas traduite."
+    },
+    {
+      "id": "06-justine",
+      "who": "procureur",
+      "text": "Justine est sourde. Elle n'a rien su. Elle a fait un biberon avec cette eau. Son bébé a les reins abîmés, à vie."
+    },
+    {
+      "id": "07-riz",
+      "who": "avocate",
+      "text": "C'est terrible. Mais Romy, elle, ne mangeait plus. Un bol de riz par jour, derrière une porte fermée à clé."
+    },
+    {
+      "id": "08-police",
+      "who": "procureur",
+      "text": "Alors on appelle la police !",
+      "gap": 0.12
+    },
+    {
+      "id": "09-tante",
+      "who": "avocate",
+      "text": "Elle a appelé. Deux fois. Le beau-père a répondu : Romy est chez sa tante. Et la police est repartie.",
+      "gap": 0.15
+    },
+    {
+      "id": "10-apres",
+      "who": "procureur",
+      "text": "Elle pouvait traduire l'alerte juste après. Elle ne l'a pas fait !"
+    },
+    {
+      "id": "11-camion",
+      "who": "avocate",
+      "text": "Juste après, le journal était fini. Et le camion de déménagement était déjà devant la maison."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Un bébé ira à l'hôpital toute sa vie. Je requiers un an de prison."
+    },
+    {
+      "id": "13-kilos",
+      "who": "avocate",
+      "text": "Cette nuit-là, la fenêtre s'est ouverte. Romy pesait dix-huit kilos. Neuf secondes, c'était sa dernière chance."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "À toi de juger. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi, pour juger la prochaine affaire.",
+      "gap": 0.6
+    }
+  ]
+}

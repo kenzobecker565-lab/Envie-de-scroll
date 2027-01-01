@@ -1,0 +1,92 @@
+{
+ "_doc": "« L'emprunt » (affaire fictive). Une auxiliaire de puériculture a caché sa fille six ans sous le nom d'un bébé mort, pour la soustraire à un père qu'elle croit violent. Le procureur a deux innocents nommés : M. Ferrand, jamais condamné, qui a cherché sa fille, et Mme Roussel, mère de la vraie Clémence, qui reçoit une lettre de l'école. Voix ElevenLabs (Eleven v4) : Nicolas (narrateur), Paul K (procureur), Ilan (défense).",
+ "voices": {
+  "narrateur": {
+   "name": "Nicolas - Narrator",
+   "voice_id": "aQROLel5sQbj1vuIVi6B",
+   "file": "media/narrateur.wav"
+  },
+  "procureur": {
+   "name": "Paul K — Deep French Narrator",
+   "voice_id": "5l4ttmr4SKNgi0HnOelT",
+   "file": "media/procureur.wav"
+  },
+  "avocate": {
+   "name": "Ilan - Amical et professionnel",
+   "voice_id": "ozVFcYMzEYF561D1IKA0",
+   "file": "media/avocate.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "01-nom",
+   "who": "narrateur",
+   "text": "Une mère a fait vivre sa fille six ans sous le nom d'une enfant morte."
+  },
+  {
+   "id": "02-tombe",
+   "who": "narrateur",
+   "text": "À l'école, la petite s'appelait Clémence Roussel. La vraie Clémence Roussel est enterrée à Vierzon. Elle avait trois semaines."
+  },
+  {
+   "id": "03-helene",
+   "who": "narrateur",
+   "text": "Elle s'appelle Hélène. Quarante et un ans. Auxiliaire de puériculture depuis quatorze ans. Jugée pour soustraction d'enfant, elle risque cinq ans de prison."
+  },
+  {
+   "id": "04-organise",
+   "who": "procureur",
+   "text": "Un acte de naissance volé. Trois déménagements. Un téléphone jeté dans la Loire. Elle n'a pas paniqué : elle a tout organisé."
+  },
+  {
+   "id": "05-bras",
+   "who": "avocate",
+   "text": "Organisé ? Oui. Sa fille avait trois ans et un bras cassé. Le père a dit aux urgences : elle est tombée du lit."
+  },
+  {
+   "id": "06-ferrand",
+   "who": "procureur",
+   "text": "Et l'enquête l'a cru. Monsieur Ferrand n'a jamais été condamné. Il a dépensé quarante et un mille euros pour retrouver sa fille."
+  },
+  {
+   "id": "07-plaintes",
+   "who": "avocate",
+   "text": "Deux plaintes, deux classements sans suite. Pourtant, la pédiatre avait écrit : fracture incompatible avec une chute."
+  },
+  {
+   "id": "08-lettre",
+   "who": "procureur",
+   "text": "En septembre, madame Roussel a reçu une lettre de l'école : sa fille Clémence entrait en CM2. Sa fille est morte il y a dix ans."
+  },
+  {
+   "id": "09-erreur",
+   "who": "avocate",
+   "text": "Cette lettre, c'est la seule erreur en six ans. Six ans sans un plâtre, sans un bleu, sans une seule visite aux urgences."
+  },
+  {
+   "id": "10-mort",
+   "who": "procureur",
+   "text": "Pendant six ans, elle a dit à sa fille que son père était mort. La petite a pleuré un homme vivant."
+  },
+  {
+   "id": "11-table",
+   "who": "avocate",
+   "text": "Cet homme vivant, la petite l'a revu en mars, dans le bureau du juge. Elle s'est cachée sous la table. Elle a dix ans."
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un faux nom. Un père effacé. Une mère en deuil qui reçoit une lettre. Je requiers trois ans."
+  },
+  {
+   "id": "13-bleu",
+   "who": "avocate",
+   "text": "Trois ans de prison. Pour six ans sans un seul bleu."
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire."
+  }
+ ]
+}

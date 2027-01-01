@@ -1,0 +1,78 @@
+{
+  "_doc": "La sonnette, partie 1 : la conductrice du car scolaire ne rend pas Nina à son père.",
+  "voices": {
+    "narrateur": "O31r762Gb3WFygrEOGh0",
+    "procureur": "aQROLel5sQbj1vuIVi6B",
+    "avocate": "Qrl71rx6Yg8RvyPYRGCQ"
+  },
+  "lines": [
+    {
+      "id": "01-jure",
+      "who": "narrateur",
+      "text": "Tu es le juré. Une conductrice de car a refusé de rendre une petite fille à son père. Prison, ou pas ?"
+    },
+    {
+      "id": "02-code",
+      "who": "narrateur",
+      "text": "Nina a sept ans. Ce soir-là, à son arrêt, elle a sonné trois fois. C'était leur code. Un coup : je descends. Trois coups : j'ai peur. Alors la conductrice a refermé les portes, et elle a roulé."
+    },
+    {
+      "id": "03-gaelle",
+      "who": "narrateur",
+      "gap": 0.45,
+      "text": "Elle s'appelle Gaëlle. Quarante-quatre ans. Quinze ans de car scolaire, zéro accident. Jugée pour enlèvement, elle risque cinq ans de prison."
+    },
+    {
+      "id": "04-pere",
+      "who": "procureur",
+      "text": "Son père était là, sur le trottoir. Il tendait les bras. Elle lui a fermé la porte au nez !"
+    },
+    {
+      "id": "05-jamais",
+      "who": "avocate",
+      "text": "Trois coups. En deux ans, Nina ne l'avait jamais fait. Pas une seule fois."
+    },
+    {
+      "id": "06-caprice",
+      "who": "procureur",
+      "text": "Une enfant de sept ans appuie sur un bouton, et on l'enlève à son père ? Pour un caprice ?"
+    },
+    {
+      "id": "07-blanche",
+      "who": "avocate",
+      "text": "Nina était toute blanche. Elle tenait à peine debout. Gaëlle l'a conduite tout droit à l'hôpital."
+    },
+    {
+      "id": "08-court",
+      "who": "procureur",
+      "text": "Pendant ce temps, lui, il courait derrière le car. Il est tombé. Poignet cassé. Il hurlait son prénom."
+    },
+    {
+      "id": "09-cacher",
+      "who": "avocate",
+      "text": "Un père inquiet, ça court. Un père qui a quelque chose à cacher aussi."
+    },
+    {
+      "id": "10-rien",
+      "who": "procureur",
+      "text": "Cet homme n'a rien fait. Aucune plainte, aucun signalement. Rien !"
+    },
+    {
+      "id": "11-peur",
+      "who": "avocate",
+      "text": "Alors pourquoi sa fille avait peur de rentrer ?"
+    },
+    {
+      "id": "20-fenetre",
+      "who": "narrateur",
+      "gap": 0.4,
+      "text": "La réponse est sur la caméra du car. Regarde bien Nina. Elle ne regarde pas son père. Elle regarde la fenêtre, derrière lui. Son petit frère est là. Et il ne bouge plus."
+    },
+    {
+      "id": "14-suite",
+      "who": "narrateur",
+      "gap": 0.45,
+      "text": "Qu'est-ce qui se passe dans cette maison ? Écris ta théorie en commentaire. Et abonne-toi : la réponse est dans la partie deux, demain."
+    }
+  ]
+}

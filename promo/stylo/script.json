@@ -1,0 +1,80 @@
+{
+  "_doc": "« Le stylo » : une monitrice sauve une fillette avec le stylo d'adrénaline d'un autre enfant et le remet vide ; le soir, il en a besoin.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-guepe",
+      "who": "narrateur",
+      "text": "En colonie de vacances, une petite fille piquée par une guêpe ne respirait plus. Une monitrice lui a fait une piqûre d'adrénaline. Avec le stylo d'un autre enfant."
+    },
+    {
+      "id": "02-vide",
+      "who": "narrateur",
+      "text": "Puis elle a remis le stylo vide dans sa trousse. Sans rien dire. Le soir même, cet enfant en a eu besoin."
+    },
+    {
+      "id": "03-morgane",
+      "who": "narrateur",
+      "text": "Elle s'appelle Morgane. Vingt-neuf ans. Monitrice de colonie depuis neuf étés. Jugée pour mise en danger d'un enfant, elle risque un an de prison."
+    },
+    {
+      "id": "04-lucas",
+      "who": "procureur",
+      "text": "Ce stylo, c'était celui de Lucas, neuf ans. Allergique aux cacahuètes. Sur sa trousse, son nom, en gros, au feutre."
+    },
+    {
+      "id": "05-jade",
+      "who": "avocate",
+      "text": "Et Jade, huit ans, avait la gorge qui gonflait. Son stylo à elle était resté au camp, à vingt minutes. Les pompiers, à trente-cinq."
+    },
+    {
+      "id": "06-diner",
+      "who": "procureur",
+      "text": "À dix-neuf heures, au dîner, une sauce aux cacahuètes. Lucas étouffe. On ouvre sa trousse : le stylo est vide."
+    },
+    {
+      "id": "07-course",
+      "who": "avocate",
+      "text": "Vide ? Et c'est Morgane qui a couru chercher celui de Jade. Huit minutes aller-retour. Lucas l'a eu à temps."
+    },
+    {
+      "id": "08-rea",
+      "who": "procureur",
+      "text": "Huit minutes à étouffer. Deux nuits en réanimation. Sa mère le dit : il a encore peur de manger."
+    },
+    {
+      "id": "09-mail",
+      "who": "avocate",
+      "text": "En juin, elle avait demandé un stylo de secours pour les sorties. Par mail. Réponse de la colo : « trop cher »."
+    },
+    {
+      "id": "10-taire",
+      "who": "procureur",
+      "text": "Elle pouvait le dire. Un mot au directeur, et on rachetait un stylo dans l'après-midi. Elle a choisi de se taire."
+    },
+    {
+      "id": "11-medecin",
+      "who": "avocate",
+      "text": "Se taire ? Elle avait peur d'être renvoyée. Et le médecin des pompiers l'a écrit : « sans adrénaline, Jade mourait »."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Un stylo vide. Un enfant qui étouffe. Je requiers six mois avec sursis."
+    },
+    {
+      "id": "13-vivants",
+      "who": "avocate",
+      "text": "Six mois avec sursis… pour deux enfants qui sont rentrés de colo vivants."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

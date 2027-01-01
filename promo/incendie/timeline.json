@@ -1,0 +1,1076 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 61.96,
+ "lines": [
+  {
+   "id": "01-bebe",
+   "who": "narrateur",
+   "text": "Un bébé de trois mois n'arrive plus à respirer. Au téléphone, les urgences répondent : ambulance dans quarante minutes.",
+   "start": 0.25,
+   "dur": 4.414,
+   "words": [
+    {
+     "w": "Un",
+     "t": 0.25
+    },
+    {
+     "w": "bébé",
+     "t": 0.35
+    },
+    {
+     "w": "de",
+     "t": 0.57
+    },
+    {
+     "w": "trois",
+     "t": 0.63
+    },
+    {
+     "w": "mois",
+     "t": 0.85
+    },
+    {
+     "w": "n'arrive",
+     "t": 1.03
+    },
+    {
+     "w": "plus",
+     "t": 1.21
+    },
+    {
+     "w": "à",
+     "t": 1.45
+    },
+    {
+     "w": "respirer.",
+     "t": 1.53
+    },
+    {
+     "w": "Au",
+     "t": 2.03
+    },
+    {
+     "w": "téléphone,",
+     "t": 2.09
+    },
+    {
+     "w": "les",
+     "t": 2.65
+    },
+    {
+     "w": "urgences",
+     "t": 2.73
+    },
+    {
+     "w": "répondent :",
+     "t": 3.05
+    },
+    {
+     "w": "ambulance",
+     "t": 3.47
+    },
+    {
+     "w": "dans",
+     "t": 3.71
+    },
+    {
+     "w": "quarante",
+     "t": 3.95
+    },
+    {
+     "w": "minutes.",
+     "t": 4.19
+    }
+   ]
+  },
+  {
+   "id": "02-incendie",
+   "who": "narrateur",
+   "text": "Alors l'opératrice a tapé un seul mot sur son clavier : incendie. Il n'y avait aucun feu.",
+   "start": 4.914,
+   "dur": 3.69,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 4.914
+    },
+    {
+     "w": "l'opératrice",
+     "t": 5.324
+    },
+    {
+     "w": "a",
+     "t": 5.734
+    },
+    {
+     "w": "tapé",
+     "t": 5.834
+    },
+    {
+     "w": "un",
+     "t": 6.054
+    },
+    {
+     "w": "seul",
+     "t": 6.214
+    },
+    {
+     "w": "mot",
+     "t": 6.374
+    },
+    {
+     "w": "sur",
+     "t": 6.514
+    },
+    {
+     "w": "son",
+     "t": 6.634
+    },
+    {
+     "w": "clavier :",
+     "t": 6.734
+    },
+    {
+     "w": "incendie.",
+     "t": 7.204
+    },
+    {
+     "w": "Il",
+     "t": 7.674
+    },
+    {
+     "w": "n'y",
+     "t": 7.754
+    },
+    {
+     "w": "avait",
+     "t": 7.834
+    },
+    {
+     "w": "aucun",
+     "t": 7.934
+    },
+    {
+     "w": "feu.",
+     "t": 8.214
+    }
+   ]
+  },
+  {
+   "id": "03-solene",
+   "who": "narrateur",
+   "text": "Elle s'appelle Solène. Trente-huit ans. Opératrice aux urgences depuis onze ans. Jugée pour fausse alerte, elle risque deux ans de prison.",
+   "start": 8.854,
+   "dur": 4.94,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 8.854
+    },
+    {
+     "w": "s'appelle",
+     "t": 9.014
+    },
+    {
+     "w": "Solène.",
+     "t": 9.174
+    },
+    {
+     "w": "Trente-huit",
+     "t": 9.544
+    },
+    {
+     "w": "ans.",
+     "t": 9.914
+    },
+    {
+     "w": "Opératrice",
+     "t": 10.214
+    },
+    {
+     "w": "aux",
+     "t": 10.594
+    },
+    {
+     "w": "urgences",
+     "t": 10.674
+    },
+    {
+     "w": "depuis",
+     "t": 11.014
+    },
+    {
+     "w": "onze",
+     "t": 11.204
+    },
+    {
+     "w": "ans.",
+     "t": 11.394
+    },
+    {
+     "w": "Jugée",
+     "t": 11.664
+    },
+    {
+     "w": "pour",
+     "t": 11.934
+    },
+    {
+     "w": "fausse",
+     "t": 12.034
+    },
+    {
+     "w": "alerte,",
+     "t": 12.274
+    },
+    {
+     "w": "elle",
+     "t": 12.674
+    },
+    {
+     "w": "risque",
+     "t": 12.754
+    },
+    {
+     "w": "deux",
+     "t": 12.954
+    },
+    {
+     "w": "ans",
+     "t": 13.234
+    },
+    {
+     "w": "de",
+     "t": 13.354
+    },
+    {
+     "w": "prison.",
+     "t": 13.414
+    }
+   ]
+  },
+  {
+   "id": "04-camion",
+   "who": "procureur",
+   "text": "Elle a envoyé les pompiers éteindre un feu qui n'existait pas. Avec le seul camion de la ville.",
+   "start": 14.044,
+   "dur": 4.1,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 14.044
+    },
+    {
+     "w": "a",
+     "t": 14.184
+    },
+    {
+     "w": "envoyé",
+     "t": 14.244
+    },
+    {
+     "w": "les",
+     "t": 14.564
+    },
+    {
+     "w": "pompiers",
+     "t": 14.644
+    },
+    {
+     "w": "éteindre",
+     "t": 14.984
+    },
+    {
+     "w": "un",
+     "t": 15.364
+    },
+    {
+     "w": "feu",
+     "t": 15.504
+    },
+    {
+     "w": "qui",
+     "t": 15.684
+    },
+    {
+     "w": "n'existait",
+     "t": 16.034
+    },
+    {
+     "w": "pas.",
+     "t": 16.384
+    },
+    {
+     "w": "Avec",
+     "t": 16.544
+    },
+    {
+     "w": "le",
+     "t": 16.844
+    },
+    {
+     "w": "seul",
+     "t": 17.004
+    },
+    {
+     "w": "camion",
+     "t": 17.244
+    },
+    {
+     "w": "de",
+     "t": 17.564
+    },
+    {
+     "w": "la",
+     "t": 17.644
+    },
+    {
+     "w": "ville.",
+     "t": 17.744
+    }
+   ]
+  },
+  {
+   "id": "05-quatre",
+   "who": "avocate",
+   "text": "Le seul, oui. À quatre minutes du bébé. L'ambulance, elle, était à quarante.",
+   "start": 18.394,
+   "dur": 3.62,
+   "words": [
+    {
+     "w": "Le",
+     "t": 18.394
+    },
+    {
+     "w": "seul,",
+     "t": 18.534
+    },
+    {
+     "w": "oui.",
+     "t": 18.974
+    },
+    {
+     "w": "À",
+     "t": 19.294
+    },
+    {
+     "w": "quatre",
+     "t": 19.444
+    },
+    {
+     "w": "minutes",
+     "t": 19.594
+    },
+    {
+     "w": "du",
+     "t": 19.794
+    },
+    {
+     "w": "bébé.",
+     "t": 19.994
+    },
+    {
+     "w": "L'ambulance,",
+     "t": 20.434
+    },
+    {
+     "w": "elle,",
+     "t": 20.874
+    },
+    {
+     "w": "était",
+     "t": 21.214
+    },
+    {
+     "w": "à",
+     "t": 21.334
+    },
+    {
+     "w": "quarante.",
+     "t": 21.681
+    }
+   ]
+  },
+  {
+   "id": "06-lilas",
+   "who": "procureur",
+   "text": "Onze minutes plus tard, un vrai feu. Rue des Lilas. Et plus de camion. Marc Delmas l'a attendu dix-neuf minutes.",
+   "start": 22.264,
+   "dur": 5.01,
+   "words": [
+    {
+     "w": "Onze",
+     "t": 22.344
+    },
+    {
+     "w": "minutes",
+     "t": 22.424
+    },
+    {
+     "w": "plus",
+     "t": 22.604
+    },
+    {
+     "w": "tard,",
+     "t": 22.804
+    },
+    {
+     "w": "un",
+     "t": 23.244
+    },
+    {
+     "w": "vrai",
+     "t": 23.344
+    },
+    {
+     "w": "feu.",
+     "t": 23.544
+    },
+    {
+     "w": "Rue",
+     "t": 23.944
+    },
+    {
+     "w": "des",
+     "t": 24.124
+    },
+    {
+     "w": "Lilas.",
+     "t": 24.304
+    },
+    {
+     "w": "Et",
+     "t": 24.484
+    },
+    {
+     "w": "plus",
+     "t": 24.644
+    },
+    {
+     "w": "de",
+     "t": 24.784
+    },
+    {
+     "w": "camion.",
+     "t": 25.004
+    },
+    {
+     "w": "Marc",
+     "t": 25.224
+    },
+    {
+     "w": "Delmas",
+     "t": 25.424
+    },
+    {
+     "w": "l'a",
+     "t": 25.704
+    },
+    {
+     "w": "attendu",
+     "t": 25.984
+    },
+    {
+     "w": "dix-neuf",
+     "t": 26.334
+    },
+    {
+     "w": "minutes.",
+     "t": 26.684
+    }
+   ]
+  },
+  {
+   "id": "07-levres",
+   "who": "avocate",
+   "text": "Le bébé avait les lèvres bleues. Sa mère l'a dit trois fois au téléphone. Tout est enregistré.",
+   "start": 27.524,
+   "dur": 3.75,
+   "words": [
+    {
+     "w": "Le",
+     "t": 27.524
+    },
+    {
+     "w": "bébé",
+     "t": 27.644
+    },
+    {
+     "w": "avait",
+     "t": 27.944
+    },
+    {
+     "w": "les",
+     "t": 28.144
+    },
+    {
+     "w": "lèvres",
+     "t": 28.284
+    },
+    {
+     "w": "bleues.",
+     "t": 28.504
+    },
+    {
+     "w": "Sa",
+     "t": 28.884
+    },
+    {
+     "w": "mère",
+     "t": 29.044
+    },
+    {
+     "w": "l'a",
+     "t": 29.174
+    },
+    {
+     "w": "dit",
+     "t": 29.304
+    },
+    {
+     "w": "trois",
+     "t": 29.404
+    },
+    {
+     "w": "fois",
+     "t": 29.624
+    },
+    {
+     "w": "au",
+     "t": 29.824
+    },
+    {
+     "w": "téléphone.",
+     "t": 29.944
+    },
+    {
+     "w": "Tout",
+     "t": 30.464
+    },
+    {
+     "w": "est",
+     "t": 30.524
+    },
+    {
+     "w": "enregistré.",
+     "t": 30.684
+    }
+   ]
+  },
+  {
+   "id": "08-mains",
+   "who": "procureur",
+   "text": "Marc Delmas est boulanger. Il a les deux mains brûlées. Il ne fera plus jamais de pain.",
+   "start": 31.524,
+   "dur": 3.68,
+   "words": [
+    {
+     "w": "Marc",
+     "t": 31.524
+    },
+    {
+     "w": "Delmas",
+     "t": 31.764
+    },
+    {
+     "w": "est",
+     "t": 32.104
+    },
+    {
+     "w": "boulanger.",
+     "t": 32.344
+    },
+    {
+     "w": "Il",
+     "t": 32.924
+    },
+    {
+     "w": "a",
+     "t": 32.984
+    },
+    {
+     "w": "les",
+     "t": 33.064
+    },
+    {
+     "w": "deux",
+     "t": 33.164
+    },
+    {
+     "w": "mains",
+     "t": 33.344
+    },
+    {
+     "w": "brûlées.",
+     "t": 33.464
+    },
+    {
+     "w": "Il",
+     "t": 33.924
+    },
+    {
+     "w": "ne",
+     "t": 33.964
+    },
+    {
+     "w": "fera",
+     "t": 34.064
+    },
+    {
+     "w": "plus",
+     "t": 34.224
+    },
+    {
+     "w": "jamais",
+     "t": 34.444
+    },
+    {
+     "w": "de",
+     "t": 34.684
+    },
+    {
+     "w": "pain.",
+     "t": 34.884
+    }
+   ]
+  },
+  {
+   "id": "09-logiciel",
+   "who": "avocate",
+   "text": "Et qui a classé ce bébé « non prioritaire » ? Un logiciel. Pas un médecin. Un logiciel.",
+   "start": 35.454,
+   "dur": 3.83,
+   "words": [
+    {
+     "w": "Et",
+     "t": 35.454
+    },
+    {
+     "w": "qui",
+     "t": 35.554
+    },
+    {
+     "w": "a",
+     "t": 35.714
+    },
+    {
+     "w": "classé",
+     "t": 35.814
+    },
+    {
+     "w": "ce",
+     "t": 36.074
+    },
+    {
+     "w": "bébé «",
+     "t": 36.154
+    },
+    {
+     "w": "non",
+     "t": 36.454
+    },
+    {
+     "w": "prioritaire » ?",
+     "t": 36.714
+    },
+    {
+     "w": "Un",
+     "t": 37.354
+    },
+    {
+     "w": "logiciel.",
+     "t": 37.414
+    },
+    {
+     "w": "Pas",
+     "t": 38.054
+    },
+    {
+     "w": "un",
+     "t": 38.094
+    },
+    {
+     "w": "médecin.",
+     "t": 38.214
+    },
+    {
+     "w": "Un",
+     "t": 38.594
+    },
+    {
+     "w": "logiciel.",
+     "t": 38.674
+    }
+   ]
+  },
+  {
+   "id": "10-medecin",
+   "who": "procureur",
+   "text": "Un médecin, il y en avait un. Dans la même salle. À trois mètres d'elle.",
+   "start": 39.534,
+   "dur": 3.27,
+   "words": [
+    {
+     "w": "Un",
+     "t": 39.534
+    },
+    {
+     "w": "médecin,",
+     "t": 39.664
+    },
+    {
+     "w": "il",
+     "t": 40.144
+    },
+    {
+     "w": "y",
+     "t": 40.264
+    },
+    {
+     "w": "en",
+     "t": 40.344
+    },
+    {
+     "w": "avait",
+     "t": 40.364
+    },
+    {
+     "w": "un.",
+     "t": 40.444
+    },
+    {
+     "w": "Dans",
+     "t": 40.524
+    },
+    {
+     "w": "la",
+     "t": 40.924
+    },
+    {
+     "w": "même",
+     "t": 41.084
+    },
+    {
+     "w": "salle.",
+     "t": 41.244
+    },
+    {
+     "w": "À",
+     "t": 41.624
+    },
+    {
+     "w": "trois",
+     "t": 41.844
+    },
+    {
+     "w": "mètres",
+     "t": 42.064
+    },
+    {
+     "w": "d'elle.",
+     "t": 42.47
+    }
+   ]
+  },
+  {
+   "id": "11-appele",
+   "who": "avocate",
+   "text": "Elle l'a appelé deux fois. Il était déjà en ligne, sur un arrêt cardiaque.",
+   "start": 43.054,
+   "dur": 2.98,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 43.054
+    },
+    {
+     "w": "l'a",
+     "t": 43.194
+    },
+    {
+     "w": "appelé",
+     "t": 43.334
+    },
+    {
+     "w": "deux",
+     "t": 43.574
+    },
+    {
+     "w": "fois.",
+     "t": 43.694
+    },
+    {
+     "w": "Il",
+     "t": 44.194
+    },
+    {
+     "w": "était",
+     "t": 44.194
+    },
+    {
+     "w": "déjà",
+     "t": 44.374
+    },
+    {
+     "w": "en",
+     "t": 44.574
+    },
+    {
+     "w": "ligne,",
+     "t": 44.694
+    },
+    {
+     "w": "sur",
+     "t": 44.894
+    },
+    {
+     "w": "un",
+     "t": 45.234
+    },
+    {
+     "w": "arrêt",
+     "t": 45.334
+    },
+    {
+     "w": "cardiaque.",
+     "t": 45.494
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "On ne prend pas les secours des uns pour les donner aux autres. Je requiers un an avec sursis.",
+   "start": 46.284,
+   "dur": 3.68,
+   "words": [
+    {
+     "w": "On",
+     "t": 46.284
+    },
+    {
+     "w": "ne",
+     "t": 46.404
+    },
+    {
+     "w": "prend",
+     "t": 46.504
+    },
+    {
+     "w": "pas",
+     "t": 46.604
+    },
+    {
+     "w": "les",
+     "t": 46.744
+    },
+    {
+     "w": "secours",
+     "t": 46.844
+    },
+    {
+     "w": "des",
+     "t": 47.124
+    },
+    {
+     "w": "uns",
+     "t": 47.244
+    },
+    {
+     "w": "pour",
+     "t": 47.464
+    },
+    {
+     "w": "les",
+     "t": 47.644
+    },
+    {
+     "w": "donner",
+     "t": 47.764
+    },
+    {
+     "w": "aux",
+     "t": 47.944
+    },
+    {
+     "w": "autres.",
+     "t": 48.104
+    },
+    {
+     "w": "Je",
+     "t": 48.544
+    },
+    {
+     "w": "requiers",
+     "t": 48.744
+    },
+    {
+     "w": "un",
+     "t": 48.944
+    },
+    {
+     "w": "an",
+     "t": 49.144
+    },
+    {
+     "w": "avec",
+     "t": 49.284
+    },
+    {
+     "w": "sursis.",
+     "t": 49.464
+    }
+   ]
+  },
+  {
+   "id": "13-bougie",
+   "who": "avocate",
+   "text": "Un an de sursis… pour un bébé qui vient de souffler sa première bougie.",
+   "start": 50.214,
+   "dur": 3.17,
+   "words": [
+    {
+     "w": "Un",
+     "t": 50.214
+    },
+    {
+     "w": "an",
+     "t": 50.374
+    },
+    {
+     "w": "de",
+     "t": 50.514
+    },
+    {
+     "w": "sursis…",
+     "t": 50.594
+    },
+    {
+     "w": "pour",
+     "t": 50.974
+    },
+    {
+     "w": "un",
+     "t": 51.334
+    },
+    {
+     "w": "bébé",
+     "t": 51.454
+    },
+    {
+     "w": "qui",
+     "t": 51.714
+    },
+    {
+     "w": "vient",
+     "t": 51.854
+    },
+    {
+     "w": "de",
+     "t": 52.014
+    },
+    {
+     "w": "souffler",
+     "t": 52.114
+    },
+    {
+     "w": "sa",
+     "t": 52.414
+    },
+    {
+     "w": "première",
+     "t": 52.534
+    },
+    {
+     "w": "bougie.",
+     "t": 52.874
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 53.634,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 53.634
+    },
+    {
+     "w": "es",
+     "t": 53.774
+    },
+    {
+     "w": "le",
+     "t": 53.854
+    },
+    {
+     "w": "juré.",
+     "t": 53.934
+    },
+    {
+     "w": "Coupable…",
+     "t": 54.374
+    },
+    {
+     "w": "ou",
+     "t": 54.694
+    },
+    {
+     "w": "non",
+     "t": 55.054
+    },
+    {
+     "w": "coupable ?",
+     "t": 55.234
+    },
+    {
+     "w": "Écris",
+     "t": 55.854
+    },
+    {
+     "w": "ton",
+     "t": 56.034
+    },
+    {
+     "w": "verdict",
+     "t": 56.114
+    },
+    {
+     "w": "en",
+     "t": 56.334
+    },
+    {
+     "w": "commentaire,",
+     "t": 56.494
+    },
+    {
+     "w": "et",
+     "t": 56.994
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 57.344
+    },
+    {
+     "w": "le",
+     "t": 57.694
+    },
+    {
+     "w": "verdict",
+     "t": 57.734
+    },
+    {
+     "w": "tombe",
+     "t": 58.014
+    },
+    {
+     "w": "demain.",
+     "t": 58.414
+    }
+   ]
+  }
+ ]
+}

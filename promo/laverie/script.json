@@ -1,0 +1,25 @@
+{
+  "_doc": "« La laverie » (affaire fictive). Voix ElevenLabs : Nicolas, Paul K, Ilan.",
+  "voices": {
+    "narrateur": { "name": "narrateur", "file": "media/narrateur.wav" },
+    "procureur": { "name": "procureur", "file": "media/procureur.wav" },
+    "avocate":   { "name": "avocate",   "file": "media/avocate.wav" }
+  },
+  "lines": [
+    { "id": "01-hiver", "who": "narrateur", "text": "Pendant tout un hiver, une employée de laverie a lavé les affaires de deux enfants qui dormaient dans une voiture." },
+    { "id": "02-horsservice", "who": "narrateur", "text": "Sur deux machines, elle collait un papier : « hors service ». Elles tournaient quand même. Tous les mardis soir." },
+    { "id": "03-nathalie", "who": "narrateur", "text": "Elle s'appelle Nathalie. Cinquante et un ans. Employée depuis huit ans. Aujourd'hui, elle est jugée pour vol." },
+    { "id": "04-gerant", "who": "procureur", "text": "L'eau, l'électricité, les machines : tout appartenait au gérant. Mille neuf cents euros." },
+    { "id": "05-voiture", "who": "avocate", "text": "Ces deux enfants ont six et neuf ans. Ils dormaient dans une voiture. Leur mère travaille." },
+    { "id": "06-douches", "who": "procureur", "text": "Il existe des douches municipales. Des associations. Des services sociaux." },
+    { "id": "07-mot", "who": "avocate", "text": "La maîtresse avait envoyé un mot. « Votre fils sent mauvais. » Il avait six ans." },
+    { "id": "08-dire", "who": "procureur", "text": "Alors il fallait le dire au gérant. Pas coller un faux papier." },
+    { "id": "09-charite", "who": "avocate", "text": "Elle lui a dit. Il a répondu : « ce n'est pas une œuvre de charité »." },
+    { "id": "10-clients", "who": "procureur", "text": "Un faux panneau, c'est deux machines en moins pour les clients. Pendant quatre mois." },
+    { "id": "11-vide", "who": "avocate", "text": "Le mardi soir, la laverie était vide. Toujours." },
+    { "id": "12-peine", "who": "procureur", "text": "Elle risque trois ans de prison et quarante-cinq mille euros d'amende." },
+    { "id": "13-propres", "who": "avocate", "text": "Les deux enfants ont un appartement depuis juin. Et ils sont retournés à l'école propres." },
+    { "id": "14-jury", "who": "narrateur", "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire." },
+    { "id": "15-abonne", "who": "narrateur", "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais." }
+  ]
+}

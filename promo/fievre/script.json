@@ -1,0 +1,92 @@
+{
+ "_doc": "« La fièvre » (affaire fictive). Une aide-soignante a gardé à l'hôpital un sans-abri guéri, par moins huit, en écrivant 39 de fièvre sur sa fiche. Écrite pour être comprise dès la première phrase : qui, quoi, pourquoi, et le truc. Le procureur a une innocente nommée : Mme Ferreira, 84 ans, deux nuits sur un brancard faute de lit. Voix ElevenLabs (Eleven v4) : Nicolas (narrateur), Paul K (procureur), Ilan (défense).",
+ "voices": {
+  "narrateur": {
+   "name": "Nicolas - Narrator",
+   "voice_id": "aQROLel5sQbj1vuIVi6B",
+   "file": "media/narrateur.wav"
+  },
+  "procureur": {
+   "name": "Paul K — Deep French Narrator",
+   "voice_id": "5l4ttmr4SKNgi0HnOelT",
+   "file": "media/procureur.wav"
+  },
+  "avocate": {
+   "name": "Ilan - Amical et professionnel",
+   "voice_id": "ozVFcYMzEYF561D1IKA0",
+   "file": "media/avocate.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "01-fievre",
+   "who": "narrateur",
+   "text": "Un sans-abri était guéri. Pour qu'il ne retourne pas dormir dehors par moins huit, une aide-soignante a menti sur sa fièvre."
+  },
+  {
+   "id": "02-thermo",
+   "who": "narrateur",
+   "text": "Chaque matin, sur sa fiche, elle écrivait trente-neuf. Le thermomètre affichait trente-sept. Neuf jours de suite."
+  },
+  {
+   "id": "03-chantal",
+   "who": "narrateur",
+   "text": "Elle s'appelle Chantal. Cinquante-deux ans. Aide-soignante depuis vingt-six ans. Jugée pour faux dans un dossier médical, elle risque trois ans de prison."
+  },
+  {
+   "id": "04-papier",
+   "who": "procureur",
+   "text": "Neuf fausses fièvres, écrites de sa main. Le médecin a cru ce papier : il a gardé cet homme à l'hôpital neuf jours de plus."
+  },
+  {
+   "id": "05-moins8",
+   "who": "avocate",
+   "text": "Le médecin l'a gardé ? Heureusement. Dehors, il faisait moins huit. Monsieur Marchal avait soixante-sept ans et sortait d'une pneumonie."
+  },
+  {
+   "id": "06-brancard",
+   "who": "procureur",
+   "text": "Et pendant ce temps, il manquait un lit. Madame Ferreira, quatre-vingt-quatre ans, a passé deux nuits sur un brancard, dans le couloir des urgences."
+  },
+  {
+   "id": "07-lits",
+   "who": "avocate",
+   "text": "Deux nuits sur un brancard, c'est grave. Mais ce n'est pas Chantal qui a fermé quarante lits dans cet hôpital l'an dernier."
+  },
+  {
+   "id": "08-115",
+   "who": "procureur",
+   "text": "Elle avait une autre solution : appeler le 115. Elle ne l'a jamais fait. Pas une seule fois."
+  },
+  {
+   "id": "09-appels",
+   "who": "avocate",
+   "text": "Le 115, l'assistante sociale l'a appelé pour lui. Vingt-trois fois en neuf jours. Vingt-trois fois, pas de place."
+  },
+  {
+   "id": "10-antibio",
+   "who": "procureur",
+   "text": "À cause de ce faux trente-neuf, on lui a donné des antibiotiques pendant neuf jours. Pour rien. Elle a mis sa santé en danger."
+  },
+  {
+   "id": "11-foyer",
+   "who": "avocate",
+   "text": "L'hiver d'avant, trois sans-abri sont morts de froid dans cette ville. Monsieur Marchal, lui, a trouvé une place en foyer le dixième jour."
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Neuf faux. Une vieille dame sur un brancard. Des médicaments pour rien. Je requiers un an de prison avec sursis."
+  },
+  {
+   "id": "13-chaud",
+   "who": "avocate",
+   "text": "Un an avec sursis… pour neuf nuits au chaud."
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire."
+  }
+ ]
+}

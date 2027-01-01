@@ -1,0 +1,1113 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 77.18,
+ "lines": [
+  {
+   "id": "01-dialyse",
+   "who": "narrateur",
+   "text": "Pendant quatorze mois, une ambulancière a conduit une petite fille à sa dialyse. Trois fois par semaine. Gratuitement.",
+   "start": 0.25,
+   "dur": 5.23,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "quatorze",
+     "t": 0.51
+    },
+    {
+     "w": "mois,",
+     "t": 0.77
+    },
+    {
+     "w": "une",
+     "t": 1.41
+    },
+    {
+     "w": "ambulancière",
+     "t": 1.51
+    },
+    {
+     "w": "a",
+     "t": 2.05
+    },
+    {
+     "w": "conduit",
+     "t": 2.13
+    },
+    {
+     "w": "une",
+     "t": 2.43
+    },
+    {
+     "w": "petite",
+     "t": 2.51
+    },
+    {
+     "w": "fille",
+     "t": 2.69
+    },
+    {
+     "w": "à",
+     "t": 2.95
+    },
+    {
+     "w": "sa",
+     "t": 3.09
+    },
+    {
+     "w": "dialyse.",
+     "t": 3.17
+    },
+    {
+     "w": "Trois",
+     "t": 3.57
+    },
+    {
+     "w": "fois",
+     "t": 3.97
+    },
+    {
+     "w": "par",
+     "t": 4.13
+    },
+    {
+     "w": "semaine.",
+     "t": 4.31
+    },
+    {
+     "w": "Gratuitement.",
+     "t": 4.77
+    }
+   ]
+  },
+  {
+   "id": "02-feuille",
+   "who": "narrateur",
+   "text": "Sur sa feuille de route, elle écrivait « trajet à vide ». Mais à l'arrière, il y avait Lina. Six ans. Et son doudou.",
+   "start": 5.73,
+   "dur": 6.09,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 5.73
+    },
+    {
+     "w": "sa",
+     "t": 5.89
+    },
+    {
+     "w": "feuille",
+     "t": 6.03
+    },
+    {
+     "w": "de",
+     "t": 6.23
+    },
+    {
+     "w": "route,",
+     "t": 6.33
+    },
+    {
+     "w": "elle",
+     "t": 6.73
+    },
+    {
+     "w": "écrivait «",
+     "t": 6.87
+    },
+    {
+     "w": "trajet",
+     "t": 7.41
+    },
+    {
+     "w": "à",
+     "t": 7.95
+    },
+    {
+     "w": "vide ».",
+     "t": 8.09
+    },
+    {
+     "w": "Mais",
+     "t": 8.65
+    },
+    {
+     "w": "à",
+     "t": 8.73
+    },
+    {
+     "w": "l'arrière,",
+     "t": 9.11
+    },
+    {
+     "w": "il",
+     "t": 9.49
+    },
+    {
+     "w": "y",
+     "t": 9.55
+    },
+    {
+     "w": "avait",
+     "t": 9.65
+    },
+    {
+     "w": "Lina.",
+     "t": 9.91
+    },
+    {
+     "w": "Six",
+     "t": 10.61
+    },
+    {
+     "w": "ans.",
+     "t": 10.85
+    },
+    {
+     "w": "Et",
+     "t": 11.17
+    },
+    {
+     "w": "son",
+     "t": 11.23
+    },
+    {
+     "w": "doudou.",
+     "t": 11.37
+    }
+   ]
+  },
+  {
+   "id": "03-sandrine",
+   "who": "narrateur",
+   "text": "Elle s'appelle Sandrine. Quarante-quatre ans. Ambulancière depuis dix-sept ans. Aujourd'hui, elle est jugée pour escroquerie.",
+   "start": 12.07,
+   "dur": 5.19,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 12.07
+    },
+    {
+     "w": "s'appelle",
+     "t": 12.26
+    },
+    {
+     "w": "Sandrine.",
+     "t": 12.45
+    },
+    {
+     "w": "Quarante-quatre",
+     "t": 12.95
+    },
+    {
+     "w": "ans.",
+     "t": 13.45
+    },
+    {
+     "w": "Ambulancière",
+     "t": 13.94
+    },
+    {
+     "w": "depuis",
+     "t": 14.43
+    },
+    {
+     "w": "dix-sept",
+     "t": 14.69
+    },
+    {
+     "w": "ans.",
+     "t": 14.95
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 15.46
+    },
+    {
+     "w": "elle",
+     "t": 15.97
+    },
+    {
+     "w": "est",
+     "t": 16.07
+    },
+    {
+     "w": "jugée",
+     "t": 16.15
+    },
+    {
+     "w": "pour",
+     "t": 16.45
+    },
+    {
+     "w": "escroquerie.",
+     "t": 16.61
+    }
+   ]
+  },
+  {
+   "id": "04-vehicule",
+   "who": "procureur",
+   "text": "Le véhicule, le carburant, les heures : rien de tout ça ne lui appartenait. Cent soixante-huit fois.",
+   "start": 17.51,
+   "dur": 5.17,
+   "words": [
+    {
+     "w": "Le",
+     "t": 17.51
+    },
+    {
+     "w": "véhicule,",
+     "t": 17.65
+    },
+    {
+     "w": "le",
+     "t": 18.39
+    },
+    {
+     "w": "carburant,",
+     "t": 18.47
+    },
+    {
+     "w": "les",
+     "t": 19.19
+    },
+    {
+     "w": "heures :",
+     "t": 19.31
+    },
+    {
+     "w": "rien",
+     "t": 19.91
+    },
+    {
+     "w": "de",
+     "t": 20.07
+    },
+    {
+     "w": "tout",
+     "t": 20.25
+    },
+    {
+     "w": "ça",
+     "t": 20.41
+    },
+    {
+     "w": "ne",
+     "t": 20.57
+    },
+    {
+     "w": "lui",
+     "t": 20.69
+    },
+    {
+     "w": "appartenait.",
+     "t": 20.79
+    },
+    {
+     "w": "Cent",
+     "t": 21.297
+    },
+    {
+     "w": "soixante-huit",
+     "t": 21.803
+    },
+    {
+     "w": "fois.",
+     "t": 22.31
+    }
+   ]
+  },
+  {
+   "id": "05-lina",
+   "who": "avocate",
+   "text": "Cette petite s'appelle Lina. Six ans. Sans dialyse, c'est l'hôpital en quelques jours.",
+   "start": 22.93,
+   "dur": 3.91,
+   "words": [
+    {
+     "w": "Cette",
+     "t": 22.93
+    },
+    {
+     "w": "petite",
+     "t": 23.13
+    },
+    {
+     "w": "s'appelle",
+     "t": 23.43
+    },
+    {
+     "w": "Lina.",
+     "t": 23.73
+    },
+    {
+     "w": "Six",
+     "t": 24.1
+    },
+    {
+     "w": "ans.",
+     "t": 24.47
+    },
+    {
+     "w": "Sans",
+     "t": 24.77
+    },
+    {
+     "w": "dialyse,",
+     "t": 24.91
+    },
+    {
+     "w": "c'est",
+     "t": 25.277
+    },
+    {
+     "w": "l'hôpital",
+     "t": 25.643
+    },
+    {
+     "w": "en",
+     "t": 26.01
+    },
+    {
+     "w": "quelques",
+     "t": 26.11
+    },
+    {
+     "w": "jours.",
+     "t": 26.29
+    }
+   ]
+  },
+  {
+   "id": "06-charge",
+   "who": "procureur",
+   "text": "Il fallait demander une prise en charge. La Sécurité sociale rembourse ces transports.",
+   "start": 27.09,
+   "dur": 3.9,
+   "words": [
+    {
+     "w": "Il",
+     "t": 27.09
+    },
+    {
+     "w": "fallait",
+     "t": 27.21
+    },
+    {
+     "w": "demander",
+     "t": 27.39
+    },
+    {
+     "w": "une",
+     "t": 27.75
+    },
+    {
+     "w": "prise",
+     "t": 27.93
+    },
+    {
+     "w": "en",
+     "t": 28.11
+    },
+    {
+     "w": "charge.",
+     "t": 28.25
+    },
+    {
+     "w": "La",
+     "t": 28.79
+    },
+    {
+     "w": "Sécurité",
+     "t": 28.85
+    },
+    {
+     "w": "sociale",
+     "t": 29.17
+    },
+    {
+     "w": "rembourse",
+     "t": 29.69
+    },
+    {
+     "w": "ces",
+     "t": 30.17
+    },
+    {
+     "w": "transports.",
+     "t": 30.37
+    }
+   ]
+  },
+  {
+   "id": "07-refus",
+   "who": "avocate",
+   "text": "Sa mère l'a demandée. Trois fois. Refusée trois fois pour un papier manquant. Lina a raté deux séances.",
+   "start": 31.24,
+   "dur": 4.97,
+   "words": [
+    {
+     "w": "Sa",
+     "t": 31.24
+    },
+    {
+     "w": "mère",
+     "t": 31.42
+    },
+    {
+     "w": "l'a",
+     "t": 31.613
+    },
+    {
+     "w": "demandée.",
+     "t": 31.807
+    },
+    {
+     "w": "Trois",
+     "t": 32.0
+    },
+    {
+     "w": "fois.",
+     "t": 32.4
+    },
+    {
+     "w": "Refusée",
+     "t": 32.82
+    },
+    {
+     "w": "trois",
+     "t": 33.24
+    },
+    {
+     "w": "fois",
+     "t": 33.46
+    },
+    {
+     "w": "pour",
+     "t": 33.72
+    },
+    {
+     "w": "un",
+     "t": 33.9
+    },
+    {
+     "w": "papier",
+     "t": 34.02
+    },
+    {
+     "w": "manquant.",
+     "t": 34.2
+    },
+    {
+     "w": "Lina",
+     "t": 34.76
+    },
+    {
+     "w": "a",
+     "t": 34.96
+    },
+    {
+     "w": "raté",
+     "t": 35.18
+    },
+    {
+     "w": "deux",
+     "t": 35.44
+    },
+    {
+     "w": "séances.",
+     "t": 35.64
+    }
+   ]
+  },
+  {
+   "id": "08-regulateur",
+   "who": "procureur",
+   "text": "Un soir, sa feuille disait « à vide ». Elle était à quatre-vingt-dix kilomètres. Une autre ambulance a mis quarante minutes.",
+   "start": 36.46,
+   "dur": 5.876,
+   "words": [
+    {
+     "w": "Un",
+     "t": 36.46
+    },
+    {
+     "w": "soir,",
+     "t": 36.6
+    },
+    {
+     "w": "sa",
+     "t": 37.16
+    },
+    {
+     "w": "feuille",
+     "t": 37.34
+    },
+    {
+     "w": "disait «",
+     "t": 37.58
+    },
+    {
+     "w": "à",
+     "t": 38.14
+    },
+    {
+     "w": "vide ».",
+     "t": 38.22
+    },
+    {
+     "w": "Elle",
+     "t": 38.7
+    },
+    {
+     "w": "était",
+     "t": 38.78
+    },
+    {
+     "w": "à",
+     "t": 38.94
+    },
+    {
+     "w": "quatre-vingt-dix",
+     "t": 39.393
+    },
+    {
+     "w": "kilomètres.",
+     "t": 39.847
+    },
+    {
+     "w": "Une",
+     "t": 40.3
+    },
+    {
+     "w": "autre",
+     "t": 40.44
+    },
+    {
+     "w": "ambulance",
+     "t": 40.58
+    },
+    {
+     "w": "a",
+     "t": 40.96
+    },
+    {
+     "w": "mis",
+     "t": 41.26
+    },
+    {
+     "w": "quarante",
+     "t": 41.48
+    },
+    {
+     "w": "minutes.",
+     "t": 41.7
+    }
+   ]
+  },
+  {
+   "id": "09-cheville",
+   "who": "avocate",
+   "text": "Cet appel-là, c'était une cheville cassée.",
+   "start": 42.586,
+   "dur": 2.09,
+   "words": [
+    {
+     "w": "Cet",
+     "t": 42.586
+    },
+    {
+     "w": "appel-là,",
+     "t": 42.953
+    },
+    {
+     "w": "c'était",
+     "t": 43.319
+    },
+    {
+     "w": "une",
+     "t": 43.686
+    },
+    {
+     "w": "cheville",
+     "t": 43.886
+    },
+    {
+     "w": "cassée.",
+     "t": 44.146
+    }
+   ]
+  },
+  {
+   "id": "10-demain",
+   "who": "procureur",
+   "text": "Aujourd'hui une cheville. Demain, un arrêt cardiaque. Une ambulance qui ment, c'est quelqu'un qui attend.",
+   "start": 44.927,
+   "dur": 5.1,
+   "words": [
+    {
+     "w": "Aujourd'hui",
+     "t": 45.267
+    },
+    {
+     "w": "une",
+     "t": 45.607
+    },
+    {
+     "w": "cheville.",
+     "t": 45.707
+    },
+    {
+     "w": "Demain,",
+     "t": 46.287
+    },
+    {
+     "w": "un",
+     "t": 46.907
+    },
+    {
+     "w": "arrêt",
+     "t": 46.987
+    },
+    {
+     "w": "cardiaque.",
+     "t": 47.207
+    },
+    {
+     "w": "Une",
+     "t": 47.787
+    },
+    {
+     "w": "ambulance",
+     "t": 47.907
+    },
+    {
+     "w": "qui",
+     "t": 48.187
+    },
+    {
+     "w": "ment,",
+     "t": 48.507
+    },
+    {
+     "w": "c'est",
+     "t": 48.82
+    },
+    {
+     "w": "quelqu'un",
+     "t": 49.134
+    },
+    {
+     "w": "qui",
+     "t": 49.447
+    },
+    {
+     "w": "attend.",
+     "t": 49.547
+    }
+   ]
+  },
+  {
+   "id": "11-plein",
+   "who": "avocate",
+   "text": "Chaque plein, elle l'a payé avec sa carte à elle. Deux mille trois cents euros.",
+   "start": 50.277,
+   "dur": 3.08,
+   "words": [
+    {
+     "w": "Chaque",
+     "t": 50.277
+    },
+    {
+     "w": "plein,",
+     "t": 50.537
+    },
+    {
+     "w": "elle",
+     "t": 50.957
+    },
+    {
+     "w": "l'a",
+     "t": 51.097
+    },
+    {
+     "w": "payé",
+     "t": 51.237
+    },
+    {
+     "w": "avec",
+     "t": 51.477
+    },
+    {
+     "w": "sa",
+     "t": 51.577
+    },
+    {
+     "w": "carte",
+     "t": 51.737
+    },
+    {
+     "w": "à",
+     "t": 51.937
+    },
+    {
+     "w": "elle.",
+     "t": 52.057
+    },
+    {
+     "w": "Deux",
+     "t": 52.292
+    },
+    {
+     "w": "mille",
+     "t": 52.528
+    },
+    {
+     "w": "trois",
+     "t": 52.763
+    },
+    {
+     "w": "cents",
+     "t": 52.999
+    },
+    {
+     "w": "euros.",
+     "t": 53.234
+    }
+   ]
+  },
+  {
+   "id": "12-papiers",
+   "who": "procureur",
+   "text": "Elle risque cinq ans de prison. La justice ne regarde pas les intentions. Elle regarde les papiers.",
+   "start": 53.607,
+   "dur": 4.64,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 53.607
+    },
+    {
+     "w": "risque",
+     "t": 53.727
+    },
+    {
+     "w": "cinq",
+     "t": 53.987
+    },
+    {
+     "w": "ans",
+     "t": 54.307
+    },
+    {
+     "w": "de",
+     "t": 54.487
+    },
+    {
+     "w": "prison.",
+     "t": 54.567
+    },
+    {
+     "w": "La",
+     "t": 55.107
+    },
+    {
+     "w": "justice",
+     "t": 55.187
+    },
+    {
+     "w": "ne",
+     "t": 55.467
+    },
+    {
+     "w": "regarde",
+     "t": 55.727
+    },
+    {
+     "w": "pas",
+     "t": 55.927
+    },
+    {
+     "w": "les",
+     "t": 56.247
+    },
+    {
+     "w": "intentions.",
+     "t": 56.387
+    },
+    {
+     "w": "Elle",
+     "t": 57.067
+    },
+    {
+     "w": "regarde",
+     "t": 57.147
+    },
+    {
+     "w": "les",
+     "t": 57.507
+    },
+    {
+     "w": "papiers.",
+     "t": 57.707
+    }
+   ]
+  },
+  {
+   "id": "13-greffe",
+   "who": "avocate",
+   "text": "Lina a été greffée en mars. Elle entre au CP en septembre. Et la femme qui l'y a conduite attend qu'on la juge.",
+   "start": 58.497,
+   "dur": 5.17,
+   "words": [
+    {
+     "w": "Lina",
+     "t": 58.497
+    },
+    {
+     "w": "a",
+     "t": 58.777
+    },
+    {
+     "w": "été",
+     "t": 58.977
+    },
+    {
+     "w": "greffée",
+     "t": 59.137
+    },
+    {
+     "w": "en",
+     "t": 59.477
+    },
+    {
+     "w": "mars.",
+     "t": 59.577
+    },
+    {
+     "w": "Elle",
+     "t": 60.097
+    },
+    {
+     "w": "entre",
+     "t": 60.197
+    },
+    {
+     "w": "au",
+     "t": 60.377
+    },
+    {
+     "w": "CP",
+     "t": 60.477
+    },
+    {
+     "w": "en",
+     "t": 60.637
+    },
+    {
+     "w": "septembre.",
+     "t": 60.817
+    },
+    {
+     "w": "Et",
+     "t": 61.477
+    },
+    {
+     "w": "la",
+     "t": 61.537
+    },
+    {
+     "w": "femme",
+     "t": 61.637
+    },
+    {
+     "w": "qui",
+     "t": 61.797
+    },
+    {
+     "w": "l'y",
+     "t": 61.957
+    },
+    {
+     "w": "a",
+     "t": 62.117
+    },
+    {
+     "w": "conduite",
+     "t": 62.157
+    },
+    {
+     "w": "attend",
+     "t": 62.697
+    },
+    {
+     "w": "qu'on",
+     "t": 62.897
+    },
+    {
+     "w": "la",
+     "t": 63.097
+    },
+    {
+     "w": "juge.",
+     "t": 63.197
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire.",
+   "start": 63.917,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 63.917
+    },
+    {
+     "w": "es",
+     "t": 64.057
+    },
+    {
+     "w": "le",
+     "t": 64.137
+    },
+    {
+     "w": "juré.",
+     "t": 64.237
+    },
+    {
+     "w": "Coupable…",
+     "t": 64.737
+    },
+    {
+     "w": "ou",
+     "t": 65.097
+    },
+    {
+     "w": "non",
+     "t": 65.497
+    },
+    {
+     "w": "coupable ?",
+     "t": 65.637
+    },
+    {
+     "w": "Écris",
+     "t": 66.277
+    },
+    {
+     "w": "ton",
+     "t": 66.497
+    },
+    {
+     "w": "verdict",
+     "t": 66.597
+    },
+    {
+     "w": "en",
+     "t": 66.817
+    },
+    {
+     "w": "commentaire.",
+     "t": 67.037
+    }
+   ]
+  },
+  {
+   "id": "15-abonne",
+   "who": "narrateur",
+   "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais.",
+   "start": 67.927,
+   "dur": 5.856,
+   "words": [
+    {
+     "w": "Le",
+     "t": 67.927
+    },
+    {
+     "w": "verdict",
+     "t": 68.067
+    },
+    {
+     "w": "tombe",
+     "t": 68.347
+    },
+    {
+     "w": "dans",
+     "t": 68.907
+    },
+    {
+     "w": "la",
+     "t": 69.067
+    },
+    {
+     "w": "prochaine",
+     "t": 69.187
+    },
+    {
+     "w": "vidéo.",
+     "t": 69.467
+    },
+    {
+     "w": "Appuie",
+     "t": 70.007
+    },
+    {
+     "w": "sur",
+     "t": 70.267
+    },
+    {
+     "w": "le",
+     "t": 70.347
+    },
+    {
+     "w": "plus",
+     "t": 70.447
+    },
+    {
+     "w": "pour",
+     "t": 70.667
+    },
+    {
+     "w": "devenir",
+     "t": 70.907
+    },
+    {
+     "w": "juré",
+     "t": 71.187
+    },
+    {
+     "w": "officiel…",
+     "t": 71.607
+    },
+    {
+     "w": "sinon,",
+     "t": 72.327
+    },
+    {
+     "w": "tu",
+     "t": 72.567
+    },
+    {
+     "w": "ne",
+     "t": 72.987
+    },
+    {
+     "w": "sauras",
+     "t": 73.167
+    },
+    {
+     "w": "jamais.",
+     "t": 73.347
+    }
+   ]
+  }
+ ]
+}

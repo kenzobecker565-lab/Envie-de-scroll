@@ -1,0 +1,24 @@
+{
+  "_doc": "Le bateau fantôme : la gardienne d'un pont levant invente un bateau pour lever le pont devant la voiture d'un ravisseur. Innocent : Bastien Roche, 24 ans, un motard qui n'a pas pu freiner.",
+  "voices": {
+    "narrateur": "O31r762Gb3WFygrEOGh0",
+    "procureur": "aQROLel5sQbj1vuIVi6B",
+    "avocate": "Qrl71rx6Yg8RvyPYRGCQ"
+  },
+  "lines": [
+    { "id": "01-alerte", "who": "narrateur", "text": "Alerte enlèvement. Un homme fonce vers la frontière, avec une petite fille de six ans dans sa voiture." },
+    { "id": "02-bateau", "who": "narrateur", "text": "Mais avant la frontière, il y a un pont. La gardienne reconnaît la voiture. Elle annonce un bateau, et elle lève le pont. Ce bateau n'existait pas." },
+    { "id": "03-maud", "gap": 0.7, "who": "narrateur", "text": "Elle s'appelle Maud. Trente-neuf ans. Douze ans sur ce pont, zéro accident. Jugée pour blessures et mise en danger, elle risque trois ans de prison." },
+    { "id": "04-barrieres", "who": "procureur", "text": "Avant de lever un pont, on ferme les barrières. Ça prend une minute. Elle ne les a pas fermées." },
+    { "id": "05-minute", "who": "avocate", "text": "Une minute ? En une minute, il passait la frontière. Et Lilou avec lui !" },
+    { "id": "06-metre", "who": "procureur", "text": "Et elle était où, Lilou ? Dans la voiture ! Qui s'est arrêtée à un mètre du vide." },
+    { "id": "07-enfui", "who": "avocate", "text": "Mais elle s'est arrêtée. L'homme s'est enfui à pied. Et Lilou, le soir même, était chez sa mère." },
+    { "id": "08-bastien", "who": "procureur", "text": "Derrière, il y avait une moto. Bastien Roche, vingt-quatre ans. Lui, il n'a pas pu freiner. Il ne marchera plus." },
+    { "id": "09-rouge", "who": "avocate", "text": "C'est terrible. Mais le feu était rouge depuis neuf secondes. C'est elle qui l'a allumé. C'est filmé." },
+    { "id": "10-police", "who": "procureur", "text": "Et la police ? Elle l'a appelée après. Arrêter les gens, ce n'est pas son métier." },
+    { "id": "11-douze", "who": "avocate", "text": "La police était à douze kilomètres. La frontière, à deux !" },
+    { "id": "12-requiers", "who": "procureur", "text": "Elle a joué deux vies à pile ou face. Je requiers un an avec sursis." },
+    { "id": "13-passeport", "who": "avocate", "text": "Dans la voiture, il y avait un faux passeport. Avec la photo de Lilou." },
+    { "id": "14-jury", "gap": 0.65, "who": "narrateur", "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain." }
+  ]
+}

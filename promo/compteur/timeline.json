@@ -1,0 +1,686 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 43.56,
+ "lines": [
+  {
+   "id": "01-ticket",
+   "who": "narrateur",
+   "text": "Un enfant arrive à la cantine. Pas de ticket. Elle le sert quand même.",
+   "start": 0.25,
+   "dur": 2.81,
+   "words": [
+    {
+     "w": "Un",
+     "t": 0.25
+    },
+    {
+     "w": "enfant",
+     "t": 0.37
+    },
+    {
+     "w": "arrive",
+     "t": 0.63
+    },
+    {
+     "w": "à",
+     "t": 0.85
+    },
+    {
+     "w": "la",
+     "t": 0.95
+    },
+    {
+     "w": "cantine.",
+     "t": 1.01
+    },
+    {
+     "w": "Pas",
+     "t": 1.55
+    },
+    {
+     "w": "de",
+     "t": 1.67
+    },
+    {
+     "w": "ticket.",
+     "t": 1.71
+    },
+    {
+     "w": "Elle",
+     "t": 2.19
+    },
+    {
+     "w": "le",
+     "t": 2.27
+    },
+    {
+     "w": "sert",
+     "t": 2.39
+    },
+    {
+     "w": "quand",
+     "t": 2.55
+    },
+    {
+     "w": "même.",
+     "t": 2.71
+    }
+   ]
+  },
+  {
+   "id": "02-absent",
+   "who": "narrateur",
+   "text": "Sur le registre, elle écrit : absent.",
+   "start": 3.28,
+   "dur": 2.0,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 3.28
+    },
+    {
+     "w": "le",
+     "t": 3.44
+    },
+    {
+     "w": "registre,",
+     "t": 3.56
+    },
+    {
+     "w": "elle",
+     "t": 4.16
+    },
+    {
+     "w": "écrit :",
+     "t": 4.32
+    },
+    {
+     "w": "absent.",
+     "t": 4.58
+    }
+   ]
+  },
+  {
+   "id": "03-copain",
+   "who": "narrateur",
+   "text": "Le lendemain, il revient. Avec un copain.",
+   "start": 5.48,
+   "dur": 1.97,
+   "words": [
+    {
+     "w": "Le",
+     "t": 5.48
+    },
+    {
+     "w": "lendemain,",
+     "t": 5.62
+    },
+    {
+     "w": "il",
+     "t": 6.16
+    },
+    {
+     "w": "revient.",
+     "t": 6.28
+    },
+    {
+     "w": "Avec",
+     "t": 6.66
+    },
+    {
+     "w": "un",
+     "t": 6.9
+    },
+    {
+     "w": "copain.",
+     "t": 7.02
+    }
+   ]
+  },
+  {
+   "id": "04-deux",
+   "who": "narrateur",
+   "text": "Deux plateaux. Deux croix.",
+   "start": 7.63,
+   "dur": 1.41,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 7.73
+    },
+    {
+     "w": "plateaux.",
+     "t": 7.83
+    },
+    {
+     "w": "Deux",
+     "t": 8.2
+    },
+    {
+     "w": "croix.",
+     "t": 8.57
+    }
+   ]
+  },
+  {
+   "id": "05-mars",
+   "who": "narrateur",
+   "text": "En novembre, ils sont cinq. En mars, ils sont neuf.",
+   "start": 9.26,
+   "dur": 2.764,
+   "words": [
+    {
+     "w": "En",
+     "t": 9.26
+    },
+    {
+     "w": "novembre,",
+     "t": 9.38
+    },
+    {
+     "w": "ils",
+     "t": 9.96
+    },
+    {
+     "w": "sont",
+     "t": 10.04
+    },
+    {
+     "w": "cinq.",
+     "t": 10.22
+    },
+    {
+     "w": "En",
+     "t": 10.72
+    },
+    {
+     "w": "mars,",
+     "t": 10.82
+    },
+    {
+     "w": "ils",
+     "t": 11.38
+    },
+    {
+     "w": "sont",
+     "t": 11.4
+    },
+    {
+     "w": "neuf.",
+     "t": 11.56
+    }
+   ]
+  },
+  {
+   "id": "06-cases",
+   "who": "narrateur",
+   "text": "Neuf enfants qui mangent. Neuf cases cochées absent.",
+   "start": 12.224,
+   "dur": 2.7,
+   "words": [
+    {
+     "w": "Neuf",
+     "t": 12.344
+    },
+    {
+     "w": "enfants",
+     "t": 12.464
+    },
+    {
+     "w": "qui",
+     "t": 12.764
+    },
+    {
+     "w": "mangent.",
+     "t": 12.964
+    },
+    {
+     "w": "Neuf",
+     "t": 13.324
+    },
+    {
+     "w": "cases",
+     "t": 13.684
+    },
+    {
+     "w": "cochées",
+     "t": 13.984
+    },
+    {
+     "w": "absent.",
+     "t": 14.404
+    }
+   ]
+  },
+  {
+   "id": "07-mairie",
+   "who": "narrateur",
+   "text": "Elle écrit à la mairie. Une fois. Deux fois. Trois fois.",
+   "start": 15.164,
+   "dur": 2.77,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 15.164
+    },
+    {
+     "w": "écrit",
+     "t": 15.284
+    },
+    {
+     "w": "à",
+     "t": 15.524
+    },
+    {
+     "w": "la",
+     "t": 15.664
+    },
+    {
+     "w": "mairie.",
+     "t": 15.744
+    },
+    {
+     "w": "Une",
+     "t": 16.044
+    },
+    {
+     "w": "fois.",
+     "t": 16.284
+    },
+    {
+     "w": "Deux",
+     "t": 16.764
+    },
+    {
+     "w": "fois.",
+     "t": 16.864
+    },
+    {
+     "w": "Trois",
+     "t": 17.364
+    },
+    {
+     "w": "fois.",
+     "t": 17.544
+    }
+   ]
+  },
+  {
+   "id": "08-continue",
+   "who": "narrateur",
+   "text": "Aucune réponse. Alors elle continue.",
+   "start": 18.194,
+   "dur": 1.62,
+   "words": [
+    {
+     "w": "Aucune",
+     "t": 18.194
+    },
+    {
+     "w": "réponse.",
+     "t": 18.474
+    },
+    {
+     "w": "Alors",
+     "t": 19.034
+    },
+    {
+     "w": "elle",
+     "t": 19.174
+    },
+    {
+     "w": "continue.",
+     "t": 19.314
+    }
+   ]
+  },
+  {
+   "id": "09-total",
+   "who": "narrateur",
+   "text": "Deux ans. Mille cent repas. Trois mille huit cents euros.",
+   "start": 20.114,
+   "dur": 2.5,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 20.244
+    },
+    {
+     "w": "ans.",
+     "t": 20.374
+    },
+    {
+     "w": "Mille",
+     "t": 20.614
+    },
+    {
+     "w": "cent",
+     "t": 20.854
+    },
+    {
+     "w": "repas.",
+     "t": 21.094
+    },
+    {
+     "w": "Trois",
+     "t": 21.31
+    },
+    {
+     "w": "mille",
+     "t": 21.526
+    },
+    {
+     "w": "huit",
+     "t": 21.742
+    },
+    {
+     "w": "cents",
+     "t": 21.958
+    },
+    {
+     "w": "euros.",
+     "t": 22.174
+    }
+   ]
+  },
+  {
+   "id": "10-controle",
+   "who": "narrateur",
+   "text": "Le jour où un contrôleur ouvre le registre, tout s'arrête.",
+   "start": 22.834,
+   "dur": 2.71,
+   "words": [
+    {
+     "w": "Le",
+     "t": 22.834
+    },
+    {
+     "w": "jour",
+     "t": 22.974
+    },
+    {
+     "w": "où",
+     "t": 23.154
+    },
+    {
+     "w": "un",
+     "t": 23.334
+    },
+    {
+     "w": "contrôleur",
+     "t": 23.414
+    },
+    {
+     "w": "ouvre",
+     "t": 23.914
+    },
+    {
+     "w": "le",
+     "t": 24.214
+    },
+    {
+     "w": "registre,",
+     "t": 24.294
+    },
+    {
+     "w": "tout",
+     "t": 24.954
+    },
+    {
+     "w": "s'arrête.",
+     "t": 25.254
+    }
+   ]
+  },
+  {
+   "id": "11-proces",
+   "who": "narrateur",
+   "text": "Détournement de fonds publics. Procès.",
+   "start": 25.744,
+   "dur": 1.93,
+   "words": [
+    {
+     "w": "Détournement",
+     "t": 25.744
+    },
+    {
+     "w": "de",
+     "t": 26.264
+    },
+    {
+     "w": "fonds",
+     "t": 26.424
+    },
+    {
+     "w": "publics.",
+     "t": 26.774
+    },
+    {
+     "w": "Procès.",
+     "t": 27.124
+    }
+   ]
+  },
+  {
+   "id": "12-chiffres",
+   "who": "narrateur",
+   "text": "Maintenant, regarde les deux chiffres.",
+   "start": 28.074,
+   "dur": 1.84,
+   "words": [
+    {
+     "w": "Maintenant,",
+     "t": 28.074
+    },
+    {
+     "w": "regarde",
+     "t": 28.774
+    },
+    {
+     "w": "les",
+     "t": 28.994
+    },
+    {
+     "w": "deux",
+     "t": 29.214
+    },
+    {
+     "w": "chiffres.",
+     "t": 29.354
+    }
+   ]
+  },
+  {
+   "id": "13-vole",
+   "who": "narrateur",
+   "text": "Trois mille huit cents euros d'argent public.",
+   "start": 30.174,
+   "dur": 1.86,
+   "words": [
+    {
+     "w": "Trois",
+     "t": 30.314
+    },
+    {
+     "w": "mille",
+     "t": 30.454
+    },
+    {
+     "w": "huit",
+     "t": 30.594
+    },
+    {
+     "w": "cents",
+     "t": 30.734
+    },
+    {
+     "w": "euros",
+     "t": 30.874
+    },
+    {
+     "w": "d'argent",
+     "t": 31.124
+    },
+    {
+     "w": "public.",
+     "t": 31.374
+    }
+   ]
+  },
+  {
+   "id": "14-zero",
+   "who": "narrateur",
+   "text": "Et zéro. Zéro repas qu'elle a mangé.",
+   "start": 32.374,
+   "dur": 2.09,
+   "words": [
+    {
+     "w": "Et",
+     "t": 32.374
+    },
+    {
+     "w": "zéro.",
+     "t": 32.734
+    },
+    {
+     "w": "Zéro",
+     "t": 33.094
+    },
+    {
+     "w": "repas",
+     "t": 33.454
+    },
+    {
+     "w": "qu'elle",
+     "t": 33.734
+    },
+    {
+     "w": "a",
+     "t": 34.014
+    },
+    {
+     "w": "mangé.",
+     "t": 34.034
+    }
+   ]
+  },
+  {
+   "id": "15-parents",
+   "who": "narrateur",
+   "text": "Quarante parents sur quarante-deux ont dit : elle a bien fait.",
+   "start": 34.744,
+   "dur": 2.47,
+   "words": [
+    {
+     "w": "Quarante",
+     "t": 34.931
+    },
+    {
+     "w": "parents",
+     "t": 35.117
+    },
+    {
+     "w": "sur",
+     "t": 35.304
+    },
+    {
+     "w": "quarante-deux",
+     "t": 35.571
+    },
+    {
+     "w": "ont",
+     "t": 35.837
+    },
+    {
+     "w": "dit :",
+     "t": 36.104
+    },
+    {
+     "w": "elle",
+     "t": 36.544
+    },
+    {
+     "w": "a",
+     "t": 36.644
+    },
+    {
+     "w": "bien",
+     "t": 36.724
+    },
+    {
+     "w": "fait.",
+     "t": 36.864
+    }
+   ]
+  },
+  {
+   "id": "16-peine",
+   "who": "narrateur",
+   "text": "Alors toi, tu mets quoi ? Zéro, six mois, ou deux ans ? Réponds avec le chiffre.",
+   "start": 37.614,
+   "dur": 4.047,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 37.614
+    },
+    {
+     "w": "toi,",
+     "t": 37.794
+    },
+    {
+     "w": "tu",
+     "t": 38.234
+    },
+    {
+     "w": "mets",
+     "t": 38.294
+    },
+    {
+     "w": "quoi ?",
+     "t": 38.394
+    },
+    {
+     "w": "Zéro,",
+     "t": 38.787
+    },
+    {
+     "w": "six",
+     "t": 39.181
+    },
+    {
+     "w": "mois,",
+     "t": 39.574
+    },
+    {
+     "w": "ou",
+     "t": 39.714
+    },
+    {
+     "w": "deux",
+     "t": 40.014
+    },
+    {
+     "w": "ans ?",
+     "t": 40.314
+    },
+    {
+     "w": "Réponds",
+     "t": 40.654
+    },
+    {
+     "w": "avec",
+     "t": 40.914
+    },
+    {
+     "w": "le",
+     "t": 41.034
+    },
+    {
+     "w": "chiffre.",
+     "t": 41.194
+    }
+   ]
+  }
+ ]
+}

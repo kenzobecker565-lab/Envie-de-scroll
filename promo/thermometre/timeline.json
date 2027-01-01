@@ -1,0 +1,1172 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 70.75,
+ "lines": [
+  {
+   "id": "01-fievre",
+   "who": "narrateur",
+   "text": "Dans une crèche, un bébé avait trente-neuf de fièvre. La règle : on appelle sa mère, il rentre. Une auxiliaire l'a gardé toute la journée.",
+   "start": 0.25,
+   "dur": 5.248,
+   "words": [
+    {
+     "w": "Dans",
+     "t": 0.25
+    },
+    {
+     "w": "une",
+     "t": 0.37
+    },
+    {
+     "w": "crèche,",
+     "t": 0.51
+    },
+    {
+     "w": "un",
+     "t": 0.97
+    },
+    {
+     "w": "bébé",
+     "t": 1.05
+    },
+    {
+     "w": "avait",
+     "t": 1.29
+    },
+    {
+     "w": "trente-neuf",
+     "t": 1.53
+    },
+    {
+     "w": "de",
+     "t": 1.77
+    },
+    {
+     "w": "fièvre.",
+     "t": 1.99
+    },
+    {
+     "w": "La",
+     "t": 2.41
+    },
+    {
+     "w": "règle :",
+     "t": 2.49
+    },
+    {
+     "w": "on",
+     "t": 2.89
+    },
+    {
+     "w": "appelle",
+     "t": 2.97
+    },
+    {
+     "w": "sa",
+     "t": 3.11
+    },
+    {
+     "w": "mère,",
+     "t": 3.29
+    },
+    {
+     "w": "il",
+     "t": 3.63
+    },
+    {
+     "w": "rentre.",
+     "t": 3.71
+    },
+    {
+     "w": "Une",
+     "t": 4.07
+    },
+    {
+     "w": "auxiliaire",
+     "t": 4.17
+    },
+    {
+     "w": "l'a",
+     "t": 4.55
+    },
+    {
+     "w": "gardé",
+     "t": 4.71
+    },
+    {
+     "w": "toute",
+     "t": 4.87
+    },
+    {
+     "w": "la",
+     "t": 5.01
+    },
+    {
+     "w": "journée.",
+     "t": 5.17
+    }
+   ]
+  },
+  {
+   "id": "02-cahier",
+   "who": "narrateur",
+   "text": "Sur le cahier, elle a écrit : « trente-six huit ». Parce que sa mère, un jour d'absence de plus, et elle perdait son travail.",
+   "start": 5.748,
+   "dur": 4.88,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 5.748
+    },
+    {
+     "w": "le",
+     "t": 5.888
+    },
+    {
+     "w": "cahier,",
+     "t": 5.968
+    },
+    {
+     "w": "elle",
+     "t": 6.408
+    },
+    {
+     "w": "a",
+     "t": 6.488
+    },
+    {
+     "w": "écrit : «",
+     "t": 6.568
+    },
+    {
+     "w": "trente-six",
+     "t": 6.941
+    },
+    {
+     "w": "huit ».",
+     "t": 7.315
+    },
+    {
+     "w": "Parce",
+     "t": 7.688
+    },
+    {
+     "w": "que",
+     "t": 7.908
+    },
+    {
+     "w": "sa",
+     "t": 8.008
+    },
+    {
+     "w": "mère,",
+     "t": 8.128
+    },
+    {
+     "w": "un",
+     "t": 8.588
+    },
+    {
+     "w": "jour",
+     "t": 8.668
+    },
+    {
+     "w": "d'absence",
+     "t": 8.868
+    },
+    {
+     "w": "de",
+     "t": 9.068
+    },
+    {
+     "w": "plus,",
+     "t": 9.168
+    },
+    {
+     "w": "et",
+     "t": 9.368
+    },
+    {
+     "w": "elle",
+     "t": 9.768
+    },
+    {
+     "w": "perdait",
+     "t": 9.848
+    },
+    {
+     "w": "son",
+     "t": 10.088
+    },
+    {
+     "w": "travail.",
+     "t": 10.168
+    }
+   ]
+  },
+  {
+   "id": "03-stephanie",
+   "who": "narrateur",
+   "text": "Elle s'appelle Stéphanie. Trente-huit ans. Auxiliaire en crèche depuis quatorze ans. Jugée pour blessures involontaires, elle risque deux ans de prison.",
+   "start": 10.878,
+   "dur": 5.08,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.878
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.028
+    },
+    {
+     "w": "Stéphanie.",
+     "t": 11.178
+    },
+    {
+     "w": "Trente-huit",
+     "t": 11.548
+    },
+    {
+     "w": "ans.",
+     "t": 11.918
+    },
+    {
+     "w": "Auxiliaire",
+     "t": 12.198
+    },
+    {
+     "w": "en",
+     "t": 12.558
+    },
+    {
+     "w": "crèche",
+     "t": 12.618
+    },
+    {
+     "w": "depuis",
+     "t": 12.858
+    },
+    {
+     "w": "quatorze",
+     "t": 13.078
+    },
+    {
+     "w": "ans.",
+     "t": 13.298
+    },
+    {
+     "w": "Jugée",
+     "t": 13.578
+    },
+    {
+     "w": "pour",
+     "t": 13.858
+    },
+    {
+     "w": "blessures",
+     "t": 14.205
+    },
+    {
+     "w": "involontaires,",
+     "t": 14.551
+    },
+    {
+     "w": "elle",
+     "t": 14.898
+    },
+    {
+     "w": "risque",
+     "t": 14.978
+    },
+    {
+     "w": "deux",
+     "t": 15.158
+    },
+    {
+     "w": "ans",
+     "t": 15.398
+    },
+    {
+     "w": "de",
+     "t": 15.518
+    },
+    {
+     "w": "prison.",
+     "t": 15.558
+    }
+   ]
+  },
+  {
+   "id": "04-lou",
+   "who": "procureur",
+   "text": "Ce jour-là, dans la même salle, il y avait Lou. Quatre mois. Née prématurée.",
+   "start": 16.208,
+   "dur": 3.88,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 16.208
+    },
+    {
+     "w": "jour-là,",
+     "t": 16.528
+    },
+    {
+     "w": "dans",
+     "t": 16.848
+    },
+    {
+     "w": "la",
+     "t": 17.008
+    },
+    {
+     "w": "même",
+     "t": 17.108
+    },
+    {
+     "w": "salle,",
+     "t": 17.248
+    },
+    {
+     "w": "il",
+     "t": 17.828
+    },
+    {
+     "w": "y",
+     "t": 17.908
+    },
+    {
+     "w": "avait",
+     "t": 17.988
+    },
+    {
+     "w": "Lou.",
+     "t": 18.268
+    },
+    {
+     "w": "Quatre",
+     "t": 18.548
+    },
+    {
+     "w": "mois.",
+     "t": 18.748
+    },
+    {
+     "w": "Née",
+     "t": 19.204
+    },
+    {
+     "w": "prématurée.",
+     "t": 19.659
+    }
+   ]
+  },
+  {
+   "id": "05-caissiere",
+   "who": "avocate",
+   "text": "Et la mère d'Adam ? Caissière, seule avec deux enfants. Trois avertissements en un mois. Trois fièvres.",
+   "start": 20.338,
+   "dur": 4.21,
+   "words": [
+    {
+     "w": "Et",
+     "t": 20.338
+    },
+    {
+     "w": "la",
+     "t": 20.458
+    },
+    {
+     "w": "mère",
+     "t": 20.734
+    },
+    {
+     "w": "d'Adam ?",
+     "t": 21.01
+    },
+    {
+     "w": "Caissière,",
+     "t": 21.286
+    },
+    {
+     "w": "seule",
+     "t": 21.562
+    },
+    {
+     "w": "avec",
+     "t": 21.838
+    },
+    {
+     "w": "deux",
+     "t": 21.998
+    },
+    {
+     "w": "enfants.",
+     "t": 22.198
+    },
+    {
+     "w": "Trois",
+     "t": 22.618
+    },
+    {
+     "w": "avertissements",
+     "t": 22.838
+    },
+    {
+     "w": "en",
+     "t": 23.278
+    },
+    {
+     "w": "un",
+     "t": 23.438
+    },
+    {
+     "w": "mois.",
+     "t": 23.618
+    },
+    {
+     "w": "Trois",
+     "t": 23.958
+    },
+    {
+     "w": "fièvres.",
+     "t": 24.138
+    }
+   ]
+  },
+  {
+   "id": "06-oxygene",
+   "who": "procureur",
+   "text": "Adam avait une bronchiolite. Trois jours plus tard, Lou aussi. Six jours à l'hôpital, sous oxygène.",
+   "start": 24.798,
+   "dur": 4.659,
+   "words": [
+    {
+     "w": "Adam",
+     "t": 24.798
+    },
+    {
+     "w": "avait",
+     "t": 25.038
+    },
+    {
+     "w": "une",
+     "t": 25.278
+    },
+    {
+     "w": "bronchiolite.",
+     "t": 25.478
+    },
+    {
+     "w": "Trois",
+     "t": 26.138
+    },
+    {
+     "w": "jours",
+     "t": 26.278
+    },
+    {
+     "w": "plus",
+     "t": 26.378
+    },
+    {
+     "w": "tard,",
+     "t": 26.518
+    },
+    {
+     "w": "Lou",
+     "t": 26.838
+    },
+    {
+     "w": "aussi.",
+     "t": 27.158
+    },
+    {
+     "w": "Six",
+     "t": 27.618
+    },
+    {
+     "w": "jours",
+     "t": 27.778
+    },
+    {
+     "w": "à",
+     "t": 27.938
+    },
+    {
+     "w": "l'hôpital,",
+     "t": 28.198
+    },
+    {
+     "w": "sous",
+     "t": 28.458
+    },
+    {
+     "w": "oxygène.",
+     "t": 28.758
+    }
+   ]
+  },
+  {
+   "id": "07-soeur",
+   "who": "avocate",
+   "text": "En octobre, la crèche avait renvoyé Adam chez lui. Sa mère n'avait personne. Elle l'a laissé à sa grande sœur. Onze ans.",
+   "start": 29.707,
+   "dur": 4.66,
+   "words": [
+    {
+     "w": "En",
+     "t": 29.707
+    },
+    {
+     "w": "octobre,",
+     "t": 29.807
+    },
+    {
+     "w": "la",
+     "t": 30.367
+    },
+    {
+     "w": "crèche",
+     "t": 30.467
+    },
+    {
+     "w": "avait",
+     "t": 30.707
+    },
+    {
+     "w": "renvoyé",
+     "t": 30.847
+    },
+    {
+     "w": "Adam",
+     "t": 31.187
+    },
+    {
+     "w": "chez",
+     "t": 31.387
+    },
+    {
+     "w": "lui.",
+     "t": 31.587
+    },
+    {
+     "w": "Sa",
+     "t": 31.907
+    },
+    {
+     "w": "mère",
+     "t": 31.987
+    },
+    {
+     "w": "n'avait",
+     "t": 32.147
+    },
+    {
+     "w": "personne.",
+     "t": 32.307
+    },
+    {
+     "w": "Elle",
+     "t": 32.847
+    },
+    {
+     "w": "l'a",
+     "t": 32.914
+    },
+    {
+     "w": "laissé",
+     "t": 32.98
+    },
+    {
+     "w": "à",
+     "t": 33.047
+    },
+    {
+     "w": "sa",
+     "t": 33.347
+    },
+    {
+     "w": "grande",
+     "t": 33.407
+    },
+    {
+     "w": "sœur.",
+     "t": 33.547
+    },
+    {
+     "w": "Onze",
+     "t": 33.837
+    },
+    {
+     "w": "ans.",
+     "t": 34.127
+    }
+   ]
+  },
+  {
+   "id": "08-confiance",
+   "who": "procureur",
+   "text": "Les parents de Lou avaient signé le règlement : au-dessus de trente-huit cinq, l'enfant rentre. Ils lui faisaient confiance.",
+   "start": 34.617,
+   "dur": 5.04,
+   "words": [
+    {
+     "w": "Les",
+     "t": 34.617
+    },
+    {
+     "w": "parents",
+     "t": 34.757
+    },
+    {
+     "w": "de",
+     "t": 34.977
+    },
+    {
+     "w": "Lou",
+     "t": 35.117
+    },
+    {
+     "w": "avaient",
+     "t": 35.297
+    },
+    {
+     "w": "signé",
+     "t": 35.517
+    },
+    {
+     "w": "le",
+     "t": 35.857
+    },
+    {
+     "w": "règlement :",
+     "t": 35.897
+    },
+    {
+     "w": "au-dessus",
+     "t": 36.317
+    },
+    {
+     "w": "de",
+     "t": 36.737
+    },
+    {
+     "w": "trente-huit",
+     "t": 37.072
+    },
+    {
+     "w": "cinq,",
+     "t": 37.407
+    },
+    {
+     "w": "l'enfant",
+     "t": 37.742
+    },
+    {
+     "w": "rentre.",
+     "t": 38.077
+    },
+    {
+     "w": "Ils",
+     "t": 38.367
+    },
+    {
+     "w": "lui",
+     "t": 38.657
+    },
+    {
+     "w": "faisaient",
+     "t": 38.827
+    },
+    {
+     "w": "confiance.",
+     "t": 38.997
+    }
+   ]
+  },
+  {
+   "id": "09-pediatre",
+   "who": "avocate",
+   "text": "Le pédiatre l'a écrit : la bronchiolite se transmet deux jours avant la fièvre. Lou a pu l'attraper la veille.",
+   "start": 39.907,
+   "dur": 4.078,
+   "words": [
+    {
+     "w": "Le",
+     "t": 39.907
+    },
+    {
+     "w": "pédiatre",
+     "t": 40.027
+    },
+    {
+     "w": "l'a",
+     "t": 40.277
+    },
+    {
+     "w": "écrit :",
+     "t": 40.527
+    },
+    {
+     "w": "la",
+     "t": 40.907
+    },
+    {
+     "w": "bronchiolite",
+     "t": 40.967
+    },
+    {
+     "w": "se",
+     "t": 41.407
+    },
+    {
+     "w": "transmet",
+     "t": 41.647
+    },
+    {
+     "w": "deux",
+     "t": 41.887
+    },
+    {
+     "w": "jours",
+     "t": 42.027
+    },
+    {
+     "w": "avant",
+     "t": 42.167
+    },
+    {
+     "w": "la",
+     "t": 42.347
+    },
+    {
+     "w": "fièvre.",
+     "t": 42.447
+    },
+    {
+     "w": "Lou",
+     "t": 42.907
+    },
+    {
+     "w": "a",
+     "t": 43.007
+    },
+    {
+     "w": "pu",
+     "t": 43.147
+    },
+    {
+     "w": "l'attraper",
+     "t": 43.337
+    },
+    {
+     "w": "la",
+     "t": 43.527
+    },
+    {
+     "w": "veille.",
+     "t": 43.627
+    }
+   ]
+  },
+  {
+   "id": "10-faux",
+   "who": "procureur",
+   "text": "A pu. Mais le cahier, lui, est faux. Les parents de Lou l'ont lu le soir même : « journée calme, trente-six huit ».",
+   "start": 44.234,
+   "dur": 5.21,
+   "words": [
+    {
+     "w": "A",
+     "t": 44.234
+    },
+    {
+     "w": "pu.",
+     "t": 44.354
+    },
+    {
+     "w": "Mais",
+     "t": 44.754
+    },
+    {
+     "w": "le",
+     "t": 44.854
+    },
+    {
+     "w": "cahier,",
+     "t": 44.954
+    },
+    {
+     "w": "lui,",
+     "t": 45.274
+    },
+    {
+     "w": "est",
+     "t": 45.674
+    },
+    {
+     "w": "faux.",
+     "t": 45.754
+    },
+    {
+     "w": "Les",
+     "t": 46.154
+    },
+    {
+     "w": "parents",
+     "t": 46.214
+    },
+    {
+     "w": "de",
+     "t": 46.414
+    },
+    {
+     "w": "Lou",
+     "t": 46.581
+    },
+    {
+     "w": "l'ont",
+     "t": 46.747
+    },
+    {
+     "w": "lu",
+     "t": 46.914
+    },
+    {
+     "w": "le",
+     "t": 47.054
+    },
+    {
+     "w": "soir",
+     "t": 47.154
+    },
+    {
+     "w": "même : «",
+     "t": 47.354
+    },
+    {
+     "w": "journée",
+     "t": 47.814
+    },
+    {
+     "w": "calme,",
+     "t": 48.174
+    },
+    {
+     "w": "trente-six",
+     "t": 48.504
+    },
+    {
+     "w": "huit ».",
+     "t": 48.834
+    }
+   ]
+  },
+  {
+   "id": "11-avoue",
+   "who": "avocate",
+   "text": "Faux ? Oui. Et elle l'a avoué elle-même à la directrice, le lendemain matin. Avant que Lou tombe malade.",
+   "start": 49.694,
+   "dur": 4.05,
+   "words": [
+    {
+     "w": "Faux ?",
+     "t": 49.694
+    },
+    {
+     "w": "Oui.",
+     "t": 50.034
+    },
+    {
+     "w": "Et",
+     "t": 50.374
+    },
+    {
+     "w": "elle",
+     "t": 50.454
+    },
+    {
+     "w": "l'a",
+     "t": 50.564
+    },
+    {
+     "w": "avoué",
+     "t": 50.674
+    },
+    {
+     "w": "elle-même",
+     "t": 50.944
+    },
+    {
+     "w": "à",
+     "t": 51.214
+    },
+    {
+     "w": "la",
+     "t": 51.294
+    },
+    {
+     "w": "directrice,",
+     "t": 51.374
+    },
+    {
+     "w": "le",
+     "t": 51.934
+    },
+    {
+     "w": "lendemain",
+     "t": 52.054
+    },
+    {
+     "w": "matin.",
+     "t": 52.354
+    },
+    {
+     "w": "Avant",
+     "t": 52.674
+    },
+    {
+     "w": "que",
+     "t": 52.834
+    },
+    {
+     "w": "Lou",
+     "t": 53.014
+    },
+    {
+     "w": "tombe",
+     "t": 53.114
+    },
+    {
+     "w": "malade.",
+     "t": 53.334
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Un bébé prématuré sous oxygène. Un cahier falsifié. Je requiers quatre mois avec sursis.",
+   "start": 53.994,
+   "dur": 4.31,
+   "words": [
+    {
+     "w": "Un",
+     "t": 53.994
+    },
+    {
+     "w": "bébé",
+     "t": 54.134
+    },
+    {
+     "w": "prématuré",
+     "t": 54.374
+    },
+    {
+     "w": "sous",
+     "t": 54.854
+    },
+    {
+     "w": "oxygène.",
+     "t": 54.954
+    },
+    {
+     "w": "Un",
+     "t": 55.614
+    },
+    {
+     "w": "cahier",
+     "t": 55.714
+    },
+    {
+     "w": "falsifié.",
+     "t": 56.014
+    },
+    {
+     "w": "Je",
+     "t": 56.674
+    },
+    {
+     "w": "requiers",
+     "t": 56.884
+    },
+    {
+     "w": "quatre",
+     "t": 57.094
+    },
+    {
+     "w": "mois",
+     "t": 57.274
+    },
+    {
+     "w": "avec",
+     "t": 57.534
+    },
+    {
+     "w": "sursis.",
+     "t": 57.774
+    }
+   ]
+  },
+  {
+   "id": "13-salaire",
+   "who": "avocate",
+   "text": "Quatre mois avec sursis… pour qu'une mère ne perde pas le seul salaire de la maison.",
+   "start": 58.554,
+   "dur": 3.62,
+   "words": [
+    {
+     "w": "Quatre",
+     "t": 58.634
+    },
+    {
+     "w": "mois",
+     "t": 58.714
+    },
+    {
+     "w": "avec",
+     "t": 58.994
+    },
+    {
+     "w": "sursis…",
+     "t": 59.174
+    },
+    {
+     "w": "pour",
+     "t": 59.594
+    },
+    {
+     "w": "qu'une",
+     "t": 59.894
+    },
+    {
+     "w": "mère",
+     "t": 60.194
+    },
+    {
+     "w": "ne",
+     "t": 60.374
+    },
+    {
+     "w": "perde",
+     "t": 60.514
+    },
+    {
+     "w": "pas",
+     "t": 60.674
+    },
+    {
+     "w": "le",
+     "t": 60.934
+    },
+    {
+     "w": "seul",
+     "t": 61.054
+    },
+    {
+     "w": "salaire",
+     "t": 61.274
+    },
+    {
+     "w": "de",
+     "t": 61.634
+    },
+    {
+     "w": "la",
+     "t": 61.714
+    },
+    {
+     "w": "maison.",
+     "t": 61.814
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain.",
+   "start": 62.424,
+   "dur": 5.129,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 62.424
+    },
+    {
+     "w": "es",
+     "t": 62.564
+    },
+    {
+     "w": "le",
+     "t": 62.644
+    },
+    {
+     "w": "juré.",
+     "t": 62.724
+    },
+    {
+     "w": "Coupable…",
+     "t": 63.164
+    },
+    {
+     "w": "ou",
+     "t": 63.484
+    },
+    {
+     "w": "non",
+     "t": 63.844
+    },
+    {
+     "w": "coupable ?",
+     "t": 64.024
+    },
+    {
+     "w": "Écris",
+     "t": 64.644
+    },
+    {
+     "w": "ton",
+     "t": 64.824
+    },
+    {
+     "w": "verdict",
+     "t": 64.904
+    },
+    {
+     "w": "en",
+     "t": 65.124
+    },
+    {
+     "w": "commentaire,",
+     "t": 65.284
+    },
+    {
+     "w": "et",
+     "t": 65.784
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 66.134
+    },
+    {
+     "w": "le",
+     "t": 66.484
+    },
+    {
+     "w": "verdict",
+     "t": 66.524
+    },
+    {
+     "w": "tombe",
+     "t": 66.804
+    },
+    {
+     "w": "demain.",
+     "t": 67.204
+    }
+   ]
+  }
+ ]
+}

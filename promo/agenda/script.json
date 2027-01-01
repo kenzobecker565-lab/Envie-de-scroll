@@ -1,0 +1,80 @@
+{
+  "_doc": "« L'agenda » — une secrétaire médicale efface un enfant épileptique de l'agenda pour faire passer un petit garçon qui a une tumeur.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-attente",
+      "who": "narrateur",
+      "text": "À l'hôpital, chez le neurologue pour enfants, il fallait attendre huit mois. Une secrétaire a fait passer un petit garçon de cinq ans en quatre jours."
+    },
+    {
+      "id": "02-efface",
+      "who": "narrateur",
+      "text": "Sur l'agenda, elle a effacé le nom d'un autre enfant. Et elle a écrit le sien à la place."
+    },
+    {
+      "id": "03-florence",
+      "who": "narrateur",
+      "text": "Elle s'appelle Florence. Quarante-sept ans. Secrétaire médicale depuis vingt-deux ans. Jugée pour faux, elle risque trois ans de prison."
+    },
+    {
+      "id": "04-hugo",
+      "who": "procureur",
+      "text": "L'enfant effacé, c'est Hugo. Huit ans, épileptique. Son rendez-vous du douze mars a été repoussé en juin."
+    },
+    {
+      "id": "05-vomissait",
+      "who": "avocate",
+      "text": "Et Ethan ? Ses parents avaient appelé quatre fois. Il vomissait tous les matins. Il se cognait dans les portes."
+    },
+    {
+      "id": "06-crise",
+      "who": "procureur",
+      "text": "Le deux avril, Hugo fait une crise dans la cour de récréation. Il tombe. Six points de suture et une nuit à l'hôpital."
+    },
+    {
+      "id": "07-tumeur",
+      "who": "avocate",
+      "text": "Ethan, lui, a passé son IRM le quinze mars. Une tumeur au cerveau. Trois centimètres. Opéré quatre jours plus tard."
+    },
+    {
+      "id": "08-medecin",
+      "who": "procureur",
+      "text": "Elle n'est pas médecin. Elle a choisi seule quel enfant passait avant l'autre. Hugo aussi attendait depuis huit mois."
+    },
+    {
+      "id": "09-juin",
+      "who": "avocate",
+      "text": "Seule ? Elle a montré le dossier d'Ethan au docteur. Deux fois. Deux fois, il a répondu : « On verra en juin. »"
+    },
+    {
+      "id": "10-urgences",
+      "who": "procureur",
+      "text": "Alors on appelle la famille. On l'envoie aux urgences. On n'efface pas un enfant malade d'un agenda."
+    },
+    {
+      "id": "11-chirurgien",
+      "who": "avocate",
+      "text": "Le chirurgien l'a écrit dans son rapport : en juin, la tumeur d'Ethan n'était plus opérable."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Un enfant épileptique effacé d'un agenda. Je requiers six mois avec sursis."
+    },
+    {
+      "id": "13-centimetres",
+      "who": "avocate",
+      "text": "Six mois avec sursis… pour trois centimètres trouvés à temps."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

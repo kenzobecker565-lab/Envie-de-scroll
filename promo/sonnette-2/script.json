@@ -1,0 +1,67 @@
+{
+  "_doc": "La sonnette, partie 2 : les enfants sont empoisonnés, le père est arrêté, mais c'est la chaudière.",
+  "voices": {
+    "narrateur": "O31r762Gb3WFygrEOGh0",
+    "procureur": "aQROLel5sQbj1vuIVi6B",
+    "avocate": "Qrl71rx6Yg8RvyPYRGCQ"
+  },
+  "lines": [
+    {
+      "id": "01-dort",
+      "who": "narrateur",
+      "text": "Ce petit garçon ne dort pas. Et sa grande sœur est la seule à l'avoir compris."
+    },
+    {
+      "id": "02-hier",
+      "who": "narrateur",
+      "text": "Hier, Nina a sonné trois fois dans le car. Ça voulait dire : j'ai peur. Gaëlle, la conductrice, ne l'a pas rendue à son père. Elle l'a emmenée à l'hôpital."
+    },
+    {
+      "id": "03-poison",
+      "who": "narrateur",
+      "text": "Là-bas, les médecins sont formels : Nina est empoisonnée. La police fonce chez elle. Son petit frère Malo respire à peine. Et le père est arrêté."
+    },
+    {
+      "id": "04-toit",
+      "who": "avocate",
+      "text": "Voilà ce que Gaëlle a arrêté. Deux enfants empoisonnés, sous le même toit. Une nuit de plus, et ils étaient morts !"
+    },
+    {
+      "id": "05-message",
+      "who": "procureur",
+      "text": "Elle a fait autre chose. Elle a envoyé un message à tous les parents du car : le père de Nina empoisonne ses enfants."
+    },
+    {
+      "id": "06-croire",
+      "who": "avocate",
+      "text": "Elle voulait protéger les autres. Et tout le monde l'a cru. Même la police !"
+    },
+    {
+      "id": "07-oeil",
+      "who": "procureur",
+      "text": "À sa sortie du commissariat, trois hommes attendaient ce père. Ils l'ont frappé. Il a perdu un œil."
+    },
+    {
+      "id": "08-chez",
+      "who": "avocate",
+      "text": "C'est affreux. Mais ce poison, il venait bien de chez lui !"
+    },
+    {
+      "id": "09-lui",
+      "who": "procureur",
+      "text": "De chez lui, oui. Mais pas de lui."
+    },
+    {
+      "id": "20-chaudiere",
+      "who": "narrateur",
+      "gap": 0.4,
+      "text": "Les pompiers entrent dans la maison avec un détecteur. Il se met à hurler. Derrière la chambre des enfants, la chaudière fuit. Un gaz qu'on ne voit pas, qu'on ne sent pas. Le père était innocent. Et dans le car, la police trouve un carnet. Gaëlle savait quelque chose. Depuis trois semaines."
+    },
+    {
+      "id": "14-suite",
+      "who": "narrateur",
+      "gap": 0.45,
+      "text": "Qu'est-ce qu'elle a écrit dans ce carnet ? Dis-le en commentaire. Et abonne-toi : demain, dans la partie trois, c'est toi qui décides du verdict."
+    }
+  ]
+}

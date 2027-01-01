@@ -1,0 +1,94 @@
+{
+  "_doc": "« Le maire » (affaire fictive, satire d'une homophobie ridicule). Voix ElevenLabs : Nicolas, Paul K, Ilan.",
+  "voices": {
+    "narrateur": {
+      "name": "narrateur",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "procureur",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "avocate",
+      "file": "media/avocate.wav"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-invendus",
+      "who": "narrateur",
+      "text": "Pendant dix-huit mois, une employée de supérette a donné les invendus du soir à une mère de trois enfants."
+    },
+    {
+      "id": "02-jete",
+      "who": "narrateur",
+      "text": "Sur la fiche des invendus, elle cochait « jeté ». Mais les yaourts partaient dans un sac. Pas dans la benne."
+    },
+    {
+      "id": "03-aminata",
+      "who": "narrateur",
+      "text": "Elle s'appelle Aminata. Trente-neuf ans. Employée depuis onze ans. Aujourd'hui, elle est jugée pour vol."
+    },
+    {
+      "id": "04-magasin",
+      "who": "procureur",
+      "text": "Ces produits appartenaient au magasin. Elle en a sorti quatre cents kilos."
+    },
+    {
+      "id": "05-benne",
+      "who": "avocate",
+      "text": "Quatre cents kilos qui partaient à la benne. Pas en rayon. À la benne."
+    },
+    {
+      "id": "06-contrat",
+      "who": "procureur",
+      "text": "La chaîne interdit le don. C'est écrit dans son contrat. Elle l'a signé."
+    },
+    {
+      "id": "07-maelle",
+      "who": "avocate",
+      "text": "Cette famille, c'est une mère seule et trois enfants. La plus petite s'appelle Maëlle. Quatre ans."
+    },
+    {
+      "id": "08-chacun",
+      "who": "procureur",
+      "text": "Si on l'excuse, demain chaque employé décidera seul. Pour qui il veut."
+    },
+    {
+      "id": "09-choisi",
+      "who": "avocate",
+      "text": "Elle a choisi entre une poubelle et trois enfants."
+    },
+    {
+      "id": "10-convention",
+      "who": "procureur",
+      "text": "Les invendus, ça se donne à une association. Avec une convention. Pas dans un sac."
+    },
+    {
+      "id": "11-siege",
+      "who": "avocate",
+      "text": "Elle a demandé cette convention. Trois fois. Le siège n'a jamais répondu."
+    },
+    {
+      "id": "12-peine",
+      "who": "procureur",
+      "text": "Elle risque trois ans de prison et quarante-cinq mille euros d'amende. Pour du vol."
+    },
+    {
+      "id": "13-yaourts",
+      "who": "avocate",
+      "text": "Dix-huit mois de yaourts sauvés de la benne. Et c'est elle qui passe devant un tribunal."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire."
+    },
+    {
+      "id": "15-abonne",
+      "who": "narrateur",
+      "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais."
+    }
+  ]
+}

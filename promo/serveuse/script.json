@@ -1,0 +1,94 @@
+{
+  "_doc": "« Le maire » (affaire fictive, satire d'une homophobie ridicule). Voix ElevenLabs : Nicolas, Paul K, Ilan.",
+  "voices": {
+    "narrateur": {
+      "name": "narrateur",
+      "file": "media/narrateur.wav"
+    },
+    "procureur": {
+      "name": "procureur",
+      "file": "media/procureur.wav"
+    },
+    "avocate": {
+      "name": "avocate",
+      "file": "media/avocate.wav"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-platdujour",
+      "who": "narrateur",
+      "text": "Pendant trois ans, une serveuse a servi le plat du jour à un homme qui ne payait plus. Midi après midi."
+    },
+    {
+      "id": "02-caisse",
+      "who": "narrateur",
+      "text": "Sur la caisse, elle tapait « assiette cassée ». Deux mille quatre cents euros de vaisselle qui n'a jamais existé."
+    },
+    {
+      "id": "03-sonia",
+      "who": "narrateur",
+      "text": "Elle s'appelle Sonia. Trente-huit ans. Serveuse depuis quinze ans. Aujourd'hui, elle est jugée pour abus de confiance."
+    },
+    {
+      "id": "04-patron",
+      "who": "procureur",
+      "text": "Ces plats appartenaient à son patron. Un restaurant de quartier. Deux mille quatre cents euros."
+    },
+    {
+      "id": "05-roger",
+      "who": "avocate",
+      "text": "Cet homme s'appelle Roger. Soixante-dix-huit ans. Sa retraite : six cent trente euros par mois."
+    },
+    {
+      "id": "06-demander",
+      "who": "procureur",
+      "text": "Alors il fallait demander. Laisser le patron décider."
+    },
+    {
+      "id": "07-non",
+      "who": "avocate",
+      "text": "Elle a demandé. Il a dit non. Deux fois."
+    },
+    {
+      "id": "08-quandmeme",
+      "who": "procureur",
+      "text": "Il a dit non. Et elle l'a fait quand même. Pendant trois ans."
+    },
+    {
+      "id": "09-repaschaud",
+      "who": "avocate",
+      "text": "Le midi, c'était le seul repas chaud de Roger."
+    },
+    {
+      "id": "10-licencie",
+      "who": "procureur",
+      "text": "Quand les comptes n'ont plus suivi, le patron a licencié un serveur. Vingt-deux ans. Faute grave. Il n'avait rien fait."
+    },
+    {
+      "id": "11-denoncee",
+      "who": "avocate",
+      "text": "Elle s'est dénoncée le jour même. Elle a tout remboursé."
+    },
+    {
+      "id": "12-victime",
+      "who": "procureur",
+      "text": "Il avait déjà perdu son emploi. Et son logement avec. Sa générosité a fait une deuxième victime."
+    },
+    {
+      "id": "13-temoigner",
+      "who": "avocate",
+      "text": "Le jeune serveur a été réembauché. Aujourd'hui, il est venu témoigner. Pour elle."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire."
+    },
+    {
+      "id": "15-abonne",
+      "who": "narrateur",
+      "text": "Le verdict tombe dans la prochaine vidéo. Appuie sur le plus pour devenir juré officiel… sinon, tu ne sauras jamais."
+    }
+  ]
+}

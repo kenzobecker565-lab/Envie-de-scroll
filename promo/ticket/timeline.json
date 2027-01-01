@@ -1,0 +1,1192 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 67.08,
+ "lines": [
+  {
+   "id": "01-perdu",
+   "who": "narrateur",
+   "text": "Tu es le juré. Ce ticket de loto vaut quatre-vingt mille euros. La vendeuse a regardé le client, et elle a dit : perdu.",
+   "start": 0.25,
+   "dur": 5.12,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 0.317
+    },
+    {
+     "w": "es",
+     "t": 0.383
+    },
+    {
+     "w": "le",
+     "t": 0.45
+    },
+    {
+     "w": "juré.",
+     "t": 0.53
+    },
+    {
+     "w": "Ce",
+     "t": 1.05
+    },
+    {
+     "w": "ticket",
+     "t": 1.15
+    },
+    {
+     "w": "de",
+     "t": 1.33
+    },
+    {
+     "w": "loto",
+     "t": 1.49
+    },
+    {
+     "w": "vaut",
+     "t": 1.65
+    },
+    {
+     "w": "quatre-vingt",
+     "t": 1.937
+    },
+    {
+     "w": "mille",
+     "t": 2.223
+    },
+    {
+     "w": "euros.",
+     "t": 2.51
+    },
+    {
+     "w": "La",
+     "t": 2.763
+    },
+    {
+     "w": "vendeuse",
+     "t": 3.017
+    },
+    {
+     "w": "a",
+     "t": 3.27
+    },
+    {
+     "w": "regardé",
+     "t": 3.35
+    },
+    {
+     "w": "le",
+     "t": 3.69
+    },
+    {
+     "w": "client,",
+     "t": 3.75
+    },
+    {
+     "w": "et",
+     "t": 4.01
+    },
+    {
+     "w": "elle",
+     "t": 4.35
+    },
+    {
+     "w": "a",
+     "t": 4.45
+    },
+    {
+     "w": "dit :",
+     "t": 4.53
+    },
+    {
+     "w": "perdu.",
+     "t": 4.89
+    }
+   ]
+  },
+  {
+   "id": "02-femme",
+   "who": "narrateur",
+   "text": "Le soir même, elle a donné le ticket à la femme du client. Lui, il jouait tout l'argent des courses. Et leurs trois enfants avaient faim.",
+   "start": 5.62,
+   "dur": 5.38,
+   "words": [
+    {
+     "w": "Le",
+     "t": 5.62
+    },
+    {
+     "w": "soir",
+     "t": 5.68
+    },
+    {
+     "w": "même,",
+     "t": 5.88
+    },
+    {
+     "w": "elle",
+     "t": 6.3
+    },
+    {
+     "w": "a",
+     "t": 6.42
+    },
+    {
+     "w": "donné",
+     "t": 6.5
+    },
+    {
+     "w": "le",
+     "t": 6.66
+    },
+    {
+     "w": "ticket",
+     "t": 6.78
+    },
+    {
+     "w": "à",
+     "t": 7.0
+    },
+    {
+     "w": "la",
+     "t": 7.14
+    },
+    {
+     "w": "femme",
+     "t": 7.22
+    },
+    {
+     "w": "du",
+     "t": 7.42
+    },
+    {
+     "w": "client.",
+     "t": 7.56
+    },
+    {
+     "w": "Lui,",
+     "t": 8.0
+    },
+    {
+     "w": "il",
+     "t": 8.38
+    },
+    {
+     "w": "jouait",
+     "t": 8.5
+    },
+    {
+     "w": "tout",
+     "t": 8.74
+    },
+    {
+     "w": "l'argent",
+     "t": 8.95
+    },
+    {
+     "w": "des",
+     "t": 9.16
+    },
+    {
+     "w": "courses.",
+     "t": 9.3
+    },
+    {
+     "w": "Et",
+     "t": 9.52
+    },
+    {
+     "w": "leurs",
+     "t": 9.82
+    },
+    {
+     "w": "trois",
+     "t": 9.92
+    },
+    {
+     "w": "enfants",
+     "t": 10.14
+    },
+    {
+     "w": "avaient",
+     "t": 10.44
+    },
+    {
+     "w": "faim.",
+     "t": 10.62
+    }
+   ]
+  },
+  {
+   "id": "03-margaux",
+   "who": "narrateur",
+   "text": "Elle s'appelle Margaux. Trente-quatre ans. Buraliste depuis neuf ans, zéro erreur de caisse. Jugée pour escroquerie, elle risque cinq ans de prison.",
+   "start": 11.45,
+   "dur": 6.16,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 11.45
+    },
+    {
+     "w": "s'appelle",
+     "t": 11.62
+    },
+    {
+     "w": "Margaux.",
+     "t": 11.79
+    },
+    {
+     "w": "Trente-quatre",
+     "t": 12.17
+    },
+    {
+     "w": "ans.",
+     "t": 12.55
+    },
+    {
+     "w": "Buraliste",
+     "t": 12.95
+    },
+    {
+     "w": "depuis",
+     "t": 13.37
+    },
+    {
+     "w": "neuf",
+     "t": 13.6
+    },
+    {
+     "w": "ans,",
+     "t": 13.83
+    },
+    {
+     "w": "zéro",
+     "t": 14.14
+    },
+    {
+     "w": "erreur",
+     "t": 14.45
+    },
+    {
+     "w": "de",
+     "t": 14.77
+    },
+    {
+     "w": "caisse.",
+     "t": 14.83
+    },
+    {
+     "w": "Jugée",
+     "t": 15.22
+    },
+    {
+     "w": "pour",
+     "t": 15.61
+    },
+    {
+     "w": "escroquerie,",
+     "t": 15.73
+    },
+    {
+     "w": "elle",
+     "t": 16.43
+    },
+    {
+     "w": "risque",
+     "t": 16.49
+    },
+    {
+     "w": "cinq",
+     "t": 16.778
+    },
+    {
+     "w": "ans",
+     "t": 17.065
+    },
+    {
+     "w": "de",
+     "t": 17.353
+    },
+    {
+     "w": "prison.",
+     "t": 17.61
+    }
+   ]
+  },
+  {
+   "id": "04-yeux",
+   "who": "procureur",
+   "text": "Il a payé ce ticket. Il a gagné. Elle l'a regardé dans les yeux, et elle a menti !",
+   "start": 17.86,
+   "dur": 3.7,
+   "words": [
+    {
+     "w": "Il",
+     "t": 17.86
+    },
+    {
+     "w": "a",
+     "t": 17.96
+    },
+    {
+     "w": "payé",
+     "t": 18.04
+    },
+    {
+     "w": "ce",
+     "t": 18.3
+    },
+    {
+     "w": "ticket.",
+     "t": 18.4
+    },
+    {
+     "w": "Il",
+     "t": 18.9
+    },
+    {
+     "w": "a",
+     "t": 18.94
+    },
+    {
+     "w": "gagné.",
+     "t": 19.04
+    },
+    {
+     "w": "Elle",
+     "t": 19.54
+    },
+    {
+     "w": "l'a",
+     "t": 19.64
+    },
+    {
+     "w": "regardé",
+     "t": 19.74
+    },
+    {
+     "w": "dans",
+     "t": 20.12
+    },
+    {
+     "w": "les",
+     "t": 20.2
+    },
+    {
+     "w": "yeux,",
+     "t": 20.32
+    },
+    {
+     "w": "et",
+     "t": 20.54
+    },
+    {
+     "w": "elle",
+     "t": 20.84
+    },
+    {
+     "w": "a",
+     "t": 20.94
+    },
+    {
+     "w": "menti !",
+     "t": 21.0
+    }
+   ]
+  },
+  {
+   "id": "05-onze",
+   "who": "avocate",
+   "text": "Ce mois-là, il avait joué onze cents euros chez elle. Et pour le frigo, il restait zéro.",
+   "start": 21.81,
+   "dur": 3.97,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 21.81
+    },
+    {
+     "w": "mois-là,",
+     "t": 22.12
+    },
+    {
+     "w": "il",
+     "t": 22.43
+    },
+    {
+     "w": "avait",
+     "t": 22.57
+    },
+    {
+     "w": "joué",
+     "t": 22.69
+    },
+    {
+     "w": "onze",
+     "t": 22.895
+    },
+    {
+     "w": "cents",
+     "t": 23.1
+    },
+    {
+     "w": "euros",
+     "t": 23.305
+    },
+    {
+     "w": "chez",
+     "t": 23.51
+    },
+    {
+     "w": "elle.",
+     "t": 23.69
+    },
+    {
+     "w": "Et",
+     "t": 24.15
+    },
+    {
+     "w": "pour",
+     "t": 24.19
+    },
+    {
+     "w": "le",
+     "t": 24.31
+    },
+    {
+     "w": "frigo,",
+     "t": 24.39
+    },
+    {
+     "w": "il",
+     "t": 24.93
+    },
+    {
+     "w": "restait",
+     "t": 25.03
+    },
+    {
+     "w": "zéro.",
+     "t": 25.536
+    }
+   ]
+  },
+  {
+   "id": "06-basile",
+   "who": "procureur",
+   "text": "Ce ticket, ils l'avaient acheté à deux. Son collègue Basile dort dans sa voiture. La moitié était pour lui. Il n'a rien eu !",
+   "start": 26.03,
+   "dur": 5.18,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 26.03
+    },
+    {
+     "w": "ticket,",
+     "t": 26.17
+    },
+    {
+     "w": "ils",
+     "t": 26.437
+    },
+    {
+     "w": "l'avaient",
+     "t": 26.703
+    },
+    {
+     "w": "acheté",
+     "t": 26.97
+    },
+    {
+     "w": "à",
+     "t": 27.23
+    },
+    {
+     "w": "deux.",
+     "t": 27.31
+    },
+    {
+     "w": "Son",
+     "t": 27.67
+    },
+    {
+     "w": "collègue",
+     "t": 27.79
+    },
+    {
+     "w": "Basile",
+     "t": 28.07
+    },
+    {
+     "w": "dort",
+     "t": 28.39
+    },
+    {
+     "w": "dans",
+     "t": 28.57
+    },
+    {
+     "w": "sa",
+     "t": 28.71
+    },
+    {
+     "w": "voiture.",
+     "t": 28.81
+    },
+    {
+     "w": "La",
+     "t": 29.39
+    },
+    {
+     "w": "moitié",
+     "t": 29.47
+    },
+    {
+     "w": "était",
+     "t": 29.79
+    },
+    {
+     "w": "pour",
+     "t": 29.89
+    },
+    {
+     "w": "lui.",
+     "t": 30.09
+    },
+    {
+     "w": "Il",
+     "t": 30.47
+    },
+    {
+     "w": "n'a",
+     "t": 30.57
+    },
+    {
+     "w": "rien",
+     "t": 30.67
+    },
+    {
+     "w": "eu !",
+     "t": 30.83
+    }
+   ]
+  },
+  {
+   "id": "07-sucre",
+   "who": "avocate",
+   "text": "Ça, elle ne le savait pas. Elle savait que le plus petit, deux ans, buvait de l'eau sucrée à la place du dîner.",
+   "start": 31.46,
+   "dur": 4.61,
+   "words": [
+    {
+     "w": "Ça,",
+     "t": 31.46
+    },
+    {
+     "w": "elle",
+     "t": 31.9
+    },
+    {
+     "w": "ne",
+     "t": 32.0
+    },
+    {
+     "w": "le",
+     "t": 32.1
+    },
+    {
+     "w": "savait",
+     "t": 32.18
+    },
+    {
+     "w": "pas.",
+     "t": 32.42
+    },
+    {
+     "w": "Elle",
+     "t": 32.72
+    },
+    {
+     "w": "savait",
+     "t": 32.82
+    },
+    {
+     "w": "que",
+     "t": 33.06
+    },
+    {
+     "w": "le",
+     "t": 33.12
+    },
+    {
+     "w": "plus",
+     "t": 33.22
+    },
+    {
+     "w": "petit,",
+     "t": 33.36
+    },
+    {
+     "w": "deux",
+     "t": 33.82
+    },
+    {
+     "w": "ans,",
+     "t": 34.06
+    },
+    {
+     "w": "buvait",
+     "t": 34.46
+    },
+    {
+     "w": "de",
+     "t": 34.68
+    },
+    {
+     "w": "l'eau",
+     "t": 34.79
+    },
+    {
+     "w": "sucrée",
+     "t": 34.9
+    },
+    {
+     "w": "à",
+     "t": 35.24
+    },
+    {
+     "w": "la",
+     "t": 35.34
+    },
+    {
+     "w": "place",
+     "t": 35.4
+    },
+    {
+     "w": "du",
+     "t": 35.54
+    },
+    {
+     "w": "dîner.",
+     "t": 35.68
+    }
+   ]
+  },
+  {
+   "id": "08-sociaux",
+   "who": "procureur",
+   "text": "Alors on appelle les services sociaux !",
+   "start": 36.19,
+   "dur": 1.42,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 36.19
+    },
+    {
+     "w": "on",
+     "t": 36.33
+    },
+    {
+     "w": "appelle",
+     "t": 36.49
+    },
+    {
+     "w": "les",
+     "t": 36.65
+    },
+    {
+     "w": "services",
+     "t": 36.81
+    },
+    {
+     "w": "sociaux !",
+     "t": 37.01
+    }
+   ]
+  },
+  {
+   "id": "09-rdv",
+   "who": "avocate",
+   "text": "La mère l'a fait. Trois fois. On lui a donné un rendez-vous… quatre mois plus tard.",
+   "start": 37.76,
+   "dur": 3.36,
+   "words": [
+    {
+     "w": "La",
+     "t": 37.76
+    },
+    {
+     "w": "mère",
+     "t": 37.86
+    },
+    {
+     "w": "l'a",
+     "t": 38.0
+    },
+    {
+     "w": "fait.",
+     "t": 38.12
+    },
+    {
+     "w": "Trois",
+     "t": 38.48
+    },
+    {
+     "w": "fois.",
+     "t": 38.66
+    },
+    {
+     "w": "On",
+     "t": 39.06
+    },
+    {
+     "w": "lui",
+     "t": 39.08
+    },
+    {
+     "w": "a",
+     "t": 39.18
+    },
+    {
+     "w": "donné",
+     "t": 39.24
+    },
+    {
+     "w": "un",
+     "t": 39.38
+    },
+    {
+     "w": "rendez-vous…",
+     "t": 39.65
+    },
+    {
+     "w": "quatre",
+     "t": 39.92
+    },
+    {
+     "w": "mois",
+     "t": 40.3
+    },
+    {
+     "w": "plus",
+     "t": 40.56
+    },
+    {
+     "w": "tard.",
+     "t": 40.72
+    }
+   ]
+  },
+  {
+   "id": "10-son",
+   "who": "procureur",
+   "text": "Et la machine ? Quand on gagne, elle chante. Ce matin-là, Margaux avait coupé le son. Elle avait tout prévu !",
+   "start": 41.37,
+   "dur": 4.87,
+   "words": [
+    {
+     "w": "Et",
+     "t": 41.37
+    },
+    {
+     "w": "la",
+     "t": 41.45
+    },
+    {
+     "w": "machine ?",
+     "t": 41.51
+    },
+    {
+     "w": "Quand",
+     "t": 42.05
+    },
+    {
+     "w": "on",
+     "t": 42.17
+    },
+    {
+     "w": "gagne,",
+     "t": 42.31
+    },
+    {
+     "w": "elle",
+     "t": 42.71
+    },
+    {
+     "w": "chante.",
+     "t": 42.81
+    },
+    {
+     "w": "Ce",
+     "t": 43.39
+    },
+    {
+     "w": "matin-là,",
+     "t": 43.723
+    },
+    {
+     "w": "Margaux",
+     "t": 44.057
+    },
+    {
+     "w": "avait",
+     "t": 44.39
+    },
+    {
+     "w": "coupé",
+     "t": 44.51
+    },
+    {
+     "w": "le",
+     "t": 44.83
+    },
+    {
+     "w": "son.",
+     "t": 44.89
+    },
+    {
+     "w": "Elle",
+     "t": 45.23
+    },
+    {
+     "w": "avait",
+     "t": 45.31
+    },
+    {
+     "w": "tout",
+     "t": 45.49
+    },
+    {
+     "w": "prévu !",
+     "t": 45.69
+    }
+   ]
+  },
+  {
+   "id": "11-pleure",
+   "who": "avocate",
+   "text": "Elle le coupait dès qu'il entrait. Quand la machine chantait, sa fille pleurait. Elle savait qu'il allait rejouer.",
+   "start": 46.49,
+   "dur": 4.39,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 46.49
+    },
+    {
+     "w": "le",
+     "t": 46.59
+    },
+    {
+     "w": "coupait",
+     "t": 46.73
+    },
+    {
+     "w": "dès",
+     "t": 46.97
+    },
+    {
+     "w": "qu'il",
+     "t": 47.16
+    },
+    {
+     "w": "entrait.",
+     "t": 47.35
+    },
+    {
+     "w": "Quand",
+     "t": 47.77
+    },
+    {
+     "w": "la",
+     "t": 47.85
+    },
+    {
+     "w": "machine",
+     "t": 47.95
+    },
+    {
+     "w": "chantait,",
+     "t": 48.17
+    },
+    {
+     "w": "sa",
+     "t": 48.79
+    },
+    {
+     "w": "fille",
+     "t": 48.95
+    },
+    {
+     "w": "pleurait.",
+     "t": 49.13
+    },
+    {
+     "w": "Elle",
+     "t": 49.65
+    },
+    {
+     "w": "savait",
+     "t": 49.77
+    },
+    {
+     "w": "qu'il",
+     "t": 50.04
+    },
+    {
+     "w": "allait",
+     "t": 50.31
+    },
+    {
+     "w": "rejouer.",
+     "t": 50.47
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "On ne choisit pas qui mérite de gagner. Je requiers deux ans de prison.",
+   "start": 51.13,
+   "dur": 2.94,
+   "words": [
+    {
+     "w": "On",
+     "t": 51.13
+    },
+    {
+     "w": "ne",
+     "t": 51.21
+    },
+    {
+     "w": "choisit",
+     "t": 51.31
+    },
+    {
+     "w": "pas",
+     "t": 51.67
+    },
+    {
+     "w": "qui",
+     "t": 51.79
+    },
+    {
+     "w": "mérite",
+     "t": 51.93
+    },
+    {
+     "w": "de",
+     "t": 52.21
+    },
+    {
+     "w": "gagner.",
+     "t": 52.29
+    },
+    {
+     "w": "Je",
+     "t": 52.79
+    },
+    {
+     "w": "requiers",
+     "t": 53.01
+    },
+    {
+     "w": "deux",
+     "t": 53.23
+    },
+    {
+     "w": "ans",
+     "t": 53.45
+    },
+    {
+     "w": "de",
+     "t": 53.59
+    },
+    {
+     "w": "prison.",
+     "t": 53.63
+    }
+   ]
+  },
+  {
+   "id": "13-mangent",
+   "who": "avocate",
+   "text": "Avec ce ticket, il aurait tout rejoué. Margaux n'a pas gardé un centime. Et depuis ce jour-là, trois enfants mangent.",
+   "start": 54.32,
+   "dur": 5.36,
+   "words": [
+    {
+     "w": "Avec",
+     "t": 54.32
+    },
+    {
+     "w": "ce",
+     "t": 54.46
+    },
+    {
+     "w": "ticket,",
+     "t": 54.64
+    },
+    {
+     "w": "il",
+     "t": 55.14
+    },
+    {
+     "w": "aurait",
+     "t": 55.22
+    },
+    {
+     "w": "tout",
+     "t": 55.38
+    },
+    {
+     "w": "rejoué.",
+     "t": 55.64
+    },
+    {
+     "w": "Margaux",
+     "t": 55.947
+    },
+    {
+     "w": "n'a",
+     "t": 56.253
+    },
+    {
+     "w": "pas",
+     "t": 56.56
+    },
+    {
+     "w": "gardé",
+     "t": 56.64
+    },
+    {
+     "w": "un",
+     "t": 57.0
+    },
+    {
+     "w": "centime.",
+     "t": 57.18
+    },
+    {
+     "w": "Et",
+     "t": 57.86
+    },
+    {
+     "w": "depuis",
+     "t": 57.9
+    },
+    {
+     "w": "ce",
+     "t": 58.06
+    },
+    {
+     "w": "jour-là,",
+     "t": 58.42
+    },
+    {
+     "w": "trois",
+     "t": 58.78
+    },
+    {
+     "w": "enfants",
+     "t": 58.94
+    },
+    {
+     "w": "mangent.",
+     "t": 59.18
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "À toi de juger. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi, pour juger la prochaine affaire.",
+   "start": 60.28,
+   "dur": 5.4,
+   "words": [
+    {
+     "w": "À",
+     "t": 60.28
+    },
+    {
+     "w": "toi",
+     "t": 60.38
+    },
+    {
+     "w": "de",
+     "t": 60.5
+    },
+    {
+     "w": "juger.",
+     "t": 60.64
+    },
+    {
+     "w": "Coupable…",
+     "t": 61.12
+    },
+    {
+     "w": "ou",
+     "t": 61.5
+    },
+    {
+     "w": "non",
+     "t": 61.78
+    },
+    {
+     "w": "coupable ?",
+     "t": 61.92
+    },
+    {
+     "w": "Écris",
+     "t": 62.5
+    },
+    {
+     "w": "ton",
+     "t": 62.72
+    },
+    {
+     "w": "verdict",
+     "t": 62.8
+    },
+    {
+     "w": "en",
+     "t": 63.02
+    },
+    {
+     "w": "commentaire.",
+     "t": 63.22
+    },
+    {
+     "w": "Et",
+     "t": 63.72
+    },
+    {
+     "w": "abonne-toi,",
+     "t": 64.03
+    },
+    {
+     "w": "pour",
+     "t": 64.34
+    },
+    {
+     "w": "juger",
+     "t": 64.58
+    },
+    {
+     "w": "la",
+     "t": 64.86
+    },
+    {
+     "w": "prochaine",
+     "t": 64.92
+    },
+    {
+     "w": "affaire.",
+     "t": 65.16
+    }
+   ]
+  }
+ ]
+}

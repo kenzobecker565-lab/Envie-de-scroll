@@ -1,0 +1,1216 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 73.55,
+ "lines": [
+  {
+   "id": "01-chambre",
+   "who": "narrateur",
+   "text": "Pendant cinq mois, une femme de chambre a logé une mère et son fils de six ans dans les chambres vides de son hôtel.",
+   "start": 0.25,
+   "dur": 4.927,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "cinq",
+     "t": 0.46
+    },
+    {
+     "w": "mois,",
+     "t": 0.69
+    },
+    {
+     "w": "une",
+     "t": 1.19
+    },
+    {
+     "w": "femme",
+     "t": 1.29
+    },
+    {
+     "w": "de",
+     "t": 1.47
+    },
+    {
+     "w": "chambre",
+     "t": 1.59
+    },
+    {
+     "w": "a",
+     "t": 1.87
+    },
+    {
+     "w": "logé",
+     "t": 2.03
+    },
+    {
+     "w": "une",
+     "t": 2.19
+    },
+    {
+     "w": "mère",
+     "t": 2.31
+    },
+    {
+     "w": "et",
+     "t": 2.51
+    },
+    {
+     "w": "son",
+     "t": 2.63
+    },
+    {
+     "w": "fils",
+     "t": 2.75
+    },
+    {
+     "w": "de",
+     "t": 2.95
+    },
+    {
+     "w": "six",
+     "t": 3.16
+    },
+    {
+     "w": "ans",
+     "t": 3.37
+    },
+    {
+     "w": "dans",
+     "t": 3.55
+    },
+    {
+     "w": "les",
+     "t": 3.73
+    },
+    {
+     "w": "chambres",
+     "t": 3.85
+    },
+    {
+     "w": "vides",
+     "t": 4.15
+    },
+    {
+     "w": "de",
+     "t": 4.41
+    },
+    {
+     "w": "son",
+     "t": 4.53
+    },
+    {
+     "w": "hôtel.",
+     "t": 4.65
+    }
+   ]
+  },
+  {
+   "id": "02-logiciel",
+   "who": "narrateur",
+   "text": "Dans le logiciel, la chambre passait en « hors service ». Cent quarante-huit fois. Chaque matin, le lit était refait.",
+   "start": 5.427,
+   "dur": 5.08,
+   "words": [
+    {
+     "w": "Dans",
+     "t": 5.427
+    },
+    {
+     "w": "le",
+     "t": 5.547
+    },
+    {
+     "w": "logiciel,",
+     "t": 5.647
+    },
+    {
+     "w": "la",
+     "t": 6.267
+    },
+    {
+     "w": "chambre",
+     "t": 6.407
+    },
+    {
+     "w": "passait",
+     "t": 6.667
+    },
+    {
+     "w": "en «",
+     "t": 7.047
+    },
+    {
+     "w": "hors",
+     "t": 7.167
+    },
+    {
+     "w": "service ».",
+     "t": 7.447
+    },
+    {
+     "w": "Cent",
+     "t": 7.84
+    },
+    {
+     "w": "quarante-huit",
+     "t": 8.234
+    },
+    {
+     "w": "fois.",
+     "t": 8.627
+    },
+    {
+     "w": "Chaque",
+     "t": 8.987
+    },
+    {
+     "w": "matin,",
+     "t": 9.147
+    },
+    {
+     "w": "le",
+     "t": 9.647
+    },
+    {
+     "w": "lit",
+     "t": 9.747
+    },
+    {
+     "w": "était",
+     "t": 9.907
+    },
+    {
+     "w": "refait.",
+     "t": 10.047
+    }
+   ]
+  },
+  {
+   "id": "03-sylvie",
+   "who": "narrateur",
+   "text": "Elle s'appelle Sylvie. Quarante-neuf ans. Femme de chambre depuis vingt-deux ans. Jamais un avertissement. Aujourd'hui, elle risque cinq ans.",
+   "start": 10.757,
+   "dur": 5.3,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.757
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.927
+    },
+    {
+     "w": "Sylvie.",
+     "t": 11.097
+    },
+    {
+     "w": "Quarante-neuf",
+     "t": 11.497
+    },
+    {
+     "w": "ans.",
+     "t": 11.897
+    },
+    {
+     "w": "Femme",
+     "t": 12.217
+    },
+    {
+     "w": "de",
+     "t": 12.337
+    },
+    {
+     "w": "chambre",
+     "t": 12.457
+    },
+    {
+     "w": "depuis",
+     "t": 12.737
+    },
+    {
+     "w": "vingt-deux",
+     "t": 12.997
+    },
+    {
+     "w": "ans.",
+     "t": 13.257
+    },
+    {
+     "w": "Jamais",
+     "t": 13.757
+    },
+    {
+     "w": "un",
+     "t": 14.037
+    },
+    {
+     "w": "avertissement.",
+     "t": 14.137
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 14.697
+    },
+    {
+     "w": "elle",
+     "t": 15.257
+    },
+    {
+     "w": "risque",
+     "t": 15.317
+    },
+    {
+     "w": "cinq",
+     "t": 15.527
+    },
+    {
+     "w": "ans.",
+     "t": 15.737
+    }
+   ]
+  },
+  {
+   "id": "04-passe",
+   "who": "procureur",
+   "text": "Elle a ouvert ces chambres avec un passe qu'on lui confie pour refaire les lits. Pas pour y installer des gens.",
+   "start": 16.307,
+   "dur": 4.48,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 16.307
+    },
+    {
+     "w": "a",
+     "t": 16.447
+    },
+    {
+     "w": "ouvert",
+     "t": 16.527
+    },
+    {
+     "w": "ces",
+     "t": 16.727
+    },
+    {
+     "w": "chambres",
+     "t": 16.927
+    },
+    {
+     "w": "avec",
+     "t": 17.287
+    },
+    {
+     "w": "un",
+     "t": 17.407
+    },
+    {
+     "w": "passe",
+     "t": 17.607
+    },
+    {
+     "w": "qu'on",
+     "t": 17.807
+    },
+    {
+     "w": "lui",
+     "t": 18.007
+    },
+    {
+     "w": "confie",
+     "t": 18.127
+    },
+    {
+     "w": "pour",
+     "t": 18.547
+    },
+    {
+     "w": "refaire",
+     "t": 18.707
+    },
+    {
+     "w": "les",
+     "t": 19.067
+    },
+    {
+     "w": "lits.",
+     "t": 19.207
+    },
+    {
+     "w": "Pas",
+     "t": 19.527
+    },
+    {
+     "w": "pour",
+     "t": 19.607
+    },
+    {
+     "w": "y",
+     "t": 19.807
+    },
+    {
+     "w": "installer",
+     "t": 19.907
+    },
+    {
+     "w": "des",
+     "t": 20.107
+    },
+    {
+     "w": "gens.",
+     "t": 20.387
+    }
+   ]
+  },
+  {
+   "id": "05-clio",
+   "who": "avocate",
+   "text": "Installer des gens ? Un enfant de six ans. On était en novembre. La veille, ils dormaient dans une Clio, sur le parking d'un centre commercial.",
+   "start": 21.037,
+   "dur": 6.06,
+   "words": [
+    {
+     "w": "Installer",
+     "t": 21.037
+    },
+    {
+     "w": "des",
+     "t": 21.437
+    },
+    {
+     "w": "gens ?",
+     "t": 21.577
+    },
+    {
+     "w": "Un",
+     "t": 21.857
+    },
+    {
+     "w": "enfant",
+     "t": 21.957
+    },
+    {
+     "w": "de",
+     "t": 22.197
+    },
+    {
+     "w": "six",
+     "t": 22.377
+    },
+    {
+     "w": "ans.",
+     "t": 22.557
+    },
+    {
+     "w": "On",
+     "t": 22.817
+    },
+    {
+     "w": "était",
+     "t": 22.917
+    },
+    {
+     "w": "en",
+     "t": 23.057
+    },
+    {
+     "w": "novembre.",
+     "t": 23.197
+    },
+    {
+     "w": "La",
+     "t": 23.757
+    },
+    {
+     "w": "veille,",
+     "t": 23.877
+    },
+    {
+     "w": "ils",
+     "t": 24.17
+    },
+    {
+     "w": "dormaient",
+     "t": 24.464
+    },
+    {
+     "w": "dans",
+     "t": 24.757
+    },
+    {
+     "w": "une",
+     "t": 24.837
+    },
+    {
+     "w": "Clio,",
+     "t": 24.977
+    },
+    {
+     "w": "sur",
+     "t": 25.317
+    },
+    {
+     "w": "le",
+     "t": 25.637
+    },
+    {
+     "w": "parking",
+     "t": 25.717
+    },
+    {
+     "w": "d'un",
+     "t": 25.947
+    },
+    {
+     "w": "centre",
+     "t": 26.177
+    },
+    {
+     "w": "commercial.",
+     "t": 26.397
+    }
+   ]
+  },
+  {
+   "id": "06-delphine",
+   "who": "procureur",
+   "text": "Pendant ce temps, l'hôtel a cherché qui bloquait ses chambres. Il a trouvé Delphine. Vingt-trois ans, réceptionniste de nuit. Licenciée pour faute lourde.",
+   "start": 27.347,
+   "dur": 6.97,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 27.347
+    },
+    {
+     "w": "ce",
+     "t": 27.617
+    },
+    {
+     "w": "temps,",
+     "t": 27.737
+    },
+    {
+     "w": "l'hôtel",
+     "t": 28.087
+    },
+    {
+     "w": "a",
+     "t": 28.437
+    },
+    {
+     "w": "cherché",
+     "t": 28.497
+    },
+    {
+     "w": "qui",
+     "t": 28.837
+    },
+    {
+     "w": "bloquait",
+     "t": 29.017
+    },
+    {
+     "w": "ses",
+     "t": 29.317
+    },
+    {
+     "w": "chambres.",
+     "t": 29.417
+    },
+    {
+     "w": "Il",
+     "t": 29.917
+    },
+    {
+     "w": "a",
+     "t": 29.977
+    },
+    {
+     "w": "trouvé",
+     "t": 30.077
+    },
+    {
+     "w": "Delphine.",
+     "t": 30.277
+    },
+    {
+     "w": "Vingt-trois",
+     "t": 30.727
+    },
+    {
+     "w": "ans,",
+     "t": 31.177
+    },
+    {
+     "w": "réceptionniste",
+     "t": 31.757
+    },
+    {
+     "w": "de",
+     "t": 32.357
+    },
+    {
+     "w": "nuit.",
+     "t": 32.517
+    },
+    {
+     "w": "Licenciée",
+     "t": 32.977
+    },
+    {
+     "w": "pour",
+     "t": 33.437
+    },
+    {
+     "w": "faute",
+     "t": 33.597
+    },
+    {
+     "w": "lourde.",
+     "t": 33.837
+    }
+   ]
+  },
+  {
+   "id": "07-lettre",
+   "who": "avocate",
+   "text": "Sylvie s'est dénoncée. Elle a écrit au directeur, elle a tout repris à son compte. C'est sa lettre qui l'a mise sur ce banc.",
+   "start": 34.567,
+   "dur": 5.08,
+   "words": [
+    {
+     "w": "Sylvie",
+     "t": 34.567
+    },
+    {
+     "w": "s'est",
+     "t": 34.837
+    },
+    {
+     "w": "dénoncée.",
+     "t": 35.107
+    },
+    {
+     "w": "Elle",
+     "t": 35.747
+    },
+    {
+     "w": "a",
+     "t": 35.827
+    },
+    {
+     "w": "écrit",
+     "t": 35.907
+    },
+    {
+     "w": "au",
+     "t": 36.087
+    },
+    {
+     "w": "directeur,",
+     "t": 36.207
+    },
+    {
+     "w": "elle",
+     "t": 36.927
+    },
+    {
+     "w": "a",
+     "t": 36.987
+    },
+    {
+     "w": "tout",
+     "t": 37.087
+    },
+    {
+     "w": "repris",
+     "t": 37.287
+    },
+    {
+     "w": "à",
+     "t": 37.567
+    },
+    {
+     "w": "son",
+     "t": 37.647
+    },
+    {
+     "w": "compte.",
+     "t": 37.747
+    },
+    {
+     "w": "C'est",
+     "t": 38.037
+    },
+    {
+     "w": "sa",
+     "t": 38.327
+    },
+    {
+     "w": "lettre",
+     "t": 38.467
+    },
+    {
+     "w": "qui",
+     "t": 38.627
+    },
+    {
+     "w": "l'a",
+     "t": 38.787
+    },
+    {
+     "w": "mise",
+     "t": 38.947
+    },
+    {
+     "w": "sur",
+     "t": 39.027
+    },
+    {
+     "w": "ce",
+     "t": 39.247
+    },
+    {
+     "w": "banc.",
+     "t": 39.367
+    }
+   ]
+  },
+  {
+   "id": "08-deuxmois",
+   "who": "procureur",
+   "text": "Deux mois plus tard. Delphine avait déjà vidé son casier. Deux mois pendant lesquels Sylvie savait.",
+   "start": 39.897,
+   "dur": 5.11,
+   "words": [
+    {
+     "w": "Deux",
+     "t": 39.897
+    },
+    {
+     "w": "mois",
+     "t": 40.177
+    },
+    {
+     "w": "plus",
+     "t": 40.257
+    },
+    {
+     "w": "tard.",
+     "t": 40.437
+    },
+    {
+     "w": "Delphine",
+     "t": 40.877
+    },
+    {
+     "w": "avait",
+     "t": 41.297
+    },
+    {
+     "w": "déjà",
+     "t": 41.477
+    },
+    {
+     "w": "vidé",
+     "t": 41.797
+    },
+    {
+     "w": "son",
+     "t": 42.117
+    },
+    {
+     "w": "casier.",
+     "t": 42.237
+    },
+    {
+     "w": "Deux",
+     "t": 42.857
+    },
+    {
+     "w": "mois",
+     "t": 42.997
+    },
+    {
+     "w": "pendant",
+     "t": 43.217
+    },
+    {
+     "w": "lesquels",
+     "t": 43.397
+    },
+    {
+     "w": "Sylvie",
+     "t": 43.937
+    },
+    {
+     "w": "savait.",
+     "t": 44.437
+    }
+   ]
+  },
+  {
+   "id": "09-choix",
+   "who": "avocate",
+   "text": "Si elle parlait, l'enfant retournait dans la voiture. Le jour où la mère a eu un logement, elle a parlé.",
+   "start": 45.257,
+   "dur": 4.32,
+   "words": [
+    {
+     "w": "Si",
+     "t": 45.257
+    },
+    {
+     "w": "elle",
+     "t": 45.457
+    },
+    {
+     "w": "parlait,",
+     "t": 45.557
+    },
+    {
+     "w": "l'enfant",
+     "t": 46.007
+    },
+    {
+     "w": "retournait",
+     "t": 46.457
+    },
+    {
+     "w": "dans",
+     "t": 46.917
+    },
+    {
+     "w": "la",
+     "t": 46.937
+    },
+    {
+     "w": "voiture.",
+     "t": 47.037
+    },
+    {
+     "w": "Le",
+     "t": 47.557
+    },
+    {
+     "w": "jour",
+     "t": 47.637
+    },
+    {
+     "w": "où",
+     "t": 47.797
+    },
+    {
+     "w": "la",
+     "t": 47.917
+    },
+    {
+     "w": "mère",
+     "t": 48.037
+    },
+    {
+     "w": "a",
+     "t": 48.177
+    },
+    {
+     "w": "eu",
+     "t": 48.297
+    },
+    {
+     "w": "un",
+     "t": 48.397
+    },
+    {
+     "w": "logement,",
+     "t": 48.457
+    },
+    {
+     "w": "elle",
+     "t": 48.997
+    },
+    {
+     "w": "a",
+     "t": 49.077
+    },
+    {
+     "w": "parlé.",
+     "t": 49.177
+    }
+   ]
+  },
+  {
+   "id": "10-115",
+   "who": "procureur",
+   "text": "Ce choix ne lui revenait pas. Il y a le cent quinze. Il y a les services sociaux.",
+   "start": 49.827,
+   "dur": 3.72,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 49.827
+    },
+    {
+     "w": "choix",
+     "t": 50.007
+    },
+    {
+     "w": "ne",
+     "t": 50.227
+    },
+    {
+     "w": "lui",
+     "t": 50.407
+    },
+    {
+     "w": "revenait",
+     "t": 50.547
+    },
+    {
+     "w": "pas.",
+     "t": 50.947
+    },
+    {
+     "w": "Il",
+     "t": 51.247
+    },
+    {
+     "w": "y",
+     "t": 51.347
+    },
+    {
+     "w": "a",
+     "t": 51.447
+    },
+    {
+     "w": "le",
+     "t": 51.487
+    },
+    {
+     "w": "cent",
+     "t": 51.754
+    },
+    {
+     "w": "quinze.",
+     "t": 52.02
+    },
+    {
+     "w": "Il",
+     "t": 52.287
+    },
+    {
+     "w": "y",
+     "t": 52.407
+    },
+    {
+     "w": "a",
+     "t": 52.507
+    },
+    {
+     "w": "les",
+     "t": 52.547
+    },
+    {
+     "w": "services",
+     "t": 52.647
+    },
+    {
+     "w": "sociaux.",
+     "t": 52.927
+    }
+   ]
+  },
+  {
+   "id": "11-releves",
+   "who": "avocate",
+   "text": "Quarante et un appels au cent quinze. Trente-neuf fois : pas de place. Deux fois, personne n'a décroché.",
+   "start": 53.797,
+   "dur": 4.45,
+   "words": [
+    {
+     "w": "Quarante",
+     "t": 53.887
+    },
+    {
+     "w": "et",
+     "t": 53.977
+    },
+    {
+     "w": "un",
+     "t": 54.067
+    },
+    {
+     "w": "appels",
+     "t": 54.157
+    },
+    {
+     "w": "au",
+     "t": 54.557
+    },
+    {
+     "w": "cent",
+     "t": 54.782
+    },
+    {
+     "w": "quinze.",
+     "t": 55.007
+    },
+    {
+     "w": "Trente-neuf",
+     "t": 55.232
+    },
+    {
+     "w": "fois :",
+     "t": 55.457
+    },
+    {
+     "w": "pas",
+     "t": 55.997
+    },
+    {
+     "w": "de",
+     "t": 56.077
+    },
+    {
+     "w": "place.",
+     "t": 56.157
+    },
+    {
+     "w": "Deux",
+     "t": 56.517
+    },
+    {
+     "w": "fois,",
+     "t": 56.877
+    },
+    {
+     "w": "personne",
+     "t": 57.297
+    },
+    {
+     "w": "n'a",
+     "t": 57.507
+    },
+    {
+     "w": "décroché.",
+     "t": 57.717
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Je requiers cinq ans. On ne répare pas une injustice en en fabriquant une autre.",
+   "start": 58.497,
+   "dur": 3.94,
+   "words": [
+    {
+     "w": "Je",
+     "t": 58.497
+    },
+    {
+     "w": "requiers",
+     "t": 58.777
+    },
+    {
+     "w": "cinq",
+     "t": 59.057
+    },
+    {
+     "w": "ans.",
+     "t": 59.297
+    },
+    {
+     "w": "On",
+     "t": 59.677
+    },
+    {
+     "w": "ne",
+     "t": 59.777
+    },
+    {
+     "w": "répare",
+     "t": 59.857
+    },
+    {
+     "w": "pas",
+     "t": 60.157
+    },
+    {
+     "w": "une",
+     "t": 60.277
+    },
+    {
+     "w": "injustice",
+     "t": 60.437
+    },
+    {
+     "w": "en",
+     "t": 60.797
+    },
+    {
+     "w": "en",
+     "t": 61.297
+    },
+    {
+     "w": "fabriquant",
+     "t": 61.397
+    },
+    {
+     "w": "une",
+     "t": 61.857
+    },
+    {
+     "w": "autre.",
+     "t": 61.997
+    }
+   ]
+  },
+  {
+   "id": "13-chiffres",
+   "who": "avocate",
+   "text": "Cinq ans de prison… pour cent quarante-huit nuits au chaud pour un enfant de six ans.",
+   "start": 62.687,
+   "dur": 3.59,
+   "words": [
+    {
+     "w": "Cinq",
+     "t": 62.847
+    },
+    {
+     "w": "ans",
+     "t": 63.007
+    },
+    {
+     "w": "de",
+     "t": 63.167
+    },
+    {
+     "w": "prison…",
+     "t": 63.327
+    },
+    {
+     "w": "pour",
+     "t": 63.487
+    },
+    {
+     "w": "cent",
+     "t": 63.854
+    },
+    {
+     "w": "quarante-huit",
+     "t": 64.22
+    },
+    {
+     "w": "nuits",
+     "t": 64.587
+    },
+    {
+     "w": "au",
+     "t": 64.827
+    },
+    {
+     "w": "chaud",
+     "t": 64.907
+    },
+    {
+     "w": "pour",
+     "t": 65.107
+    },
+    {
+     "w": "un",
+     "t": 65.327
+    },
+    {
+     "w": "enfant",
+     "t": 65.447
+    },
+    {
+     "w": "de",
+     "t": 65.647
+    },
+    {
+     "w": "six",
+     "t": 65.817
+    },
+    {
+     "w": "ans.",
+     "t": 65.987
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures.",
+   "start": 66.527,
+   "dur": 3.823,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 66.527
+    },
+    {
+     "w": "es",
+     "t": 66.667
+    },
+    {
+     "w": "le",
+     "t": 66.747
+    },
+    {
+     "w": "juré.",
+     "t": 66.807
+    },
+    {
+     "w": "Coupable…",
+     "t": 67.227
+    },
+    {
+     "w": "ou",
+     "t": 67.567
+    },
+    {
+     "w": "non",
+     "t": 67.867
+    },
+    {
+     "w": "coupable ?",
+     "t": 68.067
+    },
+    {
+     "w": "Le",
+     "t": 68.587
+    },
+    {
+     "w": "vrai",
+     "t": 68.627
+    },
+    {
+     "w": "verdict",
+     "t": 68.787
+    },
+    {
+     "w": "tombe",
+     "t": 69.007
+    },
+    {
+     "w": "demain,",
+     "t": 69.427
+    },
+    {
+     "w": "vingt",
+     "t": 69.735
+    },
+    {
+     "w": "heures.",
+     "t": 70.043
+    }
+   ]
+  }
+ ]
+}

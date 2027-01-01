@@ -1,0 +1,52 @@
+{
+  "_doc": "« À quel moment ça devient coupable ? » — la cantinière. Nouveau format (idée n° 12 de promo/strategie-10k.md) : 45 s, seconde personne, un seul narrateur, cinq paliers. Pas de plans alternés : la scène est la cantine, la caméra monte d'un cran à chaque niveau.",
+  "voices": {
+    "narrateur": {
+      "id": "aQROLel5sQbj1vuIVi6B",
+      "nom": "Nicolas - Narrator"
+    }
+  },
+  "lines": [
+    {
+      "id": "01-hook",
+      "who": "narrateur",
+      "text": "Tu es cantinière dans une école. Dis-moi à partir de quel niveau tu deviens coupable."
+    },
+    {
+      "id": "02-un",
+      "who": "narrateur",
+      "text": "Niveau un. Un gamin arrive sans ticket. Tu lui donnes ton dessert. Le tien.",
+      "gap": 0.55
+    },
+    {
+      "id": "03-deux",
+      "who": "narrateur",
+      "text": "Niveau deux. Tu ne lui donnes plus ton dessert. Tu lui sers un vrai repas, sur les stocks de la cantine.",
+      "gap": 1.05
+    },
+    {
+      "id": "04-trois",
+      "who": "narrateur",
+      "text": "Niveau trois. Tu le fais tous les midis. Pendant un an.",
+      "gap": 1.05
+    },
+    {
+      "id": "05-quatre",
+      "who": "narrateur",
+      "text": "Niveau quatre. Pour que personne ne compte, tu écris « absent » sur le registre. De ta main.",
+      "gap": 1.05
+    },
+    {
+      "id": "06-cinq",
+      "who": "narrateur",
+      "text": "Niveau cinq. Ils sont neuf. Au bout d'un an, ça fait quatre mille deux cents euros. Sur le papier, ça s'appelle un détournement.",
+      "gap": 1.1
+    },
+    {
+      "id": "07-sortie",
+      "who": "narrateur",
+      "text": "Alors, à partir de quel niveau ? Réponds avec le numéro. Et abonne-toi : une nouvelle affaire chaque jour à midi trente.",
+      "gap": 0.85
+    }
+  ]
+}

@@ -1,0 +1,1160 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 73.03,
+ "lines": [
+  {
+   "id": "01-pleurs",
+   "who": "narrateur",
+   "text": "Pendant deux jours, un bébé a pleuré derrière le mur du quatrième étage. Presque sans s'arrêter.",
+   "start": 0.25,
+   "dur": 4.37,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 0.25
+    },
+    {
+     "w": "deux",
+     "t": 0.49
+    },
+    {
+     "w": "jours,",
+     "t": 0.65
+    },
+    {
+     "w": "un",
+     "t": 1.15
+    },
+    {
+     "w": "bébé",
+     "t": 1.23
+    },
+    {
+     "w": "a",
+     "t": 1.49
+    },
+    {
+     "w": "pleuré",
+     "t": 1.59
+    },
+    {
+     "w": "derrière",
+     "t": 1.95
+    },
+    {
+     "w": "le",
+     "t": 2.11
+    },
+    {
+     "w": "mur",
+     "t": 2.29
+    },
+    {
+     "w": "du",
+     "t": 2.43
+    },
+    {
+     "w": "quatrième",
+     "t": 2.55
+    },
+    {
+     "w": "étage.",
+     "t": 2.93
+    },
+    {
+     "w": "Presque",
+     "t": 3.45
+    },
+    {
+     "w": "sans",
+     "t": 3.67
+    },
+    {
+     "w": "s'arrêter.",
+     "t": 4.153
+    }
+   ]
+  },
+  {
+   "id": "02-porte",
+   "who": "narrateur",
+   "text": "Le troisième matin, la voisine a frappé. Personne. Elle a appelé. Personne. Alors elle a défoncé la porte.",
+   "start": 4.92,
+   "dur": 5.12,
+   "words": [
+    {
+     "w": "Le",
+     "t": 4.92
+    },
+    {
+     "w": "troisième",
+     "t": 5.02
+    },
+    {
+     "w": "matin,",
+     "t": 5.28
+    },
+    {
+     "w": "la",
+     "t": 5.86
+    },
+    {
+     "w": "voisine",
+     "t": 6.0
+    },
+    {
+     "w": "a",
+     "t": 6.3
+    },
+    {
+     "w": "frappé.",
+     "t": 6.36
+    },
+    {
+     "w": "Personne.",
+     "t": 6.96
+    },
+    {
+     "w": "Elle",
+     "t": 7.34
+    },
+    {
+     "w": "a",
+     "t": 7.46
+    },
+    {
+     "w": "appelé.",
+     "t": 7.54
+    },
+    {
+     "w": "Personne.",
+     "t": 8.06
+    },
+    {
+     "w": "Alors",
+     "t": 8.5
+    },
+    {
+     "w": "elle",
+     "t": 8.9
+    },
+    {
+     "w": "a",
+     "t": 8.98
+    },
+    {
+     "w": "défoncé",
+     "t": 9.06
+    },
+    {
+     "w": "la",
+     "t": 9.5
+    },
+    {
+     "w": "porte.",
+     "t": 9.6
+    }
+   ]
+  },
+  {
+   "id": "03-murielle",
+   "who": "narrateur",
+   "text": "Elle s'appelle Murielle. Cinquante-deux ans. Aide à domicile. Aujourd'hui, elle est jugée pour violation de domicile et dégradation.",
+   "start": 10.59,
+   "dur": 5.425,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 10.59
+    },
+    {
+     "w": "s'appelle",
+     "t": 10.92
+    },
+    {
+     "w": "Murielle.",
+     "t": 11.25
+    },
+    {
+     "w": "Cinquante-deux",
+     "t": 11.58
+    },
+    {
+     "w": "ans.",
+     "t": 11.91
+    },
+    {
+     "w": "Aide",
+     "t": 12.37
+    },
+    {
+     "w": "à",
+     "t": 12.47
+    },
+    {
+     "w": "domicile.",
+     "t": 12.51
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 13.09
+    },
+    {
+     "w": "elle",
+     "t": 13.67
+    },
+    {
+     "w": "est",
+     "t": 13.75
+    },
+    {
+     "w": "jugée",
+     "t": 13.83
+    },
+    {
+     "w": "pour",
+     "t": 14.07
+    },
+    {
+     "w": "violation",
+     "t": 14.21
+    },
+    {
+     "w": "de",
+     "t": 14.47
+    },
+    {
+     "w": "domicile",
+     "t": 14.67
+    },
+    {
+     "w": "et",
+     "t": 15.15
+    },
+    {
+     "w": "dégradation.",
+     "t": 15.29
+    }
+   ]
+  },
+  {
+   "id": "04-salon",
+   "who": "procureur",
+   "text": "Une porte arrachée. Un appartement où elle n'avait rien à faire. Et un père réveillé par une inconnue dans son salon.",
+   "start": 16.615,
+   "dur": 4.5,
+   "words": [
+    {
+     "w": "Une",
+     "t": 16.615
+    },
+    {
+     "w": "porte",
+     "t": 16.735
+    },
+    {
+     "w": "arrachée.",
+     "t": 16.975
+    },
+    {
+     "w": "Un",
+     "t": 17.635
+    },
+    {
+     "w": "appartement",
+     "t": 17.695
+    },
+    {
+     "w": "où",
+     "t": 18.115
+    },
+    {
+     "w": "elle",
+     "t": 18.235
+    },
+    {
+     "w": "n'avait",
+     "t": 18.345
+    },
+    {
+     "w": "rien",
+     "t": 18.455
+    },
+    {
+     "w": "à",
+     "t": 18.655
+    },
+    {
+     "w": "faire.",
+     "t": 18.775
+    },
+    {
+     "w": "Et",
+     "t": 19.215
+    },
+    {
+     "w": "un",
+     "t": 19.235
+    },
+    {
+     "w": "père",
+     "t": 19.355
+    },
+    {
+     "w": "réveillé",
+     "t": 19.555
+    },
+    {
+     "w": "par",
+     "t": 20.035
+    },
+    {
+     "w": "une",
+     "t": 20.135
+    },
+    {
+     "w": "inconnue",
+     "t": 20.235
+    },
+    {
+     "w": "dans",
+     "t": 20.555
+    },
+    {
+     "w": "son",
+     "t": 20.635
+    },
+    {
+     "w": "salon.",
+     "t": 20.775
+    }
+   ]
+  },
+  {
+   "id": "05-heures",
+   "who": "avocate",
+   "text": "Quarante-huit heures. C'est le temps qu'un nourrisson a pleuré sans que personne ne vienne.",
+   "start": 21.465,
+   "dur": 3.41,
+   "words": [
+    {
+     "w": "Quarante-huit",
+     "t": 21.705
+    },
+    {
+     "w": "heures.",
+     "t": 21.945
+    },
+    {
+     "w": "C'est",
+     "t": 22.185
+    },
+    {
+     "w": "le",
+     "t": 22.425
+    },
+    {
+     "w": "temps",
+     "t": 22.505
+    },
+    {
+     "w": "qu'un",
+     "t": 22.655
+    },
+    {
+     "w": "nourrisson",
+     "t": 22.805
+    },
+    {
+     "w": "a",
+     "t": 23.125
+    },
+    {
+     "w": "pleuré",
+     "t": 23.265
+    },
+    {
+     "w": "sans",
+     "t": 23.605
+    },
+    {
+     "w": "que",
+     "t": 23.825
+    },
+    {
+     "w": "personne",
+     "t": 23.985
+    },
+    {
+     "w": "ne",
+     "t": 24.265
+    },
+    {
+     "w": "vienne.",
+     "t": 24.485
+    }
+   ]
+  },
+  {
+   "id": "06-allait",
+   "who": "procureur",
+   "text": "Cet enfant allait bien. Ni faim, ni fièvre, ni la moindre marque. Il était avec son père.",
+   "start": 25.225,
+   "dur": 3.87,
+   "words": [
+    {
+     "w": "Cet",
+     "t": 25.305
+    },
+    {
+     "w": "enfant",
+     "t": 25.385
+    },
+    {
+     "w": "allait",
+     "t": 25.595
+    },
+    {
+     "w": "bien.",
+     "t": 25.805
+    },
+    {
+     "w": "Ni",
+     "t": 26.285
+    },
+    {
+     "w": "faim,",
+     "t": 26.505
+    },
+    {
+     "w": "ni",
+     "t": 26.725
+    },
+    {
+     "w": "fièvre,",
+     "t": 26.805
+    },
+    {
+     "w": "ni",
+     "t": 27.345
+    },
+    {
+     "w": "la",
+     "t": 27.445
+    },
+    {
+     "w": "moindre",
+     "t": 27.545
+    },
+    {
+     "w": "marque.",
+     "t": 27.745
+    },
+    {
+     "w": "Il",
+     "t": 28.225
+    },
+    {
+     "w": "était",
+     "t": 28.285
+    },
+    {
+     "w": "avec",
+     "t": 28.405
+    },
+    {
+     "w": "son",
+     "t": 28.585
+    },
+    {
+     "w": "père.",
+     "t": 28.725
+    }
+   ]
+  },
+  {
+   "id": "07-entend",
+   "who": "avocate",
+   "text": "Un père qui n'entend pas. Elle, elle ne le savait pas.",
+   "start": 29.445,
+   "dur": 2.31,
+   "words": [
+    {
+     "w": "Un",
+     "t": 29.445
+    },
+    {
+     "w": "père",
+     "t": 29.565
+    },
+    {
+     "w": "qui",
+     "t": 29.805
+    },
+    {
+     "w": "n'entend",
+     "t": 30.005
+    },
+    {
+     "w": "pas.",
+     "t": 30.205
+    },
+    {
+     "w": "Elle,",
+     "t": 30.525
+    },
+    {
+     "w": "elle",
+     "t": 30.945
+    },
+    {
+     "w": "ne",
+     "t": 31.025
+    },
+    {
+     "w": "le",
+     "t": 31.125
+    },
+    {
+     "w": "savait",
+     "t": 31.205
+    },
+    {
+     "w": "pas.",
+     "t": 31.485
+    }
+   ]
+  },
+  {
+   "id": "08-coups",
+   "who": "procureur",
+   "text": "Madame, vous avez donné trois coups de pied dans cette porte. En connaissance de cause.",
+   "start": 32.205,
+   "dur": 3.32,
+   "words": [
+    {
+     "w": "Madame,",
+     "t": 32.205
+    },
+    {
+     "w": "vous",
+     "t": 32.715
+    },
+    {
+     "w": "avez",
+     "t": 32.815
+    },
+    {
+     "w": "donné",
+     "t": 32.975
+    },
+    {
+     "w": "trois",
+     "t": 33.155
+    },
+    {
+     "w": "coups",
+     "t": 33.455
+    },
+    {
+     "w": "de",
+     "t": 33.615
+    },
+    {
+     "w": "pied",
+     "t": 33.655
+    },
+    {
+     "w": "dans",
+     "t": 33.815
+    },
+    {
+     "w": "cette",
+     "t": 33.935
+    },
+    {
+     "w": "porte.",
+     "t": 34.075
+    },
+    {
+     "w": "En",
+     "t": 34.515
+    },
+    {
+     "w": "connaissance",
+     "t": 34.595
+    },
+    {
+     "w": "de",
+     "t": 34.955
+    },
+    {
+     "w": "cause.",
+     "t": 35.075
+    }
+   ]
+  },
+  {
+   "id": "09-oui",
+   "who": "accusee",
+   "text": "Oui.",
+   "start": 35.825,
+   "dur": 0.48,
+   "words": [
+    {
+     "w": "Oui.",
+     "t": 35.825
+    }
+   ]
+  },
+  {
+   "id": "10-police",
+   "who": "procureur",
+   "text": "Et vous n'aviez prévenu ni la police, ni les pompiers.",
+   "start": 36.605,
+   "dur": 2.29,
+   "words": [
+    {
+     "w": "Et",
+     "t": 36.605
+    },
+    {
+     "w": "vous",
+     "t": 36.685
+    },
+    {
+     "w": "n'aviez",
+     "t": 36.835
+    },
+    {
+     "w": "prévenu",
+     "t": 36.985
+    },
+    {
+     "w": "ni",
+     "t": 37.365
+    },
+    {
+     "w": "la",
+     "t": 37.605
+    },
+    {
+     "w": "police,",
+     "t": 37.725
+    },
+    {
+     "w": "ni",
+     "t": 37.985
+    },
+    {
+     "w": "les",
+     "t": 38.325
+    },
+    {
+     "w": "pompiers.",
+     "t": 38.445
+    }
+   ]
+  },
+  {
+   "id": "11-non",
+   "who": "accusee",
+   "text": "Si. Deux fois.",
+   "start": 39.195,
+   "dur": 1.331,
+   "words": [
+    {
+     "w": "Si.",
+     "t": 39.195
+    },
+    {
+     "w": "Deux",
+     "t": 39.855
+    },
+    {
+     "w": "fois.",
+     "t": 40.235
+    }
+   ]
+  },
+  {
+   "id": "12-alors",
+   "who": "procureur",
+   "text": "Alors pourquoi ne pas avoir attendu qu'ils arrivent ?",
+   "start": 40.876,
+   "dur": 2.03,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 40.876
+    },
+    {
+     "w": "pourquoi",
+     "t": 41.046
+    },
+    {
+     "w": "ne",
+     "t": 41.526
+    },
+    {
+     "w": "pas",
+     "t": 41.646
+    },
+    {
+     "w": "avoir",
+     "t": 41.786
+    },
+    {
+     "w": "attendu",
+     "t": 41.946
+    },
+    {
+     "w": "qu'ils",
+     "t": 42.176
+    },
+    {
+     "w": "arrivent ?",
+     "t": 42.406
+    }
+   ]
+  },
+  {
+   "id": "13-dixsept",
+   "who": "accusee",
+   "text": "J'ai appelé le dix-sept le premier soir. On m'a dit de rappeler si ça continuait. J'ai rappelé le lendemain. Personne n'est venu.",
+   "start": 43.206,
+   "dur": 6.22,
+   "words": [
+    {
+     "w": "J'ai",
+     "t": 43.296
+    },
+    {
+     "w": "appelé",
+     "t": 43.386
+    },
+    {
+     "w": "le",
+     "t": 43.626
+    },
+    {
+     "w": "dix-sept",
+     "t": 43.836
+    },
+    {
+     "w": "le",
+     "t": 44.046
+    },
+    {
+     "w": "premier",
+     "t": 44.246
+    },
+    {
+     "w": "soir.",
+     "t": 44.526
+    },
+    {
+     "w": "On",
+     "t": 45.246
+    },
+    {
+     "w": "m'a",
+     "t": 45.386
+    },
+    {
+     "w": "dit",
+     "t": 45.526
+    },
+    {
+     "w": "de",
+     "t": 45.626
+    },
+    {
+     "w": "rappeler",
+     "t": 45.746
+    },
+    {
+     "w": "si",
+     "t": 46.026
+    },
+    {
+     "w": "ça",
+     "t": 46.186
+    },
+    {
+     "w": "continuait.",
+     "t": 46.306
+    },
+    {
+     "w": "J'ai",
+     "t": 46.836
+    },
+    {
+     "w": "rappelé",
+     "t": 47.366
+    },
+    {
+     "w": "le",
+     "t": 47.646
+    },
+    {
+     "w": "lendemain.",
+     "t": 47.746
+    },
+    {
+     "w": "Personne",
+     "t": 48.606
+    },
+    {
+     "w": "n'est",
+     "t": 48.836
+    },
+    {
+     "w": "venu.",
+     "t": 49.066
+    }
+   ]
+  },
+  {
+   "id": "14-matin",
+   "who": "procureur",
+   "text": "Et ce matin-là, qu'est-ce qui a changé ? Qui a décidé que c'était le moment ?",
+   "start": 49.876,
+   "dur": 2.82,
+   "words": [
+    {
+     "w": "Et",
+     "t": 49.876
+    },
+    {
+     "w": "ce",
+     "t": 49.976
+    },
+    {
+     "w": "matin-là,",
+     "t": 50.283
+    },
+    {
+     "w": "qu'est-ce",
+     "t": 50.589
+    },
+    {
+     "w": "qui",
+     "t": 50.896
+    },
+    {
+     "w": "a",
+     "t": 50.956
+    },
+    {
+     "w": "changé ?",
+     "t": 51.036
+    },
+    {
+     "w": "Qui",
+     "t": 51.476
+    },
+    {
+     "w": "a",
+     "t": 51.616
+    },
+    {
+     "w": "décidé",
+     "t": 51.736
+    },
+    {
+     "w": "que",
+     "t": 51.976
+    },
+    {
+     "w": "c'était",
+     "t": 52.116
+    },
+    {
+     "w": "le",
+     "t": 52.256
+    },
+    {
+     "w": "moment ?",
+     "t": 52.316
+    }
+   ]
+  },
+  {
+   "id": "15-arretes",
+   "who": "accusee",
+   "text": "Les pleurs. Ils se sont arrêtés.",
+   "start": 53.046,
+   "dur": 2.161,
+   "words": [
+    {
+     "w": "Les",
+     "t": 53.046
+    },
+    {
+     "w": "pleurs.",
+     "t": 53.206
+    },
+    {
+     "w": "Ils",
+     "t": 53.966
+    },
+    {
+     "w": "se",
+     "t": 54.206
+    },
+    {
+     "w": "sont",
+     "t": 54.386
+    },
+    {
+     "w": "arrêtés.",
+     "t": 54.546
+    }
+   ]
+  },
+  {
+   "id": "16-peine",
+   "who": "procureur",
+   "text": "Un an avec sursis. Deux mille euros de dégâts. Et l'interdiction de reparaître dans cet immeuble.",
+   "start": 55.708,
+   "dur": 3.78,
+   "words": [
+    {
+     "w": "Un",
+     "t": 55.708
+    },
+    {
+     "w": "an",
+     "t": 55.868
+    },
+    {
+     "w": "avec",
+     "t": 56.008
+    },
+    {
+     "w": "sursis.",
+     "t": 56.188
+    },
+    {
+     "w": "Deux",
+     "t": 56.475
+    },
+    {
+     "w": "mille",
+     "t": 56.761
+    },
+    {
+     "w": "euros",
+     "t": 57.048
+    },
+    {
+     "w": "de",
+     "t": 57.168
+    },
+    {
+     "w": "dégâts.",
+     "t": 57.288
+    },
+    {
+     "w": "Et",
+     "t": 57.648
+    },
+    {
+     "w": "l'interdiction",
+     "t": 57.938
+    },
+    {
+     "w": "de",
+     "t": 58.228
+    },
+    {
+     "w": "reparaître",
+     "t": 58.348
+    },
+    {
+     "w": "dans",
+     "t": 58.748
+    },
+    {
+     "w": "cet",
+     "t": 58.888
+    },
+    {
+     "w": "immeuble.",
+     "t": 59.028
+    }
+   ]
+  },
+  {
+   "id": "17-syndic",
+   "who": "avocate",
+   "text": "Le père, lui, n'a jamais porté plainte. C'est le syndic de l'immeuble qui l'a fait.",
+   "start": 59.888,
+   "dur": 3.59,
+   "words": [
+    {
+     "w": "Le",
+     "t": 59.888
+    },
+    {
+     "w": "père,",
+     "t": 60.028
+    },
+    {
+     "w": "lui,",
+     "t": 60.408
+    },
+    {
+     "w": "n'a",
+     "t": 60.728
+    },
+    {
+     "w": "jamais",
+     "t": 61.048
+    },
+    {
+     "w": "porté",
+     "t": 61.248
+    },
+    {
+     "w": "plainte.",
+     "t": 61.608
+    },
+    {
+     "w": "C'est",
+     "t": 61.878
+    },
+    {
+     "w": "le",
+     "t": 62.148
+    },
+    {
+     "w": "syndic",
+     "t": 62.208
+    },
+    {
+     "w": "de",
+     "t": 62.508
+    },
+    {
+     "w": "l'immeuble",
+     "t": 62.683
+    },
+    {
+     "w": "qui",
+     "t": 62.858
+    },
+    {
+     "w": "l'a",
+     "t": 63.033
+    },
+    {
+     "w": "fait.",
+     "t": 63.208
+    }
+   ]
+  },
+  {
+   "id": "18-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi : une nouvelle affaire chaque jour à midi trente.",
+   "start": 64.078,
+   "dur": 6.35,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 64.078
+    },
+    {
+     "w": "es",
+     "t": 64.218
+    },
+    {
+     "w": "le",
+     "t": 64.298
+    },
+    {
+     "w": "juré.",
+     "t": 64.378
+    },
+    {
+     "w": "Coupable…",
+     "t": 64.858
+    },
+    {
+     "w": "ou",
+     "t": 65.198
+    },
+    {
+     "w": "non",
+     "t": 65.518
+    },
+    {
+     "w": "coupable ?",
+     "t": 65.638
+    },
+    {
+     "w": "Écris",
+     "t": 66.238
+    },
+    {
+     "w": "ton",
+     "t": 66.438
+    },
+    {
+     "w": "verdict",
+     "t": 66.538
+    },
+    {
+     "w": "en",
+     "t": 66.758
+    },
+    {
+     "w": "commentaire.",
+     "t": 66.918
+    },
+    {
+     "w": "Et",
+     "t": 67.618
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 67.908
+    },
+    {
+     "w": "une",
+     "t": 68.198
+    },
+    {
+     "w": "nouvelle",
+     "t": 68.298
+    },
+    {
+     "w": "affaire",
+     "t": 68.498
+    },
+    {
+     "w": "chaque",
+     "t": 68.958
+    },
+    {
+     "w": "jour",
+     "t": 69.218
+    },
+    {
+     "w": "à",
+     "t": 69.518
+    },
+    {
+     "w": "midi",
+     "t": 69.738
+    },
+    {
+     "w": "trente.",
+     "t": 70.095
+    }
+   ]
+  }
+ ]
+}

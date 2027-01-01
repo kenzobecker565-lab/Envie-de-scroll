@@ -1,0 +1,22 @@
+{
+  "_doc": "« 3 800 € » — l'affaire de la cantinière racontée comme un compteur qui monte. Un seul narrateur (Nicolas, ElevenLabs).",
+  "voices": { "narrateur": { "name": "narrateur", "file": "media/narrateur.wav" } },
+  "lines": [
+    { "id": "01-ticket", "who": "narrateur", "text": "Un enfant arrive à la cantine. Pas de ticket. Elle le sert quand même.", "gap": 0 },
+    { "id": "02-absent", "who": "narrateur", "text": "Sur le registre, elle écrit : absent.", "gap": 0.22 },
+    { "id": "03-copain", "who": "narrateur", "text": "Le lendemain, il revient. Avec un copain.", "gap": 0.2 },
+    { "id": "04-deux", "who": "narrateur", "text": "Deux plateaux. Deux croix.", "gap": 0.18 },
+    { "id": "05-mars", "who": "narrateur", "text": "En novembre, ils sont cinq. En mars, ils sont neuf.", "gap": 0.22 },
+    { "id": "06-cases", "who": "narrateur", "text": "Neuf enfants qui mangent. Neuf cases cochées absent.", "gap": 0.2 },
+    { "id": "07-mairie", "who": "narrateur", "text": "Elle écrit à la mairie. Une fois. Deux fois. Trois fois.", "gap": 0.24 },
+    { "id": "08-continue", "who": "narrateur", "text": "Aucune réponse. Alors elle continue.", "gap": 0.26 },
+    { "id": "09-total", "who": "narrateur", "text": "Deux ans. Mille cent repas. Trois mille huit cents euros.", "gap": 0.3 },
+    { "id": "10-controle", "who": "narrateur", "text": "Le jour où un contrôleur ouvre le registre, tout s'arrête.", "gap": 0.22 },
+    { "id": "11-proces", "who": "narrateur", "text": "Détournement de fonds publics. Procès.", "gap": 0.2 },
+    { "id": "12-chiffres", "who": "narrateur", "text": "Maintenant, regarde les deux chiffres.", "gap": 0.4 },
+    { "id": "13-vole", "who": "narrateur", "text": "Trois mille huit cents euros d'argent public.", "gap": 0.26 },
+    { "id": "14-zero", "who": "narrateur", "text": "Et zéro. Zéro repas qu'elle a mangé.", "gap": 0.34 },
+    { "id": "15-parents", "who": "narrateur", "text": "Quarante parents sur quarante-deux ont dit : elle a bien fait.", "gap": 0.28 },
+    { "id": "16-peine", "who": "narrateur", "text": "Alors toi, tu mets quoi ? Zéro, six mois, ou deux ans ? Réponds avec le chiffre.", "gap": 0.4 }
+  ]
+}

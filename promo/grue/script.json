@@ -1,0 +1,81 @@
+{
+  "_doc": "L'élastique : une grutière bloque l'alarme de vent de sa grue avec son élastique à cheveux pour sauver deux enfants au douzième étage d'un immeuble en feu. Innocent : Corentin, 20 ans, apprenti menuisier.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-echelle",
+      "who": "narrateur",
+      "text": "Un immeuble brûle. Au douzième étage, il y a deux enfants. Et l'échelle des pompiers s'arrête au huitième."
+    },
+    {
+      "id": "02-elastique",
+      "who": "narrateur",
+      "text": "En face, sur un chantier, une femme leur a envoyé une benne avec sa grue. Il y avait trop de vent, l'alarme bloquait tout. Elle l'a coincée avec son élastique à cheveux."
+    },
+    {
+      "id": "03-judith",
+      "who": "narrateur",
+      "text": "Elle s'appelle Judith. Quarante et un ans. Grutière depuis seize ans. Jugée pour blessures involontaires, elle risque trois ans de prison."
+    },
+    {
+      "id": "04-vent",
+      "who": "procureur",
+      "text": "Quatre-vingt-dix kilomètres-heure de vent. À soixante-douze, une grue doit s'arrêter. C'est écrit dans la cabine."
+    },
+    {
+      "id": "05-porte",
+      "who": "avocate",
+      "text": "Et le feu, il s'arrête à combien ? Derrière leur porte, il faisait six cents degrés."
+    },
+    {
+      "id": "06-benne",
+      "who": "procureur",
+      "text": "Une benne, c'est fait pour du béton. Pas pour des enfants, à trente-cinq mètres du sol."
+    },
+    {
+      "id": "07-grand",
+      "who": "avocate",
+      "text": "Le grand a neuf ans. Il a mis sa petite sœur dedans, et il a attendu le deuxième tour."
+    },
+    {
+      "id": "08-rafale",
+      "who": "procureur",
+      "text": "Au deuxième tour, une rafale. La benne a fauché l'échafaudage. Et en dessous, il y avait Corentin, vingt ans."
+    },
+    {
+      "id": "09-chef",
+      "who": "avocate",
+      "text": "Le chantier devait être évacué depuis une heure. C'est son chef qui l'avait laissé là !"
+    },
+    {
+      "id": "10-bras",
+      "who": "procureur",
+      "text": "Corentin était apprenti menuisier. Il a perdu son bras droit."
+    },
+    {
+      "id": "11-trois",
+      "who": "avocate",
+      "text": "Les pompiers l'ont écrit : sans la grue, les enfants étaient morts trois minutes plus tard."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Cette alarme protégeait ceux d'en bas. Elle l'a fait taire. Je requiers dix-huit mois avec sursis."
+    },
+    {
+      "id": "13-crime",
+      "who": "avocate",
+      "text": "Deux enfants vivants, et un élastique à cheveux. C'est ça, l'arme du crime ?"
+    },
+    {
+      "id": "14-jury",
+      "gap": 0.65,
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

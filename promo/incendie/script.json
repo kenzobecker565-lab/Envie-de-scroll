@@ -1,0 +1,80 @@
+{
+  "_doc": "Incendie : une opératrice des urgences déclare un faux incendie pour qu'un camion de pompiers aille sauver un bébé.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-bebe",
+      "who": "narrateur",
+      "text": "Un bébé de trois mois n'arrive plus à respirer. Au téléphone, les urgences répondent : ambulance dans quarante minutes."
+    },
+    {
+      "id": "02-incendie",
+      "who": "narrateur",
+      "text": "Alors l'opératrice a tapé un seul mot sur son clavier : incendie. Il n'y avait aucun feu."
+    },
+    {
+      "id": "03-solene",
+      "who": "narrateur",
+      "text": "Elle s'appelle Solène. Trente-huit ans. Opératrice aux urgences depuis onze ans. Jugée pour fausse alerte, elle risque deux ans de prison."
+    },
+    {
+      "id": "04-camion",
+      "who": "procureur",
+      "text": "Elle a envoyé les pompiers éteindre un feu qui n'existait pas. Avec le seul camion de la ville."
+    },
+    {
+      "id": "05-quatre",
+      "who": "avocate",
+      "text": "Le seul, oui. À quatre minutes du bébé. L'ambulance, elle, était à quarante."
+    },
+    {
+      "id": "06-lilas",
+      "who": "procureur",
+      "text": "Onze minutes plus tard, un vrai feu. Rue des Lilas. Et plus de camion. Marc Delmas l'a attendu dix-neuf minutes."
+    },
+    {
+      "id": "07-levres",
+      "who": "avocate",
+      "text": "Le bébé avait les lèvres bleues. Sa mère l'a dit trois fois au téléphone. Tout est enregistré."
+    },
+    {
+      "id": "08-mains",
+      "who": "procureur",
+      "text": "Marc Delmas est boulanger. Il a les deux mains brûlées. Il ne fera plus jamais de pain."
+    },
+    {
+      "id": "09-logiciel",
+      "who": "avocate",
+      "text": "Et qui a classé ce bébé « non prioritaire » ? Un logiciel. Pas un médecin. Un logiciel."
+    },
+    {
+      "id": "10-medecin",
+      "who": "procureur",
+      "text": "Un médecin, il y en avait un. Dans la même salle. À trois mètres d'elle."
+    },
+    {
+      "id": "11-appele",
+      "who": "avocate",
+      "text": "Elle l'a appelé deux fois. Il était déjà en ligne, sur un arrêt cardiaque."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "On ne prend pas les secours des uns pour les donner aux autres. Je requiers un an avec sursis."
+    },
+    {
+      "id": "13-bougie",
+      "who": "avocate",
+      "text": "Un an de sursis… pour un bébé qui vient de souffler sa première bougie."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

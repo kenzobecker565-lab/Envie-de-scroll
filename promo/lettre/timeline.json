@@ -1,0 +1,1412 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 77.59,
+ "lines": [
+  {
+   "id": "01-lettre",
+   "who": "narrateur",
+   "text": "Une comptable a volé trois millions cent mille euros à l'entreprise où elle travaillait. Elle a fait ça avec une lettre en moins.",
+   "start": 0.25,
+   "dur": 5.01,
+   "words": [
+    {
+     "w": "Une",
+     "t": 0.25
+    },
+    {
+     "w": "comptable",
+     "t": 0.35
+    },
+    {
+     "w": "a",
+     "t": 0.79
+    },
+    {
+     "w": "volé",
+     "t": 0.95
+    },
+    {
+     "w": "trois",
+     "t": 1.18
+    },
+    {
+     "w": "millions",
+     "t": 1.41
+    },
+    {
+     "w": "cent",
+     "t": 1.617
+    },
+    {
+     "w": "mille",
+     "t": 1.823
+    },
+    {
+     "w": "euros",
+     "t": 2.03
+    },
+    {
+     "w": "à",
+     "t": 2.25
+    },
+    {
+     "w": "l'entreprise",
+     "t": 2.52
+    },
+    {
+     "w": "où",
+     "t": 2.79
+    },
+    {
+     "w": "elle",
+     "t": 2.89
+    },
+    {
+     "w": "travaillait.",
+     "t": 2.95
+    },
+    {
+     "w": "Elle",
+     "t": 3.51
+    },
+    {
+     "w": "a",
+     "t": 3.59
+    },
+    {
+     "w": "fait",
+     "t": 3.65
+    },
+    {
+     "w": "ça",
+     "t": 3.77
+    },
+    {
+     "w": "avec",
+     "t": 3.97
+    },
+    {
+     "w": "une",
+     "t": 4.27
+    },
+    {
+     "w": "lettre",
+     "t": 4.59
+    },
+    {
+     "w": "en",
+     "t": 4.85
+    },
+    {
+     "w": "moins.",
+     "t": 4.93
+    }
+   ]
+  },
+  {
+   "id": "02-sotralu",
+   "who": "narrateur",
+   "text": "Le vrai fournisseur s'appelle SOTRALUX. Elle en a créé un faux : SOTRALU. Même adresse, même logo. Sauf le numéro de compte : celui-là, c'était le sien.",
+   "start": 5.51,
+   "dur": 6.29,
+   "words": [
+    {
+     "w": "Le",
+     "t": 5.51
+    },
+    {
+     "w": "vrai",
+     "t": 5.63
+    },
+    {
+     "w": "fournisseur",
+     "t": 5.77
+    },
+    {
+     "w": "s'appelle",
+     "t": 6.13
+    },
+    {
+     "w": "SOTRALUX.",
+     "t": 6.49
+    },
+    {
+     "w": "Elle",
+     "t": 7.25
+    },
+    {
+     "w": "en",
+     "t": 7.33
+    },
+    {
+     "w": "a",
+     "t": 7.41
+    },
+    {
+     "w": "créé",
+     "t": 7.51
+    },
+    {
+     "w": "un",
+     "t": 7.71
+    },
+    {
+     "w": "faux :",
+     "t": 7.77
+    },
+    {
+     "w": "SOTRALU.",
+     "t": 8.19
+    },
+    {
+     "w": "Même",
+     "t": 8.61
+    },
+    {
+     "w": "adresse,",
+     "t": 8.75
+    },
+    {
+     "w": "même",
+     "t": 9.35
+    },
+    {
+     "w": "logo.",
+     "t": 9.43
+    },
+    {
+     "w": "Sauf",
+     "t": 9.83
+    },
+    {
+     "w": "le",
+     "t": 9.99
+    },
+    {
+     "w": "numéro",
+     "t": 10.11
+    },
+    {
+     "w": "de",
+     "t": 10.27
+    },
+    {
+     "w": "compte :",
+     "t": 10.37
+    },
+    {
+     "w": "celui-là,",
+     "t": 10.71
+    },
+    {
+     "w": "c'était",
+     "t": 11.05
+    },
+    {
+     "w": "le",
+     "t": 11.39
+    },
+    {
+     "w": "sien.",
+     "t": 11.49
+    }
+   ]
+  },
+  {
+   "id": "03-brigitte",
+   "who": "narrateur",
+   "text": "Elle s'appelle Brigitte. Cinquante-six ans. Vingt-deux ans dans la même boîte. Aujourd'hui, elle risque sept ans de prison.",
+   "start": 12.05,
+   "dur": 4.79,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 12.05
+    },
+    {
+     "w": "s'appelle",
+     "t": 12.22
+    },
+    {
+     "w": "Brigitte.",
+     "t": 12.39
+    },
+    {
+     "w": "Cinquante-six",
+     "t": 12.9
+    },
+    {
+     "w": "ans.",
+     "t": 13.41
+    },
+    {
+     "w": "Vingt-deux",
+     "t": 13.71
+    },
+    {
+     "w": "ans",
+     "t": 14.01
+    },
+    {
+     "w": "dans",
+     "t": 14.25
+    },
+    {
+     "w": "la",
+     "t": 14.33
+    },
+    {
+     "w": "même",
+     "t": 14.41
+    },
+    {
+     "w": "boîte.",
+     "t": 14.53
+    },
+    {
+     "w": "Aujourd'hui,",
+     "t": 15.06
+    },
+    {
+     "w": "elle",
+     "t": 15.59
+    },
+    {
+     "w": "risque",
+     "t": 15.65
+    },
+    {
+     "w": "sept",
+     "t": 15.93
+    },
+    {
+     "w": "ans",
+     "t": 16.21
+    },
+    {
+     "w": "de",
+     "t": 16.33
+    },
+    {
+     "w": "prison.",
+     "t": 16.41
+    }
+   ]
+  },
+  {
+   "id": "04-virements",
+   "who": "procureur",
+   "text": "Pendant quatre ans, elle a envoyé l'argent de l'entreprise à une société qui n'existe pas. Cent quarante-sept virements. Elle les a signés un par un.",
+   "start": 17.09,
+   "dur": 6.07,
+   "words": [
+    {
+     "w": "Pendant",
+     "t": 17.09
+    },
+    {
+     "w": "quatre",
+     "t": 17.32
+    },
+    {
+     "w": "ans,",
+     "t": 17.5
+    },
+    {
+     "w": "elle",
+     "t": 17.88
+    },
+    {
+     "w": "a",
+     "t": 17.94
+    },
+    {
+     "w": "envoyé",
+     "t": 18.02
+    },
+    {
+     "w": "l'argent",
+     "t": 18.29
+    },
+    {
+     "w": "de",
+     "t": 18.56
+    },
+    {
+     "w": "l'entreprise",
+     "t": 18.84
+    },
+    {
+     "w": "à",
+     "t": 19.12
+    },
+    {
+     "w": "une",
+     "t": 19.28
+    },
+    {
+     "w": "société",
+     "t": 19.4
+    },
+    {
+     "w": "qui",
+     "t": 19.68
+    },
+    {
+     "w": "n'existe",
+     "t": 20.02
+    },
+    {
+     "w": "pas.",
+     "t": 20.36
+    },
+    {
+     "w": "Cent",
+     "t": 20.713
+    },
+    {
+     "w": "quarante-sept",
+     "t": 21.067
+    },
+    {
+     "w": "virements.",
+     "t": 21.42
+    },
+    {
+     "w": "Elle",
+     "t": 21.88
+    },
+    {
+     "w": "les",
+     "t": 21.96
+    },
+    {
+     "w": "a",
+     "t": 22.08
+    },
+    {
+     "w": "signés",
+     "t": 22.2
+    },
+    {
+     "w": "un",
+     "t": 22.52
+    },
+    {
+     "w": "par",
+     "t": 22.7
+    },
+    {
+     "w": "un.",
+     "t": 22.86
+    }
+   ]
+  },
+  {
+   "id": "05-compte",
+   "who": "avocate",
+   "text": "Trois millions sont passés entre ses mains. Vous savez ce qu'il y avait sur son compte le jour de l'arrestation ? Quatre cent douze euros.",
+   "start": 23.41,
+   "dur": 4.69,
+   "words": [
+    {
+     "w": "Trois",
+     "t": 23.5
+    },
+    {
+     "w": "millions",
+     "t": 23.59
+    },
+    {
+     "w": "sont",
+     "t": 23.83
+    },
+    {
+     "w": "passés",
+     "t": 24.07
+    },
+    {
+     "w": "entre",
+     "t": 24.41
+    },
+    {
+     "w": "ses",
+     "t": 24.51
+    },
+    {
+     "w": "mains.",
+     "t": 24.73
+    },
+    {
+     "w": "Vous",
+     "t": 25.05
+    },
+    {
+     "w": "savez",
+     "t": 25.13
+    },
+    {
+     "w": "ce",
+     "t": 25.31
+    },
+    {
+     "w": "qu'il",
+     "t": 25.43
+    },
+    {
+     "w": "y",
+     "t": 25.55
+    },
+    {
+     "w": "avait",
+     "t": 25.63
+    },
+    {
+     "w": "sur",
+     "t": 25.75
+    },
+    {
+     "w": "son",
+     "t": 25.87
+    },
+    {
+     "w": "compte",
+     "t": 26.01
+    },
+    {
+     "w": "le",
+     "t": 26.23
+    },
+    {
+     "w": "jour",
+     "t": 26.35
+    },
+    {
+     "w": "de",
+     "t": 26.49
+    },
+    {
+     "w": "l'arrestation ?",
+     "t": 26.726
+    },
+    {
+     "w": "Quatre",
+     "t": 26.962
+    },
+    {
+     "w": "cent",
+     "t": 27.198
+    },
+    {
+     "w": "douze",
+     "t": 27.434
+    },
+    {
+     "w": "euros.",
+     "t": 27.67
+    }
+   ]
+  },
+  {
+   "id": "06-kaddour",
+   "who": "procureur",
+   "text": "Dix-huit personnes licenciées. Monsieur Kaddour était dans cette entreprise depuis trente et un ans. Il n'a rien retrouvé depuis.",
+   "start": 28.35,
+   "dur": 5.3,
+   "words": [
+    {
+     "w": "Dix-huit",
+     "t": 28.51
+    },
+    {
+     "w": "personnes",
+     "t": 28.67
+    },
+    {
+     "w": "licenciées.",
+     "t": 29.03
+    },
+    {
+     "w": "Monsieur",
+     "t": 29.45
+    },
+    {
+     "w": "Kaddour",
+     "t": 29.87
+    },
+    {
+     "w": "était",
+     "t": 30.29
+    },
+    {
+     "w": "dans",
+     "t": 30.53
+    },
+    {
+     "w": "cette",
+     "t": 30.69
+    },
+    {
+     "w": "entreprise",
+     "t": 30.83
+    },
+    {
+     "w": "depuis",
+     "t": 31.29
+    },
+    {
+     "w": "trente",
+     "t": 31.425
+    },
+    {
+     "w": "et",
+     "t": 31.56
+    },
+    {
+     "w": "un",
+     "t": 31.695
+    },
+    {
+     "w": "ans.",
+     "t": 31.83
+    },
+    {
+     "w": "Il",
+     "t": 32.33
+    },
+    {
+     "w": "n'a",
+     "t": 32.45
+    },
+    {
+     "w": "rien",
+     "t": 32.57
+    },
+    {
+     "w": "retrouvé",
+     "t": 32.79
+    },
+    {
+     "w": "depuis.",
+     "t": 33.21
+    }
+   ]
+  },
+  {
+   "id": "07-etranger",
+   "who": "avocate",
+   "text": "L'argent est parti à l'étranger, chez un homme qu'elle n'a jamais rencontré. Quatre ans à s'écrire tous les jours. Elle ne sait même pas à quoi il ressemble.",
+   "start": 33.9,
+   "dur": 5.49,
+   "words": [
+    {
+     "w": "L'argent",
+     "t": 34.05
+    },
+    {
+     "w": "est",
+     "t": 34.2
+    },
+    {
+     "w": "parti",
+     "t": 34.32
+    },
+    {
+     "w": "à",
+     "t": 34.5
+    },
+    {
+     "w": "l'étranger,",
+     "t": 34.83
+    },
+    {
+     "w": "chez",
+     "t": 35.16
+    },
+    {
+     "w": "un",
+     "t": 35.26
+    },
+    {
+     "w": "homme",
+     "t": 35.42
+    },
+    {
+     "w": "qu'elle",
+     "t": 35.567
+    },
+    {
+     "w": "n'a",
+     "t": 35.713
+    },
+    {
+     "w": "jamais",
+     "t": 35.86
+    },
+    {
+     "w": "rencontré.",
+     "t": 36.04
+    },
+    {
+     "w": "Quatre",
+     "t": 36.4
+    },
+    {
+     "w": "ans",
+     "t": 36.76
+    },
+    {
+     "w": "à",
+     "t": 36.96
+    },
+    {
+     "w": "s'écrire",
+     "t": 37.14
+    },
+    {
+     "w": "tous",
+     "t": 37.32
+    },
+    {
+     "w": "les",
+     "t": 37.54
+    },
+    {
+     "w": "jours.",
+     "t": 37.68
+    },
+    {
+     "w": "Elle",
+     "t": 37.96
+    },
+    {
+     "w": "ne",
+     "t": 38.04
+    },
+    {
+     "w": "sait",
+     "t": 38.14
+    },
+    {
+     "w": "même",
+     "t": 38.28
+    },
+    {
+     "w": "pas",
+     "t": 38.44
+    },
+    {
+     "w": "à",
+     "t": 38.64
+    },
+    {
+     "w": "quoi",
+     "t": 38.74
+    },
+    {
+     "w": "il",
+     "t": 38.8
+    },
+    {
+     "w": "ressemble.",
+     "t": 38.88
+    }
+   ]
+  },
+  {
+   "id": "08-fille",
+   "who": "procureur",
+   "text": "Sa fille l'avait prévenue. Par message, en deux mille vingt et un : maman, c'est une arnaque. Elle a continué deux ans. Un million neuf cent mille euros après ça.",
+   "start": 39.64,
+   "dur": 6.15,
+   "words": [
+    {
+     "w": "Sa",
+     "t": 39.64
+    },
+    {
+     "w": "fille",
+     "t": 39.78
+    },
+    {
+     "w": "l'avait",
+     "t": 40.033
+    },
+    {
+     "w": "prévenue.",
+     "t": 40.287
+    },
+    {
+     "w": "Par",
+     "t": 40.54
+    },
+    {
+     "w": "message,",
+     "t": 40.66
+    },
+    {
+     "w": "en",
+     "t": 41.04
+    },
+    {
+     "w": "deux",
+     "t": 41.207
+    },
+    {
+     "w": "mille",
+     "t": 41.373
+    },
+    {
+     "w": "vingt",
+     "t": 41.54
+    },
+    {
+     "w": "et",
+     "t": 41.707
+    },
+    {
+     "w": "un :",
+     "t": 41.873
+    },
+    {
+     "w": "maman,",
+     "t": 42.04
+    },
+    {
+     "w": "c'est",
+     "t": 42.29
+    },
+    {
+     "w": "une",
+     "t": 42.54
+    },
+    {
+     "w": "arnaque.",
+     "t": 42.68
+    },
+    {
+     "w": "Elle",
+     "t": 43.22
+    },
+    {
+     "w": "a",
+     "t": 43.24
+    },
+    {
+     "w": "continué",
+     "t": 43.32
+    },
+    {
+     "w": "deux",
+     "t": 43.72
+    },
+    {
+     "w": "ans.",
+     "t": 43.9
+    },
+    {
+     "w": "Un",
+     "t": 44.2
+    },
+    {
+     "w": "million",
+     "t": 44.3
+    },
+    {
+     "w": "neuf",
+     "t": 44.495
+    },
+    {
+     "w": "cent",
+     "t": 44.69
+    },
+    {
+     "w": "mille",
+     "t": 44.885
+    },
+    {
+     "w": "euros",
+     "t": 45.08
+    },
+    {
+     "w": "après",
+     "t": 45.26
+    },
+    {
+     "w": "ça.",
+     "t": 45.44
+    }
+   ]
+  },
+  {
+   "id": "09-rembourse",
+   "who": "avocate",
+   "text": "Oui, elle a continué. Parce qu'à chaque fois il disait : encore un virement et je te rembourse tout. Alors elle en faisait un de plus. S'arrêter, ça voulait dire qu'elle avait tout perdu pour rien.",
+   "start": 46.04,
+   "dur": 6.64,
+   "words": [
+    {
+     "w": "Oui,",
+     "t": 46.04
+    },
+    {
+     "w": "elle",
+     "t": 46.42
+    },
+    {
+     "w": "a",
+     "t": 46.5
+    },
+    {
+     "w": "continué.",
+     "t": 46.54
+    },
+    {
+     "w": "Parce",
+     "t": 47.02
+    },
+    {
+     "w": "qu'à",
+     "t": 47.14
+    },
+    {
+     "w": "chaque",
+     "t": 47.26
+    },
+    {
+     "w": "fois",
+     "t": 47.36
+    },
+    {
+     "w": "il",
+     "t": 47.6
+    },
+    {
+     "w": "disait :",
+     "t": 47.68
+    },
+    {
+     "w": "encore",
+     "t": 48.1
+    },
+    {
+     "w": "un",
+     "t": 48.32
+    },
+    {
+     "w": "virement",
+     "t": 48.44
+    },
+    {
+     "w": "et",
+     "t": 48.66
+    },
+    {
+     "w": "je",
+     "t": 48.86
+    },
+    {
+     "w": "te",
+     "t": 48.94
+    },
+    {
+     "w": "rembourse",
+     "t": 48.98
+    },
+    {
+     "w": "tout.",
+     "t": 49.24
+    },
+    {
+     "w": "Alors",
+     "t": 49.46
+    },
+    {
+     "w": "elle",
+     "t": 49.74
+    },
+    {
+     "w": "en",
+     "t": 49.82
+    },
+    {
+     "w": "faisait",
+     "t": 49.86
+    },
+    {
+     "w": "un",
+     "t": 50.0
+    },
+    {
+     "w": "de",
+     "t": 50.12
+    },
+    {
+     "w": "plus.",
+     "t": 50.16
+    },
+    {
+     "w": "S'arrêter,",
+     "t": 50.6
+    },
+    {
+     "w": "ça",
+     "t": 51.04
+    },
+    {
+     "w": "voulait",
+     "t": 51.18
+    },
+    {
+     "w": "dire",
+     "t": 51.36
+    },
+    {
+     "w": "qu'elle",
+     "t": 51.5
+    },
+    {
+     "w": "avait",
+     "t": 51.64
+    },
+    {
+     "w": "tout",
+     "t": 51.78
+    },
+    {
+     "w": "perdu",
+     "t": 51.96
+    },
+    {
+     "w": "pour",
+     "t": 52.14
+    },
+    {
+     "w": "rien.",
+     "t": 52.36
+    }
+   ]
+  },
+  {
+   "id": "10-paie",
+   "who": "procureur",
+   "text": "Elle connaissait ces gens. Elle faisait leurs fiches de paie. Le mois où monsieur Kaddour a reçu la dernière, elle a viré trois cent mille euros.",
+   "start": 52.93,
+   "dur": 5.25,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 53.117
+    },
+    {
+     "w": "connaissait",
+     "t": 53.303
+    },
+    {
+     "w": "ces",
+     "t": 53.49
+    },
+    {
+     "w": "gens.",
+     "t": 53.55
+    },
+    {
+     "w": "Elle",
+     "t": 53.77
+    },
+    {
+     "w": "faisait",
+     "t": 53.99
+    },
+    {
+     "w": "leurs",
+     "t": 54.21
+    },
+    {
+     "w": "fiches",
+     "t": 54.31
+    },
+    {
+     "w": "de",
+     "t": 54.53
+    },
+    {
+     "w": "paie.",
+     "t": 54.73
+    },
+    {
+     "w": "Le",
+     "t": 54.93
+    },
+    {
+     "w": "mois",
+     "t": 54.97
+    },
+    {
+     "w": "où",
+     "t": 55.15
+    },
+    {
+     "w": "monsieur",
+     "t": 55.363
+    },
+    {
+     "w": "Kaddour",
+     "t": 55.577
+    },
+    {
+     "w": "a",
+     "t": 55.79
+    },
+    {
+     "w": "reçu",
+     "t": 55.89
+    },
+    {
+     "w": "la",
+     "t": 56.15
+    },
+    {
+     "w": "dernière,",
+     "t": 56.23
+    },
+    {
+     "w": "elle",
+     "t": 56.73
+    },
+    {
+     "w": "a",
+     "t": 56.81
+    },
+    {
+     "w": "viré",
+     "t": 56.89
+    },
+    {
+     "w": "trois",
+     "t": 57.115
+    },
+    {
+     "w": "cent",
+     "t": 57.34
+    },
+    {
+     "w": "mille",
+     "t": 57.565
+    },
+    {
+     "w": "euros.",
+     "t": 57.79
+    }
+   ]
+  },
+  {
+   "id": "11-credit",
+   "who": "avocate",
+   "text": "Elle y a mis son argent à elle aussi. L'appartement de sa mère, vendu. Quatre-vingt-dix mille euros de crédit. Elle n'a plus rien non plus.",
+   "start": 58.43,
+   "dur": 4.78,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 58.43
+    },
+    {
+     "w": "y",
+     "t": 58.57
+    },
+    {
+     "w": "a",
+     "t": 58.65
+    },
+    {
+     "w": "mis",
+     "t": 58.69
+    },
+    {
+     "w": "son",
+     "t": 58.75
+    },
+    {
+     "w": "argent",
+     "t": 58.87
+    },
+    {
+     "w": "à",
+     "t": 59.05
+    },
+    {
+     "w": "elle",
+     "t": 59.23
+    },
+    {
+     "w": "aussi.",
+     "t": 59.35
+    },
+    {
+     "w": "L'appartement",
+     "t": 59.73
+    },
+    {
+     "w": "de",
+     "t": 60.11
+    },
+    {
+     "w": "sa",
+     "t": 60.17
+    },
+    {
+     "w": "mère,",
+     "t": 60.31
+    },
+    {
+     "w": "vendu.",
+     "t": 60.69
+    },
+    {
+     "w": "Quatre-vingt-dix",
+     "t": 61.01
+    },
+    {
+     "w": "mille",
+     "t": 61.33
+    },
+    {
+     "w": "euros",
+     "t": 61.65
+    },
+    {
+     "w": "de",
+     "t": 61.77
+    },
+    {
+     "w": "crédit.",
+     "t": 61.89
+    },
+    {
+     "w": "Elle",
+     "t": 62.29
+    },
+    {
+     "w": "n'a",
+     "t": 62.39
+    },
+    {
+     "w": "plus",
+     "t": 62.49
+    },
+    {
+     "w": "rien",
+     "t": 62.61
+    },
+    {
+     "w": "non",
+     "t": 62.77
+    },
+    {
+     "w": "plus.",
+     "t": 62.85
+    }
+   ]
+  },
+  {
+   "id": "12-requiers",
+   "who": "procureur",
+   "text": "Trois millions cent mille euros. Cent quarante-sept virements. Dix-huit personnes à la porte. Je requiers sept ans.",
+   "start": 63.46,
+   "dur": 4.14,
+   "words": [
+    {
+     "w": "Trois",
+     "t": 63.55
+    },
+    {
+     "w": "millions",
+     "t": 63.64
+    },
+    {
+     "w": "cent",
+     "t": 63.853
+    },
+    {
+     "w": "mille",
+     "t": 64.067
+    },
+    {
+     "w": "euros.",
+     "t": 64.28
+    },
+    {
+     "w": "Cent",
+     "t": 64.573
+    },
+    {
+     "w": "quarante-sept",
+     "t": 64.867
+    },
+    {
+     "w": "virements.",
+     "t": 65.16
+    },
+    {
+     "w": "Dix-huit",
+     "t": 65.49
+    },
+    {
+     "w": "personnes",
+     "t": 65.82
+    },
+    {
+     "w": "à",
+     "t": 66.14
+    },
+    {
+     "w": "la",
+     "t": 66.26
+    },
+    {
+     "w": "porte.",
+     "t": 66.32
+    },
+    {
+     "w": "Je",
+     "t": 66.68
+    },
+    {
+     "w": "requiers",
+     "t": 66.9
+    },
+    {
+     "w": "sept",
+     "t": 67.12
+    },
+    {
+     "w": "ans.",
+     "t": 67.34
+    }
+   ]
+  },
+  {
+   "id": "13-centime",
+   "who": "avocate",
+   "text": "Sept ans de prison. Et pas un centime sur son compte.",
+   "start": 67.85,
+   "dur": 2.54,
+   "words": [
+    {
+     "w": "Sept",
+     "t": 67.99
+    },
+    {
+     "w": "ans",
+     "t": 68.13
+    },
+    {
+     "w": "de",
+     "t": 68.27
+    },
+    {
+     "w": "prison.",
+     "t": 68.35
+    },
+    {
+     "w": "Et",
+     "t": 68.79
+    },
+    {
+     "w": "pas",
+     "t": 68.87
+    },
+    {
+     "w": "un",
+     "t": 69.05
+    },
+    {
+     "w": "centime",
+     "t": 69.23
+    },
+    {
+     "w": "sur",
+     "t": 69.69
+    },
+    {
+     "w": "son",
+     "t": 69.83
+    },
+    {
+     "w": "compte.",
+     "t": 69.97
+    }
+   ]
+  },
+  {
+   "id": "14-jury",
+   "who": "narrateur",
+   "text": "Tu es le juré. Coupable… ou non coupable ? Le vrai verdict tombe demain, vingt heures.",
+   "start": 70.64,
+   "dur": 3.748,
+   "words": [
+    {
+     "w": "Tu",
+     "t": 70.64
+    },
+    {
+     "w": "es",
+     "t": 70.76
+    },
+    {
+     "w": "le",
+     "t": 70.84
+    },
+    {
+     "w": "juré.",
+     "t": 70.88
+    },
+    {
+     "w": "Coupable…",
+     "t": 71.3
+    },
+    {
+     "w": "ou",
+     "t": 71.6
+    },
+    {
+     "w": "non",
+     "t": 71.96
+    },
+    {
+     "w": "coupable ?",
+     "t": 72.16
+    },
+    {
+     "w": "Le",
+     "t": 72.72
+    },
+    {
+     "w": "vrai",
+     "t": 72.78
+    },
+    {
+     "w": "verdict",
+     "t": 72.92
+    },
+    {
+     "w": "tombe",
+     "t": 73.14
+    },
+    {
+     "w": "demain,",
+     "t": 73.52
+    },
+    {
+     "w": "vingt",
+     "t": 73.809
+    },
+    {
+     "w": "heures.",
+     "t": 74.098
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+  "_doc": "« Le sac du vendredi » : une cuisinière de cantine donne des repas aux enfants qui ne mangent pas le week-end ; sa collègue est renvoyée à sa place.",
+  "voices": {
+    "narrateur": "aQROLel5sQbj1vuIVi6B",
+    "procureur": "5l4ttmr4SKNgi0HnOelT",
+    "avocate": "ozVFcYMzEYF561D1IKA0"
+  },
+  "lines": [
+    {
+      "id": "01-cartable",
+      "who": "narrateur",
+      "text": "Dans une école, chaque vendredi, une cuisinière glissait un repas dans le cartable de quatre enfants. Chez eux, du vendredi au lundi, il n'y avait rien à manger."
+    },
+    {
+      "id": "02-stocks",
+      "who": "narrateur",
+      "text": "Sur le cahier des stocks, elle écrivait : « périmé, jeté ». En un an : deux mille quatre cents barquettes."
+    },
+    {
+      "id": "03-fatou",
+      "who": "narrateur",
+      "text": "Elle s'appelle Fatou. Quarante-sept ans. Cuisinière à la cantine depuis vingt et un ans. Jugée pour vol, elle risque trois ans de prison."
+    },
+    {
+      "id": "04-mairie",
+      "who": "procureur",
+      "text": "Deux mille quatre cents barquettes. Sept mille huit cents euros, payés par la mairie. Donc par toutes les familles de l'école."
+    },
+    {
+      "id": "05-carnet",
+      "who": "avocate",
+      "text": "Le lundi, la maîtresse les voyait arriver. Enzo, sept ans, reprenait trois fois de la soupe. Elle l'a noté dans son carnet, le quatorze octobre."
+    },
+    {
+      "id": "06-sabrina",
+      "who": "procureur",
+      "text": "En mars, la mairie compte les stocks. Il en manque. On accuse sa collègue, Sabrina, vingt-six ans. Elle est renvoyée."
+    },
+    {
+      "id": "07-aveu",
+      "who": "avocate",
+      "text": "Renvoyée ? Et qui est allée tout avouer au maire, par écrit ? Fatou."
+    },
+    {
+      "id": "08-dixneuf",
+      "who": "procureur",
+      "text": "Dix-neuf jours après. Dix-neuf jours où Sabrina cherchait du travail avec « faute grave » sur son dossier."
+    },
+    {
+      "id": "09-signalements",
+      "who": "avocate",
+      "text": "Ces enfants, quelqu'un d'autre les aidait ? Elle a fait deux signalements à l'assistante sociale. Réponse : « dossier en attente »."
+    },
+    {
+      "id": "10-reserve",
+      "who": "procureur",
+      "text": "Alors on attend, et on alerte encore. On ne se sert pas dans la réserve."
+    },
+    {
+      "id": "11-rembourse",
+      "who": "avocate",
+      "text": "La réserve ? Elle rembourse la mairie. Cent euros par mois, sur un salaire de mille quatre cents."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "Une collègue renvoyée à sa place. Dix-neuf jours de silence. Je requiers un an avec sursis."
+    },
+    {
+      "id": "13-weekend",
+      "who": "avocate",
+      "text": "Un an avec sursis… pour quatre enfants qui ont mangé tous les week-ends."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "Tu es le juré. Coupable… ou non coupable ? Écris ton verdict en commentaire, et abonne-toi : le verdict tombe demain."
+    }
+  ]
+}

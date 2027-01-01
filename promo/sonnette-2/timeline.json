@@ -1,0 +1,1065 @@
+{
+ "_doc": "Généré par voix.py : ne pas modifier à la main.",
+ "duration": 64.31,
+ "lines": [
+  {
+   "id": "01-dort",
+   "who": "narrateur",
+   "text": "Ce petit garçon ne dort pas. Et sa grande sœur est la seule à l'avoir compris.",
+   "start": 0.25,
+   "dur": 3.34,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 0.25
+    },
+    {
+     "w": "petit",
+     "t": 0.39
+    },
+    {
+     "w": "garçon",
+     "t": 0.59
+    },
+    {
+     "w": "ne",
+     "t": 0.93
+    },
+    {
+     "w": "dort",
+     "t": 1.05
+    },
+    {
+     "w": "pas.",
+     "t": 1.17
+    },
+    {
+     "w": "Et",
+     "t": 1.63
+    },
+    {
+     "w": "sa",
+     "t": 1.69
+    },
+    {
+     "w": "grande",
+     "t": 1.79
+    },
+    {
+     "w": "sœur",
+     "t": 2.06
+    },
+    {
+     "w": "est",
+     "t": 2.33
+    },
+    {
+     "w": "la",
+     "t": 2.45
+    },
+    {
+     "w": "seule",
+     "t": 2.55
+    },
+    {
+     "w": "à",
+     "t": 2.79
+    },
+    {
+     "w": "l'avoir",
+     "t": 2.94
+    },
+    {
+     "w": "compris.",
+     "t": 3.09
+    }
+   ]
+  },
+  {
+   "id": "02-hier",
+   "who": "narrateur",
+   "text": "Hier, Nina a sonné trois fois dans le car. Ça voulait dire : j'ai peur. Gaëlle, la conductrice, ne l'a pas rendue à son père. Elle l'a emmenée à l'hôpital.",
+   "start": 3.84,
+   "dur": 7.21,
+   "words": [
+    {
+     "w": "Hier,",
+     "t": 3.84
+    },
+    {
+     "w": "Nina",
+     "t": 4.34
+    },
+    {
+     "w": "a",
+     "t": 4.62
+    },
+    {
+     "w": "sonné",
+     "t": 4.76
+    },
+    {
+     "w": "trois",
+     "t": 5.04
+    },
+    {
+     "w": "fois",
+     "t": 5.26
+    },
+    {
+     "w": "dans",
+     "t": 5.48
+    },
+    {
+     "w": "le",
+     "t": 5.62
+    },
+    {
+     "w": "car.",
+     "t": 5.7
+    },
+    {
+     "w": "Ça",
+     "t": 6.12
+    },
+    {
+     "w": "voulait",
+     "t": 6.22
+    },
+    {
+     "w": "dire :",
+     "t": 6.44
+    },
+    {
+     "w": "j'ai",
+     "t": 6.75
+    },
+    {
+     "w": "peur.",
+     "t": 7.06
+    },
+    {
+     "w": "Gaëlle,",
+     "t": 7.54
+    },
+    {
+     "w": "la",
+     "t": 8.02
+    },
+    {
+     "w": "conductrice,",
+     "t": 8.12
+    },
+    {
+     "w": "ne",
+     "t": 8.84
+    },
+    {
+     "w": "l'a",
+     "t": 8.93
+    },
+    {
+     "w": "pas",
+     "t": 9.02
+    },
+    {
+     "w": "rendue",
+     "t": 9.16
+    },
+    {
+     "w": "à",
+     "t": 9.42
+    },
+    {
+     "w": "son",
+     "t": 9.5
+    },
+    {
+     "w": "père.",
+     "t": 9.6
+    },
+    {
+     "w": "Elle",
+     "t": 10.0
+    },
+    {
+     "w": "l'a",
+     "t": 10.067
+    },
+    {
+     "w": "emmenée",
+     "t": 10.133
+    },
+    {
+     "w": "à",
+     "t": 10.2
+    },
+    {
+     "w": "l'hôpital.",
+     "t": 10.698
+    }
+   ]
+  },
+  {
+   "id": "03-poison",
+   "who": "narrateur",
+   "text": "Là-bas, les médecins sont formels : Nina est empoisonnée. La police fonce chez elle. Son petit frère Malo respire à peine. Et le père est arrêté.",
+   "start": 11.3,
+   "dur": 7.168,
+   "words": [
+    {
+     "w": "Là-bas,",
+     "t": 11.44
+    },
+    {
+     "w": "les",
+     "t": 11.83
+    },
+    {
+     "w": "médecins",
+     "t": 11.93
+    },
+    {
+     "w": "sont",
+     "t": 12.25
+    },
+    {
+     "w": "formels :",
+     "t": 12.39
+    },
+    {
+     "w": "Nina",
+     "t": 13.01
+    },
+    {
+     "w": "est",
+     "t": 13.21
+    },
+    {
+     "w": "empoisonnée.",
+     "t": 13.55
+    },
+    {
+     "w": "La",
+     "t": 14.25
+    },
+    {
+     "w": "police",
+     "t": 14.33
+    },
+    {
+     "w": "fonce",
+     "t": 14.55
+    },
+    {
+     "w": "chez",
+     "t": 14.93
+    },
+    {
+     "w": "elle.",
+     "t": 15.07
+    },
+    {
+     "w": "Son",
+     "t": 15.49
+    },
+    {
+     "w": "petit",
+     "t": 15.57
+    },
+    {
+     "w": "frère",
+     "t": 15.75
+    },
+    {
+     "w": "Malo",
+     "t": 16.03
+    },
+    {
+     "w": "respire",
+     "t": 16.29
+    },
+    {
+     "w": "à",
+     "t": 16.71
+    },
+    {
+     "w": "peine.",
+     "t": 16.83
+    },
+    {
+     "w": "Et",
+     "t": 17.25
+    },
+    {
+     "w": "le",
+     "t": 17.29
+    },
+    {
+     "w": "père",
+     "t": 17.39
+    },
+    {
+     "w": "est",
+     "t": 17.63
+    },
+    {
+     "w": "arrêté.",
+     "t": 17.91
+    }
+   ]
+  },
+  {
+   "id": "04-toit",
+   "who": "avocate",
+   "text": "Voilà ce que Gaëlle a arrêté. Deux enfants empoisonnés, sous le même toit. Une nuit de plus, et ils étaient morts !",
+   "start": 18.718,
+   "dur": 5.28,
+   "words": [
+    {
+     "w": "Voilà",
+     "t": 18.718
+    },
+    {
+     "w": "ce",
+     "t": 18.918
+    },
+    {
+     "w": "que",
+     "t": 19.098
+    },
+    {
+     "w": "Gaëlle",
+     "t": 19.198
+    },
+    {
+     "w": "a",
+     "t": 19.458
+    },
+    {
+     "w": "arrêté.",
+     "t": 19.518
+    },
+    {
+     "w": "Deux",
+     "t": 20.118
+    },
+    {
+     "w": "enfants",
+     "t": 20.318
+    },
+    {
+     "w": "empoisonnés,",
+     "t": 20.578
+    },
+    {
+     "w": "sous",
+     "t": 21.278
+    },
+    {
+     "w": "le",
+     "t": 21.518
+    },
+    {
+     "w": "même",
+     "t": 21.618
+    },
+    {
+     "w": "toit.",
+     "t": 21.758
+    },
+    {
+     "w": "Une",
+     "t": 22.238
+    },
+    {
+     "w": "nuit",
+     "t": 22.338
+    },
+    {
+     "w": "de",
+     "t": 22.498
+    },
+    {
+     "w": "plus,",
+     "t": 22.598
+    },
+    {
+     "w": "et",
+     "t": 22.858
+    },
+    {
+     "w": "ils",
+     "t": 23.158
+    },
+    {
+     "w": "étaient",
+     "t": 23.258
+    },
+    {
+     "w": "morts !",
+     "t": 23.438
+    }
+   ]
+  },
+  {
+   "id": "05-message",
+   "who": "procureur",
+   "text": "Elle a fait autre chose. Elle a envoyé un message à tous les parents du car : le père de Nina empoisonne ses enfants.",
+   "start": 24.248,
+   "dur": 5.32,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 24.248
+    },
+    {
+     "w": "a",
+     "t": 24.388
+    },
+    {
+     "w": "fait",
+     "t": 24.488
+    },
+    {
+     "w": "autre",
+     "t": 24.588
+    },
+    {
+     "w": "chose.",
+     "t": 24.728
+    },
+    {
+     "w": "Elle",
+     "t": 25.328
+    },
+    {
+     "w": "a",
+     "t": 25.428
+    },
+    {
+     "w": "envoyé",
+     "t": 25.508
+    },
+    {
+     "w": "un",
+     "t": 25.808
+    },
+    {
+     "w": "message",
+     "t": 25.868
+    },
+    {
+     "w": "à",
+     "t": 26.228
+    },
+    {
+     "w": "tous",
+     "t": 26.428
+    },
+    {
+     "w": "les",
+     "t": 26.608
+    },
+    {
+     "w": "parents",
+     "t": 26.728
+    },
+    {
+     "w": "du",
+     "t": 26.888
+    },
+    {
+     "w": "car :",
+     "t": 27.028
+    },
+    {
+     "w": "le",
+     "t": 27.568
+    },
+    {
+     "w": "père",
+     "t": 27.608
+    },
+    {
+     "w": "de",
+     "t": 27.868
+    },
+    {
+     "w": "Nina",
+     "t": 27.988
+    },
+    {
+     "w": "empoisonne",
+     "t": 28.228
+    },
+    {
+     "w": "ses",
+     "t": 28.988
+    },
+    {
+     "w": "enfants.",
+     "t": 29.088
+    }
+   ]
+  },
+  {
+   "id": "06-croire",
+   "who": "avocate",
+   "text": "Elle voulait protéger les autres. Et tout le monde l'a cru. Même la police !",
+   "start": 29.818,
+   "dur": 3.19,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 29.818
+    },
+    {
+     "w": "voulait",
+     "t": 29.938
+    },
+    {
+     "w": "protéger",
+     "t": 30.138
+    },
+    {
+     "w": "les",
+     "t": 30.538
+    },
+    {
+     "w": "autres.",
+     "t": 30.678
+    },
+    {
+     "w": "Et",
+     "t": 31.098
+    },
+    {
+     "w": "tout",
+     "t": 31.178
+    },
+    {
+     "w": "le",
+     "t": 31.358
+    },
+    {
+     "w": "monde",
+     "t": 31.438
+    },
+    {
+     "w": "l'a",
+     "t": 31.568
+    },
+    {
+     "w": "cru.",
+     "t": 31.698
+    },
+    {
+     "w": "Même",
+     "t": 32.158
+    },
+    {
+     "w": "la",
+     "t": 32.318
+    },
+    {
+     "w": "police !",
+     "t": 32.458
+    }
+   ]
+  },
+  {
+   "id": "07-oeil",
+   "who": "procureur",
+   "text": "À sa sortie du commissariat, trois hommes attendaient ce père. Ils l'ont frappé. Il a perdu un œil.",
+   "start": 33.258,
+   "dur": 4.311,
+   "words": [
+    {
+     "w": "À",
+     "t": 33.258
+    },
+    {
+     "w": "sa",
+     "t": 33.338
+    },
+    {
+     "w": "sortie",
+     "t": 33.418
+    },
+    {
+     "w": "du",
+     "t": 33.678
+    },
+    {
+     "w": "commissariat,",
+     "t": 33.798
+    },
+    {
+     "w": "trois",
+     "t": 34.598
+    },
+    {
+     "w": "hommes",
+     "t": 34.778
+    },
+    {
+     "w": "attendaient",
+     "t": 35.018
+    },
+    {
+     "w": "ce",
+     "t": 35.305
+    },
+    {
+     "w": "père.",
+     "t": 35.591
+    },
+    {
+     "w": "Ils",
+     "t": 35.878
+    },
+    {
+     "w": "l'ont",
+     "t": 36.008
+    },
+    {
+     "w": "frappé.",
+     "t": 36.138
+    },
+    {
+     "w": "Il",
+     "t": 36.718
+    },
+    {
+     "w": "a",
+     "t": 36.758
+    },
+    {
+     "w": "perdu",
+     "t": 36.818
+    },
+    {
+     "w": "un",
+     "t": 37.038
+    },
+    {
+     "w": "œil.",
+     "t": 37.158
+    }
+   ]
+  },
+  {
+   "id": "08-chez",
+   "who": "avocate",
+   "text": "C'est affreux. Mais ce poison, il venait bien de chez lui !",
+   "start": 37.819,
+   "dur": 2.826,
+   "words": [
+    {
+     "w": "C'est",
+     "t": 37.919
+    },
+    {
+     "w": "affreux.",
+     "t": 38.019
+    },
+    {
+     "w": "Mais",
+     "t": 38.579
+    },
+    {
+     "w": "ce",
+     "t": 38.719
+    },
+    {
+     "w": "poison,",
+     "t": 38.959
+    },
+    {
+     "w": "il",
+     "t": 39.539
+    },
+    {
+     "w": "venait",
+     "t": 39.619
+    },
+    {
+     "w": "bien",
+     "t": 39.879
+    },
+    {
+     "w": "de",
+     "t": 40.039
+    },
+    {
+     "w": "chez",
+     "t": 40.139
+    },
+    {
+     "w": "lui !",
+     "t": 40.239
+    }
+   ]
+  },
+  {
+   "id": "09-lui",
+   "who": "procureur",
+   "text": "De chez lui, oui. Mais pas de lui.",
+   "start": 40.895,
+   "dur": 2.24,
+   "words": [
+    {
+     "w": "De",
+     "t": 40.895
+    },
+    {
+     "w": "chez",
+     "t": 41.015
+    },
+    {
+     "w": "lui,",
+     "t": 41.155
+    },
+    {
+     "w": "oui.",
+     "t": 41.595
+    },
+    {
+     "w": "Mais",
+     "t": 42.035
+    },
+    {
+     "w": "pas",
+     "t": 42.175
+    },
+    {
+     "w": "de",
+     "t": 42.535
+    },
+    {
+     "w": "lui.",
+     "t": 42.735
+    }
+   ]
+  },
+  {
+   "id": "20-chaudiere",
+   "who": "narrateur",
+   "text": "Les pompiers entrent dans la maison avec un détecteur. Il se met à hurler. Derrière la chambre des enfants, la chaudière fuit. Un gaz qu'on ne voit pas, qu'on ne sent pas. Le père était innocent. Et dans le car, la police trouve un carnet. Gaëlle savait quelque chose. Depuis trois semaines.",
+   "start": 43.535,
+   "dur": 13.05,
+   "words": [
+    {
+     "w": "Les",
+     "t": 43.535
+    },
+    {
+     "w": "pompiers",
+     "t": 43.655
+    },
+    {
+     "w": "entrent",
+     "t": 44.015
+    },
+    {
+     "w": "dans",
+     "t": 44.335
+    },
+    {
+     "w": "la",
+     "t": 44.435
+    },
+    {
+     "w": "maison",
+     "t": 44.535
+    },
+    {
+     "w": "avec",
+     "t": 44.795
+    },
+    {
+     "w": "un",
+     "t": 44.955
+    },
+    {
+     "w": "détecteur.",
+     "t": 45.115
+    },
+    {
+     "w": "Il",
+     "t": 45.495
+    },
+    {
+     "w": "se",
+     "t": 45.875
+    },
+    {
+     "w": "met",
+     "t": 46.085
+    },
+    {
+     "w": "à",
+     "t": 46.295
+    },
+    {
+     "w": "hurler.",
+     "t": 46.315
+    },
+    {
+     "w": "Derrière",
+     "t": 46.795
+    },
+    {
+     "w": "la",
+     "t": 47.095
+    },
+    {
+     "w": "chambre",
+     "t": 47.215
+    },
+    {
+     "w": "des",
+     "t": 47.435
+    },
+    {
+     "w": "enfants,",
+     "t": 47.575
+    },
+    {
+     "w": "la",
+     "t": 48.115
+    },
+    {
+     "w": "chaudière",
+     "t": 48.195
+    },
+    {
+     "w": "fuit.",
+     "t": 48.555
+    },
+    {
+     "w": "Un",
+     "t": 48.975
+    },
+    {
+     "w": "gaz",
+     "t": 49.095
+    },
+    {
+     "w": "qu'on",
+     "t": 49.315
+    },
+    {
+     "w": "ne",
+     "t": 49.535
+    },
+    {
+     "w": "voit",
+     "t": 49.635
+    },
+    {
+     "w": "pas,",
+     "t": 49.775
+    },
+    {
+     "w": "qu'on",
+     "t": 50.015
+    },
+    {
+     "w": "ne",
+     "t": 50.255
+    },
+    {
+     "w": "sent",
+     "t": 50.355
+    },
+    {
+     "w": "pas.",
+     "t": 50.535
+    },
+    {
+     "w": "Le",
+     "t": 50.895
+    },
+    {
+     "w": "père",
+     "t": 50.995
+    },
+    {
+     "w": "était",
+     "t": 51.275
+    },
+    {
+     "w": "innocent.",
+     "t": 51.515
+    },
+    {
+     "w": "Et",
+     "t": 52.175
+    },
+    {
+     "w": "dans",
+     "t": 52.235
+    },
+    {
+     "w": "le",
+     "t": 52.335
+    },
+    {
+     "w": "car,",
+     "t": 52.435
+    },
+    {
+     "w": "la",
+     "t": 52.935
+    },
+    {
+     "w": "police",
+     "t": 53.015
+    },
+    {
+     "w": "trouve",
+     "t": 53.255
+    },
+    {
+     "w": "un",
+     "t": 53.535
+    },
+    {
+     "w": "carnet.",
+     "t": 53.655
+    },
+    {
+     "w": "Gaëlle",
+     "t": 54.055
+    },
+    {
+     "w": "savait",
+     "t": 54.455
+    },
+    {
+     "w": "quelque",
+     "t": 54.875
+    },
+    {
+     "w": "chose.",
+     "t": 54.995
+    },
+    {
+     "w": "Depuis",
+     "t": 55.395
+    },
+    {
+     "w": "trois",
+     "t": 55.755
+    },
+    {
+     "w": "semaines.",
+     "t": 56.095
+    }
+   ]
+  },
+  {
+   "id": "14-suite",
+   "who": "narrateur",
+   "text": "Qu'est-ce qu'elle a écrit dans ce carnet ? Dis-le en commentaire. Et abonne-toi : demain, dans la partie trois, c'est toi qui décides du verdict.",
+   "start": 57.035,
+   "dur": 5.87,
+   "words": [
+    {
+     "w": "Qu'est-ce",
+     "t": 57.142
+    },
+    {
+     "w": "qu'elle",
+     "t": 57.248
+    },
+    {
+     "w": "a",
+     "t": 57.355
+    },
+    {
+     "w": "écrit",
+     "t": 57.435
+    },
+    {
+     "w": "dans",
+     "t": 57.635
+    },
+    {
+     "w": "ce",
+     "t": 57.775
+    },
+    {
+     "w": "carnet ?",
+     "t": 57.895
+    },
+    {
+     "w": "Dis-le",
+     "t": 58.275
+    },
+    {
+     "w": "en",
+     "t": 58.655
+    },
+    {
+     "w": "commentaire.",
+     "t": 58.695
+    },
+    {
+     "w": "Et",
+     "t": 59.215
+    },
+    {
+     "w": "abonne-toi :",
+     "t": 59.655
+    },
+    {
+     "w": "demain,",
+     "t": 60.095
+    },
+    {
+     "w": "dans",
+     "t": 60.515
+    },
+    {
+     "w": "la",
+     "t": 60.575
+    },
+    {
+     "w": "partie",
+     "t": 60.675
+    },
+    {
+     "w": "trois,",
+     "t": 60.962
+    },
+    {
+     "w": "c'est",
+     "t": 61.248
+    },
+    {
+     "w": "toi",
+     "t": 61.535
+    },
+    {
+     "w": "qui",
+     "t": 61.735
+    },
+    {
+     "w": "décides",
+     "t": 62.005
+    },
+    {
+     "w": "du",
+     "t": 62.275
+    },
+    {
+     "w": "verdict.",
+     "t": 62.355
+    }
+   ]
+  }
+ ]
+}

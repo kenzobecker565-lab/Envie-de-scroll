@@ -1,0 +1,84 @@
+{
+  "_doc": "Le ticket gagnant : une buraliste dit « perdu » à un joueur et donne son ticket de 80 000 € à sa femme, dont les enfants ont faim. Innocent : Basile, le collègue, à qui la moitié revenait.",
+  "voices": {
+    "narrateur": "O31r762Gb3WFygrEOGh0",
+    "procureur": "aQROLel5sQbj1vuIVi6B",
+    "avocate": "Qrl71rx6Yg8RvyPYRGCQ"
+  },
+  "lines": [
+    {
+      "id": "01-perdu",
+      "who": "narrateur",
+      "text": "Tu es le juré. Ce ticket de loto vaut quatre-vingt mille euros. La vendeuse a regardé le client, et elle a dit : perdu."
+    },
+    {
+      "id": "02-femme",
+      "who": "narrateur",
+      "text": "Le soir même, elle a donné le ticket à la femme du client. Lui, il jouait tout l'argent des courses. Et leurs trois enfants avaient faim."
+    },
+    {
+      "id": "03-margaux",
+      "who": "narrateur",
+      "text": "Elle s'appelle Margaux. Trente-quatre ans. Buraliste depuis neuf ans, zéro erreur de caisse. Jugée pour escroquerie, elle risque cinq ans de prison.",
+      "gap": 0.45
+    },
+    {
+      "id": "04-yeux",
+      "who": "procureur",
+      "text": "Il a payé ce ticket. Il a gagné. Elle l'a regardé dans les yeux, et elle a menti !"
+    },
+    {
+      "id": "05-onze",
+      "who": "avocate",
+      "text": "Ce mois-là, il avait joué onze cents euros chez elle. Et pour le frigo, il restait zéro."
+    },
+    {
+      "id": "06-basile",
+      "who": "procureur",
+      "text": "Ce ticket, ils l'avaient acheté à deux. Son collègue Basile dort dans sa voiture. La moitié était pour lui. Il n'a rien eu !"
+    },
+    {
+      "id": "07-sucre",
+      "who": "avocate",
+      "text": "Ça, elle ne le savait pas. Elle savait que le plus petit, deux ans, buvait de l'eau sucrée à la place du dîner."
+    },
+    {
+      "id": "08-sociaux",
+      "who": "procureur",
+      "text": "Alors on appelle les services sociaux !",
+      "gap": 0.12
+    },
+    {
+      "id": "09-rdv",
+      "who": "avocate",
+      "text": "La mère l'a fait. Trois fois. On lui a donné un rendez-vous… quatre mois plus tard.",
+      "gap": 0.15
+    },
+    {
+      "id": "10-son",
+      "who": "procureur",
+      "text": "Et la machine ? Quand on gagne, elle chante. Ce matin-là, Margaux avait coupé le son. Elle avait tout prévu !"
+    },
+    {
+      "id": "11-pleure",
+      "who": "avocate",
+      "text": "Elle le coupait dès qu'il entrait. Quand la machine chantait, sa fille pleurait. Elle savait qu'il allait rejouer."
+    },
+    {
+      "id": "12-requiers",
+      "who": "procureur",
+      "text": "On ne choisit pas qui mérite de gagner. Je requiers deux ans de prison."
+    },
+    {
+      "id": "13-mangent",
+      "who": "avocate",
+      "text": "Avec ce ticket, il aurait tout rejoué. Margaux n'a pas gardé un centime. Et depuis ce jour-là, trois enfants mangent."
+    },
+    {
+      "id": "14-jury",
+      "who": "narrateur",
+      "text": "À toi de juger. Coupable… ou non coupable ? Écris ton verdict en commentaire. Et abonne-toi, pour juger la prochaine affaire.",
+      "gap": 0.6
+    }
+  ]
+}
